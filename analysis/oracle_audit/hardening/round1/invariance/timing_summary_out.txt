@@ -1,0 +1,13 @@
+pool-000: old 0.0742 ms/row  new 0.0742 ms/row  ratio 1.000  (cpu old [1.59, 1.48, 1.56] new [1.55, 1.48, 1.56])
+pool-002: old 0.0961 ms/row  new 0.0961 ms/row  ratio 1.000  (cpu old [1.92, 1.98, 1.95] new [1.94, 1.92, 1.98])
+pool-003: old 0.2375 ms/row  new 0.1633 ms/row  ratio 0.688  (cpu old [4.75, 4.78, 5.58] new [3.3, 3.27, 3.8])
+pool-004: old 0.0539 ms/row  new 0.0547 ms/row  ratio 1.014  (cpu old [1.28, 1.08, 1.08] new [1.23, 1.09, 1.09])
+pool-006: old 0.1672 ms/row  new 0.1664 ms/row  ratio 0.995  (cpu old [3.44, 3.34, 3.41] new [3.5, 3.48, 3.33])
+pool-007: old 0.6992 ms/row  new 0.4242 ms/row  ratio 0.607  (cpu old [13.98, 14.16, 14.2] new [8.98, 8.95, 8.48])
+pool-008: old 0.0531 ms/row  new 0.0523 ms/row  ratio 0.985  (cpu old [1.06, 1.22, 1.14] new [1.08, 1.05, 1.17])
+pool-009: old 0.1344 ms/row  new 0.1391 ms/row  ratio 1.035  (cpu old [2.69, 2.72, 2.75] new [2.78, 2.86, 2.83])
+pool-010: old 0.1156 ms/row  new 0.1172 ms/row  ratio 1.014  (cpu old [2.31, 2.56, 2.7] new [2.34, 2.5, 2.75])
+pool-013: old 0.2289 ms/row  new 0.1523 ms/row  ratio 0.666  (cpu old [4.58, 4.69, 4.7] new [3.05, 3.11, 3.16])
+pool-029: old 0.2789 ms/row  new 0.2805 ms/row  ratio 1.006  (cpu old [5.59, 5.58, 5.69] new [5.69, 5.61, 5.69])
+pool-035: old 0.2859 ms/row  new 0.2852 ms/row  ratio 0.997  (cpu old [5.72, 6.48, 6.34] new [5.7, 6.08, 6.42])
+total min cpu old 48.5 new 40.11 ratio 0.827

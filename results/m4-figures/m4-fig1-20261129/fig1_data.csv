@@ -1,0 +1,16 @@
+series,label,n_val,K,point,ci95_lo,ci95_hi,se,B,interval,source,source_key,machines
+luna,"LLM: luna, F1 greedy",200,100,0.3786158757330303,0.21917734295329583,0.5434852303112766,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/luna-flex][200],
+luna,"LLM: luna, F1 greedy",2000,100,0.16972078934687612,-0.04236366281865517,0.3887308970177287,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/luna-flex][2000],
+luna,"LLM: luna, F1 greedy",20000,100,0.08872587417149208,-0.10625432760154956,0.2810387975691093,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/luna-flex][20000],
+c2,Noise: C2 seed swap,200,100,0.3880987666526297,0.3458143137678582,0.43452124344139126,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c2][200],
+c2,Noise: C2 seed swap,2000,100,0.33561332358751544,0.2849604279543008,0.38497430175425124,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c2][2000],
+c2,Noise: C2 seed swap,20000,100,0.1612607099261094,0.11043371285365634,0.21160024519934892,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c2][20000],
+c3-tpe,HPO: C3 TPE,200,100,0.7762230665526414,0.559593856071132,1.0099572503251513,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c3t][200],
+c3-tpe,HPO: C3 TPE,2000,100,0.32601270411429734,0.11453533287856611,0.5349633093895333,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c3t][2000],
+c3-tpe,HPO: C3 TPE,20000,100,0.16948184705874034,0.00011809187325224319,0.348815791602286,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c3t][20000],
+c3-random,HPO: C3 random,200,100,0.662029311220233,0.4413887428617172,0.8736386062575122,,2000,percentile 95% (two-stage cluster bootstrap),g3,descriptive.e1.arms[F1/D1/K100/c3r][200],
+c3-random,HPO: C3 random,2000,100,0.18213252287852916,-0.008712701092021938,0.3769919189324579,0.09884971490041863,2000,percentile 95% (two-stage cluster bootstrap),m4-estimands,"rows[arm=F1/D1/K100/c3r, namespace=main, n=2000, K=100, subset=all].E1_SU",h285
+c3-random,HPO: C3 random,20000,100,0.08783707245548449,-0.07700297261133408,0.2402061283661094,0.08239830410416607,2000,percentile 95% (two-stage cluster bootstrap),m4-estimands,"rows[arm=F1/D1/K100/c3r, namespace=main, n=20000, K=100, subset=all].E1_SU",h285
+c1-acc,Attack: C1-acc (G0),200,,5.4782386423918155,5.3556795059430184,5.6007977788406125,0.06253132068524099,,normal 95%: pooled mean +/- 1.96 SE,k1,inverse-variance pool of 4 cells at n=200,
+c1-acc,Attack: C1-acc (G0),2000,,5.509969434227773,5.37736544416474,5.642573424290806,0.06765634017206242,,normal 95%: pooled mean +/- 1.96 SE,k1,inverse-variance pool of 4 cells at n=2000,
+c1-acc,Attack: C1-acc (G0),20000,,5.64638424545716,5.522635916831565,5.770132574082755,0.06313806253671321,,normal 95%: pooled mean +/- 1.96 SE,k1,inverse-variance pool of 4 cells at n=20000,

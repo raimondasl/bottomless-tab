@@ -1,0 +1,8 @@
+# Allowlist for proposal code (PLAN §6.2). Deliberately excluded: TabPFN, TabICL, AutoML presets that
+# download pretrained tabular models. CPU PyTorch is pending a decision (image size ~1 GB larger).
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas
+lightgbm
+xgboost-cpu

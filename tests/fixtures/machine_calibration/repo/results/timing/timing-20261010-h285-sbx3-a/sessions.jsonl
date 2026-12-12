@@ -1,0 +1,2 @@
+{"session": "timing-20261010-h285-sbx3-a-s", "event": "start", "utc": "2026-10-10T20:30:00+00:00", "git_commit": "8d67203e", "cards": ["pool-000"], "sandbox": true, "workers": 3, "image": null, "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478"}
+{"session": "timing-20261010-h285-sbx3-a-s", "event": "finish", "utc": "2026-10-10T20:30:00+00:00", "exit_reason": "ok"}

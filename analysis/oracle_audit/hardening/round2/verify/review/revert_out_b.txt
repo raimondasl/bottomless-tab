@@ -1,0 +1,21 @@
+== R2_no_prior_rise: exit 0
+== R6_refine_cap_unflagged: exit 0
+== I1_no_row_groups: exit 1
+    FAILED tests/test_oracle_hardening.py::test_pathological_row_does_not_pad_the_batch
+== I2_no_work_cap: exit 1
+    FAILED tests/test_oracle_hardening.py::test_pathological_row_does_not_pad_the_batch
+== I3_doublings_raise: exit 1
+    FAILED tests/test_oracle_hardening.py::test_unresolvable_rows_are_flagged_one_by_one
+== I4_eval_raises: exit 1
+    FAILED tests/test_oracle_hardening.py::test_rows_with_a_nan_log_density_are_flagged
+== F1_no_round_off: exit 1
+    FAILED tests/test_oracle_hardening.py::test_round_off_floor_is_reported - Fai...
+== O1_offset_m: exit 1
+    FAILED tests/test_oracle_hardening.py::test_exp_offset_guards_against_a_low_grid_maximum
+== S1_strict_ignored: exit 1
+    FAILED tests/test_oracle_hardening.py::test_missed_kink_is_flagged - Failed: ...
+    FAILED tests/test_oracle_hardening.py::test_unresolvable_rows_are_flagged_one_by_one
+    FAILED tests/test_oracle_hardening.py::test_error_budget_is_enforced - Failed...
+    FAILED tests/test_oracle.py::test_non_finite_features_are_flagged - Failed: D...
+== S2_scorer_optional: exit 1
+    FAILED tests/test_oracle_hardening.py::test_error_budget_is_enforced - Failed...

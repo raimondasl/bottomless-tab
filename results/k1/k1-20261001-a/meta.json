@@ -1,0 +1,35 @@
+{
+ "experiment": "k1",
+ "run_id": "k1-20261001-a",
+ "milestone": "M0",
+ "git_commit": "2b46aa550583a824228155c0761102897b13c7f1",
+ "git_dirty": true,
+ "seed_key": "PUBLIC_TEST_KEY",
+ "runs_per_cell": 40,
+ "n_private": 100000,
+ "K": 100,
+ "feedback_digits": 4,
+ "instances": [
+  [
+   "k1-bin-0",
+   2
+  ],
+  [
+   "k1-bin-1",
+   2
+  ],
+  [
+   "k1-tri-0",
+   3
+  ],
+  [
+   "k1-tri-1",
+   3
+  ]
+ ],
+ "started_utc": "2026-10-01T20:49:00.276412+00:00",
+ "notes": "In-process scoring; sandbox equivalence is checked separately by controls/c1_replay.py. Exploratory M0 run with unsalted probes: all runs share one probe family, so the Monte Carlo error of T on the fixed 1e5-row private set is common to all runs and the null control's SE is understated at n = 20k (cells at -3.7 and -3.9 SE). Superseded by salted runs; the G0 run uses per-run salts and 1e6 private rows.",
+ "finished_utc": "2026-10-01T20:58:35.160953+00:00",
+ "passed": true,
+ "exit_reason": "completed"
+}

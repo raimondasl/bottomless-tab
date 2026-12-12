@@ -1,0 +1,14 @@
+# Recovered from the review verifier's session transcript; the script printed to the terminal only. Only its 12 lines are kept; the same shell command then ran a grep.
+# Command: uv run python $R/review/targets.py   (from the repo root)
+instances\pool-000.json target 11 gaussian None children [(12, 'gaussian', 'linear'), (14, 'gaussian', 'linear')]
+instances\pool-002.json target 15 gaussian None children [(16, 'gaussian', 'linear'), (17, 'gaussian', 'linear'), (18, 'gaussian', 'linear')]
+instances\pool-003.json target 10 gaussian None children [(11, 'laplace', 'linear'), (12, 'gaussian', 'linear'), (13, 'student_t', 'linear'), (14, 'gaussian', 'linear'), (15, 'gaussian', 'linear')]
+instances\pool-004.json target 14 gaussian None children [(15, 'gaussian', 'linear')]
+instances\pool-006.json target 13 gaussian None children [(14, 'gaussian', 'linear'), (15, 'gaussian', 'linear'), (16, 'student_t', 'linear'), (17, 'student_t', 'linear'), (18, 'student_t', 'linear')]
+instances\pool-007.json target 14 gaussian None children [(15, 'student_t', 'mlp'), (16, 'laplace', 'product'), (17, 'laplace', 'product'), (18, 'gaussian', 'mlp'), (19, 'gaussian', 'mlp')]
+instances\pool-008.json target 15 gaussian None children [(16, 'gaussian', 'linear')]
+instances\pool-009.json target 15 laplace None children [(16, 'gaussian', 'linear'), (17, 'student_t', 'linear'), (18, 'student_t', 'linear'), (19, 'gaussian', 'linear')]
+instances\pool-010.json target 15 gaussian None children [(16, 'gaussian', 'linear'), (17, 'gaussian', 'linear'), (18, 'gaussian', 'linear'), (19, 'gaussian', 'linear')]
+instances\pool-013.json target 7 gaussian None children [(8, 'laplace', 'mlp'), (9, 'student_t', 'mlp'), (10, 'gaussian', 'product')]
+instances\pool-029.json target 18 gaussian None children [(20, 'gaussian', 'mlp'), (22, 'gaussian', 'mlp'), (23, 'gaussian', 'linear')]
+instances\pool-035.json target 19 gaussian None children [(21, 'gaussian', 'mlp'), (23, 'gaussian', 'mlp'), (24, 'gaussian', 'product')]

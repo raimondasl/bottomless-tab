@@ -1,0 +1,6 @@
+b=8192 c=0.06 sd/slope=1.94e-05  prod P0=0.598706 err=1.1e-16 warn=0  brute P0=0.999903  ref=0.999903  |dP|=0.401
+b=2048 c=0.01 sd/slope=7.75e-05  prod P0=0.630146 err=3.1e-02 warn=1  brute P0=0.999976  ref=0.999976  |dP|=0.370
+b=2048 c=0.03 sd/slope=7.75e-05  prod P0=0.598706 err=6.4e-13 warn=0  brute P0=0.999976  ref=0.999976  |dP|=0.401
+b=512 c=0.06 sd/slope=3.10e-04  prod P0=0.999996 err=6.0e-03 warn=1  brute P0=0.999994  ref=0.999994  |dP|=0.000
+b=8192 c=0.0137 sd/slope=1.94e-05  prod P0=0.598706 err=0.0e+00 warn=0  brute P0=0.999903  ref=0.999806  |dP|=0.401
+b=2048 c=0.031 sd/slope=7.75e-05  prod P0=0.598706 err=3.8e-11 warn=0  brute P0=0.999976  ref=0.999976  |dP|=0.401

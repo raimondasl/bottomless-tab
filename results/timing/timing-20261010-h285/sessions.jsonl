@@ -1,0 +1,6 @@
+{"session": "20261011T035127-19056", "event": "start", "utc": "2026-10-11T03:51:27.565149+00:00", "git_commit": "6a24cffe141b6023832cabdf44f6770441f54ad2", "git_dirty": false, "cards": ["pool-029"], "sandbox": false, "workers": 3, "repeats": 3}
+{"session": "20261011T035128-22996", "event": "start", "utc": "2026-10-11T03:51:28.363166+00:00", "git_commit": "6a24cffe141b6023832cabdf44f6770441f54ad2", "git_dirty": false, "cards": ["pool-007"], "sandbox": false, "workers": 3, "repeats": 3}
+{"session": "20261011T035129-7712", "event": "start", "utc": "2026-10-11T03:51:29.262386+00:00", "git_commit": "6a24cffe141b6023832cabdf44f6770441f54ad2", "git_dirty": false, "cards": ["pool-000", "pool-003"], "sandbox": false, "workers": 3, "repeats": 3}
+{"session": "20261011T035128-22996", "event": "finish", "utc": "2026-10-11T03:54:56.925890+00:00", "exit_reason": "ok"}
+{"session": "20261011T035129-7712", "event": "finish", "utc": "2026-10-11T03:54:59.692044+00:00", "exit_reason": "ok"}
+{"session": "20261011T035127-19056", "event": "finish", "utc": "2026-10-11T03:55:05.084833+00:00", "exit_reason": "ok"}

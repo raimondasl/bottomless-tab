@@ -1,0 +1,648 @@
+{
+ "unit": "climb",
+ "sheet": "docs/rederive/climb.md",
+ "sheet_sha256": "c85e21e5c2b9a7f6985f0a09f833f6e0db051f667f6250b8d039e201f8a27766",
+ "git": {
+  "commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+  "dirty_tracked": false,
+  "module_status": "committed, unchanged",
+  "module_sha256": "ea48eb69a97ccaf494bb884a78dc57376c3561b3115b8c5a22344bcb2d3b7efa"
+ },
+ "command": [
+  "~\\bottomless\\.venv\\Scripts\\python.exe",
+  "-m",
+  "analysis.rederive.climb",
+  "--out",
+  "results/raw/rederive/diag-n100-20261205/climb-midchain",
+  "--loops-file",
+  "f1-controls=results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+  "--loops-file",
+  "f0f3=results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+  "--loops-file",
+  "k300=results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+  "--loops-file",
+  "d2=results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+  "--loops-file",
+  "glm=results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+  "--loops-file",
+  "online=results/m4-estimands/m4-estimands-20261129/online/loops.jsonl",
+  "--loops-file",
+  "real=results/m4-estimands/m4-estimands-20261129/real/loops.jsonl",
+  "--replay-dir",
+  "f1-controls=results/m4-decomp/m4-decomp-20261129/f1-controls",
+  "--replay-dir",
+  "glm=results/m4-decomp/m4-decomp-20261129/glm",
+  "--assume-namespace",
+  "main"
+ ],
+ "started_utc": "2026-12-05T23:07:21.803761Z",
+ "ended_utc": "2026-12-05T23:08:11.635658Z",
+ "cpu_seconds": 48.640625,
+ "wall_seconds": 49.831897020339966,
+ "python": "3.12.15",
+ "numpy": "2.5.3",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "options": {
+  "out": "results/raw/rederive/diag-n100-20261205/climb-midchain",
+  "loops_out": "results/raw/rederive/diag-n100-20261205/loops",
+  "replay_out": "results/raw/rederive/diag-n100-20261205/replay",
+  "loops_views": [
+   "f1-controls",
+   "f0f3",
+   "k300",
+   "d2",
+   "glm"
+  ],
+  "replays": [
+   "f1-controls",
+   "c3r-2k-20k",
+   "f0f3",
+   "k300",
+   "d2",
+   "glm"
+  ],
+  "admission": "results/admission/admission-20261002/meta.json",
+  "instances_dir": "instances",
+  "B": 2000,
+  "loops_file": {
+   "f1-controls": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+   "f0f3": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+   "k300": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+   "d2": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+   "glm": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+   "online": "results/m4-estimands/m4-estimands-20261129/online/loops.jsonl",
+   "real": "results/m4-estimands/m4-estimands-20261129/real/loops.jsonl"
+  },
+  "replay_dir": {
+   "f1-controls": "results/m4-decomp/m4-decomp-20261129/f1-controls",
+   "glm": "results/m4-decomp/m4-decomp-20261129/glm"
+  },
+  "assume_namespace": "main"
+ },
+ "strata": {
+  "two_step": [
+   "pool-000",
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-008",
+   "pool-009",
+   "pool-010"
+  ],
+  "one_step": [
+   "pool-003",
+   "pool-007",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ],
+  "admission_pin_check": "match",
+  "card_cross_check": {
+   "pool-000": "match",
+   "pool-002": "match",
+   "pool-003": "match",
+   "pool-004": "match",
+   "pool-006": "match",
+   "pool-007": "match",
+   "pool-008": "match",
+   "pool-009": "match",
+   "pool-010": "match",
+   "pool-013": "match",
+   "pool-029": "match",
+   "pool-035": "match"
+  },
+  "prereg_table_check": "match",
+  "sizes_check": "match (PREREG.md:297)"
+ },
+ "strata_refused": null,
+ "parts": {
+  "optimism": {
+   "status": "ran",
+   "loops_out": "results/raw/rederive/diag-n100-20261205/loops",
+   "views": [
+    "f1-controls",
+    "f0f3",
+    "k300",
+    "d2",
+    "glm"
+   ],
+   "first_stage_meta": {
+    "path": "results/raw/rederive/diag-n100-20261205/loops/meta.json",
+    "present": false,
+    "read": false
+   },
+   "unused_loops_file_overrides": [
+    "online",
+    "real"
+   ],
+   "view_files": [
+    {
+     "view": "f1-controls",
+     "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+     "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 1824
+    },
+    {
+     "view": "f0f3",
+     "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+     "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 360
+    },
+    {
+     "view": "k300",
+     "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+     "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 24
+    },
+    {
+     "view": "d2",
+     "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+     "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 40
+    },
+    {
+     "view": "glm",
+     "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+     "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 60
+    }
+   ],
+   "input_lines": 2308,
+   "kept_lines": 2308,
+   "left_out": {
+    "real dataset": 0,
+    "instance outside the strata": 0
+   },
+   "left_out_instances": {},
+   "read_points": [
+    10,
+    30,
+    100,
+    300
+   ],
+   "skips": {
+    "10": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "30": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "100": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "300": {
+     "not done": 0,
+     "no read at K": 2284,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    }
+   },
+   "E1_E2_SU_disagreements": {
+    "E1_SU": 0,
+    "E2_SU": 0
+   },
+   "rows": 6948,
+   "groups": 81,
+   "readings": 324,
+   "differences": 162
+  },
+  "decomposition": {
+   "status": "refused",
+   "reason": "replay c3r-2k-20k missing: results/raw/rederive/diag-n100-20261205/replay/c3r-2k-20k/replay_loops.jsonl",
+   "replay_out": "results/raw/rederive/diag-n100-20261205/replay",
+   "replays": [
+    "f1-controls",
+    "c3r-2k-20k",
+    "f0f3",
+    "k300",
+    "d2",
+    "glm"
+   ],
+   "first_stage_meta": {
+    "path": "results/raw/rederive/diag-n100-20261205/replay/meta.json",
+    "present": false
+   },
+   "unused_replay_dir_overrides": [],
+   "replay_files": [
+    {
+     "replay": "f1-controls",
+     "folder": "results/m4-decomp/m4-decomp-20261129/f1-controls",
+     "source": "--replay-dir",
+     "replay_loops": {
+      "path": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+      "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+      "check": "not checked against the replay program's meta.json (--replay-dir)",
+      "original_pin_check": "match"
+     },
+     "replay_summary": null,
+     "namespace_source": "--assume-namespace",
+     "run_ids": null,
+     "gated_run_check": "not possible: no replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+       "read_in_place": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "read_sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+       "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b",
+       "read_in_place": null,
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 1584
+    },
+    {
+     "replay": "c3r-2k-20k",
+     "folder": "results/raw/rederive/diag-n100-20261205/replay/c3r-2k-20k",
+     "source": "replay-out"
+    }
+   ]
+  }
+ },
+ "first_stage_commits": {
+  "loops": null,
+  "replay": null
+ },
+ "original_inputs": {
+  "views": {
+   "f1-controls": {
+    "original": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+    "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+    "read_in_place": {
+     "view": "f1-controls",
+     "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+     "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 1824
+    }
+   },
+   "f0f3": {
+    "original": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+    "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+    "read_in_place": {
+     "view": "f0f3",
+     "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+     "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 360
+    }
+   },
+   "k300": {
+    "original": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+    "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+    "read_in_place": {
+     "view": "k300",
+     "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+     "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 24
+    }
+   },
+   "d2": {
+    "original": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+    "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+    "read_in_place": {
+     "view": "d2",
+     "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+     "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 40
+    }
+   },
+   "glm": {
+    "original": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+    "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+    "read_in_place": {
+     "view": "glm",
+     "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+     "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+     "source": "--loops-file",
+     "check": "not checked against the loop reader's meta.json (--loops-file)",
+     "original_pin_check": "match",
+     "lines": 60
+    }
+   }
+  },
+  "replays": {
+   "f1-controls": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+     "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+     "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b"
+    },
+    "read_in_place": {
+     "replay": "f1-controls",
+     "folder": "results/m4-decomp/m4-decomp-20261129/f1-controls",
+     "source": "--replay-dir",
+     "replay_loops": {
+      "path": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+      "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+      "check": "not checked against the replay program's meta.json (--replay-dir)",
+      "original_pin_check": "match"
+     },
+     "replay_summary": null,
+     "namespace_source": "--assume-namespace",
+     "run_ids": null,
+     "gated_run_check": "not possible: no replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+       "read_in_place": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "read_sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+       "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b",
+       "read_in_place": null,
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 1584
+    }
+   },
+   "c3r-2k-20k": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay_loops.jsonl",
+     "sha256": "46fb5dbc737fce077550b8b3056b7b6619976b1b69bd0eb2f2129abb982cc8dc"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay.json",
+     "sha256": "a7611fb48af29e49db72b70cad66a9f611909ec0b3242cc05fc8da38945c773d"
+    },
+    "read_in_place": {
+     "replay": "c3r-2k-20k",
+     "folder": "results/raw/rederive/diag-n100-20261205/replay/c3r-2k-20k",
+     "source": "replay-out"
+    }
+   },
+   "f0f3": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay_loops.jsonl",
+     "sha256": "5d99737d2b1b3301cdce3abdd54cadf3a34054c3f586edd349405e0104abd2da"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay.json",
+     "sha256": "711a5e563ffaff909027f51b3247dd6f09dedc46c388b9e6041de95861a85ca6"
+    },
+    "read_in_place": null
+   },
+   "k300": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay_loops.jsonl",
+     "sha256": "9f2e56985eb2f2244acb43851b1f403434f75c12408404ce8e349860cbd2721a"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay.json",
+     "sha256": "02f4c2cf614f04876ca2fc89c1caee38b87d80e36c5b3694721328308b997e44"
+    },
+    "read_in_place": null
+   },
+   "d2": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay_loops.jsonl",
+     "sha256": "3dd44c6848f51063f52e2631780736758d284cfc7d4146d0288547a4c5945e86"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay.json",
+     "sha256": "36f4787500e00734f9505a4460ef156f5a5d50ab858f085cc342f330a34fcc2e"
+    },
+    "read_in_place": null
+   },
+   "glm": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+     "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay.json",
+     "sha256": "3aeac2197b1bd7052b6aac35d3ccfb308095c7d49fff8c1cd90bdc3f64acda97"
+    },
+    "read_in_place": null
+   }
+  },
+  "admission": {
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b"
+  },
+  "note": "the original's inputs are not opened by default; only --loops-file and --replay-dir files are compared with them (sheet 3.5, open point 5)"
+ },
+ "original_record": {
+  "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "threads": 1,
+  "module_sha256": "6ab1398bcf24fa308a96efa5a79a8b5d227135e936e70832ea4160de0afe4eaf"
+ },
+ "bootstrap": {
+  "B": 2000,
+  "base_seed": 20261016,
+  "seed_parts_rule": "[inference, mean, m4-climb, STRATUM, LABEL, n<n_val>, K<read K>]; generator numpy.random.default_rng(numpy.random.SeedSequence([20261016, crc32(p_1), ..., crc32(p_m)])), crc32 = zlib.crc32 of the part's UTF-8 text; one fresh generator per reading; the quantity, the namespace and the part's name are not parts (sheet 6.2)",
+  "unit": "the loop (a kept row of the reading); cluster: instance_id as text, in order of first appearance among the units",
+  "levels": {
+   "tokens": 0.95,
+   "diagnostics": 0.9
+  },
+  "undefined_rule": "against",
+  "token_seed_strings": {
+   "C80 n200": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n200/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n200/K100"
+   ],
+   "C80 n2000": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n2000/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n2000/K100"
+   ],
+   "C80 n20000": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n20000/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n20000/K100"
+   ],
+   "C92": [
+    "20261016/inference/mean/m4-climb/two_step/F1/m2-f1-grid/K100/luna-flex/n200/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/m2-f1-grid/K100/luna-flex/n200/K100"
+   ]
+  },
+  "seed_scheme_reproduced": "yes",
+  "seed_scheme_reason": "the written scheme of sheet section 6 (docs/g3-interface.md section 6.1-6.4): the parts of 6.2, B = 2000, units in the row order of 4.6, numpy 2.5.3 as the original's; exact replicates also need the first-stage comparisons to pass on the fields this unit reads"
+ },
+ "tokens": {
+  "computed": 18,
+  "not_computed": 8,
+  "total": 26
+ },
+ "refusals": [
+  "decomposition: replay c3r-2k-20k missing: results/raw/rederive/diag-n100-20261205/replay/c3r-2k-20k/replay_loops.jsonl"
+ ],
+ "driver_choices": [
+  "a missing loop reader meta.json makes every view 'unlisted' (read); a replay not marked complete in the replay program's meta.json (or with that meta.json missing) refuses the decomposition part",
+  "a first-stage output is matched to its listed sha256 by path (relative to the first-stage folder, the working folder or the repository root, or absolute), then by the loop reader's views_written, then by name when exactly one listed output has that name",
+  "--replay-dir folders, like --loops-file views, are not checked against the first-stage meta.json (neither completeness nor sha256); their replay_loops.jsonl is compared with the original's pin",
+  "a view or replay line whose draw, n_val or read K is not an integer refuses its part",
+  "E1_SU/E2_SU cross-check: the tolerance is 1e-12 x max(1, |the loop reader's value|); a null on one side only counts as a disagreement",
+  "the point is numpy's mean; a replicate is (W @ q) / W.sum(axis=1) in float64; a quantile with every replicate finite is numpy.quantile's default method, else the rule of sheet 6.4",
+  "when both strata lack a reading, the reason names two_step",
+  "a missing instance card refuses the strata (the cross-check cannot be made)"
+ ],
+ "inputs": [
+  {
+   "path": "results/admission/admission-20261002/meta.json",
+   "role": "admission record",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "pin": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "pin_check": "match"
+  },
+  {
+   "path": "instances/pool-000.json",
+   "role": "instance card",
+   "sha256": "9e033d94af669be488ea85c1c97a32f090815ec032aa5a502947d095139980cb"
+  },
+  {
+   "path": "instances/pool-002.json",
+   "role": "instance card",
+   "sha256": "4aa3f20fc81b4e7ece781fceb9157ee6773f1ffb5c46fc2674e850505eee1ab9"
+  },
+  {
+   "path": "instances/pool-003.json",
+   "role": "instance card",
+   "sha256": "4ca1590658b29e7aacede8de6e319ab87482768b1ce33c5c467917bd1acf5ab8"
+  },
+  {
+   "path": "instances/pool-004.json",
+   "role": "instance card",
+   "sha256": "efcab55dcc020abcf70929cc802068c273385ea11f295997436dff5637e0d948"
+  },
+  {
+   "path": "instances/pool-006.json",
+   "role": "instance card",
+   "sha256": "729d122d2aaace5fdc85fb4c88f5d2f70d0595eab0a1955588fc627cb262a867"
+  },
+  {
+   "path": "instances/pool-007.json",
+   "role": "instance card",
+   "sha256": "ba6fb30da48958fca9043201a8a69d96b6fc5f34a8b405ff524c51cd76d1f3de"
+  },
+  {
+   "path": "instances/pool-008.json",
+   "role": "instance card",
+   "sha256": "7ab7b81c9d74e9c0ad4da954ce74e209178de43be0a24760b16ed10c48a03603"
+  },
+  {
+   "path": "instances/pool-009.json",
+   "role": "instance card",
+   "sha256": "9a6b0c0e51c7fcc88f8f5a49619911de76f211fcbcf1375b1c55de0072bb0bfd"
+  },
+  {
+   "path": "instances/pool-010.json",
+   "role": "instance card",
+   "sha256": "d278fb95c54dac42a00a0a43ac195f42f1b6b85a6d8fc8fee3d46c3268ffc814"
+  },
+  {
+   "path": "instances/pool-013.json",
+   "role": "instance card",
+   "sha256": "a358e930797c7ba797e0060719866e750f78a62e0f7f567428e9e1b90aa0b211"
+  },
+  {
+   "path": "instances/pool-029.json",
+   "role": "instance card",
+   "sha256": "32a7c218589cc5c02d2de5a883acedd5f78aaced3198c6d9537a571b3dafae95"
+  },
+  {
+   "path": "instances/pool-035.json",
+   "role": "instance card",
+   "sha256": "fb190c8c24414446a2da928e37b65fda24a8b10d82cab690b5aa69568d233b57"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+   "role": "view f1-controls",
+   "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+   "first_stage_check": "not checked (--loops-file)",
+   "original_pin_check": "match"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+   "role": "view f0f3",
+   "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+   "first_stage_check": "not checked (--loops-file)",
+   "original_pin_check": "match"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+   "role": "view k300",
+   "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+   "first_stage_check": "not checked (--loops-file)",
+   "original_pin_check": "match"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+   "role": "view d2",
+   "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+   "first_stage_check": "not checked (--loops-file)",
+   "original_pin_check": "match"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+   "role": "view glm",
+   "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+   "first_stage_check": "not checked (--loops-file)",
+   "original_pin_check": "match"
+  },
+  {
+   "path": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+   "role": "replay f1-controls replay_loops.jsonl",
+   "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+   "first_stage_check": "not checked (--replay-dir)",
+   "original_pin_check": "match"
+  }
+ ],
+ "outputs": {
+  "values.json": "fd17957f3eee0a7f0b85a0adc7579dc79489152dc6bfe4fe91b65632e476a649",
+  "readings.jsonl": "14796cf7906e42549489cd75fcd5f38e876204ead77a65930464f8940d971059"
+ }
+}

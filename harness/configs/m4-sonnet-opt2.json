@@ -1,0 +1,234 @@
+{
+ "comment": "The exploratory Claude Sonnet 5.5 proposer arm's block, option 2 (the researcher's spend answer, chat, 2026-11-30 21:20 UTC, asked alone: \"yes on option 2 set up this way\"; results/decisions.md, 2026-11-30 (night)). Run id 'm4-sonnet-opt2-20261130', experiment 'm4-sonnet', dated by that decisions entry. Exploratory, not part of the pre-registered analysis, outside Holm and BH, as the pilot (m4-sonnet-pilot-20261130): declared by the decisions entry of 2026-11-30 under the current PREREG, with no PREREG amendment, and outside every confirmatory reading and gate evaluation. Its cells: all 60 of the GLM-5.3 subset (results/loops/m3-second-proposer/partition.json: pool-002, pool-004, pool-006, pool-013, pool-029 and pool-035 x n = 200 and 2,000 x main draws 0-4), less the pilot's two (pool-004 and pool-013 at n = 200, main draw 0), which ran and are kept: 58 loops in namespace 'main', each also a cell of the luna F1 grid (results/loops/m2-f1-grid/partition.json). The groups list them in the block's fixed order, Claude's choice, made before any block outcome: n = 200 at draws 0 and 1 in plan section 5's option-1 order, then eight units of six (each in the order pool-002, pool-004, pool-006, pool-013, pool-029, pool-035): n = 2,000 at draw 0, n = 2,000 at draw 1, then draws 2, 3 and 4, each at n = 200 and then 2,000. Every other key is m4-sonnet-pilot.json's, and tests/test_m4_sonnet_configs.py checks it, so the block's loops are the pilot's experiment: claude-sonnet-5-5 on Anthropic's Messages API at reasoning effort medium, label 'sonnet-medium', max_tokens 16,000, the default tier, no temperature sent; the same loop prompt with the speed line, D1, F1 greedy, K = 100, a 150-attempt cap, failures do not count toward K, carry forward, a time-out is a failure, accept_predict_headroom 0.8, prefix scoring (F1 accepted_or_near_delta, 200,000 prefix rows, R = 30), store_predictions 'llm', and machine h285 at the profile's factor 0.292. Sessions: 29 of 2 loops each (loops_in_flight 2), in order, each with --only-file harness/configs/m4-sonnet-sessions/m4-sonnet-opt2-pNN.txt (NN = 01-29). Stage A: sessions p01-p11, 22 loops; then a pause, in which the researcher is asked, on operational numbers only, before the rest. Stage B: sessions p12-p29, 36 loops. Pass bars: harness/configs/m4-sonnet-bars.json, reused: the block's first session is read against it with analysis.m3_ops check on operational fields only. Spend: piece 5 ($69) raises the approved total (llm.APPROVED_USD) from $431 to $500, and M4's cap goes from $120 to $270 (harness/budget.py MILESTONE_CAPS); expected about $120-150. The hold: the runner's planning guard reserves about $55.54 a loop (150 attempts x the worst call x 1.1, the worst call at the 1-hour cache-write rate and the 'us' geo multiplier), $111.09 for a session's 2 loops, checked at each session's start. A pair fits at its session's start only while the recorded spend is at most about $388.91 ($500 less the pair's $111.09) and M4's at most about $158.91 ($270 less it); past either, the runner refuses the whole session, since it holds for every loop the session selects, whatever --loops-in-flight says. One loop ($55.54) still fits up to about $444.46 and $214.46, so such a list's two loops can then run one at a time, as two sessions in the list's order: --only with its first id, then --only with its second (never together with --only-file, which the runner merges with --only). The hard ceilings: M4's cap ($270) less M4's other spend, and the $500 limit (min of llm.APPROVED_USD and max_usd) less all recorded spend, through the guard before each call, not the hold. K6 (PLAN section 14) is checked before each session: recorded spend + the arm's remaining loops x the measured cost per loop + any other planned paid work stays within $500, or stop and ask. max_usd 500: the MVP cap (PLAN section 13), equal to the approved total. The deadline: no session starts unless it can end by 2026-12-05 10:00 UTC, and none starts after 2026-12-05 08:00 UTC. This file is fixed from its run's first session (the run's partition.json holds its sha256): any later change moves the loops to a new run id.",
+ "milestone": "M4",
+ "loops_in_flight": 2,
+ "max_usd": 500.0,
+ "namespace": "main",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "accepted_or_near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "sonnet-medium",
+  "kind": "llm",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "default",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-006",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    0
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-004",
+    "pool-002",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    1
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    0
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    1
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    2
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    2
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    3
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    3
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    4
+   ]
+  },
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    4
+   ]
+  }
+ ],
+ "machine": "h285"
+}

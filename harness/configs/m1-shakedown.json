@@ -1,0 +1,85 @@
+{
+ "comment": "Paid shakedown (design §10.2): two DeepSeek loops differing only in tier (ds: default, ds-flex: flex), pool-000, n = 200, pilot draw 0, F1, D1, K = 5, max_attempts 8. Planning reservation about $0.08 (harness.budget.plan); max_usd caps recorded spend at $1.",
+ "milestone": "M1",
+ "loops_in_flight": 2,
+ "max_usd": 1.0,
+ "experiment": "m1-shakedown",
+ "namespace": "pilot",
+ "draws": [
+  0
+ ],
+ "instances": [
+  "pool-000"
+ ],
+ "n_val": [
+  200
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 5,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "max_attempts": 8,
+ "proposers": [
+  {
+   "label": "ds",
+   "kind": "llm",
+   "provider": "deepinfra",
+   "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "reasoning_effort": "medium",
+   "max_tokens": 16000,
+   "tier": "default",
+   "temperature": null
+  },
+  {
+   "label": "ds-flex",
+   "kind": "llm",
+   "provider": "deepinfra",
+   "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "reasoning_effort": "medium",
+   "max_tokens": 16000,
+   "tier": "flex",
+   "temperature": null
+  }
+ ]
+}

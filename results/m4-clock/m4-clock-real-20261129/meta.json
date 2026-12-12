@@ -1,0 +1,57 @@
+{
+ "experiment": "clock-count",
+ "reading": "R29",
+ "run_id": "m4-clock-real-20261129",
+ "script": "analysis/m4_filtered.py",
+ "command": "uv run python -m analysis.m4_filtered clock-count --run-id m4-clock-real-20261129 --loops-run m3-real-greedy --loops-run m3-real-online --raw-root results/raw/loops --out results/m4-clock/m4-clock-real-20261129",
+ "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "run_id": "m3-real-greedy",
+   "path": "results/raw/loops/m3-real-greedy/loops",
+   "loop_folders": 120,
+   "records_sha256": "8eae2575670776f1d1d5787e9472f71a95bc171bd1d5e74940d1c09196818424"
+  },
+  {
+   "run_id": "m3-real-online",
+   "path": "results/raw/loops/m3-real-online/loops",
+   "loop_folders": 120,
+   "records_sha256": "9da0409be1c16a18b4ee23fb356407c78dd442c33b28128d1fe5a6115607c621"
+  }
+ ],
+ "scripts_sha256": {
+  "analysis/m4_filtered.py": "edf2dea6c7495f8ee8ddd8cf1baf28a71228d7b3f8b764b6bcdcb1b04031d9ff",
+  "analysis/post_freeze.py": "6586f9226d9d304a57bf7d6431f26f97b591a5958fbdceff465384b377094835",
+  "analysis/timeout_sensitivity.py": "6554a853baabf126a83c9fbb6dad3b69ed6fc3accce93eff9d7b10523992e544",
+  "analysis/b1_check.py": "59a65c0d1655bdb622c6a44161b5234f3488f349e9bbeefb94678cfea1e172fc",
+  "gates/common.py": "92e70320a337b9eee37d98c6f826b4883ca8cfa27f416e80a3a36aa2a20c8feb",
+  "gates/evaluate.py": "a29db78f7cb861cb93f86e3df9e348b951e9ffba7001081c59c6035ddd609e46"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378"
+ },
+ "raw_root": "results/raw/loops",
+ "loops_runs": [
+  "m3-real-greedy",
+  "m3-real-online"
+ ],
+ "exploratory": false,
+ "started_utc": "2026-11-29T07:03:47.619494+00:00",
+ "finished_utc": "2026-11-29T07:06:55.995416+00:00",
+ "exit_reason": "done",
+ "cpu_seconds": 19.844,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "outputs_sha256": {
+  "summary.json": "32c633ac1c5a66cf943cbc6b836f74113914159dd2bfc6730c00d976149e8bdc",
+  "summary.md": "e00488787533dccee34ee5dffb04f37b93c1c3db001b838e46452d46a148307d"
+ }
+}

@@ -1,0 +1,3159 @@
+{
+ "coverage": {
+  "F1/D1/K100/luna-flex": {
+   "of": 10,
+   "sets": [
+    {
+     "instance_id": "adult",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "adult",
+     "n_val": 2000,
+     "sets": 10
+    },
+    {
+     "instance_id": "covertype",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "covertype",
+     "n_val": 2000,
+     "sets": 10
+    },
+    {
+     "instance_id": "electricity",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "electricity",
+     "n_val": 2000,
+     "sets": 10
+    },
+    {
+     "instance_id": "higgs",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "higgs",
+     "n_val": 2000,
+     "sets": 10
+    },
+    {
+     "instance_id": "jannis",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "jannis",
+     "n_val": 2000,
+     "sets": 10
+    },
+    {
+     "instance_id": "miniboone",
+     "n_val": 200,
+     "sets": 10
+    },
+    {
+     "instance_id": "miniboone",
+     "n_val": 2000,
+     "sets": 10
+    }
+   ],
+   "missing": [],
+   "outside_design": []
+  }
+ },
+ "by_n": {
+  "200": {
+   "n_val": 200,
+   "sets": 60,
+   "instances": 6,
+   "seed_string": "20261016/vprime-real/n200",
+   "arms": {
+    "F1/D1/K100/luna-flex": {
+     "sets": 60,
+     "instances": 6,
+     "mean": 0.02782979597527389,
+     "se": 0.14371109775103896,
+     "z": 0.19365098736832032,
+     "flag": false,
+     "ci95": [
+      -0.26481040757531826,
+      0.2996657611042653
+     ],
+     "mdd_here": 0.4026188871380986,
+     "B": 2000,
+     "undefined": 0,
+     "se_sets_one_stage": 0.1070621590898001,
+     "design": {
+      "sd_between": 0.0637011336035127,
+      "sd_within": 0.8272239792265187,
+      "sd_between_upper80": 0.39334572885194674,
+      "sd_within_upper80": 0.9050053625631284,
+      "instance_term_estimated": true,
+      "no_spread": false,
+      "point": {
+       "se": 0.1099149562185148,
+       "mdd": {
+        "z": 0.30793611659132514,
+        "t": 0.383617004266253
+       }
+      },
+      "pessimistic": {
+       "se": 0.198588491204329,
+       "mdd": {
+        "z": 0.5563625814454054,
+        "t": 0.6930987801706211
+       }
+      }
+     },
+     "covers_every_set": true,
+     "loops": 60,
+     "truncated": 0,
+     "machines": [
+      "h285"
+     ],
+     "mean_xp": -0.0036622594506500413,
+     "by_dataset": {
+      "adult": {
+       "n": 10,
+       "mean": 0.16615416863837387,
+       "sd": 0.3700209685035048,
+       "se": 0.11701090424925006
+      },
+      "covertype": {
+       "n": 10,
+       "mean": 0.25820819725358596,
+       "sd": 0.7583215478077905,
+       "se": 0.23980232898568835
+      },
+      "electricity": {
+       "n": 10,
+       "mean": 0.14125463304064959,
+       "sd": 1.2134924379580863,
+       "se": 0.3837400027338119
+      },
+      "higgs": {
+       "n": 10,
+       "mean": -0.4337366630385816,
+       "sd": 1.2020730730391858,
+       "se": 0.38012888247617693
+      },
+      "jannis": {
+       "n": 10,
+       "mean": 0.19658960359632477,
+       "sd": 0.44140548203273305,
+       "se": 0.13958466949079665
+      },
+      "miniboone": {
+       "n": 10,
+       "mean": -0.1614911636387092,
+       "sd": 0.5305163657856171,
+       "se": 0.16776400518775733
+      }
+     }
+    }
+   },
+   "adjusted": {
+    "sets": 60,
+    "beta": {
+     "mean": 0.35468852026908204,
+     "se": 0.13000758372542012,
+     "z": 2.7282140787893936,
+     "flag": false,
+     "ci95": [
+      0.11888019354514716,
+      0.6149442824432447
+     ],
+     "B": 2000,
+     "undefined": 0
+    },
+    "arms": {
+     "F1/D1/K100/luna-flex": {
+      "mean_xp": -0.0036622594506500405,
+      "unadjusted": {
+       "mean": 0.027829795975273904,
+       "se": 0.14371109775103896,
+       "z": 0.1936509873683204,
+       "flag": false,
+       "ci95": [
+        -0.26481040757531826,
+        0.2996657611042653
+       ],
+       "B": 2000,
+       "undefined": 0
+      },
+      "adjusted": {
+       "mean": 0.02912875736066643,
+       "se": 0.11871536612731143,
+       "z": 0.24536636082500463,
+       "flag": false,
+       "ci95": [
+        -0.2307777022108715,
+        0.23458788037316017
+       ],
+       "B": 2000,
+       "undefined": 0
+      }
+     }
+    },
+    "unadjusted_only": []
+   }
+  },
+  "2000": {
+   "n_val": 2000,
+   "sets": 60,
+   "instances": 6,
+   "seed_string": "20261016/vprime-real/n2000",
+   "arms": {
+    "F1/D1/K100/luna-flex": {
+     "sets": 60,
+     "instances": 6,
+     "mean": -0.17305455796974104,
+     "se": 0.2317373806070146,
+     "z": -0.7467701478131868,
+     "flag": false,
+     "ci95": [
+      -0.6656187894548011,
+      0.20506694870913825
+     ],
+     "mdd_here": 0.649232019992831,
+     "B": 2000,
+     "undefined": 0,
+     "se_sets_one_stage": 0.1210562413945014,
+     "design": {
+      "sd_between": 0.47116269850298553,
+      "sd_within": 0.8313519482752795,
+      "sd_between_upper80": 0.7882604917434908,
+      "sd_within_upper80": 0.9095214721289031,
+      "instance_term_estimated": true,
+      "no_spread": false,
+      "point": {
+       "se": 0.22026835702945227,
+       "mdd": {
+        "z": 0.6171005730717433,
+        "t": 0.7687642352356633
+       }
+      },
+      "pessimistic": {
+       "se": 0.3425583973743364,
+       "mdd": {
+        "z": 0.9597065424244091,
+        "t": 1.1955718376099924
+       }
+      }
+     },
+     "covers_every_set": true,
+     "loops": 60,
+     "truncated": 0,
+     "machines": [
+      "h285"
+     ],
+     "mean_xp": -0.14503155989531374,
+     "by_dataset": {
+      "adult": {
+       "n": 10,
+       "mean": 0.06201964465456994,
+       "sd": 0.6465719444335113,
+       "se": 0.20446400155737232
+      },
+      "covertype": {
+       "n": 10,
+       "mean": 0.06755364389311456,
+       "sd": 0.9356737397100642,
+       "se": 0.29588601642913387
+      },
+      "electricity": {
+       "n": 10,
+       "mean": -0.015620518216447266,
+       "sd": 0.6854757229353735,
+       "se": 0.2167664565226301
+      },
+      "higgs": {
+       "n": 10,
+       "mean": -1.1968274159088135,
+       "sd": 1.3264460340985793,
+       "se": 0.41945906610488815
+      },
+      "jannis": {
+       "n": 10,
+       "mean": 0.33307079124318706,
+       "sd": 0.5809477147552465,
+       "se": 0.1837117980096388
+      },
+      "miniboone": {
+       "n": 10,
+       "mean": -0.28852349348405737,
+       "sd": 0.535256433409355,
+       "se": 0.16926294618318072
+      }
+     }
+    }
+   },
+   "adjusted": {
+    "sets": 60,
+    "beta": {
+     "mean": 0.343930589401542,
+     "se": 0.10922436280775653,
+     "z": 3.148845006373595,
+     "flag": true,
+     "ci95": [
+      0.13578103922946816,
+      0.5821117315849652
+     ],
+     "B": 2000,
+     "undefined": 0
+    },
+    "arms": {
+     "F1/D1/K100/luna-flex": {
+      "mean_xp": -0.14503155989531377,
+      "unadjusted": {
+       "mean": -0.17305455796974104,
+       "se": 0.23173738060701463,
+       "z": -0.7467701478131867,
+       "flag": false,
+       "ci95": [
+        -0.665618789454801,
+        0.20506694870913827
+       ],
+       "B": 2000,
+       "undefined": 0
+      },
+      "adjusted": {
+       "mean": -0.12317376809312072,
+       "se": 0.22390939011480443,
+       "z": -0.5501054155431632,
+       "flag": false,
+       "ci95": [
+        -0.6091259242615515,
+        0.22141373637730424
+       ],
+       "B": 2000,
+       "undefined": 0
+      }
+     }
+    },
+    "unadjusted_only": []
+   }
+  }
+ },
+ "pooled": {
+  "seed_string": "20261016/vprime-real/pooled",
+  "arms": {
+   "F1/D1/K100/luna-flex": {
+    "sets": 60,
+    "instances": 6,
+    "mean": -0.07261238099723359,
+    "se": 0.17316186687730914,
+    "z": -0.4193323986780637,
+    "flag": false,
+    "ci95": [
+     -0.4469782315266961,
+     0.22440416460294224
+    ],
+    "mdd_here": 0.4851277265843149,
+    "B": 2000,
+    "undefined": 0,
+    "se_sets_one_stage": 0.10050034030032613,
+    "design": {
+     "sd_between": 0.32865279934811115,
+     "sd_within": 0.7172746679978782,
+     "sd_between_upper80": 0.583403736096196,
+     "sd_within_upper80": 0.7847178482129252,
+     "instance_term_estimated": true,
+     "no_spread": false,
+     "point": {
+      "se": 0.16302400511095314,
+      "mdd": {
+       "z": 0.4567256429164193,
+       "t": 0.5689742562406236
+      }
+     },
+     "pessimistic": {
+      "se": 0.2588236624362207,
+      "mdd": {
+       "z": 0.7251165467791766,
+       "t": 0.9033270942637921
+      }
+     }
+    },
+    "cells": 60,
+    "n_vals": [
+     200,
+     2000
+    ],
+    "cells_with_every_n": 60,
+    "loops": 120
+   }
+  }
+ },
+ "without_truncated": null,
+ "n_over_M_max": 0.05220296512841929,
+ "units": [
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.13376210151700177,
+   "xp_SU": -0.9919097945632744,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.7460979710724419,
+   "xp_SU": 0.5777232444608522,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6304571954253175,
+   "xp_SU": -0.44706101610029453,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.42317547668674005,
+   "xp_SU": -0.045401626619179486,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.27009659878245573,
+   "xp_SU": 0.9787797628538534,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.611524211440282,
+   "xp_SU": 2.510467308143921,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.4573366558509277,
+   "xp_SU": -0.37390263836845605,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.8173389880439749,
+   "xp_SU": 0.6139395530207508,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.1212064120561438,
+   "xp_SU": -0.4649703627717374,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.536006040201881,
+   "xp_SU": -1.0685011953263035,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6301457653749951,
+   "xp_SU": -0.8591911650854528,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.8659669841000655,
+   "xp_SU": 0.3089289084319094,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.11985276790627786,
+   "xp_SU": 0.09413272791423083,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.23172165134067785,
+   "xp_SU": 0.2329505124341727,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.06300380324441167,
+   "xp_SU": 0.11348076820143085,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.8207184002034472,
+   "xp_SU": -0.38065331362016125,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.3750634251683346,
+   "xp_SU": 0.5299984728087063,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.22127998448326416,
+   "xp_SU": -1.1045644282253322,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.489951782509619,
+   "xp_SU": -0.8118939085122011,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "adult",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-adult-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.45801483357634915,
+   "xp_SU": 0.24639976500717042,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.9694675107777537,
+   "xp_SU": 2.6703218909606163,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6525302008079411,
+   "xp_SU": -0.6698009251906645,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.2930175587859704,
+   "xp_SU": 1.0822054898384152,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.10133379286452064,
+   "xp_SU": 0.5393034386073042,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6448941875609565,
+   "xp_SU": 0.9038351860982295,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.448778246355893,
+   "xp_SU": 0.7689723689664244,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.5967957820529561,
+   "xp_SU": 2.3698093605951107,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5237759734976933,
+   "xp_SU": 0.4265099383653899,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.425535923157405,
+   "xp_SU": 0.4752725446107414,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.0838896743731112,
+   "xp_SU": 1.0183896130427297,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5347380776103833,
+   "xp_SU": -0.8011446904572856,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6919225299183632,
+   "xp_SU": 1.4856634353064733,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.30605391373762264,
+   "xp_SU": -0.09820964134146035,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5543048374130567,
+   "xp_SU": 1.4119943541379936,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6096292370463708,
+   "xp_SU": -0.2862936879881145,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.962627056685342,
+   "xp_SU": -0.6130375409527269,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.4974336654591779,
+   "xp_SU": 0.5942402308595925,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.21493679235306984,
+   "xp_SU": 0.7242155454161753,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.0067492543392287,
+   "xp_SU": 0.43408065754773456,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "covertype",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-covertype-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.4771469301456612,
+   "xp_SU": -0.9967627946522473,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -2.5965982183136807,
+   "xp_SU": -0.833314450133251,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.36384507534220156,
+   "xp_SU": -1.3509204969871225,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 2.049977192022112,
+   "xp_SU": 1.714322164183024,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.3578258469209786,
+   "xp_SU": -1.0241594298419863,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.7433673754421392,
+   "xp_SU": 0.8067433608171135,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.2392188270837026,
+   "xp_SU": -1.9735853222727824,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5970845339647283,
+   "xp_SU": -0.7038962660089869,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.27645879861279715,
+   "xp_SU": -1.2408593172572577,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.4298946044325321,
+   "xp_SU": -1.5234649831204221,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.7532730087822584,
+   "xp_SU": -0.9119934695202288,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.8132386214155354,
+   "xp_SU": 0.035067053810872086,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.0813110789414522,
+   "xp_SU": 0.11301031313186433,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.7384893107109698,
+   "xp_SU": 2.1754685639691695,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.5255075784805253,
+   "xp_SU": 1.905065614984344,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.37930731617996516,
+   "xp_SU": 0.09582992214169847,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.1584832792959167,
+   "xp_SU": -1.151614771928086,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.06993315929681905,
+   "xp_SU": -0.2216552582484129,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.28821406569895264,
+   "xp_SU": 0.7164328235234032,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.24181071204989618,
+   "xp_SU": 0.8727002008522464,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "electricity",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-electricity-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.48766891890693265,
+   "xp_SU": -1.8717976624244392,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.2423270548288649,
+   "xp_SU": -0.07205501379869472,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -2.61888481154674,
+   "xp_SU": -0.6446263926091444,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6352672507695374,
+   "xp_SU": -1.8876855711546374,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.33569886235141977,
+   "xp_SU": -0.6047826906838725,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.8778251658240763,
+   "xp_SU": 0.3778863948664075,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.8220818110822377,
+   "xp_SU": 0.5090145361766175,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.363092523251678,
+   "xp_SU": 0.8171431088981915,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -2.880306420946849,
+   "xp_SU": 0.6854982046552633,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.9797894997301666,
+   "xp_SU": -0.7487343979137113,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6404934079029111,
+   "xp_SU": 1.1743257950264978,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.899871516536834,
+   "xp_SU": 0.3961282681611173,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.13591230858587242,
+   "xp_SU": 1.0336499121452318,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.7076987233990223,
+   "xp_SU": -0.7967787722121578,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.13116038746259787,
+   "xp_SU": -0.8662454000403647,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.9160819286055853,
+   "xp_SU": -0.2756269797899955,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.4804601841978395,
+   "xp_SU": -0.8446549804643491,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -2.3844161455692645,
+   "xp_SU": -1.5251031683697844,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -2.481912864669908,
+   "xp_SU": -2.820943974927441,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.4942836987971675,
+   "xp_SU": -0.6522080074671738,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "higgs",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-higgs-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -1.6655722580221644,
+   "xp_SU": 0.08723643738803105,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.08561026398752639,
+   "xp_SU": 1.2479728330385693,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.673760630547429,
+   "xp_SU": 0.08831287473888826,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6395411911661486,
+   "xp_SU": -0.3673154466671993,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.488990279894246,
+   "xp_SU": -0.17879523725077287,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.7457646750427565,
+   "xp_SU": 2.2068690215771607,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.06782891967049215,
+   "xp_SU": 0.6875913689012453,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6190851876318468,
+   "xp_SU": 0.019566582164875716,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.1455505140343738,
+   "xp_SU": -1.3583047881639696,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.29426288690642927,
+   "xp_SU": -1.2179597719774062,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.29528681431659387,
+   "xp_SU": 0.27612341267948043,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.4631064002746075,
+   "xp_SU": 1.2401832564614865,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.8858421141408438,
+   "xp_SU": 0.764153591537125,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.45177989836525856,
+   "xp_SU": -1.4276905231653558,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.3398933082650307,
+   "xp_SU": -0.2309428220946726,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.4938329589997836,
+   "xp_SU": 0.9838886475424737,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.3919056543577906,
+   "xp_SU": 0.8039476951566088,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.022522054922500454,
+   "xp_SU": -0.36299806501172777,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6911655940860016,
+   "xp_SU": 0.4652382878354011,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.18630338281518147,
+   "xp_SU": -1.827006030782875,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "jannis",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-jannis-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.15957413870080464,
+   "xp_SU": -2.161584899514801,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d0-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.2863620531196751,
+   "xp_SU": 0.08130857580135989,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d0-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.12789821713722713,
+   "xp_SU": -0.11735360051360905,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 1,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d1-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.26564490993373896,
+   "xp_SU": -0.9704865172862397,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 1,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d1-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5908846621473347,
+   "xp_SU": -0.017413359584742414,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 2,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d2-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.15294724168451218,
+   "xp_SU": -1.0717848426441294,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 2,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d2-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.3173029736615966,
+   "xp_SU": -0.12042088327120737,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 3,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d3-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6535119953911006,
+   "xp_SU": 0.4491864299358049,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 3,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d3-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.7473840944020399,
+   "xp_SU": -0.3484849196599559,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 4,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d4-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.9173747851309878,
+   "xp_SU": -0.4401046287366169,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 4,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d4-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.1739370449982014,
+   "xp_SU": -0.8528399988470825,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 5,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d5-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6061640230329248,
+   "xp_SU": 0.36917555631234583,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 5,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d5-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 1.0301125381476035,
+   "xp_SU": 0.4603062400216917,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 6,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d6-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.3719815124784217,
+   "xp_SU": -0.7414247901135593,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 6,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d6-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.6388697609815588,
+   "xp_SU": -2.5302095587102484,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 7,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d7-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": 0.6895972262175681,
+   "xp_SU": -0.19632781397719107,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 7,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d7-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.7161914589190289,
+   "xp_SU": -0.8364912383029273,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 8,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d8-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.32092912593842965,
+   "xp_SU": -0.9092681538385542,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 8,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d8-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.3790704619194817,
+   "xp_SU": 0.5522572426038866,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 9,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d9-n200-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.5146453682000691,
+   "xp_SU": -0.44786624225522165,
+   "A_SU": null
+  },
+  {
+   "arm_label": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "instance_id": "miniboone",
+   "draw": 9,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "loop_K": 100,
+   "proposer_label": "luna-flex",
+   "loops": 1,
+   "loop_ids": [
+    "real-miniboone-d9-n2000-F1-D1-K100-luna-flex"
+   ],
+   "truncated": 0,
+   "machines": [
+    "h285"
+   ],
+   "starter": true,
+   "Op_SU": -0.47960523309616193,
+   "xp_SU": -0.9517688901079936,
+   "A_SU": null
+  }
+ ]
+}

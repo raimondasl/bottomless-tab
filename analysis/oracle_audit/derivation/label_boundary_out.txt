@@ -1,0 +1,3 @@
+# Recovered from the audit:derivation session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): inline python -c in the auditor's session; now analysis/oracle_audit/derivation/label_boundary.py
+label at t-ulp, t, t+ulp: [0, 0, 1]

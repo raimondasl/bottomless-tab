@@ -1,0 +1,8 @@
+# Recovered from the round-2 invariance verifier's session transcript; the script printed to the terminal only.
+# Command: uv run python $V/sanity.py 2>&1 | tail -20   (all of its output)
+three-roots {'kink_cells': 342, 'zone_rows': 1} | all: {'fast_miss': 1, 'resolve_rows': 1, 'kink_cells': 342, 'zone_rows': 1, 'zone_edges': 14, 'pieces_gt1': 0, 'width_gt64': 0, 'dead': 0, 'flag': 0, 'ext_rows': 0, 'scan_G_gt_401': 0, 'err_max': 1.5715491073467912e-12, 'warn': 0}
+step {'zone_rows': 1, 'zone_edges': 18} | all: {'fast_miss': 1, 'resolve_rows': 1, 'kink_cells': 0, 'zone_rows': 1, 'zone_edges': 18, 'pieces_gt1': 0, 'width_gt64': 0, 'dead': 0, 'flag': 0, 'ext_rows': 0, 'scan_G_gt_401': 0, 'err_max': 2.3299695506295848e-12, 'warn': 0}
+narrow-peak {'fast_miss': 1, 'resolve_rows': 1} | all: {'fast_miss': 1, 'resolve_rows': 1, 'kink_cells': 0, 'zone_rows': 1, 'zone_edges': 21, 'pieces_gt1': 0, 'width_gt64': 0, 'dead': 0, 'flag': 0, 'ext_rows': 1, 'scan_G_gt_401': 0, 'err_max': 2.6435520439349602e-12, 'warn': 0}
+window-cap {'dead': 1, 'ext_rows': 1} | all: {'fast_miss': 0, 'resolve_rows': 0, 'kink_cells': 0, 'zone_rows': 0, 'zone_edges': 0, 'pieces_gt1': 0, 'width_gt64': 0, 'dead': 1, 'flag': 0, 'ext_rows': 1, 'scan_G_gt_401': 3, 'err_max': inf, 'warn': 1}
+refine {'pieces_gt1': 26} | all: {'fast_miss': 0, 'resolve_rows': 0, 'kink_cells': 0, 'zone_rows': 0, 'zone_edges': 0, 'pieces_gt1': 26, 'width_gt64': 0, 'dead': 0, 'flag': 0, 'ext_rows': 0, 'scan_G_gt_401': 0, 'err_max': 2.4102711981484032e-15, 'warn': 0}
+sanity OK

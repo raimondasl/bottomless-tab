@@ -1,0 +1,2 @@
+{"session": "timing-20261010-h285-solo-s", "event": "start", "utc": "2026-10-10T20:00:00+00:00", "git_commit": "8d67203e", "cards": ["pool-000"], "sandbox": false, "workers": 1}
+{"session": "timing-20261010-h285-solo-s", "event": "finish", "utc": "2026-10-10T20:00:00+00:00", "exit_reason": "ok"}

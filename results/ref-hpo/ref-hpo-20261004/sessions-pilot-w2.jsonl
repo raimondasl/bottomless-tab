@@ -1,0 +1,2 @@
+{"run_id": "ref-hpo-20261004", "worker": 2, "workers": 3, "namespace": "pilot", "pairs": ["pool-003-d0", "pool-007-d1"], "trials": 200, "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478", "git_commit": "7687b2432172e934bd5b9e4c974379b09e931688", "git_dirty": false, "code_hash": "6014f1ae6172b257", "pid": 12952, "started_utc": "2026-10-06T23:02:17.662852+00:00", "stale_workdirs_removed": 0}
+{"pid": 12952, "worker": 2, "exit_reason": "completed", "failed": [], "pending": [], "finished_utc": "2026-10-07T01:20:21.603428+00:00"}

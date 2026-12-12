@@ -1,0 +1,74 @@
+{
+ "experiment": "gate-figures",
+ "step": "tables",
+ "run_id": "m4-real-sampled-20261129",
+ "generated_by": "analysis/gate_figures.py",
+ "script_sha256": "6bbf8e7b58f60e02e7c5839a95afa7c234e38890bc2af54d5a2759dda6fa3aad",
+ "command": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "analysis.gate_figures",
+  "tables",
+  "--run-id",
+  "m4-real-sampled-20261129",
+  "--eval",
+  "results/gates/m3-eval-real",
+  "--select",
+  "sampled-real",
+  "--out",
+  "results/gate-tables/m4-real-sampled-20261129"
+ ],
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "dirty_reasons": [],
+  "untracked_code_paths": []
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "inputs": [
+  {
+   "path": "results/gates/m3-eval-real/summary.json",
+   "sha256": "72cd0a679657284427ea499dd014e8aeb11ace1ea20ffc4d7bc250c47f4a5c6b"
+  },
+  {
+   "path": "results/gates/m3-eval-real/meta.json",
+   "sha256": "a8de7b5be5f7336049970dd3a1f0b1c5dee4a9c7cf9e18ec3cf0194415e3c25d"
+  }
+ ],
+ "input_runs": [
+  {
+   "run_id": "m3-eval-real",
+   "side": "real",
+   "dir": "results/gates/m3-eval-real",
+   "B": 20000,
+   "ci": 0.95,
+   "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+   "input_runs": [
+    "m3-real-greedy"
+   ],
+   "summary_sha256": "72cd0a679657284427ea499dd014e8aeb11ace1ea20ffc4d7bc250c47f4a5c6b",
+   "meta_sha256": "a8de7b5be5f7336049970dd3a1f0b1c5dee4a9c7cf9e18ec3cf0194415e3c25d"
+  }
+ ],
+ "outputs": {
+  "tables.csv": "3cfb796b491667f0fc7be37e8daf8218005f2da392d1a00fd9f46b9afedad5aa",
+  "tables.md": "2b406148f2ce8c534997c02ea42df3c16421185474927a79133258ab79cec6a3",
+  "summary.json": "daaa92c91a046345b4cb643c61f9c971d1b80fa675e3483f0068e25a70959efe",
+  "summary.md": "5e87f720fc98c652e5f6830540f658373360f32beadbc9b4ff5057dd57c39c03"
+ },
+ "started_utc": "2026-11-29T06:52:53.594097+00:00",
+ "finished_utc": "2026-11-29T06:52:54.211997+00:00",
+ "exit_reason": "done",
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "role": "exploratory; outside BH"
+}

@@ -1,0 +1,8 @@
+.                                                                        [100%]
+============================= slowest 3 durations =============================
+89.87s call     tests/test_risk.py::test_no_model_beats_bayes_on_sampled_labels
+6.05s setup    tests/test_risk.py::test_no_model_beats_bayes_on_sampled_labels
+
+(1 durations < 0.005s hidden.  Use -vv to show these durations.)
+1 passed, 9 deselected in 95.97s (0:01:35)
+exit=0

@@ -1,0 +1,45 @@
+........................................................................ [ 34%]
+........................................................................ [ 69%]
+...............................................................          [100%]
+============================ slowest 40 durations =============================
+49.46s call     tests/test_oracle.py::test_calibration_bounded[sharp]
+45.88s call     tests/test_oracle.py::test_latent_pit_is_uniform[sharp]
+18.60s call     tests/test_families.py::test_one_full_cycle_builds
+17.76s call     tests/test_oracle.py::test_calibration_bounded[heavy]
+16.28s call     tests/test_oracle.py::test_latent_pit_is_uniform[heavy]
+14.19s call     tests/test_oracle_independent.py::test_reference_is_self_consistent[tri-heavy]
+12.57s call     tests/test_oracle.py::test_refinement_convergence[sharp]
+10.62s call     tests/test_oracle.py::test_monte_carlo_matches_analytic_risk[3]
+10.51s call     tests/test_oracle_independent.py::test_reference_is_self_consistent[reg-heavy]
+10.43s setup    tests/test_families.py::test_golden_values[additive]
+10.35s call     tests/test_oracle.py::test_monte_carlo_matches_analytic_risk[2]
+8.04s call     tests/test_oracle_independent.py::test_reference_is_self_consistent[reg-warp-sharp]
+6.56s call     tests/test_c1.py::test_c1_optimism_matches_simulation[three_class]
+5.73s call     tests/test_c1.py::test_c1_optimism_matches_simulation[binary]
+5.54s call     tests/test_oracle.py::test_refinement_convergence[heavy]
+5.44s call     tests/test_c1.py::test_c1_ll_matches_its_simulation
+5.35s call     tests/test_generator.py::test_heavy_tailed_products_are_stabilised
+4.90s call     tests/test_oracle_independent.py::test_reference_is_self_consistent[bin-sharp-warp]
+4.53s call     tests/test_c2.py::test_c2_seeds_change_predictions_and_true_gain_is_small
+3.82s call     tests/test_oracle.py::test_calibration_bounded[three_class]
+3.70s setup    tests/test_scorer.py::test_pooling_round_trip_and_bayes_scores
+3.67s call     tests/test_oracle.py::test_latent_pit_is_uniform[three_class]
+3.13s call     tests/test_oracle.py::test_calibration_bounded[binary]
+2.97s setup    tests/test_c1.py::test_c1_optimism_matches_simulation[binary]
+2.87s call     tests/test_oracle.py::test_latent_pit_is_uniform[binary]
+1.95s call     tests/test_oracle.py::test_latent_pit_is_uniform[regression]
+1.75s call     tests/test_oracle_independent.py::test_instance_coverage
+1.67s call     tests/test_families.py::test_borderline_family_still_builds
+1.25s call     tests/test_families.py::test_invariants_stability_and_balance[regime]
+1.17s call     tests/test_oracle.py::test_closed_form_classification[3]
+1.16s call     tests/test_oracle.py::test_refinement_convergence[three_class]
+1.11s call     tests/test_oracle.py::test_closed_form_classification[2]
+1.06s call     tests/test_families.py::test_invariants_stability_and_balance[warp_interact]
+0.84s call     tests/test_generator.py::test_determinism_and_card_round_trip[heavy]
+0.84s call     tests/test_generator.py::test_determinism_and_card_round_trip[binary]
+0.83s call     tests/test_oracle.py::test_refinement_convergence[binary]
+0.83s call     tests/test_families.py::test_invariants_stability_and_balance[skew_interact]
+0.81s call     tests/test_families.py::test_invariants_stability_and_balance[additive]
+0.79s call     tests/test_families.py::test_invariants_stability_and_balance[interactions]
+0.72s call     tests/test_oracle_independent.py::test_reference_matches_closed_form
+207 passed, 1 deselected in 311.42s (0:05:11)

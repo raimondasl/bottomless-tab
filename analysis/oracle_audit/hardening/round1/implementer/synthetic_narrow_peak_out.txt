@@ -1,0 +1,30 @@
+# Recovered from the implementer's session transcript; the script printed to the terminal only. Same shell command as gen_diag_out.txt (final round-1 code); centres print to 2 decimals, so 0.0137 shows as 0.01.
+# Command: uv run python $R/implementer/synthetic_narrow_peak.py 32,64,128,256,512,2048,8192 0.06,0.01,0.03,0.0137 | awk '{print $1,$2,$3,$7,$8,$NF}'
+b= 32 centre=0.06 P0=1.000000 err=7.0e-15 |dP|=1.11e-16
+b= 64 centre=0.06 P0=0.999999 err=1.8e-15 |dP|=0.00e+00
+b= 128 centre=0.06 P0=0.999998 err=5.6e-30 |dP|=0.00e+00
+b= 256 centre=0.06 P0=0.999997 err=1.1e-16 |dP|=2.22e-16
+b= 512 centre=0.06 P0=0.999994 err=2.2e-16 |dP|=1.11e-16
+b= 2048 centre=0.06 P0=0.999976 err=1.1e-16 |dP|=1.11e-16
+b= 8192 centre=0.06 P0=0.999903 err=2.2e-16 |dP|=8.88e-16
+b= 32 centre=0.01 P0=1.000000 err=2.8e-12 |dP|=2.85e-13
+b= 64 centre=0.01 P0=0.999999 err=1.8e-12 |dP|=1.58e-12
+b= 128 centre=0.01 P0=0.999998 err=3.2e-13 |dP|=2.38e-13
+b= 256 centre=0.01 P0=0.999997 err=1.2e-14 |dP|=2.33e-15
+b= 512 centre=0.01 P0=0.999994 err=2.0e-14 |dP|=0.00e+00
+b= 2048 centre=0.01 P0=0.999976 err=7.8e-14 |dP|=0.00e+00
+b= 8192 centre=0.01 P0=0.999903 err=3.1e-13 |dP|=1.11e-16
+b= 32 centre=0.03 P0=1.000000 err=1.1e-12 |dP|=9.95e-14
+b= 64 centre=0.03 P0=0.999999 err=6.6e-15 |dP|=4.44e-16
+b= 128 centre=0.03 P0=0.999998 err=1.1e-16 |dP|=2.22e-16
+b= 256 centre=0.03 P0=0.999997 err=1.1e-29 |dP|=1.11e-16
+b= 512 centre=0.03 P0=0.999994 err=3.3e-16 |dP|=2.22e-16
+b= 2048 centre=0.03 P0=0.999976 err=2.2e-16 |dP|=2.22e-16
+b= 8192 centre=0.03 P0=0.999903 err=3.6e-28 |dP|=0.00e+00
+b= 32 centre=0.01 P0=1.000000 err=2.8e-12 |dP|=2.97e-13
+b= 64 centre=0.01 P0=0.999999 err=1.8e-12 |dP|=1.65e-12
+b= 128 centre=0.01 P0=0.999998 err=1.5e-14 |dP|=6.00e-15
+b= 256 centre=0.01 P0=0.999997 err=4.4e-16 |dP|=4.44e-16
+b= 512 centre=0.01 P0=0.999994 err=6.7e-16 |dP|=1.11e-16
+b= 2048 centre=0.01 P0=0.999976 err=6.3e-15 |dP|=0.00e+00
+b= 8192 centre=0.01 P0=0.999903 err=2.2e-16 |dP|=1.11e-16

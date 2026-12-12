@@ -1,0 +1,14 @@
+# Recovered from the review verifier's session transcript; the script printed to the terminal only.
+# Command: uv run python $R/review/detail_rows.py   (from the repo root)
+instances\pool-000.json: detail rows 0 (calls 0), rho max 0.016, err max 4.4e-16
+instances\pool-002.json: detail rows 0 (calls 0), rho max 0.020, err max 4.4e-16
+instances\pool-003.json: detail rows 0 (calls 0), rho max 0.021, err max 5.6e-16
+instances\pool-004.json: detail rows 0 (calls 0), rho max 0.022, err max 4.4e-16
+instances\pool-006.json: detail rows 0 (calls 0), rho max 0.024, err max 5.6e-16
+instances\pool-007.json: detail rows 0 (calls 0), rho max 0.063, err max 6.7e-16
+instances\pool-008.json: detail rows 0 (calls 0), rho max 0.017, err max 4.4e-16
+instances\pool-009.json: detail rows 0 (calls 0), rho max 0.054, err max 7.8e-16
+instances\pool-010.json: detail rows 0 (calls 0), rho max 0.020, err max 4.4e-16
+instances\pool-013.json: detail rows 0 (calls 0), rho max 0.052, err max 5.6e-16
+instances\pool-029.json: detail rows 0 (calls 0), rho max 0.032, err max 4.4e-16
+instances\pool-035.json: detail rows 0 (calls 0), rho max 0.037, err max 5.6e-16

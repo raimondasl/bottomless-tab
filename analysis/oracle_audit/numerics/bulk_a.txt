@@ -1,0 +1,4 @@
+pool-000 N=3000 max|prod-ref|=4.44e-16 mean=9.3e-17 max prod err=4.44e-16 warnings=0 ref max rel_err=1.2e-13 | post sd min=0.334 coarse step=0.021 hull/sd min=17.9 max=18.0 max |E[z|x]-mu|/prior_sd=1.2  15s
+pool-002 N=3000 max|prod-ref|=1.44e-15 mean=1.6e-16 max prod err=5.55e-16 warnings=0 ref max rel_err=1.1e-13 | post sd min=0.317 coarse step=0.021 hull/sd min=17.9 max=18.0 max |E[z|x]-mu|/prior_sd=1.7  19s
+pool-003 N=3000 max|prod-ref|=5.60e-16 mean=9.6e-17 max prod err=4.44e-16 warnings=0 ref max rel_err=1.5e-13 | post sd min=0.258 coarse step=0.019 hull/sd min=17.5 max=19.4 max |E[z|x]-mu|/prior_sd=1.7  32s
+pool-004 N=3000 max|prod-ref|=4.58e-16 mean=9.3e-17 max prod err=4.44e-16 warnings=0 ref max rel_err=1.1e-13 | post sd min=0.349 coarse step=0.022 hull/sd min=17.9 max=18.0 max |E[z|x]-mu|/prior_sd=1.3  14s

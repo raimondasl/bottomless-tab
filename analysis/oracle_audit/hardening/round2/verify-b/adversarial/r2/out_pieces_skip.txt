@@ -1,0 +1,13 @@
+H=5 (units=5, point_budget // (25664 x units) = 15) spike at zA+0.012, thr zA+0.006: P=[1.76506439e-08 9.99999982e-01] err=4.5e-09 | truth=[1.76506439e-08 9.99999982e-01] |dP|=2.20e-18 checked_class_probs accepts -> ok
+H=5 (units=5, point_budget // (25664 x units) = 15) spike at zA+0.012, thr zA+0.02: P=[1. 0.] err=4.5e-09 | truth=[1. 0.] |dP|=0.00e+00 checked_class_probs accepts -> ok
+H=5 (units=5, point_budget // (25664 x units) = 15) spike at zA+0.015, thr zA+0.006: P=[9.99999999e-01 1.13059795e-09] err=3.8e-13 | truth=[9.99999999e-01 1.13058718e-09] |dP|=1.08e-14 checked_class_probs accepts -> ok
+H=77 (units=77, point_budget // (25664 x units) = 1) spike at zA+0.012, thr zA+0.006: P=[1.76506439e-08 9.99999982e-01] err=4.5e-09 | truth=[1.76506439e-08 9.99999982e-01] |dP|=2.20e-18 checked_class_probs accepts -> ok
+H=77 (units=77, point_budget // (25664 x units) = 1) spike at zA+0.012, thr zA+0.02: P=[1. 0.] err=4.5e-09 | truth=[1. 0.] |dP|=0.00e+00 checked_class_probs accepts -> ok
+H=77 (units=77, point_budget // (25664 x units) = 1) spike at zA+0.015, thr zA+0.006: P=[9.99999999e-01 1.13059795e-09] err=3.8e-13 | truth=[9.99999999e-01 1.13058718e-09] |dP|=1.08e-14 checked_class_probs accepts -> ok
+H=78 (units=78, point_budget // (25664 x units) = 0) spike at zA+0.012, thr zA+0.006: P=[1.76506439e-08 9.99999982e-01] err=4.5e-09 | truth=[1.76506439e-08 9.99999982e-01] |dP|=2.20e-18 checked_class_probs accepts -> ok
+H=78 (units=78, point_budget // (25664 x units) = 0) spike at zA+0.012, thr zA+0.02: P=[1. 0.] err=4.5e-09 | truth=[1. 0.] |dP|=0.00e+00 checked_class_probs accepts -> ok
+H=78 (units=78, point_budget // (25664 x units) = 0) spike at zA+0.015, thr zA+0.006: P=[9.99999999e-01 1.13059795e-09] err=3.8e-13 | truth=[9.99999999e-01 1.13058718e-09] |dP|=1.08e-14 checked_class_probs accepts -> ok
+H=100 (units=100, point_budget // (25664 x units) = 0) spike at zA+0.012, thr zA+0.006: P=[1.76506439e-08 9.99999982e-01] err=4.5e-09 | truth=[1.76506439e-08 9.99999982e-01] |dP|=2.20e-18 checked_class_probs accepts -> ok
+H=100 (units=100, point_budget // (25664 x units) = 0) spike at zA+0.012, thr zA+0.02: P=[1. 0.] err=4.5e-09 | truth=[1. 0.] |dP|=0.00e+00 checked_class_probs accepts -> ok
+H=100 (units=100, point_budget // (25664 x units) = 0) spike at zA+0.015, thr zA+0.006: P=[9.99999999e-01 1.13059795e-09] err=3.8e-13 | truth=[9.99999999e-01 1.13058718e-09] |dP|=1.08e-14 checked_class_probs accepts -> ok
+# exit=0 wall=14s

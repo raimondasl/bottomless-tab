@@ -1,0 +1,53 @@
+# The F0 and F3 arms' session list 4 of 4 (the researcher's approval of 2026-10-26, decisions 2026-10-26,
+# B; #139): main draws 6-7, 48 loops (12 instances x F0 and F3 x 2 draws, n = 200), $49.75 reserved
+# at the planning guard's worst case; the runner's budget check decides whether it fits.
+# uv run python -m harness.runner run --config harness/configs/m2-f0f3.json --run-id m2-f0f3 \
+#     --only-file harness/configs/m2-f0f3-draws-6-7.txt --prereg-version <the frozen PREREG's sha256>
+main-pool-000-d6-n200-F0-D1-K100-luna-flex
+main-pool-000-d6-n200-F3-D1-K100-luna-flex
+main-pool-000-d7-n200-F0-D1-K100-luna-flex
+main-pool-000-d7-n200-F3-D1-K100-luna-flex
+main-pool-002-d6-n200-F0-D1-K100-luna-flex
+main-pool-002-d6-n200-F3-D1-K100-luna-flex
+main-pool-002-d7-n200-F0-D1-K100-luna-flex
+main-pool-002-d7-n200-F3-D1-K100-luna-flex
+main-pool-003-d6-n200-F0-D1-K100-luna-flex
+main-pool-003-d6-n200-F3-D1-K100-luna-flex
+main-pool-003-d7-n200-F0-D1-K100-luna-flex
+main-pool-003-d7-n200-F3-D1-K100-luna-flex
+main-pool-004-d6-n200-F0-D1-K100-luna-flex
+main-pool-004-d6-n200-F3-D1-K100-luna-flex
+main-pool-004-d7-n200-F0-D1-K100-luna-flex
+main-pool-004-d7-n200-F3-D1-K100-luna-flex
+main-pool-006-d6-n200-F0-D1-K100-luna-flex
+main-pool-006-d6-n200-F3-D1-K100-luna-flex
+main-pool-006-d7-n200-F0-D1-K100-luna-flex
+main-pool-006-d7-n200-F3-D1-K100-luna-flex
+main-pool-007-d6-n200-F0-D1-K100-luna-flex
+main-pool-007-d6-n200-F3-D1-K100-luna-flex
+main-pool-007-d7-n200-F0-D1-K100-luna-flex
+main-pool-007-d7-n200-F3-D1-K100-luna-flex
+main-pool-008-d6-n200-F0-D1-K100-luna-flex
+main-pool-008-d6-n200-F3-D1-K100-luna-flex
+main-pool-008-d7-n200-F0-D1-K100-luna-flex
+main-pool-008-d7-n200-F3-D1-K100-luna-flex
+main-pool-009-d6-n200-F0-D1-K100-luna-flex
+main-pool-009-d6-n200-F3-D1-K100-luna-flex
+main-pool-009-d7-n200-F0-D1-K100-luna-flex
+main-pool-009-d7-n200-F3-D1-K100-luna-flex
+main-pool-010-d6-n200-F0-D1-K100-luna-flex
+main-pool-010-d6-n200-F3-D1-K100-luna-flex
+main-pool-010-d7-n200-F0-D1-K100-luna-flex
+main-pool-010-d7-n200-F3-D1-K100-luna-flex
+main-pool-013-d6-n200-F0-D1-K100-luna-flex
+main-pool-013-d6-n200-F3-D1-K100-luna-flex
+main-pool-013-d7-n200-F0-D1-K100-luna-flex
+main-pool-013-d7-n200-F3-D1-K100-luna-flex
+main-pool-029-d6-n200-F0-D1-K100-luna-flex
+main-pool-029-d6-n200-F3-D1-K100-luna-flex
+main-pool-029-d7-n200-F0-D1-K100-luna-flex
+main-pool-029-d7-n200-F3-D1-K100-luna-flex
+main-pool-035-d6-n200-F0-D1-K100-luna-flex
+main-pool-035-d6-n200-F3-D1-K100-luna-flex
+main-pool-035-d7-n200-F0-D1-K100-luna-flex
+main-pool-035-d7-n200-F3-D1-K100-luna-flex

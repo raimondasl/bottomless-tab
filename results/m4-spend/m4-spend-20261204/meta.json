@@ -1,0 +1,49 @@
+{
+ "experiment": "m4-spend",
+ "run_id": "m4-spend-20261204",
+ "format": "bottomless-m4-spend-v1",
+ "generated_by": "analysis/m4_spend.py",
+ "role": "accounting (not an estimate: no interval and no test)",
+ "git": {
+  "commit": "cfbc39bc7dcadd29c6e9f1f8f8ebe9407390c254",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_spend.py": "70850f0b1a706849f02675c93f1b451ca69413a8a0688b0185b412228d539391"
+ },
+ "command": "uv run python -m analysis.m4_spend --run-id m4-spend-20261204",
+ "command_form": "effective: rebuilt from the parsed arguments, an argument at its default left out, paths relative to the repository root; argv holds the arguments as typed, each path value relative to the repository root",
+ "argv": [
+  "--run-id",
+  "m4-spend-20261204"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "costs",
+   "path": "results/costs.csv",
+   "sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8",
+   "rows": 2749,
+   "committed_unchanged": true
+  }
+ ],
+ "spent_usd_check": 434.656567409,
+ "out": "results/m4-spend/m4-spend-20261204",
+ "started_utc": "2026-12-04T18:04:18.065900+00:00",
+ "finished_utc": "2026-12-04T18:04:19.873913+00:00",
+ "cpu_seconds": 0.375,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "aaaf0965f5834354b872e06abd5fff386f5cab9265e42d89f0334d2d89e21246",
+  "summary.md": "ed3e3f9083a5913e90aff6766dab6ec3b67c609390d00191a29c9d0f975bb36a"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "experiment": "real-delta",
+ "run_id": "real-delta-20261029",
+ "source_run": "real-ref-20261029",
+ "source": "results\\real-ref\\real-ref-20261029",
+ "fraction": 0.01,
+ "se_mult": 5.0,
+ "complete": true,
+ "problems": [],
+ "flags": [],
+ "datasets": [
+  "covertype",
+  "MiniBooNE",
+  "higgs",
+  "jannis",
+  "adult",
+  "electricity"
+ ],
+ "starter": "logistic",
+ "missing": "train_mean_mode",
+ "source_git_commit": "e045f7bfbc4df3caf1780cc7a01c459f796c7e9b",
+ "source_code_hash": "ef890191cb1f6422",
+ "source_refhpo_code_hash": "6014f1ae6172b257",
+ "source_image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "source_replay_limits": {
+  "MiniBooNE": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 63.10146,
+   "tmpfs": "512m"
+  },
+  "adult": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 60.0,
+   "tmpfs": "512m"
+  },
+  "covertype": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 184.98324,
+   "tmpfs": "512m"
+  },
+  "electricity": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 60.0,
+   "tmpfs": "512m"
+  },
+  "higgs": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 60.0,
+   "tmpfs": "512m"
+  },
+  "jannis": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 60.0,
+   "tmpfs": "512m"
+  }
+ },
+ "key_fingerprint": "840f0ad0f94bf49f",
+ "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "source_started_utc": "2026-10-29T14:20:24.700050+00:00",
+ "source_finished_utc": "2026-10-29T19:05:13.364923+00:00",
+ "source_exit_reasons": {
+  "0": "0 pending, 0 failed, 0 need a decision, 1 held by another worker",
+  "1": "completed",
+  "2": "0 pending, 0 failed, 0 need a decision, 2 held by another worker"
+ },
+ "source_worker_seconds": {
+  "covertype": 16766.9,
+  "MiniBooNE": 6781.8,
+  "higgs": 7908.6,
+  "jannis": 8698.9,
+  "adult": 5314.3,
+  "electricity": 3001.5
+ },
+ "source_worker_hours": 13.464,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "git_commit": "e045f7bfbc4df3caf1780cc7a01c459f796c7e9b",
+ "git_dirty": false,
+ "started_utc": "2026-10-29T19:06:03.207941+00:00",
+ "finished_utc": "2026-10-29T19:06:08.921236+00:00",
+ "exit_reason": "completed"
+}

@@ -1,0 +1,30 @@
+sd_l=0.07 delta=1e-03 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998900240625 truth=0.998900240625 |dP|=1.11e-15 err=4.57e-11 warn=0 detail_refined=True
+sd_l=0.07 delta=1e-03 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998946529204 truth=0.998946558548 |dP|=2.93e-08 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=1e-03 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998746044983 truth=0.998746027330 |dP|=1.77e-08 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=1e-04 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901402499 truth=0.998901402499 |dP|=1.55e-14 err=4.82e-11 warn=0 detail_refined=True
+sd_l=0.07 delta=1e-04 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947671372 truth=0.998947671447 |dP|=7.55e-11 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=1e-04 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747347051 truth=0.998747351672 |dP|=4.62e-09 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901413492 truth=0.998901413475 |dP|=1.73e-11 err=7.94e-14 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947681257 truth=0.998947681960 |dP|=7.04e-10 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747366265 truth=0.998747364183 |dP|=2.08e-09 err=3.63e-12 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=1e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901414444 truth=0.998901414442 |dP|=1.93e-12 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=1e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947683082 truth=0.998947682887 |dP|=1.95e-10 err=9.08e-32 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=1e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747365517 truth=0.998747365285 |dP|=2.32e-10 err=5.55e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=3e-06 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901414553 truth=0.998901414552 |dP|=1.74e-13 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-06 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947683010 truth=0.998947682992 |dP|=1.75e-11 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-06 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747365431 truth=0.998747365411 |dP|=2.09e-11 err=3.33e-16 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-03 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944944992344 truth=0.944944992344 |dP|=5.44e-15 err=2.44e-12 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-03 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947804885159 truth=0.947805065339 |dP|=1.80e-07 err=inf warn=1 detail_refined=True
+sd_l=0.2 delta=1e-03 z0=-0.3770: roots found 3/3, kink flag False, P0=0.935318719790 truth=0.935318719790 |dP|=5.88e-15 err=2.84e-12 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-04 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952389439 truth=0.944952388237 |dP|=1.20e-09 err=6.01e-13 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-04 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812079392 truth=0.947812075071 |dP|=4.32e-09 err=inf warn=1 detail_refined=True
+sd_l=0.2 delta=1e-04 z0=-0.3770: roots found 3/3, kink flag False, P0=0.935327386307 truth=0.935327386308 |dP|=4.90e-13 err=4.70e-10 warn=0 detail_refined=True
+sd_l=0.2 delta=3e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952456999 truth=0.944952456891 |dP|=1.08e-10 err=3.33e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812136232 truth=0.947812140140 |dP|=3.91e-09 err=inf warn=1 detail_refined=True
+sd_l=0.2 delta=3e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327480145 truth=0.935327466756 |dP|=1.34e-08 err=1.04e-14 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952462943 truth=0.944952462931 |dP|=1.20e-11 err=3.33e-16 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812147069 truth=0.947812145865 |dP|=1.20e-09 err=2.22e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327475322 truth=0.935327473835 |dP|=1.49e-09 err=2.22e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-06 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952463620 truth=0.944952463618 |dP|=1.08e-12 err=3.21e-32 warn=0 detail_refined=True
+sd_l=0.2 delta=3e-06 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812146625 truth=0.947812146517 |dP|=1.08e-10 err=3.23e-32 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-06 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327474774 truth=0.935327474640 |dP|=1.34e-10 err=1.11e-16 warn=0 detail_refined=True  SILENT

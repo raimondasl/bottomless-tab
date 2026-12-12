@@ -1,0 +1,60 @@
+{
+ "experiment": "prescreen_pool",
+ "run_id": "prescreen-pool-20261002-b",
+ "milestone": "M0",
+ "params": {
+  "n_candidates": 48,
+  "n_train": 3000,
+  "n_test_inputs": 20000,
+  "n_val_for_se": 2000,
+  "seed_key": "public",
+  "cycle": [
+   "skew_interact",
+   "additive",
+   "warp_interact",
+   "interactions",
+   "skew_interact",
+   "regime",
+   "warp_interact",
+   "additive",
+   "skew_interact",
+   "interactions",
+   "warp_interact",
+   "regime"
+  ],
+  "design_versions": {
+   "additive": "0.4.0",
+   "interactions": "0.4",
+   "regime": "4",
+   "skew_interact": "3",
+   "warp_interact": "0.6"
+  }
+ },
+ "statistics": "evaluate_candidate_v3",
+ "admission_rule": "pass_plan: rule 1 >= 5 paired SE (amended reference) and default LightGBM, RF, MLP each close <= 0.6",
+ "prereg_version": null,
+ "docker_image": null,
+ "run_location": "host (no sandbox: library models only)",
+ "log": "stdout of the invoking command",
+ "threads": 1,
+ "packages": {
+  "python": "3.12.13",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "optuna": "5.0.0",
+  "threadpoolctl": "3.7.0"
+ },
+ "sessions": [
+  {
+   "git_commit": "d42d17531651945fafc5074bd5d62fa36574ec7f",
+   "git_dirty": false,
+   "started_utc": "2026-10-02T06:45:38.869040+00:00",
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-02T07:10:06.529269+00:00",
+   "wall_seconds": 1467.7,
+   "cpu_core_hours": 0.404
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+W0=1e+11 Wk=1e+14 kappa=40.3: oracle P1=4.440892e-16 err=2.72e-14 checked_class_probs accepts; truth P1=8.572630e-07 brute P1=8.572630e-07 (truth vs brute 3.1e-15); |dP|=8.57e-07; oracle log Z=-28.4253356007 vs log(spike mass)=-27.5063934953 vs log Z (with plateau)=-27.5063907168; drop_nats=60 oracle: P1=8.572664e-07 err=6.6e-13 |dP|=3.4e-12; warnings=0
+W0=1e+12 Wk=3e+14 kappa=40.3: oracle P1=6.661338e-16 err=3.08e-14 checked_class_probs accepts; truth P1=8.493811e-06 brute P1=8.493811e-06 (truth vs brute 7.8e-16); |dP|=8.49e-06; oracle log Z=-30.7187461557 vs log(spike mass)=-29.7997665406 vs log Z (with plateau)=-29.7997390110; drop_nats=60 oracle: P1=8.493804e-06 err=9.8e-12 |dP|=7.5e-12; warnings=0
+W0=1e+13 Wk=3e+15 kappa=40.3: oracle P1=6.661338e-16 err=inf checked_class_probs raises([0]); truth P1=8.491707e-05 brute P1=8.491707e-05 (truth vs brute 3.8e-15); |dP|=8.49e-05; oracle log Z=-33.0211081213 vs log(spike mass)=-32.1023516336 vs log Z (with plateau)=-32.1020763713; drop_nats=60 oracle: P1=8.490496e-05 err=inf |dP|=1.2e-08; warnings=3
+W0=1e+12 Wk=3e+14 kappa=42.0: oracle P1=0.000000e+00 err=3.11e-14 checked_class_probs accepts; truth P1=1.584954e-06 brute P1=1.584954e-06 (truth vs brute 1.4e-15); |dP|=1.58e-06; oracle log Z=-30.7398886228 vs log(spike mass)=-29.8209614422 vs log Z (with plateau)=-29.8209563052; drop_nats=60 oracle: P1=1.585075e-06 err=1.8e-11 |dP|=1.2e-10; warnings=0
+W0=1e+12 Wk=3e+14 kappa=50.0: oracle P1=0.000000e+00 err=3.35e-14 checked_class_probs accepts; truth P1=5.812996e-10 brute P1=5.812986e-10 (truth vs brute 1.0e-15); |dP|=5.81e-10; oracle log Z=-30.8291034683 vs log(spike mass)=-29.9101567056 vs log Z (with plateau)=-29.9101567037; drop_nats=60 oracle: P1=5.812920e-10 err=3.3e-14 |dP|=7.5e-15; warnings=0
+W0=1e+13 Wk=3e+15 kappa=50.0: oracle P1=3.330669e-16 err=inf checked_class_probs raises([0]); truth P1=5.812995e-09 brute P1=5.812993e-09 (truth vs brute 1.8e-15); |dP|=5.81e-09; oracle log Z=-33.1313917859 vs log(spike mass)=-32.2127417986 vs log Z (with plateau)=-32.2127417797; drop_nats=60 oracle: P1=5.811254e-09 err=inf |dP|=1.7e-12; warnings=3
+C:\Users\USER\bottomless\bottomless\oracle.py:549: RuntimeWarning: 1 of 1 rows have an estimated error above 1e-08 (max inf; inf marks rows the oracle could not resolve): rows 0
+  warnings.warn(msg, RuntimeWarning)
+C:\Users\USER\bottomless\bottomless\oracle.py:549: RuntimeWarning: 512 of 512 rows have an estimated error above 1e-08 (max inf; inf marks rows the oracle could not resolve): rows 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ...
+  warnings.warn(msg, RuntimeWarning)
+PIT z=0.5: oracle cdf=0.999999999999999 err=inf truth=0.999915082927073 |d|=8.49e-05
+PIT z=2.0: oracle cdf=0.999999999999999 err=inf truth=0.999993738607556 |d|=6.26e-06
+PIT z=-1.0: oracle cdf=0.000000000000000 err=inf truth=0.000043665804245 |d|=4.37e-05
+moments: oracle mean=4.408080e-18 var=1.177185e-04 err=inf; truth (spikes as points) mean=4.311566e-18 var=3.928978e-04
+batch: row 17 P1=6.661e-16 err=inf (alone: 6.661e-16); flagged rows in batch: 512; max err over the batch=inf
+# exit=0 wall=5s

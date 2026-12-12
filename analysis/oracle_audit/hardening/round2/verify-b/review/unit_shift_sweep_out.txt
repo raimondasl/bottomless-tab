@@ -1,0 +1,10 @@
+W=30 r2b(current) : rows 400, silent 1, flagged 399, worst silent |dP| 2.66e-08 (err there 1.0e-13), max |dP| 1.56e-05
+W=30 r2           : rows 400, silent 1, flagged 398, worst silent |dP| 7.58e-07 (err there 9.8e-09), max |dP| 1.56e-05
+W=100 r2b(current) : rows 400, silent 1, flagged 399, worst silent |dP| 4.86e-07 (err there 1.3e-12), max |dP| 6.23e-06
+W=100 r2           : rows 400, silent 2, flagged 396, worst silent |dP| 4.47e-07 (err there 2.1e-09), max |dP| 6.23e-06
+W=300 r2b(current) : rows 400, silent 1, flagged 396, worst silent |dP| 1.91e-07 (err there 2.5e-13), max |dP| 2.29e-06
+W=300 r2           : rows 400, silent 6, flagged 385, worst silent |dP| 1.52e-07 (err there 7.8e-10), max |dP| 2.29e-06
+W=1000 r2b(current) : rows 400, silent 88, flagged 9, worst silent |dP| 1.04e-07 (err there 2.0e-09), max |dP| 7.14e-07
+W=1000 r2           : rows 400, silent 38, flagged 168, worst silent |dP| 4.61e-08 (err there 2.3e-10), max |dP| 7.14e-07
+W=3000 r2b(current) : rows 400, silent 43, flagged 2, worst silent |dP| 4.04e-08 (err there 8.5e-12), max |dP| 2.41e-07
+W=3000 r2           : rows 400, silent 29, flagged 93, worst silent |dP| 2.41e-07 (err there 5.0e-09), max |dP| 2.41e-07

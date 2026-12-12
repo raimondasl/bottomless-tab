@@ -1,0 +1,87 @@
+{
+ "experiment": "m4-strategy-tags",
+ "run_id": "m4-strategy-tags-20261205",
+ "format": "bottomless-m4-strategy-tags-v1",
+ "generated_by": "analysis/m4_strategy_tags.py",
+ "role": "exploratory, descriptive (PREREG section 6.4; no interval, no test; not in Holm or BH)",
+ "exploratory": true,
+ "git": {
+  "commit": "61bf7ee52b98f6b4de4143eb1b7ee7c42edc4dd7",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_strategy_tags.py": "89331b0dd05a200702661faccc0e49c5f967a1d995f1888f7cf8dbdcc3c0d559",
+  "analysis/strategy_tag.py": "34e8ae38bdced144b98f5d86dbc01bef22f92be4d329d2a0e081f29802d50538"
+ },
+ "command": "uv run python -m analysis.m4_strategy_tags read --run-id m4-strategy-tags-20261205 --manifest results/raw/transfer/strategy-tag/strategy-tag-m2-f1-grid.manifest.json --manifest results/raw/transfer/strategy-tag/strategy-tag-m2-d2.manifest.json --accepted-file (outside the repository)/accepted-m2-d2.json",
+ "argv": [
+  "read",
+  "--run-id",
+  "m4-strategy-tags-20261205",
+  "--manifest",
+  "results/raw/transfer/strategy-tag/strategy-tag-m2-f1-grid.manifest.json",
+  "--manifest",
+  "results/raw/transfer/strategy-tag/strategy-tag-m2-d2.manifest.json",
+  "--accepted-file",
+  "(outside the repository)/accepted-m2-d2.json"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "pack manifest",
+   "source_run": "m2-f1-grid",
+   "name": "strategy-tag-m2-f1-grid.manifest.json",
+   "sha256": "b8c652c0a58cb78997a295858ab38f130bec7053b155cc9b007923f5e1556fcc"
+  },
+  {
+   "role": "committed loops.jsonl (cross-check)",
+   "source_run": "m2-f1-grid",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "committed_unchanged": true
+  },
+  {
+   "role": "pack manifest",
+   "source_run": "m2-d2",
+   "name": "strategy-tag-m2-d2.manifest.json",
+   "sha256": "c3d0106135cca4033b8c5c169867aeb7d1339fcd25769b35388a9e78d9732885"
+  },
+  {
+   "role": "accepted file",
+   "source_run": "m2-d2",
+   "name": "accepted-m2-d2.json",
+   "sha256": "d95290443ee9a84c3abd3db85eca9a9d9f9698827ea3ce3740bdb53bd5455402"
+  },
+  {
+   "role": "committed loops.jsonl (cross-check)",
+   "source_run": "m2-d2",
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+   "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+   "committed_unchanged": true
+  }
+ ],
+ "tag_run": {
+  "run_id": "m2-strategy-tag",
+  "root": "results/raw/strategy-tag",
+  "units": 41413,
+  "units_sha256": "d91a88b9ee8d3234fef7ad3ad09a5d08d0775aa5cdd5ae8dad82f1f7dbe5ec17"
+ },
+ "out": "results/m4-strategy-tags/m4-strategy-tags-20261205",
+ "started_utc": "2026-12-05T03:40:52.884639+00:00",
+ "finished_utc": "2026-12-05T03:41:23.890581+00:00",
+ "cpu_seconds": 13.703125,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "ce03292f571ae43100efb8fbe77a47b429333d5f5fe0e11ee0c498514aaabac9",
+  "summary.md": "d3c788ae3ebb1c33bbe16dd8a1feb3e57b877130bf956674588297fbc582fff3"
+ }
+}

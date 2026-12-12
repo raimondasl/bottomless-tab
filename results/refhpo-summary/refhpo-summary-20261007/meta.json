@@ -1,0 +1,25 @@
+{
+ "experiment": "refhpo-summary",
+ "run_id": "refhpo-summary-20261007",
+ "source_run": "ref-hpo-20261004",
+ "source": "results/ref-hpo/ref-hpo-20261004",
+ "admission_source": "results/admission/admission-20261002/candidates.csv",
+ "pairs_read": 128,
+ "namespaces": {
+  "main": {
+   "planned": 120,
+   "done": 120,
+   "complete": true
+  },
+  "pilot": {
+   "planned": 8,
+   "done": 8,
+   "complete": true
+  }
+ },
+ "partial": false,
+ "git_commit": "f7eb644029629df66878a7c5ab3202042f154079",
+ "git_dirty": true,
+ "finished_utc": "2026-10-07T23:38:22.438611+00:00",
+ "exit_reason": "completed"
+}

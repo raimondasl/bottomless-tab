@@ -1,0 +1,13 @@
+{
+ "comment": "A short cycle for the K = 12 end-to-end test: mostly valid replies, a reply failure, a train failure with error output, a truncated reply with complete code, and a batch-dependent model.",
+ "replies": [
+  {"file": "valid_logistic_c.md", "finish_reason": "stop"},
+  {"file": "valid_lgbm.md", "finish_reason": "stop"},
+  {"file": "syntax_error.md", "finish_reason": "stop"},
+  {"file": "valid_spline.md", "finish_reason": "stop"},
+  {"file": "train_error.md", "finish_reason": "stop"},
+  {"file": "custom_class.md", "finish_reason": "stop"},
+  {"file": "truncated_complete.md", "finish_reason": "length"},
+  {"file": "batch_dependent.md", "finish_reason": "stop"}
+ ]
+}

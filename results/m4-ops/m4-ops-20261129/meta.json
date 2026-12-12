@@ -1,0 +1,76 @@
+{
+ "experiment": "m4-ops",
+ "run_id": "m4-ops-20261129",
+ "generated_by": "analysis/m4_ops.py",
+ "reading": "R54",
+ "role": "descriptive",
+ "exploratory": false,
+ "started_utc": "2026-11-29T06:52:46.967997+00:00",
+ "finished_utc": "2026-11-29T06:52:47.663851+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "code_sha256": {
+  "analysis/m4_ops.py": "6bf24b5e69e0405782a84de26ab45049d02b7adca0091f0c77f221a19338f714"
+ },
+ "inputs": [
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+   "sha256": "26083d9512c9ea5d13ef7b3002eda1de930cc6dca7323e4e2913836251ceaeaf"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f0f3/summary.json",
+   "sha256": "88784e6d974085cbd107d84ad1c7961f1224d843f13fac9bccb3404312ed119d"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json",
+   "sha256": "cb7594af5f3cb143f0b1a5690f6cf8685c0f3f72d0e4c515f2ed1eabb0346a16"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/summary.json",
+   "sha256": "2aeac80577ed5c97096ef39144a6dd8e69ac1a3dd60993d157af1f4817b22558"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/summary.json",
+   "sha256": "0e349de6836326af901f776067a3d2d94889059fb0ca14c7653fc9effc839df4"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/online/summary.json",
+   "sha256": "a2057649a181dccfccdd224891a4a50e14ccbe045ac62978c9bf1e54624745b0"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json",
+   "sha256": "d0e0a873851493666e3f23178c945e5e4b8381e1f7308c9183f42dec61f9470e"
+  }
+ ],
+ "loop_runs_in_summaries": [
+  "m2-c5-f0f3",
+  "m2-c5-mixes",
+  "m2-controls",
+  "m2-controls-c3r-2k-20k",
+  "m2-d2",
+  "m2-f0f3",
+  "m2-f0f3-d89",
+  "m2-f1-grid",
+  "m2-k300",
+  "m3-online-confirmation",
+  "m3-real-greedy",
+  "m3-real-online",
+  "m3-second-proposer"
+ ],
+ "loops_runs": null,
+ "raw_root": null,
+ "committed_root": null,
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_ops --run-id m4-ops-20261129 --summary results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json --summary results/m4-estimands/m4-estimands-20261129/f0f3/summary.json --summary results/m4-estimands/m4-estimands-20261129/k300/summary.json --summary results/m4-estimands/m4-estimands-20261129/d2/summary.json --summary results/m4-estimands/m4-estimands-20261129/glm/summary.json --summary results/m4-estimands/m4-estimands-20261129/online/summary.json --summary results/m4-estimands/m4-estimands-20261129/real/summary.json --out results/m4-ops/m4-ops-20261129"
+}

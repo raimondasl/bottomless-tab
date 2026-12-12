@@ -1,0 +1,13 @@
+{"id": "regprobe-00", "h_se": 9.31, "plan_rule2_lgbm_rf_mlp": 0.429, "pass_plan_lrm": true, "boosting_fam": 0.638, "max_single": 0.981, "ref": "combo_spline_interact_C0.1", "s": 34}
+{"id": "regprobe-01", "h_se": 5.09, "plan_rule2_lgbm_rf_mlp": 0.001, "pass_plan_lrm": true, "boosting_fam": 0.353, "max_single": 0.941, "ref": "combo_spline_interact_C0.1", "s": 33}
+{"id": "regprobe-02", "h_se": 8.7, "plan_rule2_lgbm_rf_mlp": 0.639, "pass_plan_lrm": false, "boosting_fam": 0.86, "max_single": 0.905, "ref": "combo_stack_hgb_spline_poly2", "s": 47}
+{"id": "regprobe-03", "h_se": 7.73, "plan_rule2_lgbm_rf_mlp": 0.656, "pass_plan_lrm": false, "boosting_fam": 0.817, "max_single": 0.93, "ref": "combo_spline_interact_C0.1", "s": 42}
+{"id": "regprobe-04", "h_se": 11.28, "plan_rule2_lgbm_rf_mlp": 0.636, "pass_plan_lrm": false, "boosting_fam": 0.698, "max_single": 0.967, "ref": "combo_spline_interact_C0.1", "s": 39}
+{"id": "regprobe-05", "h_se": 10.69, "plan_rule2_lgbm_rf_mlp": 0.641, "pass_plan_lrm": false, "boosting_fam": 0.686, "max_single": 0.987, "ref": "combo_spline_interact_C0.1", "s": 37}
+{"id": "regprobe-06", "h_se": 7.73, "plan_rule2_lgbm_rf_mlp": 0.619, "pass_plan_lrm": false, "boosting_fam": 0.782, "max_single": 0.972, "ref": "combo_spline_interact_C0.1", "s": 37}
+{"id": "regprobe-07", "h_se": 9.21, "plan_rule2_lgbm_rf_mlp": 0.36, "pass_plan_lrm": true, "boosting_fam": 0.511, "max_single": 0.966, "ref": "combo_spline_interact_C0.1", "s": 43}
+{"id": "regprobe-08", "h_se": 11.18, "plan_rule2_lgbm_rf_mlp": 0.663, "pass_plan_lrm": false, "boosting_fam": 0.753, "max_single": 0.897, "ref": "combo_stack_hgb_spline_poly2", "s": 44}
+{"id": "regprobe-09", "h_se": 11.56, "plan_rule2_lgbm_rf_mlp": 0.745, "pass_plan_lrm": false, "boosting_fam": 0.871, "max_single": 0.871, "ref": "combo_stack_hgb_spline_poly2", "s": 37}
+{"id": "regprobe-10", "h_se": 9.66, "plan_rule2_lgbm_rf_mlp": 0.526, "pass_plan_lrm": true, "boosting_fam": 0.598, "max_single": 0.968, "ref": "combo_spline_interact_C0.1", "s": 42}
+{"id": "regprobe-11", "h_se": 5.77, "plan_rule2_lgbm_rf_mlp": 0.596, "pass_plan_lrm": true, "boosting_fam": 0.889, "max_single": 0.889, "ref": "combo_stack_hgb_spline_poly2", "s": 38}
+PASS 5 / 12

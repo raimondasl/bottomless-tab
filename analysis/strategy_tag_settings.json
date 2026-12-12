@@ -1,0 +1,1 @@
+{"Ks":[100],"arms":["F1"],"disclosures":["D1","D2"],"milestone":"M2","model":{"max_tokens":8000,"model":"claude-haiku-5-5","provider":"anthropic","reasoning_effort":"medium","temperature":null,"tier":"default"},"proposer_kinds":["llm"],"proposer_models":["gpt-6-luna"],"run_cap_usd":33.02,"score_strings":"redact"}

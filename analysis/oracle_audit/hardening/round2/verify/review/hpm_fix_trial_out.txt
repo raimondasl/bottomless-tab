@@ -1,0 +1,2 @@
+current: P0 0.5140061481 (truth 0.8477457608) err 5.69e-09 warned False
+with prior edges: P0 0.8477457608 (truth 0.8477457608) err 5.69e-09 warned False

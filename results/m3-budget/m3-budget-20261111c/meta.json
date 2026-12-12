@@ -1,0 +1,557 @@
+{
+ "experiment": "m3-budget",
+ "run_id": "m3-budget-20261111c",
+ "milestone": "M3",
+ "git_commit": "cf7ff0eedd3642034107437941eded2910a5f30b",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "inputs": {
+  "costs_csv": {
+   "path": "results/costs.csv",
+   "rev": "origin/main",
+   "commit": "d073e0101bd553f482626cf2b7f71a414e4333bb",
+   "sha256": "ef6d1690a70e5fb5d1d0a46183fd47d853c2d728eeb8c25dccdcd165a622d905",
+   "rows": 2017
+  },
+  "configs": {
+   "m3-real-greedy.json": "e58f44bd2c70971a444a32984978a0c7a7685f9d162824a2338c157a3c320fa9",
+   "m3-online-confirmation.json": "6c020e85a9998addd7df1bee9f16cca17f8ba2d9afd2affa2bcb38a1e1229586",
+   "m3-real-online.json": "33b4a1d3ecee0bcf6bf919e2e4931cde48946a77a062370afbcf48cf39e9598f",
+   "m3-second-proposer.json": "aa073dd9ab79482056abb738456f69249e896cae5c443af7f6fdbab9eb20a824"
+  },
+  "grid_config": {
+   "m2-f1-grid.json": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353"
+  },
+  "other_configs": {
+   "m2-k300.json": "2f2976dd8a8578d00a01556763afcaf53ab969d6936b00f60c3f908daaaddfa5",
+   "m2-d2.json": "1d465d20b809d319b9ef0f65d6f9f80d9d79c6237eae6778e77b8bc6fcad7651"
+  },
+  "glm_pilot_sessions": {
+   "results/loops/pilot-glmlow-20261022/sessions.jsonl": "aed5382cada583aa0e535eb06d12eff6f694835387cce7a45c6bf30cd9b75f3c",
+   "start_utc": "2026-10-22T17:13:14.863352+00:00"
+  },
+  "n100_disk": {
+   "host": "n100",
+   "path": "C:/",
+   "free_gb": 134.9,
+   "read_utc": "2026-11-11T21:57:42.439947+00:00"
+  },
+  "real_check": {
+   "results/real-check/real-check-20261004b/datasets.jsonl": "99dda7e95712c5a6fbcc92cc63b6df552acf77ede16b0864710c0e5632e39770"
+  },
+  "instance_cards": {
+   "pool-000": "9e033d94af669be488ea85c1c97a32f090815ec032aa5a502947d095139980cb",
+   "pool-002": "4aa3f20fc81b4e7ece781fceb9157ee6773f1ffb5c46fc2674e850505eee1ab9",
+   "pool-003": "4ca1590658b29e7aacede8de6e319ab87482768b1ce33c5c467917bd1acf5ab8",
+   "pool-004": "efcab55dcc020abcf70929cc802068c273385ea11f295997436dff5637e0d948",
+   "pool-006": "729d122d2aaace5fdc85fb4c88f5d2f70d0595eab0a1955588fc627cb262a867",
+   "pool-007": "ba6fb30da48958fca9043201a8a69d96b6fc5f34a8b405ff524c51cd76d1f3de",
+   "pool-008": "7ab7b81c9d74e9c0ad4da954ce74e209178de43be0a24760b16ed10c48a03603",
+   "pool-009": "9a6b0c0e51c7fcc88f8f5a49619911de76f211fcbcf1375b1c55de0072bb0bfd",
+   "pool-010": "d278fb95c54dac42a00a0a43ac195f42f1b6b85a6d8fc8fee3d46c3268ffc814",
+   "pool-013": "a358e930797c7ba797e0060719866e750f78a62e0f7f567428e9e1b90aa0b211",
+   "pool-029": "32a7c218589cc5c02d2de5a883acedd5f78aaced3198c6d9537a571b3dafae95",
+   "pool-035": "fb190c8c24414446a2da928e37b65fda24a8b10d82cab690b5aa69568d233b57"
+  }
+ },
+ "params": {
+  "piece4_usd": 181.0,
+  "decision_b_usd": 1.01,
+  "mvp_cap_usd": 500.0,
+  "approved_usd": 431.0,
+  "pieces_before_4_usd": 250.0,
+  "m3_cap_usd": 250.0,
+  "reserve_factor": 1.1,
+  "disk_floor_gb": 30.0,
+  "record_bytes": 40000,
+  "real_sensitivity": 0.2
+ },
+ "projection": {
+  "bases": {
+   "luna_by_n": {
+    "200": {
+     "usd": 12.150993,
+     "calls": 12422,
+     "rows": 126,
+     "loops": 120,
+     "usd_per_loop": 0.101258,
+     "calls_per_loop": 103.5167
+    },
+    "2000": {
+     "usd": 13.328124,
+     "calls": 12427,
+     "rows": 125,
+     "loops": 120,
+     "usd_per_loop": 0.111068,
+     "calls_per_loop": 103.5583
+    },
+    "20000": {
+     "usd": 13.696193,
+     "calls": 12471,
+     "rows": 127,
+     "loops": 120,
+     "usd_per_loop": 0.114135,
+     "calls_per_loop": 103.925
+    }
+   },
+   "luna_pooled_usd_per_loop": 0.10882,
+   "glm_low": {
+    "usd": 4.045325,
+    "calls": 465,
+    "rows": 4,
+    "loops": 4,
+    "usd_per_loop": 1.011331,
+    "calls_per_loop": 116.25
+   },
+   "glm_low_by_n": {
+    "200": {
+     "usd": 2.018568,
+     "calls": 239,
+     "rows": 2,
+     "loops": 2,
+     "usd_per_loop": 1.009284,
+     "calls_per_loop": 119.5
+    },
+    "2000": {
+     "usd": 2.026757,
+     "calls": 226,
+     "rows": 2,
+     "loops": 2,
+     "usd_per_loop": 1.013379,
+     "calls_per_loop": 113.0
+    }
+   },
+   "decision_b_usd": 1.01,
+   "grid_loops": 360,
+   "grid_sample_loops": 180,
+   "real_sample_loops": 60,
+   "judge_usd_per_call": 0.000795
+  },
+  "blocks": {
+   "m3-real-greedy": {
+    "loops": 120,
+    "loops_by_n": {
+     "200": 60,
+     "2000": 60
+    },
+    "expected_usd": 12.739559,
+    "reservation_usd": 124.376175,
+    "reservation_per_loop_usd": [
+     1.036468
+    ],
+    "disk_gb": {
+     "start": 40.690557,
+     "measured": 37.911207,
+     "floor": 6.344167
+    },
+    "disk_per_loop_start_gb": 0.339088
+   },
+   "m3-online-confirmation": {
+    "loops": 240,
+    "loops_by_n": {
+     "200": 120,
+     "2000": 120
+    },
+    "expected_usd": 25.479117,
+    "reservation_usd": 248.75235,
+    "reservation_per_loop_usd": [
+     1.036468
+    ],
+    "disk_gb": {
+     "start": 439.948368,
+     "measured": 427.93464,
+     "floor": 27.42264
+    },
+    "disk_per_loop_start_gb": 1.833118
+   },
+   "m3-real-online": {
+    "loops": 120,
+    "loops_by_n": {
+     "200": 120
+    },
+    "expected_usd": 12.150993,
+    "reservation_usd": 124.376175,
+    "reservation_per_loop_usd": [
+     1.036468
+    ],
+    "disk_gb": {
+     "start": 40.168701,
+     "measured": 37.548327,
+     "floor": 5.981287
+    },
+    "disk_per_loop_start_gb": 0.334739
+   },
+   "m3-second-proposer": {
+    "loops": 60,
+    "loops_by_n": {
+     "200": 30,
+     "2000": 30
+    },
+    "expected_usd": 60.679877,
+    "reservation_usd": 958.86846,
+    "reservation_per_loop_usd": [
+     15.981141
+    ],
+    "disk_gb": {
+     "start": 109.987092,
+     "measured": 107.832456,
+     "floor": 7.704456
+    },
+    "disk_per_loop_start_gb": 1.833118
+   }
+  },
+  "gates": {
+   "real-judge": {
+    "what": "the LLM judge on every accepted edit of the 120 real F1 loops",
+    "basis": "M2's judge spend over the 360 grid loops",
+    "usd_per_source_loop": 0.026631,
+    "source_loops": 120,
+    "expected_usd": 3.195776
+   },
+   "real-occam": {
+    "what": "Occam B in {0, 32} on the real loop sample",
+    "basis": "M2's Occam spend over its 180-loop sample (with its B in {16, 64} subsample, which real data does not run: leans high)",
+    "usd_per_source_loop": 0.146258,
+    "source_loops": 60,
+    "expected_usd": 8.775468
+   },
+   "strategy-audit": {
+    "what": "the strategy-level Occam audit (360 grid loops, B = 32, k = 3)",
+    "basis": "M2's Occam describer and reproducer cost per call",
+    "usd_per_describer_call": 6.3e-05,
+    "usd_per_reproducer_call": 0.000668,
+    "calls": 1440,
+    "source_loops": 360,
+    "expected_usd": 0.744515,
+    "reservation_usd": 9.950094
+   }
+  },
+  "pending_m2": {
+   "k300": {
+    "what": "K = 300's 72 loop-equivalents at the grid's pooled cost per loop, less its recorded rows",
+    "recorded_usd": 8.091677,
+    "expected_usd": 0.0
+   },
+   "tagging": {
+    "what": "the strategy tagging (E1): the grid's and D2's luna calls at M2's judge cost per call",
+    "calls": 41503,
+    "usd_per_call": 0.000795,
+    "expected_usd": 33.015502
+   }
+  },
+  "m3": {
+   "loops_usd": 111.049546,
+   "gates_usd": 12.715759,
+   "total_usd": 123.765305,
+   "recorded_usd": 0
+  },
+  "recorded_usd": 159.224207,
+  "pending_m2_usd": 33.015502,
+  "rooms": {
+   "m3_cap": {
+    "cap_usd": 250.0,
+    "room_usd": 250.0
+   },
+   "mvp_cap": {
+    "cap_usd": 500.0,
+    "room_usd": 307.760291
+   },
+   "approved_with_piece4": {
+    "approved_usd": 250.0,
+    "piece4_usd": 181.0,
+    "room_usd": 238.760291
+   }
+  },
+  "smallest_room_usd": 238.760291,
+  "rule_5_5": {
+   "m3_cap_usd": 250.0,
+   "projected_usd": 123.765305,
+   "fires": false,
+   "options": {
+    "step5": {
+     "loops_before": 60,
+     "loops_after": 40,
+     "projected_usd": 103.538679,
+     "within_cap": true
+    },
+    "cap_change": {
+     "raise_by_usd": 0.0,
+     "within_mvp_total": true
+    }
+   }
+  },
+  "drop_order": {
+   "limit_usd": 307.760291,
+   "total_before_usd": 123.765305,
+   "total_after_usd": 123.765305,
+   "steps": [],
+   "needed": false,
+   "fits_after": true,
+   "stop_and_ask": false,
+   "loops_after": {
+    "m3-real-greedy": 120,
+    "m3-online-confirmation": 240,
+    "m3-real-online": 120,
+    "m3-second-proposer": 60
+   }
+  },
+  "piece4": {
+   "room_now_usd": 57.760291,
+   "needed_usd": 66.005014,
+   "assumed_usd": 181.0,
+   "covers": true,
+   "piece_at_least_usd": 66.005014
+  },
+  "sensitivity": {
+   "glm_at_attempt_cap_usd": 17.616738,
+   "real_plus_usd": 4.97811,
+   "real_share": 0.2,
+   "total_usd": 146.360153,
+   "within_smallest_room": true
+  },
+  "sessions": {
+   "m3-real-greedy": {
+    "room_usd": 238.760291,
+    "reservation_per_loop_usd": 1.036468,
+    "usd_per_loop": 0.106163,
+    "loops_first_session": 120,
+    "sessions": 1,
+    "sizes": [
+     120
+    ],
+    "all_fit": true
+   },
+   "m3-online-confirmation": {
+    "room_usd": 225.276217,
+    "reservation_per_loop_usd": 1.036468,
+    "usd_per_loop": 0.106163,
+    "loops_first_session": 217,
+    "sessions": 2,
+    "sizes": [
+     217,
+     23
+    ],
+    "all_fit": true
+   },
+   "m3-real-online": {
+    "room_usd": 199.797099,
+    "reservation_per_loop_usd": 1.036468,
+    "usd_per_loop": 0.101258,
+    "loops_first_session": 120,
+    "sessions": 1,
+    "sizes": [
+     120
+    ],
+    "all_fit": true
+   },
+   "m3-second-proposer": {
+    "room_usd": 187.646106,
+    "reservation_per_loop_usd": 15.981141,
+    "usd_per_loop": 1.011331,
+    "loops_first_session": 8,
+    "sessions": 8,
+    "sizes": [
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     4
+    ],
+    "all_fit": true
+   }
+  },
+  "glm_sessions": {
+   "cap_room_usd": 198.885816,
+   "loops_per_session_at_cap": 12,
+   "sessions_static_at_cap": 5,
+   "room_for_in_flight_usd": 176.393029,
+   "piece4_for_in_flight_usd": 169.746923
+  },
+  "glm_wall": {
+   "pilot_loops": [
+    {
+     "loop": "pool-003 n=200",
+     "wall_h": 10.590038,
+     "cpu_h": 6.602631
+    },
+    {
+     "loop": "pool-007 n=2000",
+     "wall_h": 10.892816,
+     "cpu_h": 6.677111
+    },
+    {
+     "loop": "pool-003 n=2000",
+     "wall_h": 11.148371,
+     "cpu_h": 7.226907
+    },
+    {
+     "loop": "pool-007 n=200",
+     "wall_h": 11.27726,
+     "cpu_h": 6.934349
+    }
+   ],
+   "loop_h_estimate": [
+    5.915375,
+    6.367741
+   ],
+   "loop_h_upper": 11.27726,
+   "factor": 0.292,
+   "loops_in_flight": 8,
+   "slots": 6,
+   "slots_busy_mean": 2.609361,
+   "plans": {
+    "piece4": {
+     "sessions": 8,
+     "sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      4
+     ],
+     "loops": 60,
+     "rounds": 8,
+     "wall_h_estimate": [
+      47.323004,
+      50.941931
+     ],
+     "wall_h_upper": 90.218081
+    },
+    "cap_largest": {
+     "sessions": 6,
+     "sizes": [
+      12,
+      11,
+      10,
+      10,
+      9,
+      8
+     ],
+     "loops": 60,
+     "rounds": 11,
+     "wall_h_estimate": [
+      65.06913,
+      70.045155
+     ],
+     "wall_h_upper": 124.049862
+    },
+    "cap_in_flight": {
+     "sessions": 8,
+     "sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      4
+     ],
+     "loops": 60,
+     "rounds": 8,
+     "wall_h_estimate": [
+      47.323004,
+      50.941931
+     ],
+     "wall_h_upper": 90.218081
+    }
+   }
+  },
+  "archive": {
+   "drive_gb": 2000.0,
+   "m2_predictions_gb": [
+    270.0,
+    370.0
+   ],
+   "kept_controls_gb": [
+    420.0,
+    613.0
+   ],
+   "m3_predictions_upper_gb": 563.77408,
+   "after_m3_gb": [
+    1253.77408,
+    1546.77408
+   ],
+   "fits": true,
+   "d2_k300_predictions_gb": {
+    "m2-d2": 66.752,
+    "m2-k300": 120.1536
+   },
+   "with_d2_k300_gb": [
+    1440.67968,
+    1733.67968
+   ],
+   "fits_with_d2_k300": true
+  },
+  "c_drive_285h": {
+   "m2-k300": {
+    "loops": 24,
+    "start_gb": 150.115875,
+    "predictions_gb": 120.1536
+   },
+   "m2-d2": {
+    "loops": 40,
+    "start_gb": 74.31408,
+    "predictions_gb": 66.752
+   }
+  },
+  "n100": {
+   "items": {
+    "real-copy": {
+     "what": "the 60 sampled real F1 loops' records, copied off the 285H (the replays read them)",
+     "text_gb": 0.252,
+     "full_gb": 3.172084
+    },
+    "real-replays": {
+     "what": "fresh-seed replay (k = 3) and training CV on the 60-loop real sample: at most K + 1 train.py a loop",
+     "gb": 2.32704
+    },
+    "grid-d2-copy": {
+     "what": "the grid's 360 and D2's 40 loops' records, copied off the 285H for the tagging and the audit (D2 at its attempt cap)",
+     "text_gb": 1.7536,
+     "full_gb": 112.19752
+    },
+    "tagging": {
+     "what": "the strategy tagging's records (41,503 calls at most)",
+     "gb": 1.66012
+    },
+    "audit": {
+     "what": "the strategy audit's records (its reproductions scored on the full stream, a bound)",
+     "gb": 4.74912
+    }
+   },
+   "h285_gates": {
+    "real-occam": {
+     "what": "Occam B in {0, 32}, k = 3, on the real sample: at most K accepted edits a loop",
+     "gb": 3.696
+    },
+    "real-judge": {
+     "what": "the judge on the 120 real F1 loops: at most K calls a loop",
+     "gb": 0.48
+    }
+   },
+   "need_text_copies_gb": 10.74188,
+   "need_full_copies_gb": 124.105884,
+   "free_gb": 134.9,
+   "floor_gb": 30.0,
+   "room_gb": 104.9,
+   "fits_text_copies": true,
+   "fits_full_copies": false
+  }
+ },
+ "what_is_read": "spend rows, run configs, record sizes, the GLM-5.3 pilot's session start and the N100's free disk; no outcome",
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "cpu_seconds": 0.438,
+ "raw_log": null,
+ "started_utc": "2026-11-11T21:57:41.863640+00:00",
+ "finished_utc": "2026-11-11T21:57:44.316884+00:00",
+ "exit_reason": "completed"
+}

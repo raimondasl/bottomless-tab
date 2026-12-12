@@ -1,0 +1,49 @@
+== pool-000 20000 class start 05:35:13
+== pool-000 20000 class exit 0 end 05:35:45
+== pool-000 20000 pit start 05:35:45
+== pool-000 20000 pit exit 0 end 05:36:16
+== pool-002 20000 class start 05:36:16
+== pool-002 20000 class exit 0 end 05:37:00
+== pool-002 20000 pit start 05:37:00
+== pool-002 20000 pit exit 0 end 05:37:48
+== pool-003 20000 class start 05:37:48
+== pool-003 20000 class exit 0 end 05:38:52
+== pool-003 20000 pit start 05:38:52
+== pool-003 20000 pit exit 0 end 05:39:43
+== pool-004 20000 class start 05:39:43
+== pool-004 20000 class exit 0 end 05:39:59
+== pool-004 20000 pit start 05:40:00
+== pool-004 20000 pit exit 0 end 05:40:15
+== pool-006 20000 class start 05:40:15
+== pool-006 20000 class exit 0 end 05:41:02
+== pool-006 20000 pit start 05:41:02
+== pool-006 20000 pit exit 0 end 05:41:41
+== pool-007 20000 class start 05:41:41
+== pool-007 20000 class exit 0 end 05:43:24
+== pool-007 20000 pit start 05:43:24
+== pool-007 20000 pit exit 0 end 05:45:02
+== pool-008 20000 class start 05:45:02
+== pool-008 20000 class exit 0 end 05:45:15
+== pool-008 20000 pit start 05:45:16
+== pool-008 20000 pit exit 0 end 05:45:29
+== pool-009 20000 class start 05:45:29
+== pool-009 20000 class exit 0 end 05:46:10
+== pool-009 20000 pit start 05:46:10
+== pool-009 20000 pit exit 0 end 05:46:48
+== pool-010 20000 class start 05:46:48
+== pool-010 20000 class exit 0 end 05:47:22
+== pool-010 20000 pit start 05:47:22
+== pool-010 20000 pit exit 0 end 05:47:51
+== pool-013 20000 class start 05:47:51
+== pool-013 20000 class exit 0 end 05:48:27
+== pool-013 20000 pit start 05:48:27
+== pool-013 20000 pit exit 0 end 05:49:03
+== pool-029 20000 class start 05:49:03
+== pool-029 20000 class exit 0 end 05:50:01
+== pool-029 20000 pit start 05:50:01
+== pool-029 20000 pit exit 0 end 05:50:59
+== pool-035 20000 class start 05:50:59
+== pool-035 20000 class exit 0 end 05:52:21
+== pool-035 20000 pit start 05:52:21
+== pool-035 20000 pit exit 0 end 05:54:19
+DONE

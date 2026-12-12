@@ -1,0 +1,25 @@
+== timing.py pool-000 100000 pit start 08:48:15
+== timing.py pool-000 100000 pit exit 0 end 08:48:53
+== timing.py pool-002 100000 pit start 08:48:53
+== timing.py pool-002 100000 pit exit 0 end 08:49:40
+== timing.py pool-003 100000 pit start 08:49:41
+== timing.py pool-003 100000 pit exit 0 end 08:51:06
+== timing.py pool-004 100000 pit start 08:51:06
+== timing.py pool-004 100000 pit exit 0 end 08:51:33
+== timing.py pool-006 100000 pit start 08:51:34
+== timing.py pool-006 100000 pit exit 0 end 08:52:55
+== timing.py pool-007 100000 pit start 08:52:55
+== timing.py pool-007 100000 pit exit 0 end 08:56:44
+== timing.py pool-008 100000 pit start 08:56:44
+== timing.py pool-008 100000 pit exit 0 end 08:57:12
+== timing.py pool-009 100000 pit start 08:57:12
+== timing.py pool-009 100000 pit exit 0 end 08:58:20
+== timing.py pool-010 100000 pit start 08:58:20
+== timing.py pool-010 100000 pit exit 0 end 08:59:19
+== timing.py pool-013 100000 pit start 08:59:19
+== timing.py pool-013 100000 pit exit 0 end 09:00:41
+== timing.py pool-029 100000 pit start 09:00:41
+== timing.py pool-029 100000 pit exit 0 end 09:02:55
+== timing.py pool-035 100000 pit start 09:02:55
+== timing.py pool-035 100000 pit exit 0 end 09:05:11
+DONE

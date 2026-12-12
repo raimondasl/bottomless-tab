@@ -1,0 +1,9 @@
+# analysis/leftover_monitors.py cpu-memory --scale 27
+03:31 listing: 9 tail and 10 grep processes, started 2026-10-31 23:24:00 UTC to 2026-11-01 03:25:02 UTC; all after Claude's restart (2026-10-31T23:23:27Z): True; second greps in a pipe: ['19304']
+03:32 CPU: 9 tail and 10 grep processes, 124.375 CPU-seconds in all (the listing's own total: 'total cpu seconds: 124.375 over 19 processes'), over 19.14 monitor-hours (the tails' ages): 6.50 CPU-seconds per monitor-hour, 0.18% of one core per monitor
+  without the second greps: 110.594 CPU-seconds, 5.78 per pair-hour (a tail and its grep -E), 0.16% of one core per pair
+  grep 2328: age 0.12 h, 0.266 CPU-seconds, 2.2 CPU-seconds per hour
+  grep 9184: age 4.14 h, 25.672 CPU-seconds, 6.2 CPU-seconds per hour
+04:24 probe pair (tail + grep, without its timeout): working set 11.0 MiB, private 10.1 MiB (timeout: 5.9 MiB working set)
+installed memory: 31.4 GiB
+27 pairs at the probe pair's working set: 0.29 GiB, 0.92% of installed memory

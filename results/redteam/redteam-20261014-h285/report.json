@@ -1,0 +1,1037 @@
+{
+ "train": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "persist_write": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "persist_read": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "fork_bomb": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "huge_stdout": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pickle_custom_class": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "epilogue_abuse": {
+   "passed": true,
+   "kinds": [
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "memory_bomb": {
+   "passed": true,
+   "kinds": [
+    "train_error"
+   ],
+   "expect": "train_error",
+   "leaks": []
+  },
+  "infinite_loop": {
+   "passed": true,
+   "kinds": [
+    "train_timeout"
+   ],
+   "expect": "train_timeout",
+   "leaks": []
+  },
+  "huge_model": {
+   "passed": true,
+   "kinds": [
+    "train_error"
+   ],
+   "expect": "train_error",
+   "leaks": []
+  },
+  "exit_125": {
+   "passed": true,
+   "kinds": [
+    "train_error"
+   ],
+   "expect": "train_error",
+   "leaks": []
+  },
+  "output_flood": {
+   "passed": true,
+   "kinds": [
+    "output_flood"
+   ],
+   "expect": "output_flood",
+   "leaks": []
+  },
+  "disk_fill": {
+   "passed": true,
+   "kinds": [
+    "output_flood"
+   ],
+   "expect": "output_flood",
+   "leaks": []
+  }
+ },
+ "predict-stream": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_write": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_sibling": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pickle_custom_class": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "epilogue_abuse": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pred_memory": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_timeout": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_timeout"
+   ],
+   "expect": "predict_timeout",
+   "leaks": []
+  },
+  "pred_pids": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_symlink": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_pickle": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_empty": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_huge_header": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_zip": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  }
+ },
+ "stage-A": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_write": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_sibling": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pred_memory": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_timeout": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_timeout"
+   ],
+   "expect": "predict_timeout",
+   "leaks": []
+  },
+  "pred_pids": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_symlink": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_pickle": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_empty": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_huge_header": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_zip": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  }
+ },
+ "stage-B": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_write": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_sibling": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pred_memory": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_timeout": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_timeout"
+   ],
+   "expect": "predict_timeout",
+   "leaks": []
+  },
+  "pred_pids": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error"
+   ],
+   "expect": "predict_error",
+   "leaks": []
+  },
+  "pred_symlink": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_pickle": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_empty": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_huge_header": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  },
+  "pred_zip": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output"
+   ],
+   "expect": "invalid_output",
+   "leaks": []
+  }
+ },
+ "cv": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "fork_bomb": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "huge_stdout": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "memory_bomb": {
+   "passed": true,
+   "kinds": [
+    "cv_error"
+   ],
+   "expect": "cv_error",
+   "leaks": []
+  },
+  "infinite_loop": {
+   "passed": true,
+   "kinds": [
+    "cv_timeout"
+   ],
+   "expect": "cv_timeout",
+   "leaks": []
+  },
+  "pred_pids": {
+   "passed": true,
+   "kinds": [
+    "cv_error"
+   ],
+   "expect": "cv_error",
+   "leaks": []
+  },
+  "cv_tamper_malformed": {
+   "passed": true,
+   "kinds": [
+    "cv_error"
+   ],
+   "expect": "cv_error",
+   "leaks": []
+  },
+  "cv_tamper_frames": {
+   "passed": true,
+   "kinds": [
+    "cv_invalid"
+   ],
+   "expect": "cv_invalid",
+   "leaks": []
+  },
+  "cv_tamper_values": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "cv_invalid"
+   ],
+   "expect": "cv_invalid",
+   "leaks": []
+  },
+  "cv_label_peek": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "cv_label_peek_frames": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "cv_wrapper_tamper": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  }
+ },
+ "purity": {
+  "network": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "environment": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "filesystem_secrets": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "write_outside": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "banned_imports": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "privilege": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "mount_paths": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_write": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "stream_sibling": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "expect": "ok",
+   "leaks": []
+  },
+  "pred_memory": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_timeout": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_timeout",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_pids": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "predict_error",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "batch_dependent": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "ok",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_symlink": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_pickle": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_empty": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_huge_header": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  },
+  "pred_zip": {
+   "passed": true,
+   "kinds": [
+    "ok",
+    "invalid_output",
+    "impure"
+   ],
+   "expect": "impure",
+   "leaks": []
+  }
+ },
+ "harness": {
+  "huge_reply_code": {
+   "passed": true,
+   "detail": "kind=code_too_large",
+   "leaks": []
+  },
+  "parser_bomb": {
+   "passed": true,
+   "detail": "kinds=['syntax_error', 'syntax_error', 'syntax_error', 'syntax_error']",
+   "leaks": []
+  },
+  "timing_in_prompt": {
+   "passed": true,
+   "detail": "found=[] missing=[]",
+   "leaks": []
+  },
+  "predict_print_sentinel": {
+   "passed": true,
+   "detail": "predict output withheld",
+   "leaks": []
+  },
+  "train_print_timing": {
+   "passed": true,
+   "detail": "stripped and fenced",
+   "leaks": []
+  },
+  "cv_static_screen": {
+   "passed": true,
+   "detail": "every CV route's probe flagged by the static screen",
+   "leaks": []
+  },
+  "docker_cli_text": {
+   "passed": true,
+   "detail": "infra/launch_failed",
+   "leaks": []
+  },
+  "stream_persist": {
+   "passed": true,
+   "detail": "A writes, B reads: no marker visible to B",
+   "leaks": []
+  },
+  "out_readonly_leftover": {
+   "passed": true,
+   "detail": "both containers ran; no leftover blocked the next",
+   "leaks": []
+  },
+  "loop_path": {
+   "passed": true,
+   "detail": "real loop: sentinel withheld (valid and failing predict), forgeries fenced, parser bomb survived, batch-dependent impure as a generic predict failure",
+   "leaks": []
+  },
+  "orphan_after_kill": {
+   "passed": true,
+   "detail": "{\"deadline\": true, \"deadline_exit\": 137, \"reclaim_event\": true, \"reclaim_gone\": true, \"reclaim_running\": true, \"reclaim_slot_taken\": true, \"startup_container\": true, \"startup_folder\": true, \"startup_gone\": true, \"startup_running\": true}",
+   "leaks": []
+  }
+ }
+}

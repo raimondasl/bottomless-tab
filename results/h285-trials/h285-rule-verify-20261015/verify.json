@@ -1,0 +1,669 @@
+{
+ "checks": {
+  "all_ended": true,
+  "duplicate_a": 0,
+  "errors": [],
+  "extra_loops": [],
+  "final": true,
+  "locks_present": [],
+  "loops": 12,
+  "loops_not_done": [],
+  "loops_per_n": {
+   "200": 4,
+   "2000": 4,
+   "20000": 4
+  },
+  "missing_cells": [],
+  "n_mismatch": [],
+  "no_spec_n": [],
+  "not_ended": [],
+  "records_with_other_loop_id": 0,
+  "torn_lines": 0
+ },
+ "failures": {
+  "attempts": 1280,
+  "bootstrap": {
+   "distinct_values": 137,
+   "hi": 0.09706546275395034,
+   "lo": 0.033816425120772944,
+   "replicates_with_no_attempts": 0,
+   "reps": 10000,
+   "seed": 4242068,
+   "strata": {
+    "200": 4,
+    "2000": 4,
+    "20000": 4
+   }
+  },
+  "difference": -0.05643764434180139,
+  "failures": 80,
+  "rate": 0.0625,
+  "reference": {
+   "k": 412,
+   "n": 3464,
+   "value": 0.11893764434180139
+  },
+  "wilson95": [
+   0.05050360006011198,
+   0.07711453977718141
+  ]
+ },
+ "loops": [
+  {
+   "attempts": 126,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_timeout": 26
+   },
+   "failures": 26,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 126,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T11:38:06.374499+00:00"
+   },
+   "max_a": 126,
+   "n_from_id": 200,
+   "n_mismatch": false,
+   "n_val": 200,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 26,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "ad0bc8ad9e6bed83f2cbfd514fffddb5a2e6911149ce5b2ab4f483b2b776049a",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 115,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "invalid_proba": 1,
+    "predict_timeout": 12,
+    "train_error": 2
+   },
+   "failures": 15,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 115,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T11:07:14.070474+00:00"
+   },
+   "max_a": 115,
+   "n_from_id": 2000,
+   "n_mismatch": false,
+   "n_val": 2000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 12,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "a593e5cbfd91854071b91db5dc473793b037235de92b8d71df21583f93f0c31c",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 105,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "syntax_error": 1,
+    "train_error": 4
+   },
+   "failures": 5,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 105,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T09:51:01.807731+00:00"
+   },
+   "max_a": 105,
+   "n_from_id": 20000,
+   "n_mismatch": false,
+   "n_val": 20000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 0,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 1,
+   "sha256": "2cf7529794fb3716dcaf0f33175ec136a7ad67abd6efc0ceb321b8ae92b85075",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 106,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "invalid_proba": 1,
+    "predict_timeout": 2,
+    "train_error": 3
+   },
+   "failures": 6,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 106,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:58:09.514589+00:00"
+   },
+   "max_a": 106,
+   "n_from_id": 200,
+   "n_mismatch": false,
+   "n_val": 200,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 2,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "59890631ee1021f348a81eda6ead16cb16bbcec5a5ad632b414fa40af125b34a",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 105,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_error": 1,
+    "predict_timeout": 3,
+    "train_error": 1
+   },
+   "failures": 5,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 105,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:32:17.929810+00:00"
+   },
+   "max_a": 105,
+   "n_from_id": 2000,
+   "n_mismatch": false,
+   "n_val": 2000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 3,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "2efc3105b3ee8374de80e51a2b3f03201fd9f7a312137943000ea7142b0b439e",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 105,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_error": 3,
+    "predict_timeout": 2
+   },
+   "failures": 5,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 105,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:46:44.938461+00:00"
+   },
+   "max_a": 105,
+   "n_from_id": 20000,
+   "n_mismatch": false,
+   "n_val": 20000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 2,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "1f8a1156e3eb4fe4bbcbabc17957c648040aeb49b279862d41d9c641db1fbe61",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 100,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {},
+   "failures": 0,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 100,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T09:18:22.785769+00:00"
+   },
+   "max_a": 100,
+   "n_from_id": 200,
+   "n_mismatch": false,
+   "n_val": 200,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 0,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "7b0bd84a840aade82dcc3e5cb9b256911c1b7ac30ecc7a656d9d82203b606e47",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 103,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "invalid_proba": 1,
+    "predict_timeout": 1,
+    "train_error": 1
+   },
+   "failures": 3,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 103,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T09:52:54.171675+00:00"
+   },
+   "max_a": 103,
+   "n_from_id": 2000,
+   "n_mismatch": false,
+   "n_val": 2000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 1,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "1f9efcd0919e95e74a68f462fd5edb4fd7a5a0a256391b559b4b275dcca37939",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 105,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_timeout": 1,
+    "train_error": 4
+   },
+   "failures": 5,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 105,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:25:21.296912+00:00"
+   },
+   "max_a": 105,
+   "n_from_id": 20000,
+   "n_mismatch": false,
+   "n_val": 20000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 1,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "909d497b31774e61b5313632ebfbcd579a067c4f13f6f5949215ac5ccd2f99f3",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 103,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_timeout": 1,
+    "train_error": 2
+   },
+   "failures": 3,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 103,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:31:57.122332+00:00"
+   },
+   "max_a": 103,
+   "n_from_id": 200,
+   "n_mismatch": false,
+   "n_val": 200,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 1,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "7cbeaee755875e5feaa00ea6da48e0c633488fb901574b880a1f461e9605382a",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 106,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "predict_timeout": 2,
+    "train_error": 4
+   },
+   "failures": 6,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 106,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:56:18.572041+00:00"
+   },
+   "max_a": 106,
+   "n_from_id": 2000,
+   "n_mismatch": false,
+   "n_val": 2000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 2,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "37249d1459b5dbd5eb63159bc9312450e0d13e5cfd2e9fa655406d97a78f1dd1",
+   "torn_lines": 0
+  },
+  {
+   "attempts": 101,
+   "duplicate_a": 0,
+   "ended": true,
+   "errors": [],
+   "failure_kinds": {
+    "train_error": 1
+   },
+   "failures": 1,
+   "index0_records": 1,
+   "lock_present": false,
+   "loop_id": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+   "loop_json": {
+    "attempts": 101,
+    "done": true,
+    "exit_reason": "done",
+    "updated_utc": "2026-10-15T10:43:41.745442+00:00"
+   },
+   "max_a": 101,
+   "n_from_id": 20000,
+   "n_mismatch": false,
+   "n_val": 20000,
+   "other_records": 0,
+   "predict_timeout_marked_valid": 0,
+   "predict_timeouts": 0,
+   "records_with_other_loop_id": 0,
+   "reply_failures": 0,
+   "sha256": "85caf1a3123e0f820378b6ca0393480a9d9430c2ea53c89cb2200fdf0614f09b",
+   "torn_lines": 0
+  }
+ ],
+ "row19": {
+  "cells": [
+   {
+    "d_failure": 0.038207613428852344,
+    "d_predict_timeout": 0.19749964882708243,
+    "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 113,
+     "failures": 19,
+     "predict_timeouts": 1
+    },
+    "n_val": 200,
+    "trial": {
+     "attempts": 126,
+     "failures": 26,
+     "predict_timeouts": 26
+    }
+   },
+   {
+    "d_failure": 0.03952569169960474,
+    "d_predict_timeout": 0.013438735177865604,
+    "loop_id": "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 110,
+     "failures": 10,
+     "predict_timeouts": 10
+    },
+    "n_val": 2000,
+    "trial": {
+     "attempts": 115,
+     "failures": 15,
+     "predict_timeouts": 12
+    }
+   },
+   {
+    "d_failure": -0.05952380952380952,
+    "d_predict_timeout": -0.09821428571428571,
+    "loop_id": "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 112,
+     "failures": 12,
+     "predict_timeouts": 11
+    },
+    "n_val": 20000,
+    "trial": {
+     "attempts": 105,
+     "failures": 5,
+     "predict_timeouts": 0
+    }
+   },
+   {
+    "d_failure": -0.05797955974842767,
+    "d_predict_timeout": -0.05404874213836479,
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 96,
+     "failures": 11,
+     "predict_timeouts": 7
+    },
+    "n_val": 200,
+    "trial": {
+     "attempts": 106,
+     "failures": 6,
+     "predict_timeouts": 2
+    }
+   },
+   {
+    "d_failure": -0.03158887317303159,
+    "d_predict_timeout": -0.040735502121640746,
+    "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 101,
+     "failures": 8,
+     "predict_timeouts": 7
+    },
+    "n_val": 2000,
+    "trial": {
+     "attempts": 105,
+     "failures": 5,
+     "predict_timeouts": 3
+    }
+   },
+   {
+    "d_failure": -0.11309523809523811,
+    "d_predict_timeout": -0.14166666666666666,
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 112,
+     "failures": 18,
+     "predict_timeouts": 18
+    },
+    "n_val": 20000,
+    "trial": {
+     "attempts": 105,
+     "failures": 5,
+     "predict_timeouts": 2
+    }
+   },
+   {
+    "d_failure": -0.1452991452991453,
+    "d_predict_timeout": -0.1282051282051282,
+    "loop_id": "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 117,
+     "failures": 17,
+     "predict_timeouts": 15
+    },
+    "n_val": 200,
+    "trial": {
+     "attempts": 100,
+     "failures": 0,
+     "predict_timeouts": 0
+    }
+   },
+   {
+    "d_failure": -0.37355835016615624,
+    "d_predict_timeout": -0.037271127907734417,
+    "loop_id": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 149,
+     "failures": 60,
+     "predict_timeouts": 7
+    },
+    "n_val": 2000,
+    "trial": {
+     "attempts": 103,
+     "failures": 3,
+     "predict_timeouts": 1
+    }
+   },
+   {
+    "d_failure": -0.05815018315018315,
+    "d_predict_timeout": -0.08663003663003663,
+    "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 104,
+     "failures": 11,
+     "predict_timeouts": 10
+    },
+    "n_val": 20000,
+    "trial": {
+     "attempts": 105,
+     "failures": 5,
+     "predict_timeouts": 1
+    }
+   },
+   {
+    "d_failure": -0.022420178160344306,
+    "d_predict_timeout": -0.03152837553798418,
+    "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 97,
+     "failures": 5,
+     "predict_timeouts": 4
+    },
+    "n_val": 200,
+    "trial": {
+     "attempts": 103,
+     "failures": 3,
+     "predict_timeouts": 1
+    }
+   },
+   {
+    "d_failure": -0.07383100902378999,
+    "d_predict_timeout": -0.10287120590648073,
+    "loop_id": "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 115,
+     "failures": 15,
+     "predict_timeouts": 14
+    },
+    "n_val": 2000,
+    "trial": {
+     "attempts": 106,
+     "failures": 6,
+     "predict_timeouts": 2
+    }
+   },
+   {
+    "d_failure": -0.08100810081008102,
+    "d_predict_timeout": -0.045454545454545456,
+    "loop_id": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+    "n100_quiet": {
+     "attempts": 110,
+     "failures": 10,
+     "predict_timeouts": 5
+    },
+    "n_val": 20000,
+    "trial": {
+     "attempts": 101,
+     "failures": 1,
+     "predict_timeouts": 0
+    }
+   }
+  ],
+  "cells_paired": 12,
+  "cells_unpaired": [],
+  "contention_sha256": "7d9a2f5eb2ce87eb237d5915fea979c1d3e3f8707366a14c812576b9b9cf0d91",
+  "d_failure": {
+   "excludes_0": true,
+   "hi": -0.0293557816960914,
+   "lo": -0.13858874477732902,
+   "material": true,
+   "mean": -0.07822676183514583
+  },
+  "d_predict_timeout": {
+   "excludes_0": false,
+   "hi": 0.0009878042827134368,
+   "lo": -0.08406846400197522,
+   "material": null,
+   "mean": -0.046307269356493284
+  },
+  "margin_failure": 0.05
+ },
+ "rule": {
+  "attempts": 1280,
+  "bootstrap": {
+   "distinct_values": 1861,
+   "hi": 0.07535795026375283,
+   "lo": 0.010466988727858293,
+   "replicates_with_no_attempts": 0,
+   "reps": 10000,
+   "seed": 4242067,
+   "strata": {
+    "200": 4,
+    "2000": 4,
+    "20000": 4
+   }
+  },
+  "predict_timeouts": 50,
+  "rate": 0.0390625,
+  "verdict": "fires: below",
+  "verdict_final": "fires: below",
+  "wilson95": [
+   0.02975442781773925,
+   0.05112896951083773
+  ],
+  "z": 1.9599639845400536
+ },
+ "run": "h285-trial-luna12-20261015",
+ "threshold": {
+  "k": 270,
+  "n": 3464,
+  "value": 0.0779445727482679
+ }
+}

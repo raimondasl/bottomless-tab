@@ -1,0 +1,16 @@
+{
+ "comment": "M3's pass bars for each loop block's first-loops read (the M3 runbook, docs/m3-runbook.md, section 6), approved by the researcher on 2026-11-11 ('all as recommended'). Each bar is a maximum on a proposer label's figures over the run: luna-flex for real F1 greedy, online confirmation and real online; glm-low for GLM-5.3. Projected cost per K = 100 loop = the mean recorded cost per attempt x min(150, 100 / (1 - f)), f the failed share (D5, decisions 2026-10-20). Compute has no bar. 'logging': 'all' means no problem kind of analysis/m3_ops.py's PROBLEM_KINDS may occur. No 'run' key: one file for every block, and a label with no bars here is refused.",
+ "by_label": {
+  "luna-flex": {
+   "max_projected_cost_per_loop_usd": 0.22,
+   "max_failure_share": 0.2,
+   "max_cut_reply_share": 0.05
+  },
+  "glm-low": {
+   "max_projected_cost_per_loop_usd": 1.75,
+   "max_failure_share": 0.25,
+   "max_cut_reply_share": 0.05
+  }
+ },
+ "logging": "all"
+}

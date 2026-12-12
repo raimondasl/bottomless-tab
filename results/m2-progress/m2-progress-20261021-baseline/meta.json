@@ -1,0 +1,158 @@
+{
+ "command": "uv run python -m analysis.m2_progress --reading baseline --run-id m2-progress-20261021-baseline",
+ "cost_usd": 0.0,
+ "exit_reason": "written",
+ "experiment": "m2-progress",
+ "generated_utc": "2026-10-21T13:42:21.685645+00:00",
+ "git_commit": "d7ff71e8da8090efe375dc9f5643497b3a3714ba",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "inputs": {
+  "abandoned": [],
+  "costs_csv": {
+   "path": "results/costs.csv",
+   "sha256": "02f3820ed984f003fc19a25cafaba08260b0f54a67abb3b249ede5e08b88de33"
+  },
+  "decisions_md": {
+   "path": "results/decisions.md",
+   "sha256": "9a954b72b6d23857235d3674b42c774f568129ea065449db74e1fb601764933e"
+  },
+  "earlier_readings": [],
+  "gate_runs": [],
+  "loop_runs": [],
+  "raw_root": "results/raw",
+  "replacements": [],
+  "replacements_not_started": [],
+  "set_aside": {
+   "droppable_items_held": {},
+   "gate_runs_removed_with_them": [],
+   "runs": []
+  }
+ },
+ "outputs": [
+  "reading.json",
+  "summary.md",
+  "meta.json"
+ ],
+ "paid_calls": 0,
+ "prereg": {
+  "frozen_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+  "path": "PREREG.md",
+  "section_9_7_pinned": "895b6bbdf12e03f1af07b81e9ca64e5ca054e2d16e16983f1e8c56bc83c4dc11",
+  "section_9_7_sha256": "895b6bbdf12e03f1af07b81e9ca64e5ca054e2d16e16983f1e8c56bc83c4dc11",
+  "sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+ },
+ "reading": "baseline",
+ "rule": {
+  "blocks": {
+   "c2": {
+    "K": 100,
+    "loops": 360,
+    "role": "control"
+   },
+   "c3-random-n200": {
+    "K": 100,
+    "loops": 120,
+    "role": "control"
+   },
+   "c3-random-n2k-20k": {
+    "K": 100,
+    "loops": 240,
+    "role": "conditional"
+   },
+   "c3-tpe": {
+    "K": 100,
+    "loops": 360,
+    "role": "control"
+   },
+   "c5": {
+    "K": 100,
+    "loops": 360,
+    "role": "control"
+   },
+   "c5-f0f3": {
+    "K": 100,
+    "loops": 240,
+    "role": "conditional"
+   },
+   "c5-mixes": {
+    "K": 100,
+    "loops": 24,
+    "role": "control"
+   },
+   "d2": {
+    "K": 100,
+    "loops": 40,
+    "role": "run-last"
+   },
+   "f0f3-draws-0-7": {
+    "K": 100,
+    "loops": 192,
+    "role": "confirmatory"
+   },
+   "f0f3-draws-8-9": {
+    "K": 100,
+    "loops": 48,
+    "role": "run-last"
+   },
+   "f1-grid": {
+    "K": 100,
+    "loops": 360,
+    "role": "confirmatory"
+   },
+   "k300": {
+    "K": 300,
+    "loops": 24,
+    "role": "run-last"
+   }
+  },
+  "check_fallback": {
+   "c3-random/F1/2000": "c3-tpe/F1/2000 x c3-random/F1/200 / c3-tpe/F1/200",
+   "c3-random/F1/20000": "c3-tpe/F1/20000 x c3-random/F1/200 / c3-tpe/F1/200",
+   "c5/F0/200": "c5/F1/200",
+   "c5/F3/200": "c5/F1/200"
+  },
+  "drop_order": [
+   "c5-f0f3",
+   "c3-random-n2k-20k",
+   "k300",
+   "d2",
+   "f0f3-draws-8-9"
+  ],
+  "exceeded_above": 1.0,
+  "grid_factor": 0.292,
+  "held_until_k300": [
+   "c5-f0f3",
+   "c3-random-n2k-20k"
+  ],
+  "launch_order": [
+   "f0f3-draws-8-9",
+   "d2",
+   "k300"
+  ],
+  "luna_model": "gpt-6-luna",
+  "rate_fallback": {
+   "c3-random/F1/2000": "c3-tpe/F1/2000 x c3-random/F1/200 / c3-tpe/F1/200",
+   "c3-random/F1/20000": "c3-tpe/F1/20000 x c3-random/F1/200 / c3-tpe/F1/200",
+   "c5/F0/200": "c5/F1/200 x llm/F0/200 / llm/F1/200",
+   "c5/F3/200": "c5/F1/200"
+  },
+  "slots": {
+   "h285": 6,
+   "n100": 3
+  },
+  "utilisation": 0.952,
+  "window_utc": [
+   "2026-10-19T00:00:00+00:00",
+   "2026-11-02T00:00:00+00:00"
+  ]
+ },
+ "run_id": "m2-progress-20261021-baseline",
+ "scripts": {
+  "analysis/compute_g1.py": "8fbe37d12bcc27738bd6d9803f3e7b504620a26cffd5387a643aff650d859bee",
+  "analysis/m2_progress.py": "0b0c844a278a5205a8fbe00e44a3f03e227c45e12cdf783a74bb5f9037988004"
+ },
+ "versions": {
+  "python": "3.12.15"
+ }
+}

@@ -1,0 +1,9 @@
+== pool-006 100000 pit start 05:14:08
+== pool-006 100000 pit exit 0 end 05:17:26
+== pool-007 100000 pit start 05:17:27
+== pool-007 100000 pit exit 0 end 05:26:25
+== pool-008 100000 pit start 05:26:25
+== pool-008 100000 pit exit 0 end 05:27:22
+== pool-009 100000 pit start 05:27:22
+== pool-009 100000 pit exit 0 end 05:29:52
+DONE

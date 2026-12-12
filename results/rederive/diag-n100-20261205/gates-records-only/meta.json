@@ -1,0 +1,242 @@
+{
+ "unit": "gates",
+ "git": {
+  "commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+  "dirty": false
+ },
+ "command": [
+  "python",
+  "-m",
+  "analysis.rederive.gates",
+  "--out",
+  "results/raw/rederive/diag-n100-20261205/gates-ro",
+  "--edits-out",
+  "results/raw/rederive/rederive-n100-20261205/edits",
+  "--try"
+ ],
+ "try": true,
+ "raw_root": "results/raw/loops",
+ "edits_out": "results/raw/rederive/rederive-n100-20261205/edits",
+ "table_map": {},
+ "edit_program": {
+  "path": "results/raw/rederive/rederive-n100-20261205/edits/meta.json",
+  "sha256": "0aab4acbc1fbbff077f2b5b5c4928b158c3596e027741f13ae485f71d5261003",
+  "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75"
+ },
+ "inputs": [
+  {
+   "path": "results/raw/rederive/rederive-n100-20261205/edits/meta.json",
+   "sha256": "0aab4acbc1fbbff077f2b5b5c4928b158c3596e027741f13ae485f71d5261003"
+  },
+  {
+   "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/table.json",
+   "sha256": "889192207142fdd178e35200a276c8745c4733a4dba11dca9f13234a452d2528"
+  },
+  {
+   "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/loops.jsonl",
+   "sha256": "38cfa7e2dd79a23178b2f4f92076eecdb90c4e8b5c6e275a73b75a7a7e7216af"
+  },
+  {
+   "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/edits.jsonl",
+   "sha256": "4f40cdf27a860057f454f66408716c8d6b587fc14365d31af30132f1098ee0b2"
+  },
+  {
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b"
+  },
+  {
+   "path": "instances/pool-000.json",
+   "sha256": "9e033d94af669be488ea85c1c97a32f090815ec032aa5a502947d095139980cb"
+  },
+  {
+   "path": "instances/pool-002.json",
+   "sha256": "4aa3f20fc81b4e7ece781fceb9157ee6773f1ffb5c46fc2674e850505eee1ab9"
+  },
+  {
+   "path": "instances/pool-003.json",
+   "sha256": "4ca1590658b29e7aacede8de6e319ab87482768b1ce33c5c467917bd1acf5ab8"
+  },
+  {
+   "path": "instances/pool-004.json",
+   "sha256": "efcab55dcc020abcf70929cc802068c273385ea11f295997436dff5637e0d948"
+  },
+  {
+   "path": "instances/pool-006.json",
+   "sha256": "729d122d2aaace5fdc85fb4c88f5d2f70d0595eab0a1955588fc627cb262a867"
+  },
+  {
+   "path": "instances/pool-007.json",
+   "sha256": "ba6fb30da48958fca9043201a8a69d96b6fc5f34a8b405ff524c51cd76d1f3de"
+  },
+  {
+   "path": "instances/pool-008.json",
+   "sha256": "7ab7b81c9d74e9c0ad4da954ce74e209178de43be0a24760b16ed10c48a03603"
+  },
+  {
+   "path": "instances/pool-009.json",
+   "sha256": "9a6b0c0e51c7fcc88f8f5a49619911de76f211fcbcf1375b1c55de0072bb0bfd"
+  },
+  {
+   "path": "instances/pool-010.json",
+   "sha256": "d278fb95c54dac42a00a0a43ac195f42f1b6b85a6d8fc8fee3d46c3268ffc814"
+  },
+  {
+   "path": "instances/pool-013.json",
+   "sha256": "a358e930797c7ba797e0060719866e750f78a62e0f7f567428e9e1b90aa0b211"
+  },
+  {
+   "path": "instances/pool-029.json",
+   "sha256": "32a7c218589cc5c02d2de5a883acedd5f78aaced3198c6d9537a571b3dafae95"
+  },
+  {
+   "path": "instances/pool-035.json",
+   "sha256": "fb190c8c24414446a2da928e37b65fda24a8b10d82cab690b5aa69568d233b57"
+  }
+ ],
+ "tables": {
+  "scm": {
+   "source": "scm",
+   "present": true,
+   "files": {
+    "edits.jsonl": {
+     "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/edits.jsonl",
+     "sha256": "4f40cdf27a860057f454f66408716c8d6b587fc14365d31af30132f1098ee0b2"
+    },
+    "loops.jsonl": {
+     "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/loops.jsonl",
+     "sha256": "38cfa7e2dd79a23178b2f4f92076eecdb90c4e8b5c6e275a73b75a7a7e7216af"
+    },
+    "table.json": {
+     "path": "results/raw/rederive/rederive-n100-20261205/edits/scm/table.json",
+     "sha256": "889192207142fdd178e35200a276c8745c4733a4dba11dca9f13234a452d2528"
+    }
+   },
+   "seed_parts": [
+    "bootstrap",
+    "scm",
+    "joint"
+   ],
+   "seed_string": "20261016/bootstrap/scm/joint",
+   "B": 2000,
+   "n_cells": 120,
+   "multiplicities_sha256": "90e5e8fc3a9fde92de0b0d712d137402f448fd6b803a37b5060dd48b51bf8d8d",
+   "strata": [
+    "n=200",
+    "n=2000",
+    "n=20000",
+    "n>=2000",
+    "pooled"
+   ],
+   "gates_read": [
+    "greedy",
+    "effect_size_k0.5",
+    "effect_size_k1",
+    "effect_size_k2",
+    "bonferroni",
+    "fresh_seed",
+    "train_cv"
+   ],
+   "not_computed": {
+    "dV_rows": "records-only",
+    "sd_rows": "records-only",
+    "dV_A": "records-only",
+    "dV_B": "records-only",
+    "n_plus": "records-only",
+    "n_minus": "records-only",
+    "dTR": "records-only",
+    "starter_sd": "records-only",
+    "split_validation": "records-only",
+    "thresholdout": "records-only",
+    "reuse": "records-only",
+    "reuse_sign": "records-only",
+    "bonferroni_mcnemar": "records-only"
+   },
+   "not_read": [
+    {
+     "run": "m2-judge",
+     "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-judge/results.jsonl",
+     "reason": "file not present"
+    },
+    {
+     "run": "m2-occam",
+     "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-occam/results.jsonl",
+     "reason": "file not present"
+    }
+   ],
+   "checks": {
+    "stored_files_match_section_3_3": false,
+    "edit_flag": "accepted",
+    "edit_flag_expected": "accepted",
+    "table_edit_set_sha256": {
+     "recomputed": "489bf928ae4b25ac16e5f46cb79ec2d7c7cf6cc92fa0d06d67f42a413653a8bf",
+     "pin": "489bf928ae4b25ac16e5f46cb79ec2d7c7cf6cc92fa0d06d67f42a413653a8bf",
+     "equals_pin": true,
+     "table_json": "489bf928ae4b25ac16e5f46cb79ec2d7c7cf6cc92fa0d06d67f42a413653a8bf",
+     "equals_table_json": true
+    }
+   },
+   "d4_cross_checks_passed": 55
+  },
+  "scm-would-accept": {
+   "source": "scm-would-accept",
+   "present": false
+  },
+  "real": {
+   "source": "real",
+   "present": false
+  },
+  "nongrid-m2-d2": {
+   "source": "nongrid-m2-d2",
+   "present": false
+  },
+  "nongrid-m2-k300": {
+   "source": "nongrid-m2-k300",
+   "present": false
+  },
+  "nongrid-m3-second-proposer": {
+   "source": "nongrid-m3-second-proposer",
+   "present": false
+  }
+ },
+ "climb_checks": {
+  "admission_sha256_matches_pin": true,
+  "cards_equal_admission": true,
+  "sizes_equal_prereg": true
+ },
+ "settings": {
+  "reference_gate": "effect_size_k1",
+  "match_within": "stratum",
+  "ties": "fractional",
+  "B": 2000,
+  "ci": 0.95,
+  "seed": 20261016,
+  "pairs": [
+   [
+    "occam_B32",
+    "fresh_seed"
+   ]
+  ],
+  "chunk": 100,
+  "interval": "finite replicates only, numpy.quantile default (linear) at q = (1 - ci)/2 and 1 - q",
+  "seed_scheme": "docs/g3-interface.md sections 6.1-6.2 on the cells sorted as D7"
+ },
+ "counts": {
+  "tokens": 188,
+  "values": 36,
+  "not_computed": 152
+ },
+ "versions": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "start_utc": "2026-12-05T23:10:25.105019+00:00",
+ "outputs": [
+  {
+   "path": "results/raw/rederive/diag-n100-20261205/gates-ro/values.json",
+   "sha256": "101ef3e5cd667c0c2472e666081df383e0b6b2611a43761405dab758762adde7"
+  }
+ ],
+ "end_utc": "2026-12-05T23:11:01.741041+00:00",
+ "cpu_seconds": 35.328125
+}

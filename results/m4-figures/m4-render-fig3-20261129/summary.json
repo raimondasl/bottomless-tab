@@ -1,0 +1,1304 @@
+{
+ "format": "bottomless-figures-v1",
+ "figure": "fig3",
+ "run_id": "m4-render-fig3-20261129",
+ "title": "Figure 3. Gate ROC and FPR at matched acceptance",
+ "role": "descriptive; exploratory where labelled",
+ "exploratory": true,
+ "labels": [
+  "descriptive",
+  "exploratory; outside BH"
+ ],
+ "inputs": [
+  {
+   "role": "figure3",
+   "path": "results/gate-figures/m4-fig3-20261129/figure3.json",
+   "sha256": "d6f3401818ab152d279e0c77d5975c6ad16a3076e38c3471968e79a5cee617f5",
+   "format": "bottomless-gate-figure3-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-scm-20261129.roc.json",
+   "sha256": "4e6c7f60acb9493d996088417a565d480df99642af5378376e74b6919f0dc7d0",
+   "format": "bottomless-gate-roc-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-real-20261129.roc.json",
+   "sha256": "3836ed83be48a2085713b911b6a4a0ade939476275548f4e1ace9be395d0efc1",
+   "format": "bottomless-gate-roc-v1"
+  }
+ ],
+ "files": [
+  "fig3.pdf",
+  "fig3.png"
+ ],
+ "statistics": {
+  "drawn": "no new statistic: figure3.json's ROC vertices (or roc.json's every vertex) and the evaluator's matched_dfpr with its 95% interval",
+  "source": "no new statistic: the ROC vertices of roc.json and the evaluator's matched_dfpr with its 95% percentile interval (summary.json)",
+  "encoding_source": "figure 3's ROC curves: greedy (dV) in the secondary ink, solid; the six gates scored on every accepted edit (post_freeze.EVERY_EDIT) in categorical slots 1-6, solid; the four gates of the shared loop sample (post_freeze.SAMPLED, on their own edits) in slots 1-4, dashed. The dot plot: one series (slot 1), a hollow dot for a gate scored on part of the stratum's edits (edit_set 'subset'). Claude's choice",
+  "thinning": "drawing only (Claude's choice): a ROC vertex is drawn unless it lies within 0.001 in both FPR and TPR of the last vertex drawn (about a quarter of a pixel at the panel size); the first and last vertices are always drawn. roc.json keeps every vertex, and every AUC is the evaluator's"
+ },
+ "encoding": {
+  "palette": [
+   "#2a78d6",
+   "#eb6834",
+   "#1baf7a",
+   "#eda100",
+   "#e87ba4",
+   "#008300",
+   "#6250d6",
+   "#e34948"
+  ],
+  "chrome": {
+   "ink": "#0b0b0b",
+   "ink2": "#52514e",
+   "muted": "#898781",
+   "grid": "#e1e0d9",
+   "axis": "#c3c2b7",
+   "surface": "#ffffff"
+  },
+  "fig3": "greedy (dV) in the secondary ink, solid, no marker; tau's six gates (scored on every edit) in slots 1-6, solid, markers circle, square, diamond, triangle up, triangle down, plus; the four gates of the shared loop sample in slots 1-4, dashed, markers x, hexagon, triangle left, triangle right; the dot plot one series (slot 1), hollow for a gate scored on part of the stratum's edits (as analysis/gate_figures.py)"
+ },
+ "missing": [],
+ "drawn": {
+  "curves": [
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.9301290955910931,
+    "vertices_drawn": 4036,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.7723272316076358,
+    "vertices_drawn": 4037,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.79659899931542,
+    "vertices_drawn": 4037,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "auc": 0.9258406388451231,
+    "vertices_drawn": 1894,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "auc": 0.8767287466839037,
+    "vertices_drawn": 1882,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.7743786232543503,
+    "vertices_drawn": 4037,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.8342018771349092,
+    "vertices_drawn": 791,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.627949976339129,
+    "vertices_drawn": 95,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "auc": 0.7545704230892526,
+    "vertices_drawn": 39,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "auc": 0.6688024347217172,
+    "vertices_drawn": 1894,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "auc": 0.8070213711469317,
+    "vertices_drawn": 1880,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.983545840330118,
+    "vertices_drawn": 3806,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.8914330065997579,
+    "vertices_drawn": 3810,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.9433686752320329,
+    "vertices_drawn": 3810,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "auc": 0.8920727862807306,
+    "vertices_drawn": 1900,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "auc": 0.9518810742105567,
+    "vertices_drawn": 1899,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.7942499446765858,
+    "vertices_drawn": 3810,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.839821468088153,
+    "vertices_drawn": 2685,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.7473809244867939,
+    "vertices_drawn": 621,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "auc": 0.7577984860910428,
+    "vertices_drawn": 45,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "auc": 0.651692929110242,
+    "vertices_drawn": 1900,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "auc": 0.8388596246643406,
+    "vertices_drawn": 1884,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.9886803171277406,
+    "vertices_drawn": 7989,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.8801424564084867,
+    "vertices_drawn": 7993,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.9652549912919367,
+    "vertices_drawn": 7993,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "auc": 0.8959368347353263,
+    "vertices_drawn": 4026,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "auc": 0.9183334867739842,
+    "vertices_drawn": 3985,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.8155417746086624,
+    "vertices_drawn": 7992,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.8516603483057817,
+    "vertices_drawn": 6341,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.798429899310473,
+    "vertices_drawn": 2212,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "auc": 0.7605434483138743,
+    "vertices_drawn": 50,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "auc": 0.6354730347946567,
+    "vertices_drawn": 4070,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "auc": 0.8519384384742771,
+    "vertices_drawn": 4041,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.9104080213005828,
+    "vertices_drawn": 2198,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.7138973510198534,
+    "vertices_drawn": 2198,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.703845405529303,
+    "vertices_drawn": 2198,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "train_cv",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "auc": 0.8536000467918349,
+    "vertices_drawn": 1040,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "fresh_seed",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "auc": 0.8116160729952623,
+    "vertices_drawn": 1040,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.789455518508746,
+    "vertices_drawn": 2198,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.8399364607237187,
+    "vertices_drawn": 580,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.6110877902777445,
+    "vertices_drawn": 72,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "auc": 0.8041503087678338,
+    "vertices_drawn": 35,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "fresh_agent_recovery",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "auc": 0.6998479265368194,
+    "vertices_drawn": 1040,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "occam_B32",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "auc": 0.7419079370649821,
+    "vertices_drawn": 1038,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.9528742081899346,
+    "vertices_drawn": 2130,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.8360204997755499,
+    "vertices_drawn": 2130,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.8754289490747669,
+    "vertices_drawn": 2130,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "train_cv",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "auc": 0.854372388803007,
+    "vertices_drawn": 1131,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "fresh_seed",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "auc": 0.883798071939463,
+    "vertices_drawn": 1131,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.7926717043244053,
+    "vertices_drawn": 2130,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.8665962142750262,
+    "vertices_drawn": 1511,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.6961519277769465,
+    "vertices_drawn": 360,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "auc": 0.8236508055264602,
+    "vertices_drawn": 36,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "auc": 0.7116292066468062,
+    "vertices_drawn": 1119,
+    "vertices_from": "roc.json (every vertex)"
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "occam_B32",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "auc": 0.8002758235270258,
+    "vertices_drawn": 1124,
+    "vertices_from": "roc.json (every vertex)"
+   }
+  ],
+  "dots": [
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": -0.10815130527437405,
+    "ci95_lo": -0.13800040118523793,
+    "ci95_hi": -0.08383462520863896
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": -0.03143313798614816,
+    "ci95_lo": -0.04933648068277021,
+    "ci95_hi": -0.011835649285052513
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "matched_dfpr": -0.10356731875719222,
+    "ci95_lo": -0.16135068650335194,
+    "ci95_hi": -0.06118028301365323
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "matched_dfpr": -0.07825086306098972,
+    "ci95_lo": -0.13108227526271996,
+    "ci95_hi": -0.04507671290458178
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": -0.04102290889717641,
+    "ci95_lo": -0.07775836051812195,
+    "ci95_hi": -0.008405431485622677
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": -0.04102290889717641,
+    "ci95_lo": -0.06670024011262428,
+    "ci95_hi": -0.016426731209111745
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": 0.09753812987077348,
+    "ci95_lo": 0.06659606266533646,
+    "ci95_hi": 0.13191507416389728
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 4036,
+    "matched_dfpr": 0.020734167707450846,
+    "ci95_lo": -0.010676777392983013,
+    "ci95_hi": 0.05836592429358345
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "matched_dfpr": 0.08285385500575371,
+    "ci95_lo": 0.020334603282733905,
+    "ci95_hi": 0.1643839499270028
+   },
+   {
+    "side": "scm",
+    "stratum": "n=200",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1893,
+    "matched_dfpr": -0.03682393555811281,
+    "ci95_lo": -0.07371924523497034,
+    "ci95_hi": 0.0012409189699865548
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": -0.020965189873417778,
+    "ci95_lo": -0.03411184886085838,
+    "ci95_hi": -0.011161885907970456
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": -0.002373417721519,
+    "ci95_lo": -0.010382820680497739,
+    "ci95_hi": 0.005587659179689735
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "matched_dfpr": 0.03554502369668244,
+    "ci95_lo": 0.015232860110803296,
+    "ci95_hi": 0.061241155200385006
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "matched_dfpr": 0.0023696682464454666,
+    "ci95_lo": -0.01189325938728608,
+    "ci95_hi": 0.015803359630661963
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": 0.05696202531645567,
+    "ci95_lo": 0.04131064226254203,
+    "ci95_hi": 0.07568609607476896
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": 0.014240506329113889,
+    "ci95_lo": -0.0012234476507534805,
+    "ci95_hi": 0.03277522750976955
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": 0.07014023581053486,
+    "ci95_lo": 0.05525457942511455,
+    "ci95_hi": 0.08669990462068453
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 3809,
+    "matched_dfpr": 0.03524272575093568,
+    "ci95_lo": 0.010574451641949298,
+    "ci95_hi": 0.061608098801453244
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "matched_dfpr": 0.07977883096366511,
+    "ci95_lo": 0.04351241985775842,
+    "ci95_hi": 0.11908915563468582
+   },
+   {
+    "side": "scm",
+    "stratum": "n=2000",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 1901,
+    "matched_dfpr": 0.056082148499210116,
+    "ci95_lo": 0.034410585777764645,
+    "ci95_hi": 0.08003890199645228
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": -0.010035720360605627,
+    "ci95_lo": -0.016099762370150282,
+    "ci95_hi": -0.00508584043105855
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": -0.0010205817315870336,
+    "ci95_lo": -0.0046511591800129076,
+    "ci95_hi": 0.002450692534852685
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "train_cv",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "matched_dfpr": 0.02858092389498179,
+    "ci95_lo": 0.01730668215575591,
+    "ci95_hi": 0.04194387345372022
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "fresh_seed",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "matched_dfpr": 0.02160186108341644,
+    "ci95_lo": 0.004402535100127471,
+    "ci95_hi": 0.04649710435959734
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": 0.048647729205647194,
+    "ci95_lo": 0.038633154484002334,
+    "ci95_hi": 0.05986899721271657
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": 0.014288144242218026,
+    "ci95_lo": 0.004390538144408215,
+    "ci95_hi": 0.025379055891937775
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": 0.04204144171330526,
+    "ci95_lo": 0.03397984093892149,
+    "ci95_hi": 0.050365757188088035
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 7992,
+    "matched_dfpr": 0.016426565088572542,
+    "ci95_lo": 0.00584547443359288,
+    "ci95_hi": 0.029069898375030934
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "matched_dfpr": 0.047191758059155875,
+    "ci95_lo": 0.027471370839607254,
+    "ci95_hi": 0.07282824610357233
+   },
+   {
+    "side": "scm",
+    "stratum": "n>=2000",
+    "gate": "occam_B32",
+    "label": "descriptive",
+    "edit_set": "subset",
+    "n_edits": 4073,
+    "matched_dfpr": 0.04918577600531737,
+    "ci95_lo": 0.03550574031864666,
+    "ci95_hi": 0.06561888396987198
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": -0.13881748071979438,
+    "ci95_lo": -0.17984097945398253,
+    "ci95_hi": -0.09405455540812256
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": -0.03856041131105392,
+    "ci95_lo": -0.07338997756496352,
+    "ci95_hi": -0.012086919104991467
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "train_cv",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "matched_dfpr": -0.10994764397905765,
+    "ci95_lo": -0.20833672638436485,
+    "ci95_hi": -0.04661501169624483
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "fresh_seed",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "matched_dfpr": -0.09947643979057597,
+    "ci95_lo": -0.16938110749185664,
+    "ci95_hi": -0.049345601913367045
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": -0.10154241645244211,
+    "ci95_lo": -0.17487469788354326,
+    "ci95_hi": -0.050713981244671844
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": -0.10154241645244211,
+    "ci95_lo": -0.1484472671780004,
+    "ci95_hi": -0.060318635838357365
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": 0.04053617333823001,
+    "ci95_lo": 0.007852746085068616,
+    "ci95_hi": 0.08090929407780241
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2197,
+    "matched_dfpr": -0.04841473864610102,
+    "ci95_lo": -0.09260774427703707,
+    "ci95_hi": -0.004071323433021797
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "fresh_agent_recovery",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "matched_dfpr": 0.010471204188481686,
+    "ci95_lo": -0.05797201537352874,
+    "ci95_hi": 0.07092695341159204
+   },
+   {
+    "side": "real",
+    "stratum": "n=200",
+    "gate": "occam_B32",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1039,
+    "matched_dfpr": -0.06282722513089012,
+    "ci95_lo": -0.10140269886363631,
+    "ci95_hi": -0.01851619207146844
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "greedy",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": -0.04159733777038266,
+    "ci95_lo": -0.07265452558137071,
+    "ci95_hi": -0.017318228757172795
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "effect_size_k1",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": 0.0,
+    "ci95_lo": 0.0,
+    "ci95_hi": 0.0
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "split_validation",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": -0.008319467554076532,
+    "ci95_lo": -0.02318169583071947,
+    "ci95_hi": 0.004021638806276267
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "train_cv",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "matched_dfpr": 0.0,
+    "ci95_lo": -0.04980767370578379,
+    "ci95_hi": 0.04293245008397079
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "fresh_seed",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "matched_dfpr": -0.021341463414634165,
+    "ci95_lo": -0.04737885165528467,
+    "ci95_hi": -0.007607344106552528
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "thresholdout",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": 0.011647254575707144,
+    "ci95_lo": -0.009859987987460031,
+    "ci95_hi": 0.0332159251019935
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "reuse_sign",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": -0.016638935108153063,
+    "ci95_lo": -0.0429493305487705,
+    "ci95_hi": 0.019609520454888573
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "bonferroni_mcnemar",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": 0.055113062927907075,
+    "ci95_lo": 0.03433363893600362,
+    "ci95_hi": 0.07973480764277428
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "llm_judge",
+    "label": "descriptive",
+    "edit_set": "all",
+    "n_edits": 2129,
+    "matched_dfpr": -0.008211622604301416,
+    "ci95_lo": -0.04269128939967656,
+    "ci95_hi": 0.023671298681913765
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "fresh_agent_recovery",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "matched_dfpr": 0.038109756097560954,
+    "ci95_lo": -0.03135260677176224,
+    "ci95_hi": 0.10319899637696242
+   },
+   {
+    "side": "real",
+    "stratum": "n=2000",
+    "gate": "occam_B32",
+    "label": "exploratory; outside BH",
+    "edit_set": "subset",
+    "n_edits": 1130,
+    "matched_dfpr": 0.009146341463414642,
+    "ci95_lo": -0.04251325989392086,
+    "ci95_hi": 0.04107332116138232
+   }
+  ]
+ },
+ "not_shown": [
+  "The curves have no interval, and the dot plot's intervals are the evaluator's 95% percentile intervals, which enter no test. Subset gates are on their own edits. It does not show what a gated loop would have done."
+ ],
+ "vertex_source": {
+  "scm": "roc.json (every vertex)",
+  "real": "roc.json (every vertex)"
+ },
+ "exploratory_gates": {
+  "scm": {},
+  "real": {
+   "train_cv": "exploratory; outside BH",
+   "fresh_seed": "exploratory; outside BH",
+   "fresh_agent_recovery": "exploratory; outside BH",
+   "occam_B32": "exploratory; outside BH"
+  }
+ },
+ "evaluations": {
+  "scm": "m4-eval-scm-all-20261129",
+  "real": "m4-eval-real-all-20261129"
+ },
+ "B": {
+  "scm": 2000,
+  "real": 2000
+ }
+}

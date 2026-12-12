@@ -1,0 +1,1378 @@
+{
+ "unit": "estimands",
+ "sheet": "docs/rederive/estimands.md",
+ "sheet_sha256": "9a5ede07e00e6a2eed994832d233f98264f25b3e1a7250225195fd1033577eaf",
+ "git": {
+  "commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+  "dirty": false,
+  "module_status": "clean",
+  "module_sha256": "0cf86177e4e46b917a93440c9276dd639d931d1aded4c81fda84a8bb18f8d0a5"
+ },
+ "command": [
+  "~\\bottomless\\.venv\\Scripts\\python.exe",
+  "-m",
+  "analysis.rederive.estimands",
+  "--out",
+  "results/raw/rederive/diag-n100-20261205/estimands-grid",
+  "--loops-out",
+  "results/raw/rederive/rederive-n100-20261205/loops",
+  "--call",
+  "main=m2-f1-grid"
+ ],
+ "started_utc": "2026-12-05T23:08:27.315791+00:00",
+ "ended_utc": "2026-12-05T23:08:55.810191+00:00",
+ "cpu_seconds": 27.203125,
+ "wall_seconds": 28.494399785995483,
+ "loop_reader": {
+  "folder": "results/raw/rederive/rederive-n100-20261205/loops",
+  "meta_path": "results/raw/rederive/rederive-n100-20261205/loops/meta.json",
+  "meta_present": true,
+  "meta_sha256": "7d16c14925bb9a5fece8a9323b660bdda1afb7fc53ef686d97e287b0f44cab5a",
+  "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75"
+ },
+ "calls": {
+  "main": {
+   "views_requested": [
+    "m2-f1-grid"
+   ],
+   "run": true,
+   "not_run_reason": null,
+   "views": [
+    {
+     "view": "m2-f1-grid",
+     "path": "results/raw/rederive/rederive-n100-20261205/loops/views/m2-f1-grid.jsonl",
+     "exists": true,
+     "sha256": "18c4df364dc5b277bd54dc0914008e6cb01e0f0c54b1dd3e0749218633a83b0c",
+     "lines": 360,
+     "reader_meta_sha256": "18c4df364dc5b277bd54dc0914008e6cb01e0f0c54b1dd3e0749218633a83b0c",
+     "check": "match",
+     "original_pin": null
+    }
+   ],
+   "lines": 360,
+   "namespace": "main",
+   "eligible_per_K": {
+    "10": 360,
+    "30": 360,
+    "100": 360,
+    "300": 0
+   },
+   "ineligible_per_K": {
+    "10": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K null": 0,
+     "sigma0_ll null or zero": 0
+    },
+    "30": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K null": 0,
+     "sigma0_ll null or zero": 0
+    },
+    "100": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K null": 0,
+     "sigma0_ll null or zero": 0
+    },
+    "300": {
+     "not done": 0,
+     "no read at K": 360,
+     "T_K null": 0,
+     "sigma0_ll null or zero": 0
+    }
+   },
+   "rows": 9,
+   "e1e2_consistency": {
+    "checked": 2160,
+    "differ": 0,
+    "view_value_missing": 0
+   }
+  }
+ },
+ "e1e2_consistency": {
+  "tolerance": "1e-12 x max(1, |own value|)",
+  "checked": 2160,
+  "differ": 0,
+  "view_value_missing": 0
+ },
+ "bootstrap": {
+  "B": 2000,
+  "base_seed": 20261016,
+  "level": 0.95,
+  "q_low": 0.025000000000000022,
+  "q_high": 0.975,
+  "parts": "[\"inference\", KIND, \"m4-estimands\", ARM, \"n<n>\", \"K<K>\", VALUE]",
+  "generator": "numpy.random.default_rng(numpy.random.SeedSequence([20261016, crc32(p_1), ..., crc32(p_7)]))",
+  "undefined_rule": {
+   "mean": "against",
+   "ratio": "drop"
+  },
+  "seed_scheme": "reproduced"
+ },
+ "K_list": [
+  10,
+  30,
+  100,
+  300
+ ],
+ "token_estimates": {
+  "C15.e2_n200": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C15.e2_n2000": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C15.e2_n20000": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E2_SU"
+  },
+  "C15.e2_n20000_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E2_SU"
+  },
+  "C15.e2_n20000_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E2_SU"
+  },
+  "C15.e2_n2000_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C15.e2_n2000_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C15.e2_n200_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C15.e2_n200_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C16.e3_n200": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C16.e3_n2000": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host"
+  },
+  "C16.e3_n20000": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E3_host"
+  },
+  "C16.e3_n20000_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E3_host"
+  },
+  "C16.e3_n20000_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 20000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E3_host"
+  },
+  "C16.e3_n2000_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host"
+  },
+  "C16.e3_n2000_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E3_host",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host"
+  },
+  "C16.e3_n200_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C16.e3_n200_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C25.e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K300/luna-flex",
+   "n": 200,
+   "K": 300,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K300/luna-flex/n200/K300/E1_SU"
+  },
+  "C25.e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K300/luna-flex",
+   "n": 200,
+   "K": 300,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K300/luna-flex/n200/K300/E1_SU"
+  },
+  "C25.e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K300/luna-flex",
+   "n": 200,
+   "K": 300,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K300/luna-flex/n200/K300/E1_SU"
+  },
+  "C31.c2": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c2/n200/K100/E2_SU"
+  },
+  "C31.c2_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c2/n200/K100/E2_SU"
+  },
+  "C31.c2_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c2/n200/K100/E2_SU"
+  },
+  "C31.c3r": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3r/n200/K100/E2_SU"
+  },
+  "C31.c3r_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3r/n200/K100/E2_SU"
+  },
+  "C31.c3r_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3r/n200/K100/E2_SU"
+  },
+  "C31.c3t": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3t/n200/K100/E2_SU"
+  },
+  "C31.c3t_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3t/n200/K100/E2_SU"
+  },
+  "C31.c3t_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c3t/n200/K100/E2_SU"
+  },
+  "C31.c5": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c5/n200/K100/E2_SU"
+  },
+  "C31.c5_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c5/n200/K100/E2_SU"
+  },
+  "C31.c5_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/c5/n200/K100/E2_SU"
+  },
+  "C32.c2": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c2/n200/K100/E4_fpr"
+  },
+  "C32.c2_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c2/n200/K100/E4_fpr"
+  },
+  "C32.c2_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c2",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c2/n200/K100/E4_fpr"
+  },
+  "C32.c3r": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3r/n200/K100/E4_fpr"
+  },
+  "C32.c3r_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3r/n200/K100/E4_fpr"
+  },
+  "C32.c3r_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3r",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3r/n200/K100/E4_fpr"
+  },
+  "C32.c3t": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3t/n200/K100/E4_fpr"
+  },
+  "C32.c3t_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3t/n200/K100/E4_fpr"
+  },
+  "C32.c3t_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c3t",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c3t/n200/K100/E4_fpr"
+  },
+  "C32.c5": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c5/n200/K100/E4_fpr"
+  },
+  "C32.c5_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c5/n200/K100/E4_fpr"
+  },
+  "C32.c5_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/c5",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/c5/n200/K100/E4_fpr"
+  },
+  "C59.e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C59.e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C59.e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C59.e2": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C59.e2_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C59.e2_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C59.e4": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C59.e4_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C59.e4_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F0/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F0/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C60.e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C60.e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C60.e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C60.e2": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C60.e2_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C60.e2_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C60.e4": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C60.e4_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C60.e4_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F3/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F3/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.cv_e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.cv_e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.cv_e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.cv_e4": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.cv_e4_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.cv_e4_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.fs_e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.fs_e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.fs_e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C63.fs_e4": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.fs_e4_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C63.fs_e4_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C76.e1": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D2/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D2/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C76.e1_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D2/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D2/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C76.e1_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D2/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D2/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C77.e1_n200": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n200/K100/E1_SU"
+  },
+  "C77.e1_n2000": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n2000/K100/E1_SU"
+  },
+  "C77.e1_n2000_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n2000/K100/E1_SU"
+  },
+  "C77.e1_n2000_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n2000/K100/E1_SU"
+  },
+  "C77.e1_n200_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n200/K100/E1_SU"
+  },
+  "C77.e1_n200_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/glm-low",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/glm-low/n200/K100/E1_SU"
+  },
+  "C87.e3_host": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C87.e3_host_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C87.e3_host_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_host",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host"
+  },
+  "C87.e3_sandbox": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_sandbox",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox"
+  },
+  "C87.e3_sandbox_hi": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_sandbox",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox"
+  },
+  "C87.e3_sandbox_lo": {
+   "call": "main",
+   "namespace": "main",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E3_sandbox",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox"
+  },
+  "C70.e1_n200": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C70.e1_n2000": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C70.e1_n2000_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C70.e1_n2000_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+  },
+  "C70.e1_n200_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C70.e1_n200_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C70.e2_n200": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C70.e2_n2000": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C70.e2_n2000_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C70.e2_n2000_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+  },
+  "C70.e2_n200_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C70.e2_n200_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E2_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+  },
+  "C70.e4_n200": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C70.e4_n2000": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+  },
+  "C70.e4_n2000_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+  },
+  "C70.e4_n2000_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 2000,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+  },
+  "C70.e4_n200_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C70.e4_n200_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.fs_e1": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.fs_e1_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.fs_e1_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.fs_e4": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.fs_e4_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.fs_e4_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.tcv_e1": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "pt",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.tcv_e1_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "hi",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.tcv_e1_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E1_SU",
+   "part": "lo",
+   "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+  },
+  "C75.tcv_e4": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "pt",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.tcv_e4_hi": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "hi",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  },
+  "C75.tcv_e4_lo": {
+   "call": "real",
+   "namespace": "real",
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "n": 200,
+   "K": 100,
+   "value": "E4_fpr",
+   "part": "lo",
+   "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+  }
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "original": {
+  "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "code_recorded_before_first_use": "results/decisions.md:10672",
+  "pins": {
+   "f1-controls": {
+    "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+    "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307"
+   },
+   "f0f3": {
+    "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+    "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df"
+   },
+   "k300": {
+    "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+    "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4"
+   },
+   "d2": {
+    "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+    "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881"
+   },
+   "glm": {
+    "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+    "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27"
+   },
+   "online": {
+    "path": "results/m4-estimands/m4-estimands-20261129/online/loops.jsonl",
+    "sha256": "a1279105ac2802891e4fcdcfe6d37508de3f0f8b27ae774514f31fa92e5f3818"
+   },
+   "real": {
+    "path": "results/m4-estimands/m4-estimands-20261129/real/loops.jsonl",
+    "sha256": "09ba3940e7aa1124bdb0d250fb1de95d6738343ec08653a1aa74ab3f3a30a32f"
+   }
+  }
+ },
+ "versions": {
+  "python": "3.12.15 (main, Oct  3 2026, 01:05:37) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "counts": {
+  "calls": 1,
+  "calls_run": 1,
+  "rows": 9,
+  "tokens": 129,
+  "computed": 24,
+  "not_computed": 105
+ },
+ "outputs": {
+  "values.json": "8ccc03a44b998433d1ea7efdc176f12f9f187626c6503c097bb2c3c50ef766a0",
+  "rows.jsonl": "130a7b3677a833c086170091b0363ad5973868aa6fdf44beaaa53b7ddd4a6bf5"
+ }
+}

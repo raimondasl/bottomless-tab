@@ -1,0 +1,58 @@
+wc=0.0 S=1 MU=1e+06 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.24e-13 with err 5.7e-13; max err 5.7e-13
+wc=0.0 S=1 MU=1e+06 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=2.48e-12 with err 2.8e-13; max err 2.8e-13
+wc=0.0 S=1 MU=1e+06 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.70e-12 with err 1.5e-13; max err 1.5e-13
+wc=0.0 S=1 MU=1e+06 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.98e-12 with err 1.1e-13; max err 1.1e-13
+wc=0.0 S=1 MU=1e+08 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.74e-10 with err 5.7e-11; max err 5.7e-11
+wc=0.0 S=1 MU=1e+08 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.70e-10 with err 1.9e-11; max err 1.9e-11
+wc=0.0 S=1 MU=1e+08 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=4.02e-11 with err 1.4e-11; max err 1.4e-11
+wc=0.0 S=1 MU=1e+08 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.55e-11 with err 2.6e-11; max err 2.6e-11
+wc=0.0 S=1 MU=1e+09 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.31e-10 with err 1.4e-10; max err 1.4e-10
+wc=0.0 S=1 MU=1e+09 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.06e-10 with err 4.0e-11; max err 4.0e-11
+wc=0.0 S=1 MU=1e+09 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=8.26e-11 with err 1.9e-11; max err 1.9e-11
+wc=0.0 S=1 MU=1e+09 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.53e-10 with err 7.4e-11; max err 7.4e-11
+wc=0.0 S=1 MU=3e+09 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.04e-09 with err 8.5e-10; max err 8.5e-10
+wc=0.0 S=1 MU=3e+09 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=3.72e-10 with err 6.1e-12; max err 6.1e-12
+wc=0.0 S=1 MU=3e+09 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.76e-10 with err 5.4e-11; max err 5.4e-11
+wc=0.0 S=1 MU=3e+09 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.05e-09 with err 1.1e-11; max err 1.1e-11
+wc=0.0 S=1 MU=1e+10 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=7.10e-10 with err 3.6e-10; max err 3.6e-10
+wc=0.0 S=1 MU=1e+10 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.02e-11 with err 8.8e-11; max err 8.8e-11
+wc=0.0 S=1 MU=1e+10 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.34e-10 with err 8.7e-11; max err 8.7e-11
+wc=0.0 S=1 MU=1e+10 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=7.43e-10 with err 9.4e-11; max err 9.4e-11
+wc=0.0 S=1 MU=3e+10 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=4.15e-09 with err 2.1e-09; max err 2.1e-09
+wc=0.0 S=1 MU=3e+10 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=2.31e-09 with err 2.0e-10; max err 2.0e-10
+wc=0.0 S=1 MU=3e+10 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=1.61e-10 with err 1.1e-10; max err 1.1e-10
+wc=0.0 S=1 MU=3e+10 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.55e-10 with err 1.3e-10; max err 1.3e-10
+wc=0.0 S=1 MU=1e+11 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=3.02e-09 with err 2.0e-09; max err 2.0e-09
+wc=0.0 S=1 MU=1e+11 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=9.09e-09 with err 5.5e-11; max err 5.5e-11
+wc=0.0 S=1 MU=1e+11 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=5.12e-10 with err 3.6e-10; max err 3.6e-10
+wc=0.0 S=1 MU=1e+11 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=2.43e-09 with err 2.2e-10; max err 2.2e-10
+wc=0.0 S=1e-06 MU=1e+06 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=2.94e-09 with err 1.1e-10; max err 1.1e-10
+wc=0.0 S=1e-06 MU=1e+06 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=9.79e-08 with err 6.8e-10; max err 6.8e-10
+wc=0.0 S=1e-06 MU=1e+06 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=4.30e-08 with err 8.1e-10; max err 8.1e-10
+wc=0.0 S=1e-06 MU=1e+06 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=1.12e-08 with err 1.5e-09; max err 1.5e-09
+wc=0.0 S=1e-06 MU=1e+08 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=8.42e-06 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+08 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=8.09e-06 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+08 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=1.32e-05 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+08 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=0.00e+00 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+09 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=3.19e-04 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+09 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=1.05e-03 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+09 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=8.06e-04 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+09 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=0.00e+00 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=3e+09 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=6.97e-03 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=3e+09 offs/S=[1e-07, 0.7]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=6.97e-03 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=3e+09 offs/S=[-0.5, 1e-09]: rows 8, flagged 0, SILENT(>1e-8) 8; worst unflagged |dP|=6.97e-03 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=3e+09 offs/S=[0.002]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=0.00e+00 with err 3.1e-15; max err 3.2e-15
+wc=0.0 S=1e-06 MU=1e+10 offs/S=[0.3]: rows 8, flagged 0, SILENT(>1e-8) 0; worst unflagged |dP|=0.00e+00 with err 3.1e-15; max err 3.2e-15
+Traceback (most recent call last):
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\new\precision_floor.py", line 38, in <module>
+    inst = make(MU, S, offs, wc)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\new\precision_floor.py", line 20, in make
+    inst = Instance("adv-floor", "classification", len(thr) + 1, nodes, 1, thr, [0, 2])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 15, in __init__
+  File "C:\Users\USER\bottomless\bottomless\scm.py", line 73, in __post_init__
+    self.validate()
+  File "C:\Users\USER\bottomless\bottomless\scm.py", line 112, in validate
+    raise ValueError("thresholds must be strictly increasing")
+ValueError: thresholds must be strictly increasing

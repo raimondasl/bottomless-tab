@@ -1,0 +1,3761 @@
+{
+ "format": "bottomless-m4-estimands-v1",
+ "run_id": "m4-estimands-boot-20261129",
+ "role": "descriptive",
+ "sensitivity": null,
+ "exploratory": false,
+ "namespaces": [
+  "real"
+ ],
+ "inputs": [
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/real/loops.jsonl",
+   "sha256": "09ba3940e7aa1124bdb0d250fb1de95d6738343ec08653a1aa74ab3f3a30a32f",
+   "lines": 240,
+   "sensitivity_lines": 0
+  }
+ ],
+ "B": 2000,
+ "K_reads": [
+  10,
+  30,
+  100,
+  300
+ ],
+ "subsets": [
+  "all",
+  "no_truncated_loops",
+  "no_truncated_reads"
+ ],
+ "seed": 20261016,
+ "seed_strings": [
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/vgain_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E1_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E2_SU",
+  "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/vgain_SU",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_host",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_sandbox",
+  "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E4_fpr"
+ ],
+ "statistics": {
+  "E1_SU": "mean over loops of the optimism (V_0 - V_K) - (T_0 - T_K) in SU (sigma0 / sqrt(n) of the loop's draw), inference.reads' O_SU; inference.mean_boot, by loop",
+  "E2_SU": "mean over loops of the true gain T_0 - T_K in SU (inference.reads' tgain_SU); inference.mean_boot, by loop",
+  "vgain_SU": "mean over loops of the validation gain V_0 - V_K in SU (inference.reads' vgain_SU); inference.mean_boot, by loop",
+  "E4_fpr": "sum of n_accepted_false / sum of (n_accepted - n_accepted_unresolved) over the loops' reads at K (analysis/loop_summary.py's per-read counts of accepted edits); a ratio of sums on the same two-stage replicates (inference.weights, inference._ratio); replicates with a zero denominator undefined, dropped and counted",
+  "E3_host": "sum of (T_0 - T_K) / sum of (T_0 - R_ref) over the loops whose reference pair is 'ok', host R_ref (PREREG.md:244), without a loop whose own T_0 - R_ref is exactly 0 (as loop_summary's E3; counted in zero_denominator); same ratio and replicate rule as E4_fpr",
+  "E3_sandbox": "as E3_host with the sandbox R_ref (R_ref_sandbox) in the denominator, over the loops whose 'ok' pair records one: PREREG.md:245's pre-specified sensitivity reading (M4 reading R46's 'reference', read as the sandbox R_ref)",
+  "bootstrap": "percentile two-stage cluster bootstrap (PREREG.md:717): instances with replacement, then loops within each drawn instance (analysis/loop_summary.cluster_indices through inference.weights); 95% interval equal-tailed (np.quantile, linear); SE the SD (ddof 1) of the defined replicates; no SE or interval on fewer than 2 loops",
+  "subsets": "all: every read; no_truncated_loops: without every loop flagged truncated, at every K; no_truncated_reads: without the reads above a truncated loop's K_reached (PREREG.md:1201)"
+ },
+ "loops_skipped_by_reads": {
+  "10": {},
+  "30": {},
+  "100": {},
+  "300": {
+   "no read at K = 300": 240
+  }
+ },
+ "rows": [
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.17189247112272163,
+    "ci95": [
+     -0.0549968574418893,
+     0.4939606220328497
+    ],
+    "se": 0.1409428300257161,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.6975436733747773,
+    "ci95": [
+     1.041857833315513,
+     2.3740892023504903
+    ],
+    "se": 0.3409643441711304,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8694361444974987,
+    "ci95": [
+     1.1334960597960622,
+     2.7107836358665236
+    ],
+    "se": 0.41134793229322997,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.2191358024691358,
+    "ci95": [
+     0.1564225210527183,
+     0.27744311187197046
+    ],
+    "se": 0.030668972460232487,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.17189247112272163,
+    "ci95": [
+     -0.0549968574418893,
+     0.4939606220328497
+    ],
+    "se": 0.1409428300257161,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.6975436733747773,
+    "ci95": [
+     1.041857833315513,
+     2.3740892023504903
+    ],
+    "se": 0.3409643441711304,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8694361444974987,
+    "ci95": [
+     1.1334960597960622,
+     2.7107836358665236
+    ],
+    "se": 0.41134793229322997,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.2191358024691358,
+    "ci95": [
+     0.1564225210527183,
+     0.27744311187197046
+    ],
+    "se": 0.030668972460232487,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.17189247112272163,
+    "ci95": [
+     -0.0549968574418893,
+     0.4939606220328497
+    ],
+    "se": 0.1409428300257161,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.6975436733747773,
+    "ci95": [
+     1.041857833315513,
+     2.3740892023504903
+    ],
+    "se": 0.3409643441711304,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8694361444974987,
+    "ci95": [
+     1.1334960597960622,
+     2.7107836358665236
+    ],
+    "se": 0.41134793229322997,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.2191358024691358,
+    "ci95": [
+     0.1564225210527183,
+     0.27744311187197046
+    ],
+    "se": 0.030668972460232487,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.30906089870262543,
+    "ci95": [
+     0.028548840785454783,
+     0.7020417035210269
+    ],
+    "se": 0.17228334256670166,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.83399113161058,
+    "ci95": [
+     1.158277359552585,
+     2.530670197673294
+    ],
+    "se": 0.361319835560069,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.143052030313205,
+    "ci95": [
+     1.3310781213573306,
+     3.146629936926369
+    ],
+    "se": 0.4669136298556563,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.43740095087163233,
+    "ci95": [
+     0.3673792526000353,
+     0.4978626591642754
+    ],
+    "se": 0.03356036519307527,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.30906089870262543,
+    "ci95": [
+     0.028548840785454783,
+     0.7020417035210269
+    ],
+    "se": 0.17228334256670166,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.83399113161058,
+    "ci95": [
+     1.158277359552585,
+     2.530670197673294
+    ],
+    "se": 0.361319835560069,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.143052030313205,
+    "ci95": [
+     1.3310781213573306,
+     3.146629936926369
+    ],
+    "se": 0.4669136298556563,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.43740095087163233,
+    "ci95": [
+     0.3673792526000353,
+     0.4978626591642754
+    ],
+    "se": 0.03356036519307527,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.30906089870262543,
+    "ci95": [
+     0.028548840785454783,
+     0.7020417035210269
+    ],
+    "se": 0.17228334256670166,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.83399113161058,
+    "ci95": [
+     1.158277359552585,
+     2.530670197673294
+    ],
+    "se": 0.361319835560069,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.143052030313205,
+    "ci95": [
+     1.3310781213573306,
+     3.146629936926369
+    ],
+    "se": 0.4669136298556563,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.43740095087163233,
+    "ci95": [
+     0.3673792526000353,
+     0.4978626591642754
+    ],
+    "se": 0.03356036519307527,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.46347426846393874,
+    "ci95": [
+     0.11509912381225469,
+     0.8736088229173741
+    ],
+    "se": 0.19891885451190522,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.9088839445259214,
+    "ci95": [
+     1.227774667939573,
+     2.6233173911164833
+    ],
+    "se": 0.35701707140051614,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.37235821298986,
+    "ci95": [
+     1.5154258415017576,
+     3.3791880192770654
+    ],
+    "se": 0.47554051134322184,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.6379032258064516,
+    "ci95": [
+     0.5685838547682378,
+     0.7033733654891683
+    ],
+    "se": 0.034967449913639384,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.46347426846393874,
+    "ci95": [
+     0.11509912381225469,
+     0.8736088229173741
+    ],
+    "se": 0.19891885451190522,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.9088839445259214,
+    "ci95": [
+     1.227774667939573,
+     2.6233173911164833
+    ],
+    "se": 0.35701707140051614,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.37235821298986,
+    "ci95": [
+     1.5154258415017576,
+     3.3791880192770654
+    ],
+    "se": 0.47554051134322184,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.6379032258064516,
+    "ci95": [
+     0.5685838547682378,
+     0.7033733654891683
+    ],
+    "se": 0.034967449913639384,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-fresh-seed/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "fresh-seed",
+   "setting_ids": [
+    "8fa30e2a8968",
+    "93a5e141598b",
+    "9858a2a16c11",
+    "9be366a1e66c",
+    "cd373429572b",
+    "e04adafb6a33"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.46347426846393874,
+    "ci95": [
+     0.11509912381225469,
+     0.8736088229173741
+    ],
+    "se": 0.19891885451190522,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.9088839445259214,
+    "ci95": [
+     1.227774667939573,
+     2.6233173911164833
+    ],
+    "se": 0.35701707140051614,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.37235821298986,
+    "ci95": [
+     1.5154258415017576,
+     3.3791880192770654
+    ],
+    "se": 0.47554051134322184,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.6379032258064516,
+    "ci95": [
+     0.5685838547682378,
+     0.7033733654891683
+    ],
+    "se": 0.034967449913639384,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-fresh-seed/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1578208187660776,
+    "ci95": [
+     -0.11389658631911082,
+     0.5088192464708968
+    ],
+    "se": 0.15960538543902827,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.668322475470853,
+    "ci95": [
+     1.0896349463110777,
+     2.289751218628195
+    ],
+    "se": 0.3097617242482672,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8261432942369307,
+    "ci95": [
+     1.1066378960425503,
+     2.7228245579850903
+    ],
+    "se": 0.41408805907674595,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.05078125,
+    "ci95": [
+     0.011669784495659988,
+     0.09294389137420447
+    ],
+    "se": 0.021101222182256577,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1578208187660776,
+    "ci95": [
+     -0.11389658631911082,
+     0.5088192464708968
+    ],
+    "se": 0.15960538543902827,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.668322475470853,
+    "ci95": [
+     1.0896349463110777,
+     2.289751218628195
+    ],
+    "se": 0.3097617242482672,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8261432942369307,
+    "ci95": [
+     1.1066378960425503,
+     2.7228245579850903
+    ],
+    "se": 0.41408805907674595,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.05078125,
+    "ci95": [
+     0.011669784495659988,
+     0.09294389137420447
+    ],
+    "se": 0.021101222182256577,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1578208187660776,
+    "ci95": [
+     -0.11389658631911082,
+     0.5088192464708968
+    ],
+    "se": 0.15960538543902827,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.668322475470853,
+    "ci95": [
+     1.0896349463110777,
+     2.289751218628195
+    ],
+    "se": 0.3097617242482672,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.8261432942369307,
+    "ci95": [
+     1.1066378960425503,
+     2.7228245579850903
+    ],
+    "se": 0.41408805907674595,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.05078125,
+    "ci95": [
+     0.011669784495659988,
+     0.09294389137420447
+    ],
+    "se": 0.021101222182256577,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.22533341765367643,
+    "ci95": [
+     -0.07128542897075134,
+     0.623798582549273
+    ],
+    "se": 0.17715230380558816,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8487764050019124,
+    "ci95": [
+     1.220022024998262,
+     2.5422967383375745
+    ],
+    "se": 0.34178176548635253,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.074109822655589,
+    "ci95": [
+     1.2641693894653334,
+     3.077159879198359
+    ],
+    "se": 0.4631738495932744,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.1608910891089109,
+    "ci95": [
+     0.10632575333258654,
+     0.2108440282870613
+    ],
+    "se": 0.026876497516192033,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.22533341765367643,
+    "ci95": [
+     -0.07128542897075134,
+     0.623798582549273
+    ],
+    "se": 0.17715230380558816,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8487764050019124,
+    "ci95": [
+     1.220022024998262,
+     2.5422967383375745
+    ],
+    "se": 0.34178176548635253,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.074109822655589,
+    "ci95": [
+     1.2641693894653334,
+     3.077159879198359
+    ],
+    "se": 0.4631738495932744,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.1608910891089109,
+    "ci95": [
+     0.10632575333258654,
+     0.2108440282870613
+    ],
+    "se": 0.026876497516192033,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.22533341765367643,
+    "ci95": [
+     -0.07128542897075134,
+     0.623798582549273
+    ],
+    "se": 0.17715230380558816,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8487764050019124,
+    "ci95": [
+     1.220022024998262,
+     2.5422967383375745
+    ],
+    "se": 0.34178176548635253,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.074109822655589,
+    "ci95": [
+     1.2641693894653334,
+     3.077159879198359
+    ],
+    "se": 0.4631738495932744,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.1608910891089109,
+    "ci95": [
+     0.10632575333258654,
+     0.2108440282870613
+    ],
+    "se": 0.026876497516192033,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.26156756329819786,
+    "ci95": [
+     -0.06399014819106254,
+     0.6807653380347679
+    ],
+    "se": 0.1932427915934571,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.93338176314731,
+    "ci95": [
+     1.2811426539905104,
+     2.5844673804164287
+    ],
+    "se": 0.34789343799831396,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.1949493264455087,
+    "ci95": [
+     1.3684996694539764,
+     3.186156958968458
+    ],
+    "se": 0.46847531679456395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.29328621908127206,
+    "ci95": [
+     0.21469431516958856,
+     0.3607310877858823
+    ],
+    "se": 0.03741460302018441,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.26156756329819786,
+    "ci95": [
+     -0.06399014819106254,
+     0.6807653380347679
+    ],
+    "se": 0.1932427915934571,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.93338176314731,
+    "ci95": [
+     1.2811426539905104,
+     2.5844673804164287
+    ],
+    "se": 0.34789343799831396,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.1949493264455087,
+    "ci95": [
+     1.3684996694539764,
+     3.186156958968458
+    ],
+    "se": 0.46847531679456395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.29328621908127206,
+    "ci95": [
+     0.21469431516958856,
+     0.3607310877858823
+    ],
+    "se": 0.03741460302018441,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1-train-cv/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": true,
+   "gate": "train-cv",
+   "setting_ids": [
+    "18dde479ed7c",
+    "1f95ce650b1b",
+    "35a62df412bd",
+    "99fc1704705b",
+    "ed4deb6b81e4",
+    "f052963ac04e"
+   ],
+   "experiments": [
+    "m3-real-online"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.26156756329819786,
+    "ci95": [
+     -0.06399014819106254,
+     0.6807653380347679
+    ],
+    "se": 0.1932427915934571,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.93338176314731,
+    "ci95": [
+     1.2811426539905104,
+     2.5844673804164287
+    ],
+    "se": 0.34789343799831396,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.1949493264455087,
+    "ci95": [
+     1.3684996694539764,
+     3.186156958968458
+    ],
+    "se": 0.46847531679456395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.29328621908127206,
+    "ci95": [
+     0.21469431516958856,
+     0.3607310877858823
+    ],
+    "se": 0.03741460302018441,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1-train-cv/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.20914889254932487,
+    "ci95": [
+     -0.06573183631276436,
+     0.5540096344718903
+    ],
+    "se": 0.15730667383153635,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.7192913835211603,
+    "ci95": [
+     1.116220116851197,
+     2.369036413700031
+    ],
+    "se": 0.3333746287437494,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.9284402760704848,
+    "ci95": [
+     1.166017184279726,
+     2.811238835954615
+    ],
+    "se": 0.4317428805802814,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.35309278350515466,
+    "ci95": [
+     0.28038971457524065,
+     0.4156214370939944
+    ],
+    "se": 0.034966932048889454,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.20914889254932487,
+    "ci95": [
+     -0.06573183631276436,
+     0.5540096344718903
+    ],
+    "se": 0.15730667383153635,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.7192913835211603,
+    "ci95": [
+     1.116220116851197,
+     2.369036413700031
+    ],
+    "se": 0.3333746287437494,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.9284402760704848,
+    "ci95": [
+     1.166017184279726,
+     2.811238835954615
+    ],
+    "se": 0.4317428805802814,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.35309278350515466,
+    "ci95": [
+     0.28038971457524065,
+     0.4156214370939944
+    ],
+    "se": 0.034966932048889454,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.20914889254932487,
+    "ci95": [
+     -0.06573183631276436,
+     0.5540096344718903
+    ],
+    "se": 0.15730667383153635,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.7192913835211603,
+    "ci95": [
+     1.116220116851197,
+     2.369036413700031
+    ],
+    "se": 0.3333746287437494,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 1.9284402760704848,
+    "ci95": [
+     1.166017184279726,
+     2.811238835954615
+    ],
+    "se": 0.4317428805802814,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.35309278350515466,
+    "ci95": [
+     0.28038971457524065,
+     0.4156214370939944
+    ],
+    "se": 0.034966932048889454,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.3326808462074934,
+    "ci95": [
+     0.025677706133036184,
+     0.753858662630768
+    ],
+    "se": 0.18373942144599328,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8502322778608804,
+    "ci95": [
+     1.2159555246157512,
+     2.4968469869707897
+    ],
+    "se": 0.3386911969232147,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.182913124068374,
+    "ci95": [
+     1.3521020689121164,
+     3.1382864442023024
+    ],
+    "se": 0.47284891844706706,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.5954106280193237,
+    "ci95": [
+     0.5109976067828086,
+     0.6635232749923937
+    ],
+    "se": 0.03942837480255583,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.3326808462074934,
+    "ci95": [
+     0.025677706133036184,
+     0.753858662630768
+    ],
+    "se": 0.18373942144599328,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8502322778608804,
+    "ci95": [
+     1.2159555246157512,
+     2.4968469869707897
+    ],
+    "se": 0.3386911969232147,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.182913124068374,
+    "ci95": [
+     1.3521020689121164,
+     3.1382864442023024
+    ],
+    "se": 0.47284891844706706,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.5954106280193237,
+    "ci95": [
+     0.5109976067828086,
+     0.6635232749923937
+    ],
+    "se": 0.03942837480255583,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.3326808462074934,
+    "ci95": [
+     0.025677706133036184,
+     0.753858662630768
+    ],
+    "se": 0.18373942144599328,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.8502322778608804,
+    "ci95": [
+     1.2159555246157512,
+     2.4968469869707897
+    ],
+    "se": 0.3386911969232147,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.182913124068374,
+    "ci95": [
+     1.3521020689121164,
+     3.1382864442023024
+    ],
+    "se": 0.47284891844706706,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.5954106280193237,
+    "ci95": [
+     0.5109976067828086,
+     0.6635232749923937
+    ],
+    "se": 0.03942837480255583,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.566388091391781,
+    "ci95": [
+     0.2198720500430103,
+     1.0454641705996854
+    ],
+    "se": 0.215466020778227,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.889998003828446,
+    "ci95": [
+     1.2365454582405486,
+     2.576944943839173
+    ],
+    "se": 0.3478403599100395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.4563860952202274,
+    "ci95": [
+     1.557452519687539,
+     3.4324055554183595
+    ],
+    "se": 0.485663727726422,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.8074647246244879,
+    "ci95": [
+     0.7498470976581963,
+     0.8439289298330953
+    ],
+    "se": 0.0244776686533005,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.566388091391781,
+    "ci95": [
+     0.2198720500430103,
+     1.0454641705996854
+    ],
+    "se": 0.215466020778227,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.889998003828446,
+    "ci95": [
+     1.2365454582405486,
+     2.576944943839173
+    ],
+    "se": 0.3478403599100395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.4563860952202274,
+    "ci95": [
+     1.557452519687539,
+     3.4324055554183595
+    ],
+    "se": 0.485663727726422,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.8074647246244879,
+    "ci95": [
+     0.7498470976581963,
+     0.8439289298330953
+    ],
+    "se": 0.0244776686533005,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 200,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.566388091391781,
+    "ci95": [
+     0.2198720500430103,
+     1.0454641705996854
+    ],
+    "se": 0.215466020778227,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 1.889998003828446,
+    "ci95": [
+     1.2365454582405486,
+     2.576944943839173
+    ],
+    "se": 0.3478403599100395,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 2.4563860952202274,
+    "ci95": [
+     1.557452519687539,
+     3.4324055554183595
+    ],
+    "se": 0.485663727726422,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.8074647246244879,
+    "ci95": [
+     0.7498470976581963,
+     0.8439289298330953
+    ],
+    "se": 0.0244776686533005,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1856409966697881,
+    "ci95": [
+     -0.03199501592136363,
+     0.46984503015517165
+    ],
+    "se": 0.12830206630772198,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.262964699614928,
+    "ci95": [
+     3.44846404566949,
+     7.304672614456134
+    ],
+    "se": 0.9939445262846228,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 5.448605696284717,
+    "ci95": [
+     3.516658783057595,
+     7.690891627712477
+    ],
+    "se": 1.0856437009778335,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.22994652406417113,
+    "ci95": [
+     0.16243322614080313,
+     0.29723092109741983
+    ],
+    "se": 0.03377269543980348,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1856409966697881,
+    "ci95": [
+     -0.03199501592136363,
+     0.46984503015517165
+    ],
+    "se": 0.12830206630772198,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.262964699614928,
+    "ci95": [
+     3.44846404566949,
+     7.304672614456134
+    ],
+    "se": 0.9939445262846228,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 5.448605696284717,
+    "ci95": [
+     3.516658783057595,
+     7.690891627712477
+    ],
+    "se": 1.0856437009778335,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.22994652406417113,
+    "ci95": [
+     0.16243322614080313,
+     0.29723092109741983
+    ],
+    "se": 0.03377269543980348,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 10,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.1856409966697881,
+    "ci95": [
+     -0.03199501592136363,
+     0.46984503015517165
+    ],
+    "se": 0.12830206630772198,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.262964699614928,
+    "ci95": [
+     3.44846404566949,
+     7.304672614456134
+    ],
+    "se": 0.9939445262846228,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 5.448605696284717,
+    "ci95": [
+     3.516658783057595,
+     7.690891627712477
+    ],
+    "se": 1.0856437009778335,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.22994652406417113,
+    "ci95": [
+     0.16243322614080313,
+     0.29723092109741983
+    ],
+    "se": 0.03377269543980348,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K10/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.23729165105352237,
+    "ci95": [
+     -0.012522567919680939,
+     0.550078301068555
+    ],
+    "se": 0.14411925777120338,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.981917266593347,
+    "ci95": [
+     3.9208275219059217,
+     8.261199590083049
+    ],
+    "se": 1.1020581800994975,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.219208917646868,
+    "ci95": [
+     4.012408650815775,
+     8.569950455192242
+    ],
+    "se": 1.1682053084642137,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.49823321554770317,
+    "ci95": [
+     0.4280571068904465,
+     0.558288770053476
+    ],
+    "se": 0.0338610247258642,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.23729165105352237,
+    "ci95": [
+     -0.012522567919680939,
+     0.550078301068555
+    ],
+    "se": 0.14411925777120338,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.981917266593347,
+    "ci95": [
+     3.9208275219059217,
+     8.261199590083049
+    ],
+    "se": 1.1020581800994975,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.219208917646868,
+    "ci95": [
+     4.012408650815775,
+     8.569950455192242
+    ],
+    "se": 1.1682053084642137,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.49823321554770317,
+    "ci95": [
+     0.4280571068904465,
+     0.558288770053476
+    ],
+    "se": 0.0338610247258642,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 30,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.23729165105352237,
+    "ci95": [
+     -0.012522567919680939,
+     0.550078301068555
+    ],
+    "se": 0.14411925777120338,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E1_SU"
+   },
+   "E2_SU": {
+    "point": 5.981917266593347,
+    "ci95": [
+     3.9208275219059217,
+     8.261199590083049
+    ],
+    "se": 1.1020581800994975,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.219208917646868,
+    "ci95": [
+     4.012408650815775,
+     8.569950455192242
+    ],
+    "se": 1.1682053084642137,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.49823321554770317,
+    "ci95": [
+     0.4280571068904465,
+     0.558288770053476
+    ],
+    "se": 0.0338610247258642,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K30/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "all",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.41684955265372664,
+    "ci95": [
+     0.09341812194869244,
+     0.7858940869831462
+    ],
+    "se": 0.17636900683197254,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 6.239801582071936,
+    "ci95": [
+     4.099012321616475,
+     8.408622531564555
+    ],
+    "se": 1.1294149751070668,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.656651134725664,
+    "ci95": [
+     4.244065277682179,
+     9.116996099901126
+    ],
+    "se": 1.2353356334692358,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.7703147017379052,
+    "ci95": [
+     0.7034989673668237,
+     0.8145490408614239
+    ],
+    "se": 0.028464269027666782,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_loops",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.41684955265372664,
+    "ci95": [
+     0.09341812194869244,
+     0.7858940869831462
+    ],
+    "se": 0.17636900683197254,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 6.239801582071936,
+    "ci95": [
+     4.099012321616475,
+     8.408622531564555
+    ],
+    "se": 1.1294149751070668,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.656651134725664,
+    "ci95": [
+     4.244065277682179,
+     9.116996099901126
+    ],
+    "se": 1.2353356334692358,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.7703147017379052,
+    "ci95": [
+     0.7034989673668237,
+     0.8145490408614239
+    ],
+    "se": 0.028464269027666782,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  },
+  {
+   "arm": "F1/D1/K100/luna-flex",
+   "namespace": "real",
+   "machines": [
+    "h285"
+   ],
+   "n_val": 2000,
+   "K": 100,
+   "gated": false,
+   "gate": null,
+   "setting_ids": [
+    "6c2310451018",
+    "7accaed46fb1",
+    "c682e9af95ea",
+    "c759a4d1d3fa",
+    "e360c6ce01bb",
+    "fd761c52467e"
+   ],
+   "experiments": [
+    "m3-real-greedy"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "subset": "no_truncated_reads",
+   "loops": 60,
+   "instances": 6,
+   "truncated_loops": 0,
+   "truncated_reads": 0,
+   "E3_ref_status": {
+    "pending": 60
+   },
+   "E1_SU": {
+    "point": 0.41684955265372664,
+    "ci95": [
+     0.09341812194869244,
+     0.7858940869831462
+    ],
+    "se": 0.17636900683197254,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E1_SU"
+   },
+   "E2_SU": {
+    "point": 6.239801582071936,
+    "ci95": [
+     4.099012321616475,
+     8.408622531564555
+    ],
+    "se": 1.1294149751070668,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU"
+   },
+   "vgain_SU": {
+    "point": 6.656651134725664,
+    "ci95": [
+     4.244065277682179,
+     9.116996099901126
+    ],
+    "se": 1.2353356334692358,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/vgain_SU"
+   },
+   "E4_fpr": {
+    "point": 0.7703147017379052,
+    "ci95": [
+     0.7034989673668237,
+     0.8145490408614239
+    ],
+    "se": 0.028464269027666782,
+    "B": 2000,
+    "undefined": 0,
+    "loops": 60,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E4_fpr"
+   },
+   "E3_host": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host",
+    "zero_denominator": 0
+   },
+   "E3_sandbox": {
+    "point": null,
+    "ci95": null,
+    "se": null,
+    "B": 2000,
+    "undefined": null,
+    "loops": 0,
+    "seed_string": "20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_sandbox",
+    "zero_denominator": 0
+   }
+  }
+ ]
+}

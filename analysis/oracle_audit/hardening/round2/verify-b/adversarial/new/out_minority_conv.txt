@@ -1,0 +1,18 @@
+W0=1e+11 Wk=3e+13 default        : (oracle-truth)/truth per spike [-2.222e-05  1.977e-05 -5.398e-08  1.693e-05  1.631e-06], err 3.9e-08, panels 2048
+W0=1e+11 Wk=3e+13 panel_tv=0.5   : (oracle-truth)/truth per spike [-1.073e-06 -3.234e-06  3.938e-08 -3.729e-06 -3.824e-06], err 7.3e-09, panels 2048
+W0=1e+11 Wk=3e+13 panel_tv=0.1   : (oracle-truth)/truth per spike [ 5.733e-06  6.407e-07 -3.879e-08 -3.852e-07  5.733e-06], err 3.6e-14, panels 2048
+W0=1e+11 Wk=3e+13 unit_width=0.1 : (oracle-truth)/truth per spike [-8.792e-06 -4.179e-06  8.683e-08 -3.669e-06 -9.553e-06], err 1.8e-08, panels 2048
+W0=1e+11 Wk=3e+13 cell_nats=0.05 : (oracle-truth)/truth per spike [ 7.044e-04 -2.103e-04 -4.974e-06  3.090e-04  6.991e-04], err inf, panels 32
+W0=1e+11 Wk=3e+13 tol=1e-14      : (oracle-truth)/truth per spike [-2.222e-05  1.977e-05 -5.398e-08  1.693e-05  1.631e-06], err 3.9e-08, panels 2048
+   walk/run edges near spike 1 (p units, spike width ~0.091): [-1.151 -0.742 -0.486 -0.281 -0.102  0.051  0.281  0.499  0.767  1.151]
+   zone edges near spike 1 (p units): [-1.938e+01 -1.744e+01 -1.550e+01 -1.356e+01 -1.163e+01 -9.688e+00 -7.751e+00 -5.813e+00 -3.875e+00 -1.938e+00 -2.082e-04  1.937e+00  3.875e+00  5.813e+00  7.750e+00  9.688e+00  1.163e+01  1.356e+01
+  1.550e+01  1.744e+01  1.938e+01]
+W0=1e+09 Wk=1e+12 default        : (oracle-truth)/truth per spike [ 2.706e-07 -2.762e-07  1.058e-09 -1.109e-07 -9.467e-07], err 8.1e-10, panels 2048
+W0=1e+09 Wk=1e+12 panel_tv=0.5   : (oracle-truth)/truth per spike [ 2.451e-07 -3.462e-07  6.636e-12 -4.534e-08  1.418e-07], err 5.5e-10, panels 2048
+W0=1e+09 Wk=1e+12 panel_tv=0.1   : (oracle-truth)/truth per spike [-2.520e-07 -4.830e-08  9.954e-11  3.852e-08  1.616e-07], err 6.0e-11, panels 1024
+W0=1e+09 Wk=1e+12 unit_width=0.1 : (oracle-truth)/truth per spike [-3.154e-07 -1.745e-08  6.472e-10  4.384e-08 -3.630e-07], err 1.2e-10, panels 2048
+W0=1e+09 Wk=1e+12 cell_nats=0.05 : (oracle-truth)/truth per spike [ 7.602e-09 -3.529e-07  1.345e-09 -4.066e-07 -5.990e-07], err 6.9e-10, panels 2048
+W0=1e+09 Wk=1e+12 tol=1e-14      : (oracle-truth)/truth per spike [ 2.706e-07 -2.762e-07  1.058e-09 -1.109e-07 -9.467e-07], err 8.1e-10, panels 2048
+   walk/run edges near spike 1 (p units, spike width ~0.091): [-1.173 -0.778 -0.518 -0.3   -0.109  0.055  0.246  0.477  0.737  1.119  1.173]
+   zone edges near spike 1 (p units): [-19.376 -17.439 -15.501 -13.563 -11.626  -9.688  -7.75   -5.813  -3.875  -1.938   0.      1.938   3.875   5.813   7.75    9.688  11.626  13.563  15.501  17.439  19.376]
+# exit=0 wall=6s

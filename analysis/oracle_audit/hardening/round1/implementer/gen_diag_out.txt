@@ -1,0 +1,7 @@
+# Recovered from the implementer's session transcript; the script printed to the terminal only. Run on the final round-1 code (= 607a198); 'orig' is b3782e1.
+# Command: uv run python $R/implementer/gen_diag.py 2000
+binary: orig 0.23s new 0.28s  max|dP| 7.8e-16 err new 2.6e-15 refined None
+three_class: orig 0.36s new 0.36s  max|dP| 6.7e-16 err new 1.1e-15 refined None
+regression: orig 0.19s new 0.19s  max|dP| 4.4e-16 err new 0.0e+00 refined None
+sharp: orig 0.88s new 4.06s  max|dP| 1.3e-15 err new 7.8e-16 refined 512
+heavy: orig 1.52s new 1.45s  max|dP| 8.9e-16 err new 2.2e-15 refined 512

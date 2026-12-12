@@ -1,0 +1,22 @@
+{
+ "run_id": "diag-20261007",
+ "factor": 9.5,
+ "sessions": [
+  {
+   "started_utc": "2026-10-12T01:00:00+00:00",
+   "git_commit": "2614af9ffffffffffffffffffffffffffffffff0",
+   "git_dirty_tracked": false,
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "redteam_run_id": "redteam-20261006b-loops",
+   "workers": 1,
+   "items": 4,
+   "todo": 4,
+   "ended_utc": "2026-10-12T03:00:00+00:00",
+   "exit_reason": "completed",
+   "not_reached": {}
+  }
+ ],
+ "exit_reason": "completed"
+}

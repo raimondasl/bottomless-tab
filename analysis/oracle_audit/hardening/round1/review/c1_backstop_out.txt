@@ -1,0 +1,4 @@
+# Recovered from the review verifier's session transcript; the script printed to the terminal only. <copy> was the scratch copy of 607a198.
+# Command: for m in current revert; do uv run python $R/review/c1_backstop.py <copy> $m; done
+current rows 18, flagged 0, silently wrong >1e-10: 0
+revert rows 18, flagged 5, silently wrong >1e-10: 5

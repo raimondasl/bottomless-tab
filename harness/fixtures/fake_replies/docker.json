@@ -1,0 +1,10 @@
+{
+ "comment": "The slow Docker test (tests/test_loop_docker.py, design §11): a valid model, a custom-class model (needs the epilogue), a train error with error output, a batch-dependent model (impure when checked) and an output flood, in the real sandbox.",
+ "replies": [
+  {"file": "valid_logistic_c.md", "finish_reason": "stop"},
+  {"file": "custom_class.md", "finish_reason": "stop"},
+  {"file": "train_error.md", "finish_reason": "stop"},
+  {"file": "batch_dependent.md", "finish_reason": "stop"},
+  {"file": "output_flood.md", "finish_reason": "stop"}
+ ]
+}

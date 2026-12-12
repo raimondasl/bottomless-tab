@@ -1,0 +1,3 @@
+pool-003 laplace children 1 | class P bit-identical True 0.0 | pit cdf bit-identical True log_norm True
+pool-007 laplace children 2 | class P bit-identical True 0.0 | pit cdf bit-identical True log_norm True
+pool-013 laplace children 1 | class P bit-identical True 0.0 | pit cdf bit-identical True log_norm True

@@ -1,0 +1,24 @@
+{
+ "experiment": "power",
+ "run_id": "g1-power-20261014",
+ "generated_by": "analysis/g1_power.py",
+ "generated_utc": "2026-10-14T19:35:56.337679+00:00",
+ "git": {
+  "commit": "faa76fe48a2247fbc5dc2b56c71f1cdde212430f",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "inputs": [
+  {
+   "path": "results/loops/pilot-luna-20261010/loops.jsonl",
+   "sha256": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+   "loops": 32
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/loops.jsonl",
+   "sha256": "96acc1e045c5acae5bb9d7bebf09d5f2cbe40e35525b0c4f2fb07f258e34c3f1",
+   "loops": 24
+  }
+ ],
+ "command": "uv run python analysis/g1_power.py --run-id g1-power-20261014 --loops results/loops/pilot-luna-20261010/loops.jsonl --loops results/loops/pilot-controls-20261010/loops.jsonl"
+}

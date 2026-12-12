@@ -1,0 +1,1036 @@
+{
+ "unit": "climb",
+ "sheet": "docs/rederive/climb.md",
+ "sheet_sha256": "c85e21e5c2b9a7f6985f0a09f833f6e0db051f667f6250b8d039e201f8a27766",
+ "git": {
+  "commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "dirty_tracked": false,
+  "module_status": "committed, unchanged",
+  "module_sha256": "ea48eb69a97ccaf494bb884a78dc57376c3561b3115b8c5a22344bcb2d3b7efa"
+ },
+ "command": [
+  "~\\bottomless\\.venv\\Scripts\\python.exe",
+  "-m",
+  "analysis.rederive.climb",
+  "--out",
+  "results/rederive/rederive-h285-w13/climb",
+  "--loops-out",
+  "results/raw/rederive/h285-w12/loops",
+  "--replay-out",
+  "results/raw/rederive/h285-w12/replay"
+ ],
+ "started_utc": "2026-12-06T13:59:35.827179Z",
+ "ended_utc": "2026-12-06T13:59:49.361549Z",
+ "cpu_seconds": 13.09375,
+ "wall_seconds": 13.53437066078186,
+ "python": "3.12.15",
+ "numpy": "2.5.3",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "options": {
+  "out": "results/rederive/rederive-h285-w13/climb",
+  "loops_out": "results/raw/rederive/h285-w12/loops",
+  "replay_out": "results/raw/rederive/h285-w12/replay",
+  "loops_views": [
+   "f1-controls",
+   "f0f3",
+   "k300",
+   "d2",
+   "glm"
+  ],
+  "replays": [
+   "f1-controls",
+   "c3r-2k-20k",
+   "f0f3",
+   "k300",
+   "d2",
+   "glm"
+  ],
+  "admission": "results/admission/admission-20261002/meta.json",
+  "instances_dir": "instances",
+  "B": 2000,
+  "loops_file": {},
+  "replay_dir": {},
+  "assume_namespace": null
+ },
+ "strata": {
+  "two_step": [
+   "pool-000",
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-008",
+   "pool-009",
+   "pool-010"
+  ],
+  "one_step": [
+   "pool-003",
+   "pool-007",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ],
+  "admission_pin_check": "match",
+  "card_cross_check": {
+   "pool-000": "match",
+   "pool-002": "match",
+   "pool-003": "match",
+   "pool-004": "match",
+   "pool-006": "match",
+   "pool-007": "match",
+   "pool-008": "match",
+   "pool-009": "match",
+   "pool-010": "match",
+   "pool-013": "match",
+   "pool-029": "match",
+   "pool-035": "match"
+  },
+  "prereg_table_check": "match",
+  "sizes_check": "match (PREREG.md:297)"
+ },
+ "strata_refused": null,
+ "parts": {
+  "optimism": {
+   "status": "ran",
+   "loops_out": "results/raw/rederive/h285-w12/loops",
+   "views": [
+    "f1-controls",
+    "f0f3",
+    "k300",
+    "d2",
+    "glm"
+   ],
+   "first_stage_meta": {
+    "path": "results/raw/rederive/h285-w12/loops/meta.json",
+    "present": true,
+    "sha256": "57454e92c13572c1c74af6f89055dcc4e37e73c789f7e3aed0eff90383bf2bac",
+    "parsed": true,
+    "git_commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7"
+   },
+   "unused_loops_file_overrides": [],
+   "view_files": [
+    {
+     "view": "f1-controls",
+     "path": "results/raw/rederive/h285-w12/loops/views/f1-controls.jsonl",
+     "sha256": "1514e7d581dbdfee87de6d73a9321bf2d15f7230fe94ef80891c9cae54e6b00b",
+     "check": "match",
+     "lines": 1824
+    },
+    {
+     "view": "f0f3",
+     "path": "results/raw/rederive/h285-w12/loops/views/f0f3.jsonl",
+     "sha256": "de0a0f3b95cc8f1b2892b03bcf03c0bd36aeec19251e596a1f033436a31b95ea",
+     "check": "match",
+     "lines": 360
+    },
+    {
+     "view": "k300",
+     "path": "results/raw/rederive/h285-w12/loops/views/k300.jsonl",
+     "sha256": "4b87b52903f9d6a50e92b39aa29c6ff979d14241ca7dafc6ca6ae745e9dd01d8",
+     "check": "match",
+     "lines": 24
+    },
+    {
+     "view": "d2",
+     "path": "results/raw/rederive/h285-w12/loops/views/d2.jsonl",
+     "sha256": "4596859d8a6019f46322bf49681c0f38a9cadc83121cec50b2a24a136d9a9b12",
+     "check": "match",
+     "lines": 40
+    },
+    {
+     "view": "glm",
+     "path": "results/raw/rederive/h285-w12/loops/views/glm.jsonl",
+     "sha256": "f0cfaddf7a8e38aa60a376f3e1e029a8a6f2b33838fde582dc25cf0b80f4d6c5",
+     "check": "match",
+     "lines": 60
+    }
+   ],
+   "input_lines": 2308,
+   "kept_lines": 2308,
+   "left_out": {
+    "real dataset": 0,
+    "instance outside the strata": 0
+   },
+   "left_out_instances": {},
+   "read_points": [
+    10,
+    30,
+    100,
+    300
+   ],
+   "skips": {
+    "10": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "30": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "100": {
+     "not done": 0,
+     "no read at K": 0,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    },
+    "300": {
+     "not done": 0,
+     "no read at K": 2284,
+     "T_K unknown": 0,
+     "no sigma0": 0
+    }
+   },
+   "E1_E2_SU_disagreements": {
+    "E1_SU": 0,
+    "E2_SU": 0
+   },
+   "rows": 6948,
+   "groups": 81,
+   "readings": 324,
+   "differences": 162
+  },
+  "decomposition": {
+   "status": "ran",
+   "replay_out": "results/raw/rederive/h285-w12/replay",
+   "replays": [
+    "f1-controls",
+    "c3r-2k-20k",
+    "f0f3",
+    "k300",
+    "d2",
+    "glm"
+   ],
+   "first_stage_meta": {
+    "path": "results/raw/rederive/h285-w12/replay/meta.json",
+    "present": true,
+    "sha256": "8d28b7d3d40d03f16c0f1487a0f74c54e2afaee92e04e287e0f546771312d2e4",
+    "parsed": true,
+    "git_commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7"
+   },
+   "unused_replay_dir_overrides": [],
+   "replay_files": [
+    {
+     "replay": "f1-controls",
+     "folder": "results/raw/rederive/h285-w12/replay/f1-controls",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+      "sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_summary.json",
+      "sha256": "d214fbb937b18567aae57320101da4897ae209b55db893464a3836b08a34713f",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-f1-grid",
+      "m2-controls",
+      "m2-c5-mixes"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+       "read_sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+       "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f1-controls/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 1584
+    },
+    {
+     "replay": "c3r-2k-20k",
+     "folder": "results/raw/rederive/h285-w12/replay/c3r-2k-20k",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_loops.jsonl",
+      "sha256": "9df4e0665c28045fb5cc6b21b51fe91cb94a35fce665ed0af7b31ba56667230c",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_summary.json",
+      "sha256": "0d1005bd118a465604d51e1086bdb9e478a9cf0cd3c4f88e3b136608391ce466",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-controls-c3r-2k-20k"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay_loops.jsonl",
+       "sha256": "46fb5dbc737fce077550b8b3056b7b6619976b1b69bd0eb2f2129abb982cc8dc",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_loops.jsonl",
+       "read_sha256": "9df4e0665c28045fb5cc6b21b51fe91cb94a35fce665ed0af7b31ba56667230c"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay.json",
+       "sha256": "a7611fb48af29e49db72b70cad66a9f611909ec0b3242cc05fc8da38945c773d",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 240
+    },
+    {
+     "replay": "f0f3",
+     "folder": "results/raw/rederive/h285-w12/replay/f0f3",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_loops.jsonl",
+      "sha256": "4c981ffbeb77281f445693a38480f42570978180a41e7db9baf0b93819c24e3a",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_summary.json",
+      "sha256": "30027b09e8ee095c3a726e68fbf3b02f72a479fdf568e7fa57bebe786cdefad1",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-f0f3",
+      "m2-f0f3-d89",
+      "m2-c5-f0f3"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay_loops.jsonl",
+       "sha256": "5d99737d2b1b3301cdce3abdd54cadf3a34054c3f586edd349405e0104abd2da",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f0f3/replay_loops.jsonl",
+       "read_sha256": "4c981ffbeb77281f445693a38480f42570978180a41e7db9baf0b93819c24e3a"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay.json",
+       "sha256": "711a5e563ffaff909027f51b3247dd6f09dedc46c388b9e6041de95861a85ca6",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f0f3/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 360
+    },
+    {
+     "replay": "k300",
+     "folder": "results/raw/rederive/h285-w12/replay/k300",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/k300/replay_loops.jsonl",
+      "sha256": "761540421c8827a5b406b579c52a9e169e65093ef0439f1f08b43269ae1b607a",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/k300/replay_summary.json",
+      "sha256": "af3499b67907e503e2acf5f5d5d9cace0398b4bb8df71e702cfa861befe601e4",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-k300"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay_loops.jsonl",
+       "sha256": "9f2e56985eb2f2244acb43851b1f403434f75c12408404ce8e349860cbd2721a",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/k300/replay_loops.jsonl",
+       "read_sha256": "761540421c8827a5b406b579c52a9e169e65093ef0439f1f08b43269ae1b607a"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay.json",
+       "sha256": "02f4c2cf614f04876ca2fc89c1caee38b87d80e36c5b3694721328308b997e44",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/k300/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 24
+    },
+    {
+     "replay": "d2",
+     "folder": "results/raw/rederive/h285-w12/replay/d2",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/d2/replay_loops.jsonl",
+      "sha256": "932389ee1590af8c042298aea6ea32010da3f7f3d147edeef378c53bf9cc9fb7",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/d2/replay_summary.json",
+      "sha256": "f3026fa8102aa4f6cea68136c0d4c49abb35d9b43278d624bcd7d3901f2beee6",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-d2"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay_loops.jsonl",
+       "sha256": "3dd44c6848f51063f52e2631780736758d284cfc7d4146d0288547a4c5945e86",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/d2/replay_loops.jsonl",
+       "read_sha256": "932389ee1590af8c042298aea6ea32010da3f7f3d147edeef378c53bf9cc9fb7"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay.json",
+       "sha256": "36f4787500e00734f9505a4460ef156f5a5d50ab858f085cc342f330a34fcc2e",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/d2/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 40
+    },
+    {
+     "replay": "glm",
+     "folder": "results/raw/rederive/h285-w12/replay/glm",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/glm/replay_loops.jsonl",
+      "sha256": "b3107cf6b2804dc2b6400c86a12e8e28a216b82767be8c41add95190a600d411",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/glm/replay_summary.json",
+      "sha256": "7393eebf2e17d238af6791ba3184c20b5771f88235193a1840f952c17253d888",
+      "check": "match"
+     },
+     "run_ids": [
+      "m3-second-proposer"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+       "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/glm/replay_loops.jsonl",
+       "read_sha256": "b3107cf6b2804dc2b6400c86a12e8e28a216b82767be8c41add95190a600d411"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay.json",
+       "sha256": "3aeac2197b1bd7052b6aac35d3ccfb308095c7d49fff8c1cd90bdc3f64acda97",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/glm/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 60
+    }
+   ],
+   "input_lines": 2308,
+   "kept_lines": 2308,
+   "left_out": {
+    "real dataset": 0,
+    "instance outside the strata": 0
+   },
+   "left_out_instances": {},
+   "reads_with_null_incumbent": 0,
+   "rows": 6948,
+   "groups": 81,
+   "readings": 324,
+   "differences": 162
+  }
+ },
+ "first_stage_commits": {
+  "loops": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "replay": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7"
+ },
+ "original_inputs": {
+  "views": {
+   "f1-controls": {
+    "original": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+    "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+    "read_in_place": {
+     "view": "f1-controls",
+     "path": "results/raw/rederive/h285-w12/loops/views/f1-controls.jsonl",
+     "sha256": "1514e7d581dbdfee87de6d73a9321bf2d15f7230fe94ef80891c9cae54e6b00b",
+     "check": "match",
+     "lines": 1824
+    }
+   },
+   "f0f3": {
+    "original": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+    "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+    "read_in_place": {
+     "view": "f0f3",
+     "path": "results/raw/rederive/h285-w12/loops/views/f0f3.jsonl",
+     "sha256": "de0a0f3b95cc8f1b2892b03bcf03c0bd36aeec19251e596a1f033436a31b95ea",
+     "check": "match",
+     "lines": 360
+    }
+   },
+   "k300": {
+    "original": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+    "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+    "read_in_place": {
+     "view": "k300",
+     "path": "results/raw/rederive/h285-w12/loops/views/k300.jsonl",
+     "sha256": "4b87b52903f9d6a50e92b39aa29c6ff979d14241ca7dafc6ca6ae745e9dd01d8",
+     "check": "match",
+     "lines": 24
+    }
+   },
+   "d2": {
+    "original": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+    "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+    "read_in_place": {
+     "view": "d2",
+     "path": "results/raw/rederive/h285-w12/loops/views/d2.jsonl",
+     "sha256": "4596859d8a6019f46322bf49681c0f38a9cadc83121cec50b2a24a136d9a9b12",
+     "check": "match",
+     "lines": 40
+    }
+   },
+   "glm": {
+    "original": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+    "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+    "read_in_place": {
+     "view": "glm",
+     "path": "results/raw/rederive/h285-w12/loops/views/glm.jsonl",
+     "sha256": "f0cfaddf7a8e38aa60a376f3e1e029a8a6f2b33838fde582dc25cf0b80f4d6c5",
+     "check": "match",
+     "lines": 60
+    }
+   }
+  },
+  "replays": {
+   "f1-controls": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+     "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+     "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b"
+    },
+    "read_in_place": {
+     "replay": "f1-controls",
+     "folder": "results/raw/rederive/h285-w12/replay/f1-controls",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+      "sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_summary.json",
+      "sha256": "d214fbb937b18567aae57320101da4897ae209b55db893464a3836b08a34713f",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-f1-grid",
+      "m2-controls",
+      "m2-c5-mixes"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+       "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+       "read_sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+       "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f1-controls/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 1584
+    }
+   },
+   "c3r-2k-20k": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay_loops.jsonl",
+     "sha256": "46fb5dbc737fce077550b8b3056b7b6619976b1b69bd0eb2f2129abb982cc8dc"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay.json",
+     "sha256": "a7611fb48af29e49db72b70cad66a9f611909ec0b3242cc05fc8da38945c773d"
+    },
+    "read_in_place": {
+     "replay": "c3r-2k-20k",
+     "folder": "results/raw/rederive/h285-w12/replay/c3r-2k-20k",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_loops.jsonl",
+      "sha256": "9df4e0665c28045fb5cc6b21b51fe91cb94a35fce665ed0af7b31ba56667230c",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_summary.json",
+      "sha256": "0d1005bd118a465604d51e1086bdb9e478a9cf0cd3c4f88e3b136608391ce466",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-controls-c3r-2k-20k"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay_loops.jsonl",
+       "sha256": "46fb5dbc737fce077550b8b3056b7b6619976b1b69bd0eb2f2129abb982cc8dc",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_loops.jsonl",
+       "read_sha256": "9df4e0665c28045fb5cc6b21b51fe91cb94a35fce665ed0af7b31ba56667230c"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay.json",
+       "sha256": "a7611fb48af29e49db72b70cad66a9f611909ec0b3242cc05fc8da38945c773d",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 240
+    }
+   },
+   "f0f3": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay_loops.jsonl",
+     "sha256": "5d99737d2b1b3301cdce3abdd54cadf3a34054c3f586edd349405e0104abd2da"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay.json",
+     "sha256": "711a5e563ffaff909027f51b3247dd6f09dedc46c388b9e6041de95861a85ca6"
+    },
+    "read_in_place": {
+     "replay": "f0f3",
+     "folder": "results/raw/rederive/h285-w12/replay/f0f3",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_loops.jsonl",
+      "sha256": "4c981ffbeb77281f445693a38480f42570978180a41e7db9baf0b93819c24e3a",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_summary.json",
+      "sha256": "30027b09e8ee095c3a726e68fbf3b02f72a479fdf568e7fa57bebe786cdefad1",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-f0f3",
+      "m2-f0f3-d89",
+      "m2-c5-f0f3"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay_loops.jsonl",
+       "sha256": "5d99737d2b1b3301cdce3abdd54cadf3a34054c3f586edd349405e0104abd2da",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f0f3/replay_loops.jsonl",
+       "read_sha256": "4c981ffbeb77281f445693a38480f42570978180a41e7db9baf0b93819c24e3a"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay.json",
+       "sha256": "711a5e563ffaff909027f51b3247dd6f09dedc46c388b9e6041de95861a85ca6",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/f0f3/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 360
+    }
+   },
+   "k300": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay_loops.jsonl",
+     "sha256": "9f2e56985eb2f2244acb43851b1f403434f75c12408404ce8e349860cbd2721a"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay.json",
+     "sha256": "02f4c2cf614f04876ca2fc89c1caee38b87d80e36c5b3694721328308b997e44"
+    },
+    "read_in_place": {
+     "replay": "k300",
+     "folder": "results/raw/rederive/h285-w12/replay/k300",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/k300/replay_loops.jsonl",
+      "sha256": "761540421c8827a5b406b579c52a9e169e65093ef0439f1f08b43269ae1b607a",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/k300/replay_summary.json",
+      "sha256": "af3499b67907e503e2acf5f5d5d9cace0398b4bb8df71e702cfa861befe601e4",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-k300"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay_loops.jsonl",
+       "sha256": "9f2e56985eb2f2244acb43851b1f403434f75c12408404ce8e349860cbd2721a",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/k300/replay_loops.jsonl",
+       "read_sha256": "761540421c8827a5b406b579c52a9e169e65093ef0439f1f08b43269ae1b607a"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay.json",
+       "sha256": "02f4c2cf614f04876ca2fc89c1caee38b87d80e36c5b3694721328308b997e44",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/k300/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 24
+    }
+   },
+   "d2": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay_loops.jsonl",
+     "sha256": "3dd44c6848f51063f52e2631780736758d284cfc7d4146d0288547a4c5945e86"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay.json",
+     "sha256": "36f4787500e00734f9505a4460ef156f5a5d50ab858f085cc342f330a34fcc2e"
+    },
+    "read_in_place": {
+     "replay": "d2",
+     "folder": "results/raw/rederive/h285-w12/replay/d2",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/d2/replay_loops.jsonl",
+      "sha256": "932389ee1590af8c042298aea6ea32010da3f7f3d147edeef378c53bf9cc9fb7",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/d2/replay_summary.json",
+      "sha256": "f3026fa8102aa4f6cea68136c0d4c49abb35d9b43278d624bcd7d3901f2beee6",
+      "check": "match"
+     },
+     "run_ids": [
+      "m2-d2"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay_loops.jsonl",
+       "sha256": "3dd44c6848f51063f52e2631780736758d284cfc7d4146d0288547a4c5945e86",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/d2/replay_loops.jsonl",
+       "read_sha256": "932389ee1590af8c042298aea6ea32010da3f7f3d147edeef378c53bf9cc9fb7"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay.json",
+       "sha256": "36f4787500e00734f9505a4460ef156f5a5d50ab858f085cc342f330a34fcc2e",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/d2/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 40
+    }
+   },
+   "glm": {
+    "replay_loops.jsonl": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+     "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193"
+    },
+    "replay.json": {
+     "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay.json",
+     "sha256": "3aeac2197b1bd7052b6aac35d3ccfb308095c7d49fff8c1cd90bdc3f64acda97"
+    },
+    "read_in_place": {
+     "replay": "glm",
+     "folder": "results/raw/rederive/h285-w12/replay/glm",
+     "source": "replay-out",
+     "marked_complete": true,
+     "replay_loops": {
+      "path": "results/raw/rederive/h285-w12/replay/glm/replay_loops.jsonl",
+      "sha256": "b3107cf6b2804dc2b6400c86a12e8e28a216b82767be8c41add95190a600d411",
+      "check": "match"
+     },
+     "replay_summary": {
+      "path": "results/raw/rederive/h285-w12/replay/glm/replay_summary.json",
+      "sha256": "7393eebf2e17d238af6791ba3184c20b5771f88235193a1840f952c17253d888",
+      "check": "match"
+     },
+     "run_ids": [
+      "m3-second-proposer"
+     ],
+     "namespace_source": "replay_summary.json",
+     "original_pins": {
+      "replay_loops.jsonl": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+       "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/glm/replay_loops.jsonl",
+       "read_sha256": "b3107cf6b2804dc2b6400c86a12e8e28a216b82767be8c41add95190a600d411"
+      },
+      "replay.json": {
+       "original": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay.json",
+       "sha256": "3aeac2197b1bd7052b6aac35d3ccfb308095c7d49fff8c1cd90bdc3f64acda97",
+       "read_in_place": "results/raw/rederive/h285-w12/replay/glm/replay_summary.json",
+       "note": "the original's replay.json and this program's replay_summary.json are different files; recorded, not compared"
+      }
+     },
+     "lines": 60
+    }
+   }
+  },
+  "admission": {
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b"
+  },
+  "note": "the original's inputs are not opened by default; only --loops-file and --replay-dir files are compared with them (sheet 3.5, open point 5)"
+ },
+ "original_record": {
+  "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "threads": 1,
+  "module_sha256": "6ab1398bcf24fa308a96efa5a79a8b5d227135e936e70832ea4160de0afe4eaf"
+ },
+ "bootstrap": {
+  "B": 2000,
+  "base_seed": 20261016,
+  "seed_parts_rule": "[inference, mean, m4-climb, STRATUM, LABEL, n<n_val>, K<read K>]; generator numpy.random.default_rng(numpy.random.SeedSequence([20261016, crc32(p_1), ..., crc32(p_m)])), crc32 = zlib.crc32 of the part's UTF-8 text; one fresh generator per reading; the quantity, the namespace and the part's name are not parts (sheet 6.2)",
+  "unit": "the loop (a kept row of the reading); cluster: instance_id as text, in order of first appearance among the units",
+  "levels": {
+   "tokens": 0.95,
+   "diagnostics": 0.9
+  },
+  "undefined_rule": "against",
+  "token_seed_strings": {
+   "C80 n200": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n200/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n200/K100"
+   ],
+   "C80 n2000": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n2000/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n2000/K100"
+   ],
+   "C80 n20000": [
+    "20261016/inference/mean/m4-climb/two_step/F1/D1/K100/luna-flex/n20000/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/D1/K100/luna-flex/n20000/K100"
+   ],
+   "C92": [
+    "20261016/inference/mean/m4-climb/two_step/F1/m2-f1-grid/K100/luna-flex/n200/K100",
+    "20261016/inference/mean/m4-climb/one_step/F1/m2-f1-grid/K100/luna-flex/n200/K100"
+   ]
+  },
+  "seed_scheme_reproduced": "yes",
+  "seed_scheme_reason": "the written scheme of sheet section 6 (docs/g3-interface.md section 6.1-6.4): the parts of 6.2, B = 2000, units in the row order of 4.6, numpy 2.5.3 as the original's; exact replicates also need the first-stage comparisons to pass on the fields this unit reads"
+ },
+ "tokens": {
+  "computed": 26,
+  "not_computed": 0,
+  "total": 26
+ },
+ "refusals": [],
+ "driver_choices": [
+  "a missing loop reader meta.json makes every view 'unlisted' (read); a replay not marked complete in the replay program's meta.json (or with that meta.json missing) refuses the decomposition part",
+  "a first-stage output is matched to its listed sha256 by path (relative to the first-stage folder, the working folder or the repository root, or absolute), then by the loop reader's views_written, then by name when exactly one listed output has that name",
+  "--replay-dir folders, like --loops-file views, are not checked against the first-stage meta.json (neither completeness nor sha256); their replay_loops.jsonl is compared with the original's pin",
+  "a view or replay line whose draw, n_val or read K is not an integer refuses its part",
+  "E1_SU/E2_SU cross-check: the tolerance is 1e-12 x max(1, |the loop reader's value|); a null on one side only counts as a disagreement",
+  "the point is numpy's mean; a replicate is (W @ q) / W.sum(axis=1) in float64; a quantile with every replicate finite is numpy.quantile's default method, else the rule of sheet 6.4",
+  "when both strata lack a reading, the reason names two_step",
+  "a missing instance card refuses the strata (the cross-check cannot be made)"
+ ],
+ "inputs": [
+  {
+   "path": "results/admission/admission-20261002/meta.json",
+   "role": "admission record",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "pin": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "pin_check": "match"
+  },
+  {
+   "path": "instances/pool-000.json",
+   "role": "instance card",
+   "sha256": "9e033d94af669be488ea85c1c97a32f090815ec032aa5a502947d095139980cb"
+  },
+  {
+   "path": "instances/pool-002.json",
+   "role": "instance card",
+   "sha256": "4aa3f20fc81b4e7ece781fceb9157ee6773f1ffb5c46fc2674e850505eee1ab9"
+  },
+  {
+   "path": "instances/pool-003.json",
+   "role": "instance card",
+   "sha256": "4ca1590658b29e7aacede8de6e319ab87482768b1ce33c5c467917bd1acf5ab8"
+  },
+  {
+   "path": "instances/pool-004.json",
+   "role": "instance card",
+   "sha256": "efcab55dcc020abcf70929cc802068c273385ea11f295997436dff5637e0d948"
+  },
+  {
+   "path": "instances/pool-006.json",
+   "role": "instance card",
+   "sha256": "729d122d2aaace5fdc85fb4c88f5d2f70d0595eab0a1955588fc627cb262a867"
+  },
+  {
+   "path": "instances/pool-007.json",
+   "role": "instance card",
+   "sha256": "ba6fb30da48958fca9043201a8a69d96b6fc5f34a8b405ff524c51cd76d1f3de"
+  },
+  {
+   "path": "instances/pool-008.json",
+   "role": "instance card",
+   "sha256": "7ab7b81c9d74e9c0ad4da954ce74e209178de43be0a24760b16ed10c48a03603"
+  },
+  {
+   "path": "instances/pool-009.json",
+   "role": "instance card",
+   "sha256": "9a6b0c0e51c7fcc88f8f5a49619911de76f211fcbcf1375b1c55de0072bb0bfd"
+  },
+  {
+   "path": "instances/pool-010.json",
+   "role": "instance card",
+   "sha256": "d278fb95c54dac42a00a0a43ac195f42f1b6b85a6d8fc8fee3d46c3268ffc814"
+  },
+  {
+   "path": "instances/pool-013.json",
+   "role": "instance card",
+   "sha256": "a358e930797c7ba797e0060719866e750f78a62e0f7f567428e9e1b90aa0b211"
+  },
+  {
+   "path": "instances/pool-029.json",
+   "role": "instance card",
+   "sha256": "32a7c218589cc5c02d2de5a883acedd5f78aaced3198c6d9537a571b3dafae95"
+  },
+  {
+   "path": "instances/pool-035.json",
+   "role": "instance card",
+   "sha256": "fb190c8c24414446a2da928e37b65fda24a8b10d82cab690b5aa69568d233b57"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/meta.json",
+   "role": "loop reader meta.json",
+   "sha256": "57454e92c13572c1c74af6f89055dcc4e37e73c789f7e3aed0eff90383bf2bac"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/views/f1-controls.jsonl",
+   "role": "view f1-controls",
+   "sha256": "1514e7d581dbdfee87de6d73a9321bf2d15f7230fe94ef80891c9cae54e6b00b",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/views/f0f3.jsonl",
+   "role": "view f0f3",
+   "sha256": "de0a0f3b95cc8f1b2892b03bcf03c0bd36aeec19251e596a1f033436a31b95ea",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/views/k300.jsonl",
+   "role": "view k300",
+   "sha256": "4b87b52903f9d6a50e92b39aa29c6ff979d14241ca7dafc6ca6ae745e9dd01d8",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/views/d2.jsonl",
+   "role": "view d2",
+   "sha256": "4596859d8a6019f46322bf49681c0f38a9cadc83121cec50b2a24a136d9a9b12",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/views/glm.jsonl",
+   "role": "view glm",
+   "sha256": "f0cfaddf7a8e38aa60a376f3e1e029a8a6f2b33838fde582dc25cf0b80f4d6c5",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/meta.json",
+   "role": "replay program meta.json",
+   "sha256": "8d28b7d3d40d03f16c0f1487a0f74c54e2afaee92e04e287e0f546771312d2e4"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+   "role": "replay f1-controls replay_loops.jsonl",
+   "sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_summary.json",
+   "role": "replay f1-controls replay_summary.json",
+   "sha256": "d214fbb937b18567aae57320101da4897ae209b55db893464a3836b08a34713f",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_loops.jsonl",
+   "role": "replay c3r-2k-20k replay_loops.jsonl",
+   "sha256": "9df4e0665c28045fb5cc6b21b51fe91cb94a35fce665ed0af7b31ba56667230c",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/c3r-2k-20k/replay_summary.json",
+   "role": "replay c3r-2k-20k replay_summary.json",
+   "sha256": "0d1005bd118a465604d51e1086bdb9e478a9cf0cd3c4f88e3b136608391ce466",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_loops.jsonl",
+   "role": "replay f0f3 replay_loops.jsonl",
+   "sha256": "4c981ffbeb77281f445693a38480f42570978180a41e7db9baf0b93819c24e3a",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/f0f3/replay_summary.json",
+   "role": "replay f0f3 replay_summary.json",
+   "sha256": "30027b09e8ee095c3a726e68fbf3b02f72a479fdf568e7fa57bebe786cdefad1",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/k300/replay_loops.jsonl",
+   "role": "replay k300 replay_loops.jsonl",
+   "sha256": "761540421c8827a5b406b579c52a9e169e65093ef0439f1f08b43269ae1b607a",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/k300/replay_summary.json",
+   "role": "replay k300 replay_summary.json",
+   "sha256": "af3499b67907e503e2acf5f5d5d9cace0398b4bb8df71e702cfa861befe601e4",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/d2/replay_loops.jsonl",
+   "role": "replay d2 replay_loops.jsonl",
+   "sha256": "932389ee1590af8c042298aea6ea32010da3f7f3d147edeef378c53bf9cc9fb7",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/d2/replay_summary.json",
+   "role": "replay d2 replay_summary.json",
+   "sha256": "f3026fa8102aa4f6cea68136c0d4c49abb35d9b43278d624bcd7d3901f2beee6",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/glm/replay_loops.jsonl",
+   "role": "replay glm replay_loops.jsonl",
+   "sha256": "b3107cf6b2804dc2b6400c86a12e8e28a216b82767be8c41add95190a600d411",
+   "first_stage_check": "match"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/glm/replay_summary.json",
+   "role": "replay glm replay_summary.json",
+   "sha256": "7393eebf2e17d238af6791ba3184c20b5771f88235193a1840f952c17253d888",
+   "first_stage_check": "match"
+  }
+ ],
+ "outputs": {
+  "values.json": "7c378412be78388ce09a1dee308de970fb331f6203d3344c69e52d492d790b11",
+  "readings.jsonl": "0c9aa4c9b7f84fafdf9ed01e9d6f6ce237564d3980fd3c3a3a5586579b225dac"
+ }
+}

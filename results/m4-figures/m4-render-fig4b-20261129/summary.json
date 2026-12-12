@@ -1,0 +1,283 @@
+{
+ "format": "bottomless-figures-v1",
+ "figure": "fig4",
+ "run_id": "m4-render-fig4b-20261129",
+ "title": "Figure 4. Transfer of the gate ranking: matched ΔFPR, SCM against real",
+ "role": "descriptive",
+ "exploratory": false,
+ "labels": [
+  "descriptive"
+ ],
+ "inputs": [
+  {
+   "role": "figure4",
+   "path": "results/gate-figures/m4-fig4-20261129/figure4.json",
+   "sha256": "35f3d014e581de79cc98ae64bb2131abce59b310d49c44be3df98f0665f0fe7c",
+   "format": "bottomless-gate-figure4-v1"
+  },
+  {
+   "role": "g3",
+   "path": "results/g3/g3-confirmatory/g3.json",
+   "sha256": "a497b980081f057aed430179392829abdeffcd6e0317f893b5b6044b2d11c5e6",
+   "format": "bottomless-g3-results-v1"
+  }
+ ],
+ "files": [
+  "fig4.pdf",
+  "fig4.png"
+ ],
+ "statistics": {
+  "drawn": "no new statistic: figure4.json's points, intervals, ranks and tau-b, and tau's Holm-level interval quoted from g3.json's tau row",
+  "source": "Kendall's tau-b per stratum between the SCM and the real matched_dfpr points of tau's six gates after B4's rounding, as post_freeze.tau computes it (post_freeze.kendall_tau_b), checked against g3.json; the ranks are for display (RANK_RULE)",
+  "rank_rule": "each side's rank of tau's six gates by matched_dfpr after B4's rounding (post_freeze.r12), 1 = the lowest (the best, as H3's 'lowest'), tied values sharing their average rank (scipy.stats.rankdata, method 'average'). Claude's choice, for display only",
+  "holm_source": "g3.json's primary test row 'tau': its bootstrap reading's interval at its interval_level (the row's Holm step, as analysis/inference.py's holm_decide writes it through analysis/g3_runner.py, re-derived by analysis/g3_rederive.py's holm), quoted, not computed"
+ },
+ "encoding": {
+  "palette": [
+   "#2a78d6",
+   "#eb6834",
+   "#1baf7a",
+   "#eda100",
+   "#e87ba4",
+   "#008300",
+   "#6250d6",
+   "#e34948"
+  ],
+  "chrome": {
+   "ink": "#0b0b0b",
+   "ink2": "#52514e",
+   "muted": "#898781",
+   "grid": "#e1e0d9",
+   "axis": "#c3c2b7",
+   "surface": "#ffffff"
+  },
+  "fig4": "tau's six gates in slots 1-6 with figure 3's markers; each panel's ranks (rank on SCM, rank on real) listed under it"
+ },
+ "missing": [],
+ "drawn": {
+  "tau_mean": 0.657142857143,
+  "tau_ci95": [
+   0.333333333333,
+   0.8
+  ],
+  "tau_holm": {
+   "interval": [
+    0.333333333333,
+    0.866666666667
+   ],
+   "level": 0.9666666666666667
+  },
+  "strata": {
+   "n=200": {
+    "tau_b": 0.7142857142857143,
+    "points": [
+     {
+      "gate": "effect_size_k1",
+      "scm": {
+       "point": 0.0,
+       "ci95_lo": 0.0,
+       "ci95_hi": 0.0
+      },
+      "real": {
+       "point": 0.0,
+       "ci95_lo": 0.0,
+       "ci95_hi": 0.0
+      },
+      "rank_scm": 4.0,
+      "rank_real": 5.0
+     },
+     {
+      "gate": "split_validation",
+      "scm": {
+       "point": -0.031433137986,
+       "ci95_lo": -0.04933648068277021,
+       "ci95_hi": -0.011835649285052513
+      },
+      "real": {
+       "point": -0.038560411311,
+       "ci95_lo": -0.07338997756496352,
+       "ci95_hi": -0.012086919104991467
+      },
+      "rank_scm": 3.0,
+      "rank_real": 4.0
+     },
+     {
+      "gate": "thresholdout",
+      "scm": {
+       "point": -0.041022908897,
+       "ci95_lo": -0.07775836051812195,
+       "ci95_hi": -0.008405431485622677
+      },
+      "real": {
+       "point": -0.101542416452,
+       "ci95_lo": -0.17487469788354326,
+       "ci95_hi": -0.050713981244671844
+      },
+      "rank_scm": 1.5,
+      "rank_real": 1.5
+     },
+     {
+      "gate": "reuse_sign",
+      "scm": {
+       "point": -0.041022908897,
+       "ci95_lo": -0.06670024011262428,
+       "ci95_hi": -0.016426731209111745
+      },
+      "real": {
+       "point": -0.101542416452,
+       "ci95_lo": -0.1484472671780004,
+       "ci95_hi": -0.060318635838357365
+      },
+      "rank_scm": 1.5,
+      "rank_real": 1.5
+     },
+     {
+      "gate": "bonferroni_mcnemar",
+      "scm": {
+       "point": 0.097538129871,
+       "ci95_lo": 0.06659606266533646,
+       "ci95_hi": 0.13191507416389728
+      },
+      "real": {
+       "point": 0.040536173338,
+       "ci95_lo": 0.007852746085068616,
+       "ci95_hi": 0.08090929407780241
+      },
+      "rank_scm": 6.0,
+      "rank_real": 6.0
+     },
+     {
+      "gate": "llm_judge",
+      "scm": {
+       "point": 0.020734167707,
+       "ci95_lo": -0.010676777392983013,
+       "ci95_hi": 0.05836592429358345
+      },
+      "real": {
+       "point": -0.048414738646,
+       "ci95_lo": -0.09260774427703707,
+       "ci95_hi": -0.004071323433021797
+      },
+      "rank_scm": 5.0,
+      "rank_real": 3.0
+     }
+    ]
+   },
+   "n=2000": {
+    "tau_b": 0.6,
+    "points": [
+     {
+      "gate": "effect_size_k1",
+      "scm": {
+       "point": 0.0,
+       "ci95_lo": 0.0,
+       "ci95_hi": 0.0
+      },
+      "real": {
+       "point": 0.0,
+       "ci95_lo": 0.0,
+       "ci95_hi": 0.0
+      },
+      "rank_scm": 2.0,
+      "rank_real": 4.0
+     },
+     {
+      "gate": "split_validation",
+      "scm": {
+       "point": -0.002373417722,
+       "ci95_lo": -0.010382820680497739,
+       "ci95_hi": 0.005587659179689735
+      },
+      "real": {
+       "point": -0.008319467554,
+       "ci95_lo": -0.02318169583071947,
+       "ci95_hi": 0.004021638806276267
+      },
+      "rank_scm": 1.0,
+      "rank_real": 2.0
+     },
+     {
+      "gate": "thresholdout",
+      "scm": {
+       "point": 0.056962025316,
+       "ci95_lo": 0.04131064226254203,
+       "ci95_hi": 0.07568609607476896
+      },
+      "real": {
+       "point": 0.011647254576,
+       "ci95_lo": -0.009859987987460031,
+       "ci95_hi": 0.0332159251019935
+      },
+      "rank_scm": 5.0,
+      "rank_real": 5.0
+     },
+     {
+      "gate": "reuse_sign",
+      "scm": {
+       "point": 0.014240506329,
+       "ci95_lo": -0.0012234476507534805,
+       "ci95_hi": 0.03277522750976955
+      },
+      "real": {
+       "point": -0.016638935108,
+       "ci95_lo": -0.0429493305487705,
+       "ci95_hi": 0.019609520454888573
+      },
+      "rank_scm": 3.0,
+      "rank_real": 1.0
+     },
+     {
+      "gate": "bonferroni_mcnemar",
+      "scm": {
+       "point": 0.070140235811,
+       "ci95_lo": 0.05525457942511455,
+       "ci95_hi": 0.08669990462068453
+      },
+      "real": {
+       "point": 0.055113062928,
+       "ci95_lo": 0.03433363893600362,
+       "ci95_hi": 0.07973480764277428
+      },
+      "rank_scm": 6.0,
+      "rank_real": 6.0
+     },
+     {
+      "gate": "llm_judge",
+      "scm": {
+       "point": 0.035242725751,
+       "ci95_lo": 0.010574451641949298,
+       "ci95_hi": 0.061608098801453244
+      },
+      "real": {
+       "point": -0.008211622604,
+       "ci95_lo": -0.04269128939967656,
+       "ci95_hi": 0.023671298681913765
+      },
+      "rank_scm": 4.0,
+      "rank_real": 3.0
+     }
+    ]
+   }
+  }
+ },
+ "not_shown": [
+  "Descriptive: the scatter shows the full-sample points behind H4's tau, decided at G3 (g3.json); the ranks are display only and the per-gate intervals are each side's evaluator intervals, not a joint interval for tau."
+ ],
+ "evaluations": {
+  "scm": "m4-eval-scm-all-20261129",
+  "real": "m4-eval-real-all-20261129"
+ },
+ "B": 20000,
+ "tau_holm": {
+  "interval": [
+   0.333333333333,
+   0.866666666667
+  ],
+  "level": 0.9666666666666667,
+  "status": "not supported (bootstrap only)",
+  "run_id": "g3-confirmatory",
+  "synthetic": false,
+  "source": "g3.json's primary test row 'tau': its bootstrap reading's interval at its interval_level (the row's Holm step, as analysis/inference.py's holm_decide writes it through analysis/g3_runner.py, re-derived by analysis/g3_rederive.py's holm), quoted, not computed",
+  "quoted_as": "Holm-level (96.7%) interval [0.333, 0.867]"
+ }
+}

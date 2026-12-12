@@ -1,0 +1,17 @@
+(a) tanh child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.6e-15; normal rows err max 1.5e-13
+(a) tanh child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.6e-15; normal rows err max 1.5e-13
+(a) tanh child, coparent = 1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 1.5e-13
+(a) tanh child, coparent = -1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 1.5e-13
+(a) mlp child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.8e-15; normal rows err max 1.5e-13
+(a) mlp child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.8e-15; normal rows err max 1.5e-13
+(a) mlp child, coparent = 1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 1.5e-13
+(a) mlp child, coparent = -1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 1.5e-13
+(a) threshold child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.6e-15; normal rows err max 6.6e-15
+(a) threshold child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=2.6e-15; normal rows err max 6.6e-15
+(a) threshold child, coparent = 1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 6.6e-15
+(a) threshold child, coparent = -1.7e+308: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=inf; normal rows err max 6.6e-15
+(b) pool-007: 0 of 92 single-feature rows kill a batch of 32
+(b) pool-013: 0 of 52 single-feature rows kill a batch of 32
+(b) pool-029: 0 of 92 single-feature rows kill a batch of 32
+(b) pool-035: 0 of 96 single-feature rows kill a batch of 32
+# exit=0 wall=7s

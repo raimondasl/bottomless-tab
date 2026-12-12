@@ -1,0 +1,324 @@
+{
+ "seed": "bottomless-gates-loop-sample-real-v1",
+ "design_sha256": [
+  "e58f44bd2c70971a444a32984978a0c7a7685f9d162824a2338c157a3c320fa9"
+ ],
+ "grid_loops": 120,
+ "sampled_loops": 60,
+ "cells": {
+  "adult/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  "adult/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    1,
+    2,
+    3,
+    5,
+    9
+   ]
+  },
+  "covertype/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ]
+  },
+  "covertype/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "electricity/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    3,
+    5,
+    7,
+    8,
+    9
+   ]
+  },
+  "electricity/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    0,
+    3,
+    6,
+    7,
+    8
+   ]
+  },
+  "higgs/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    1,
+    2,
+    4,
+    5,
+    9
+   ]
+  },
+  "higgs/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  "jannis/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    1,
+    2,
+    6,
+    8,
+    9
+   ]
+  },
+  "jannis/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    0,
+    1,
+    3,
+    8,
+    9
+   ]
+  },
+  "miniboone/n=200": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    0,
+    3,
+    6,
+    7,
+    9
+   ]
+  },
+  "miniboone/n=2000": {
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "sampled_draws": [
+    2,
+    4,
+    5,
+    8,
+    9
+   ]
+  }
+ },
+ "loops": [
+  "real-adult-d0-n200-F1-D1-K100-luna-flex",
+  "real-adult-d1-n200-F1-D1-K100-luna-flex",
+  "real-adult-d1-n2000-F1-D1-K100-luna-flex",
+  "real-adult-d2-n2000-F1-D1-K100-luna-flex",
+  "real-adult-d3-n200-F1-D1-K100-luna-flex",
+  "real-adult-d3-n2000-F1-D1-K100-luna-flex",
+  "real-adult-d4-n200-F1-D1-K100-luna-flex",
+  "real-adult-d5-n200-F1-D1-K100-luna-flex",
+  "real-adult-d5-n2000-F1-D1-K100-luna-flex",
+  "real-adult-d9-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d0-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d1-n200-F1-D1-K100-luna-flex",
+  "real-covertype-d1-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d2-n200-F1-D1-K100-luna-flex",
+  "real-covertype-d2-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d3-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d4-n200-F1-D1-K100-luna-flex",
+  "real-covertype-d4-n2000-F1-D1-K100-luna-flex",
+  "real-covertype-d5-n200-F1-D1-K100-luna-flex",
+  "real-covertype-d7-n200-F1-D1-K100-luna-flex",
+  "real-electricity-d0-n2000-F1-D1-K100-luna-flex",
+  "real-electricity-d3-n200-F1-D1-K100-luna-flex",
+  "real-electricity-d3-n2000-F1-D1-K100-luna-flex",
+  "real-electricity-d5-n200-F1-D1-K100-luna-flex",
+  "real-electricity-d6-n2000-F1-D1-K100-luna-flex",
+  "real-electricity-d7-n200-F1-D1-K100-luna-flex",
+  "real-electricity-d7-n2000-F1-D1-K100-luna-flex",
+  "real-electricity-d8-n200-F1-D1-K100-luna-flex",
+  "real-electricity-d8-n2000-F1-D1-K100-luna-flex",
+  "real-electricity-d9-n200-F1-D1-K100-luna-flex",
+  "real-higgs-d1-n200-F1-D1-K100-luna-flex",
+  "real-higgs-d1-n2000-F1-D1-K100-luna-flex",
+  "real-higgs-d2-n200-F1-D1-K100-luna-flex",
+  "real-higgs-d2-n2000-F1-D1-K100-luna-flex",
+  "real-higgs-d3-n2000-F1-D1-K100-luna-flex",
+  "real-higgs-d4-n200-F1-D1-K100-luna-flex",
+  "real-higgs-d5-n200-F1-D1-K100-luna-flex",
+  "real-higgs-d6-n2000-F1-D1-K100-luna-flex",
+  "real-higgs-d7-n2000-F1-D1-K100-luna-flex",
+  "real-higgs-d9-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d0-n2000-F1-D1-K100-luna-flex",
+  "real-jannis-d1-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d1-n2000-F1-D1-K100-luna-flex",
+  "real-jannis-d2-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d3-n2000-F1-D1-K100-luna-flex",
+  "real-jannis-d6-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d8-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d8-n2000-F1-D1-K100-luna-flex",
+  "real-jannis-d9-n200-F1-D1-K100-luna-flex",
+  "real-jannis-d9-n2000-F1-D1-K100-luna-flex",
+  "real-miniboone-d0-n200-F1-D1-K100-luna-flex",
+  "real-miniboone-d2-n2000-F1-D1-K100-luna-flex",
+  "real-miniboone-d3-n200-F1-D1-K100-luna-flex",
+  "real-miniboone-d4-n2000-F1-D1-K100-luna-flex",
+  "real-miniboone-d5-n2000-F1-D1-K100-luna-flex",
+  "real-miniboone-d6-n200-F1-D1-K100-luna-flex",
+  "real-miniboone-d7-n200-F1-D1-K100-luna-flex",
+  "real-miniboone-d8-n2000-F1-D1-K100-luna-flex",
+  "real-miniboone-d9-n200-F1-D1-K100-luna-flex",
+  "real-miniboone-d9-n2000-F1-D1-K100-luna-flex"
+ ]
+}

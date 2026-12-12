@@ -1,0 +1,2 @@
+audit-regime-00 target noise laplace err max 6.11e-13 rows err>1e-13: 24 max |P - ref| on the 20 worst-estimate rows: 3.33e-16
+audit-regime-05 target noise laplace err max 4.28e-12 rows err>1e-13: 24 max |P - ref| on the 20 worst-estimate rows: 3.47e-16

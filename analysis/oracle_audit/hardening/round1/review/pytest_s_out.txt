@@ -1,0 +1,26 @@
+# Recovered from the review verifier's session transcript (pytest -s prints these lines; the tests assert looser bounds). Lines after the pytest summary (a grep of the test file) are dropped.
+# Command: uv run pytest tests/test_oracle_independent.py tests/test_oracle_admitted.py tests/test_oracle_full_joint.py -s -q -p no:cacheprovider 2>&1 | grep -E "max\||spread|passed|failed" | head -40
+  linear-Gaussian closed form: ref max|dP| 3.3e-16, max|dF| 1.3e-15, max|dmean|/sd 4.2e-15, max|dvar|/var 1.9e-15; oracle max|dP| 4.4e-16
+  bin-sharp-warp: 256 rows, oracle 0.11s, ref quad 0.9s; max|dP| = 4.94e-16 at row 191 (random) (shuffled x3 batch 4.94e-16); max|dF| = 1.44e-15 at row 225 (sharpest) (shuffled batch 1.44e-15); max|dlogZ| = 4.00e-15
+  tri-heavy: 256 rows, oracle 0.70s, ref quad 1.8s; max|dP| = 5.55e-16 at row 181 (random) (shuffled x3 batch 5.55e-16); max|dF| = 4.70e-14 at row 247 (tail-residual) (shuffled batch 4.70e-14); max|dlogZ| = 1.03e-13
+  reg-warp-sharp: 250 rows, oracle 0.15s, ref quad 1.4s; max|dmean|/sd = 1.93e-15 at row 189 (random); max|dvar|/var = 2.45e-14 (shuffled x3 batch 1.93e-15, 2.45e-14); max|dF| = 6.66e-16 at row 77 (random) (shuffled batch 6.66e-16); max|dlogZ| = 1.78e-15
+  reg-heavy: 250 rows, oracle 0.29s, ref quad 2.4s; max|dmean|/sd = 4.33e-15 at row 232 (extreme-feature); max|dvar|/var = 8.56e-14 (shuffled x3 batch 4.33e-15, 8.56e-14); max|dF| = 1.11e-15 at row 231 (extreme-feature) (shuffled batch 1.11e-15); max|dlogZ| = 2.44e-15
+  pool-000: max|dP| 2.3e-16, oracle err max 2.2e-16, ref rel_err max 1.1e-14
+  pool-002: max|dP| 5.6e-16, oracle err max 3.3e-16, ref rel_err max 1.6e-14
+  pool-003: max|dP| 3.9e-16, oracle err max 2.2e-16, ref rel_err max 3.3e-14
+  pool-004: max|dP| 3.3e-16, oracle err max 2.2e-16, ref rel_err max 1.1e-13
+  pool-006: max|dP| 6.7e-16, oracle err max 2.2e-16, ref rel_err max 3.3e-14
+  pool-007: max|dP| 3.7e-16, oracle err max 3.3e-16, ref rel_err max 4.9e-14
+  pool-008: max|dP| 3.3e-16, oracle err max 2.2e-16, ref rel_err max 7.0e-14
+  pool-009: max|dP| 2.2e-16, oracle err max 9.0e-16, ref rel_err max 1.5e-13
+  pool-010: max|dP| 2.2e-16, oracle err max 3.3e-16, ref rel_err max 1.6e-14
+  pool-013: max|dP| 3.6e-16, oracle err max 3.3e-16, ref rel_err max 2.6e-14
+  pool-029: max|dP| 2.2e-16, oracle err max 2.2e-16, ref rel_err max 1.2e-14
+  pool-035: max|dP| 4.4e-16, oracle err max 3.3e-16, ref rel_err max 1.1e-14
+  pool-007: max spread of (full joint - blanket) over z: 5.0e-14
+  pool-009: max spread of (full joint - blanket) over z: 1.8e-14
+  pool-035: max spread of (full joint - blanket) over z: 3.2e-14
+  binary: max spread of (full joint - blanket) over z: 3.6e-14
+  sharp: max spread of (full joint - blanket) over z: 1.8e-13
+  heavy: max spread of (full joint - blanket) over z: 1.8e-14
+33 passed in 47.78s

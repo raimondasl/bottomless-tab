@@ -1,0 +1,5 @@
+mu [3158.47230774] lo hi [-0.57899177] [0.44290143] hull width [1.02189321] coarse max m [-25820993.35253379]
+true max over hull (fine grid) -25820993.352298323 excess over coarse max 0.0002354644238948822 at z 0.020093118739179627
+hardened class_probs: [2.21436871e-04 9.99778563e-01] err 1.7204481414526044e-08 warnings ['1 of 1 rows have an estimated error above 1e-08 (max 1.72e-08; inf marks rows th']
+brute_row: None {'reason': 'scan needs 315801570235 points', 'width': 0.0002044367864739783, 'w': 8070182.272734839} |dP| None
+# exit=0 wall=6s

@@ -1,0 +1,137 @@
+{
+ "experiment": "power",
+ "run_id": "g1-power-20261014-listed8",
+ "generated_by": "analysis/g1_power.py",
+ "generated_utc": "2026-10-14T19:38:06.367102+00:00",
+ "git": {
+  "commit": "faa76fe48a2247fbc5dc2b56c71f1cdde212430f",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "inputs": [
+  {
+   "path": "results/loops/pilot-luna-20261010/loops.jsonl",
+   "sha256": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+   "loops": 32
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/loops.jsonl",
+   "sha256": "96acc1e045c5acae5bb9d7bebf09d5f2cbe40e35525b0c4f2fb07f258e34c3f1",
+   "loops": 24
+  }
+ ],
+ "command": "uv run python analysis/g1_power.py --run-id g1-power-20261014-listed8 --loops results/loops/pilot-luna-20261010/loops.jsonl --loops results/loops/pilot-controls-20261010/loops.jsonl --exclude-loops results/contention/contention-20261012/affected-listed-8.txt",
+ "exclusion": {
+  "what": "a sensitivity reading with loops left out (decisions.md, 2026-10-12 (evening), item 2; not pre-registered)",
+  "loops": [
+   {
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   },
+   {
+    "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+    "why": "listed 2026-10-12 evening",
+    "only_run": null
+   }
+  ],
+  "sources": [
+   {
+    "kind": "file",
+    "path": "results/contention/contention-20261012/affected-listed-8.txt",
+    "sha256": "bbc4526353612c81c58ec3750a31070bf7d5dc1df9df20dcc4706f780c344228",
+    "loops": [
+     "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex"
+    ]
+   }
+  ],
+  "left_out": [
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "listed 2026-10-12 evening"
+   }
+  ],
+  "not_found": []
+ }
+}

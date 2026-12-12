@@ -1,0 +1,322 @@
+{
+ "command": "uv run python -m analysis.m2_pilot_ops --run pilot-glmlow-20261022 --run-id glmlow-pilot-ops-20261023 --raw-root C:/Users/USER/bottomless/results/raw",
+ "cost_usd": 0.0,
+ "exit_reason": "written",
+ "experiment": "m2-pilot-ops",
+ "fields": {
+  "costs_csv": [
+   "timestamp_utc",
+   "run_id",
+   "milestone",
+   "experiment",
+   "arm",
+   "instance_id",
+   "n_val",
+   "draw",
+   "model_requested",
+   "model_returned",
+   "provider",
+   "service_tier",
+   "reasoning_effort",
+   "n_calls",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd_list",
+   "cost_usd_billed_est",
+   "price_source_date",
+   "cpu_core_hours",
+   "git_commit",
+   "notes"
+  ],
+  "error": [
+   "utc",
+   "where",
+   "kind (exception type name)"
+  ],
+  "event": [
+   "utc",
+   "event",
+   "loop_id",
+   "a",
+   "reason",
+   "wait_s",
+   "rows",
+   "loops"
+  ],
+  "ledger": [
+   "type",
+   "utc",
+   "run_id",
+   "milestone",
+   "call_id",
+   "loop_id",
+   "a",
+   "try",
+   "source",
+   "provider",
+   "model_requested",
+   "model_returned",
+   "tier_requested",
+   "service_tier",
+   "served_tier",
+   "reasoning_effort",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd",
+   "cost_usd_list",
+   "finish_reason",
+   "seconds",
+   "problem",
+   "error_kind",
+   "status",
+   "tier_mismatch",
+   "batch_id",
+   "call_ids"
+  ],
+  "loop_json": [
+   "loop_id",
+   "exit_reason",
+   "done",
+   "truncated",
+   "K_reached",
+   "attempts",
+   "valid",
+   "failures",
+   "cpu_seconds",
+   "llm_cost_usd",
+   "tier_mismatches",
+   "updated_utc"
+  ],
+  "meta_final": [
+   "exit_reason",
+   "first_utc",
+   "last_utc",
+   "loops_done",
+   "loops_pending",
+   "loops_truncated",
+   "cost_usd",
+   "ledger_cost_usd",
+   "cpu_core_hours",
+   "models_returned",
+   "tier_mismatches",
+   "sandbox_checks_pending"
+  ],
+  "meta_session": [
+   "started_utc",
+   "ended_utc",
+   "exit_reason",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "meta_start": [
+   "run_id",
+   "experiment",
+   "created_utc",
+   "git_commit",
+   "git_dirty_tracked",
+   "prereg_version"
+  ],
+  "proposer": [
+   "label",
+   "kind",
+   "provider",
+   "model",
+   "tier",
+   "reasoning_effort",
+   "max_tokens"
+  ],
+  "record": [
+   "run_id",
+   "loop_id",
+   "a",
+   "status",
+   "failure_stage",
+   "failure_kind",
+   "finish_reason",
+   "truncated_reply",
+   "tries",
+   "model_returned",
+   "service_tier",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "llm_cost_usd",
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "launch_retries",
+   "oom_killed",
+   "created_utc",
+   "committed_utc"
+  ],
+  "session": [
+   "type",
+   "utc",
+   "run_id",
+   "exit_reason",
+   "loops_done",
+   "loops_pending",
+   "loops_failed",
+   "cpu_core_hours",
+   "cpu_core_hours_session",
+   "spend_usd_before",
+   "spend_usd_after",
+   "calls_added",
+   "worst_cases_added",
+   "pending_committed",
+   "rows_appended",
+   "where",
+   "error",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "spec": [
+   "experiment",
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K",
+   "max_attempts",
+   "machine"
+  ],
+  "status": [
+   "written_utc",
+   "pid",
+   "created"
+  ],
+  "timing": [
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "attempt_wall_seconds"
+  ],
+  "tokens": [
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens"
+  ]
+ },
+ "generated_utc": "2026-10-23T04:33:01.936195+00:00",
+ "git_commit": "26b9ad74cbf5f5332cc482a09d0f914643a02ef1",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "inputs": {
+  "committed_root": "results/loops",
+  "costs_csv": "results/costs.csv",
+  "files": {
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/errors.jsonl": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/events.jsonl": {
+    "bytes": 1692,
+    "sha256": "08cc2436de6bf93ca413066513acb1f7319313f87bd201f7703548fe23856dc1"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/ledger.jsonl": {
+    "bytes": 470226,
+    "sha256": "9e74dc162dbbc5e850c6feb7dd3b8f36b9568150ade3bdad104fdffe4e35621a"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n200-F1-D1-K100-glm-low/loop.json": {
+    "bytes": 536,
+    "sha256": "d57dc21bcc2a1a2f653e4c3c3fdeffd249ee06a50b8ac1a06136c250f5c9ea73"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n200-F1-D1-K100-glm-low/proposals.jsonl": {
+    "bytes": 522808,
+    "sha256": "6dc3760115c585766a15f36dbee68ab41be3dfbc6fdb4007b37c303ef20dbea2"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n200-F1-D1-K100-glm-low/spec.json": {
+    "bytes": 2260,
+    "sha256": "bcd402ec25fe0b1c3d86652845721aed9d630c77ed481545f4c5ad5074593201"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n2000-F1-D1-K100-glm-low/loop.json": {
+    "bytes": 537,
+    "sha256": "e6389975cf65fb22848429ddf946c63ae8e1dcd874f19e18b466d8fe53ee8e2a"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n2000-F1-D1-K100-glm-low/proposals.jsonl": {
+    "bytes": 508256,
+    "sha256": "4986292acbec747afba490d5affd942e635a3f196f9e26d51db140ea4df6db54"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-003-d0-n2000-F1-D1-K100-glm-low/spec.json": {
+    "bytes": 2261,
+    "sha256": "7bdced182a284ed32677146e930ddab2d73867afe1b0c16b0c99f271f5a36947"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n200-F1-D1-K100-glm-low/loop.json": {
+    "bytes": 538,
+    "sha256": "59eaa022355ce6979804674ec34af979a5db9dbcc2757653b05713dd800506e2"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n200-F1-D1-K100-glm-low/proposals.jsonl": {
+    "bytes": 543287,
+    "sha256": "9e1677f286064278751d7ccca3cb463d53b558baaccf4263eb2277ecee3f8869"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n200-F1-D1-K100-glm-low/spec.json": {
+    "bytes": 2260,
+    "sha256": "9c3961eca9f629b7069c2ec7a2b75047e3db4bf0c6e924092317b7a5945030e7"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n2000-F1-D1-K100-glm-low/loop.json": {
+    "bytes": 538,
+    "sha256": "3d4356fa545e20d8cb16ab14f76a5610c3452d48424024df213f9e94d7b04194"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n2000-F1-D1-K100-glm-low/proposals.jsonl": {
+    "bytes": 512717,
+    "sha256": "a2e5269fd1be3250718bdad135fc4e896794caae7f14da4e7cca9b3a0cc39962"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/loops/pilot-pool-007-d0-n2000-F1-D1-K100-glm-low/spec.json": {
+    "bytes": 2261,
+    "sha256": "2ff6472aa54aaf3a091950d1ae2a6491c89aeb310a7adc1fb002af6d53a95869"
+   },
+   "C:/Users/USER/bottomless/results/raw/loops/pilot-glmlow-20261022/status.json": {
+    "bytes": 1204,
+    "sha256": "fb7749a693064c5989ad237b15ade4b04d4c4dc5b9303e5ae6290009728fe758"
+   },
+   "results/costs.csv": {
+    "bytes": 613543,
+    "sha256": "e6fd71cfb31b2c6cdfb13b9dd87bed016e2ab72893fc15e983600f319b5ff982"
+   },
+   "results/loops/pilot-glmlow-20261022/meta.json": {
+    "bytes": 16860,
+    "sha256": "8ab8c34a12c14c1fbe921bc3e3ba152c3dfbd234ef09714a21e1eeaa22734084"
+   },
+   "results/loops/pilot-glmlow-20261022/partition.json": {
+    "bytes": 429,
+    "sha256": "ef1ebbc4a8600bb530db8985935d1e546cb3f4b8fb3a3db635d1d4e4d121cb04"
+   },
+   "results/loops/pilot-glmlow-20261022/sessions.jsonl": {
+    "bytes": 1854,
+    "sha256": "aed5382cada583aa0e535eb06d12eff6f694835387cce7a45c6bf30cd9b75f3c"
+   }
+  },
+  "raw_root": "C:/Users/USER/bottomless/results/raw"
+ },
+ "outputs": [
+  "summary.md",
+  "summary.json",
+  "meta.json"
+ ],
+ "paid_calls": 0,
+ "run": "pilot-glmlow-20261022",
+ "run_id": "glmlow-pilot-ops-20261023",
+ "scripts": {
+  "analysis/m2_pilot_ops.py": "d937b1cece48d4e4ec29bf7e38079ec8a166aa60a09bbd59b120d8c6d9a6bd66"
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "python": "3.12.15"
+ }
+}

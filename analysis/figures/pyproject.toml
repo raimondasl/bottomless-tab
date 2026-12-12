@@ -1,0 +1,14 @@
+[project]
+name = "bottomless-figures"
+version = "0.0.1"
+description = "The paper's headline figures, drawn with matplotlib from the committed files the M4 modules write"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib==3.11.2",
+    "numpy==2.5.3",
+    "packaging==26.3",
+]
+
+[tool.uv]
+package = false
+exclude-newer = "2026-11-14T00:00:00Z"

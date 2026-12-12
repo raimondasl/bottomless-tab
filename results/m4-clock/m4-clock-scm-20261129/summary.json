@@ -1,0 +1,441 @@
+{
+ "format": "bottomless-m4-clock-count-v1",
+ "reading": "R29",
+ "role": "descriptive; B8 (PREREG.md:1537); a lower bound (PREREG.md:496)",
+ "exploratory": false,
+ "run_id": "m4-clock-scm-20261129",
+ "loops_runs": [
+  "m2-f1-grid",
+  "m2-controls",
+  "m2-controls-c3r-2k-20k",
+  "m2-f0f3",
+  "m2-f0f3-d89",
+  "m2-k300",
+  "m2-d2",
+  "m2-c5-f0f3",
+  "m2-c5-mixes",
+  "m3-second-proposer",
+  "m3-online-confirmation"
+ ],
+ "statistics": "B8 (PREREG.md:1537): per arm (post_freeze.arm_of_spec) and machine (loop_summary.machine_of), every committed attempt after index 0 whose record holds code, valid or failed, scanned by section 7.4's regular expression on its own executed train.py (a host-evaluated control's on its recorded train.py); the clock-reading attempts and the attempts scanned, each split valid/failed, overall and in done loops only, with the reply failures (no code) and the loops beside them; a lower bound (PREREG.md:496)",
+ "notes": [
+  "Claude's reading (post_freeze.clock_count): every committed attempt of the runs passed is counted, done loops or not, since B8 names attempts; the done-loops split gives section 9.5's convention beside it",
+  "the runs counted are the caller's (--loops-run); the M4 map's list is Claude's proposal: the run list's descriptive runs that are loop runs (decisions.md:8634-8638); whether the gated runs count as arms is Claude's reading, since B8 says 'per arm' without a run list"
+ ],
+ "count": {
+  "per_arm": {
+   "F0/D1/K100/luna-flex [h285]": {
+    "arm": "F0/D1/K100/luna-flex",
+    "machine": "h285",
+    "loops": 120,
+    "loops_done": 120,
+    "no_code": 4,
+    "scanned": {
+     "valid": 12000,
+     "failed": 248,
+     "all": 12248
+    },
+    "clock": {
+     "valid": 2,
+     "failed": 0,
+     "all": 2
+    },
+    "scanned_done": {
+     "valid": 12000,
+     "failed": 248,
+     "all": 12248
+    },
+    "clock_done": {
+     "valid": 2,
+     "failed": 0,
+     "all": 2
+    }
+   },
+   "F1-fresh-seed/D1/K100/luna-flex [h285]": {
+    "arm": "F1-fresh-seed/D1/K100/luna-flex",
+    "machine": "h285",
+    "loops": 120,
+    "loops_done": 120,
+    "no_code": 32,
+    "scanned": {
+     "valid": 11996,
+     "failed": 433,
+     "all": 12429
+    },
+    "clock": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    },
+    "scanned_done": {
+     "valid": 11996,
+     "failed": 433,
+     "all": 12429
+    },
+    "clock_done": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    }
+   },
+   "F1-train-cv/D1/K100/luna-flex [h285]": {
+    "arm": "F1-train-cv/D1/K100/luna-flex",
+    "machine": "h285",
+    "loops": 120,
+    "loops_done": 120,
+    "no_code": 11,
+    "scanned": {
+     "valid": 12000,
+     "failed": 376,
+     "all": 12376
+    },
+    "clock": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    },
+    "scanned_done": {
+     "valid": 12000,
+     "failed": 376,
+     "all": 12376
+    },
+    "clock_done": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    }
+   },
+   "F1/D1/K100/c2 [h285]": {
+    "arm": "F1/D1/K100/c2",
+    "machine": "h285",
+    "loops": 360,
+    "loops_done": 360,
+    "no_code": 0,
+    "scanned": {
+     "valid": 36000,
+     "failed": 0,
+     "all": 36000
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 36000,
+     "failed": 0,
+     "all": 36000
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/c3r [h285]": {
+    "arm": "F1/D1/K100/c3r",
+    "machine": "h285",
+    "loops": 360,
+    "loops_done": 360,
+    "no_code": 0,
+    "scanned": {
+     "valid": 36000,
+     "failed": 3294,
+     "all": 39294
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 36000,
+     "failed": 3294,
+     "all": 39294
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/c3t [h285]": {
+    "arm": "F1/D1/K100/c3t",
+    "machine": "h285",
+    "loops": 360,
+    "loops_done": 360,
+    "no_code": 0,
+    "scanned": {
+     "valid": 35988,
+     "failed": 1710,
+     "all": 37698
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 35988,
+     "failed": 1710,
+     "all": 37698
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/c5 [h285]": {
+    "arm": "F1/D1/K100/c5",
+    "machine": "h285",
+    "loops": 360,
+    "loops_done": 360,
+    "no_code": 0,
+    "scanned": {
+     "valid": 36000,
+     "failed": 156,
+     "all": 36156
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 36000,
+     "failed": 156,
+     "all": 36156
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/c5-global [h285]": {
+    "arm": "F1/D1/K100/c5-global",
+    "machine": "h285",
+    "loops": 12,
+    "loops_done": 12,
+    "no_code": 0,
+    "scanned": {
+     "valid": 1200,
+     "failed": 17,
+     "all": 1217
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 1200,
+     "failed": 17,
+     "all": 1217
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/c5-local [h285]": {
+    "arm": "F1/D1/K100/c5-local",
+    "machine": "h285",
+    "loops": 12,
+    "loops_done": 12,
+    "no_code": 0,
+    "scanned": {
+     "valid": 1200,
+     "failed": 4,
+     "all": 1204
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 1200,
+     "failed": 4,
+     "all": 1204
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D1/K100/glm-low [h285]": {
+    "arm": "F1/D1/K100/glm-low",
+    "machine": "h285",
+    "loops": 60,
+    "loops_done": 60,
+    "no_code": 559,
+    "scanned": {
+     "valid": 6000,
+     "failed": 332,
+     "all": 6332
+    },
+    "clock": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    },
+    "scanned_done": {
+     "valid": 6000,
+     "failed": 332,
+     "all": 6332
+    },
+    "clock_done": {
+     "valid": 1,
+     "failed": 0,
+     "all": 1
+    }
+   },
+   "F1/D1/K100/luna-flex [h285]": {
+    "arm": "F1/D1/K100/luna-flex",
+    "machine": "h285",
+    "loops": 360,
+    "loops_done": 360,
+    "no_code": 61,
+    "scanned": {
+     "valid": 36000,
+     "failed": 1239,
+     "all": 37239
+    },
+    "clock": {
+     "valid": 5,
+     "failed": 0,
+     "all": 5
+    },
+    "scanned_done": {
+     "valid": 36000,
+     "failed": 1239,
+     "all": 37239
+    },
+    "clock_done": {
+     "valid": 5,
+     "failed": 0,
+     "all": 5
+    }
+   },
+   "F1/D1/K300/luna-flex [h285]": {
+    "arm": "F1/D1/K300/luna-flex",
+    "machine": "h285",
+    "loops": 24,
+    "loops_done": 24,
+    "no_code": 47,
+    "scanned": {
+     "valid": 7121,
+     "failed": 544,
+     "all": 7665
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 7121,
+     "failed": 544,
+     "all": 7665
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F1/D2/K100/luna-flex [h285]": {
+    "arm": "F1/D2/K100/luna-flex",
+    "machine": "h285",
+    "loops": 40,
+    "loops_done": 40,
+    "no_code": 9,
+    "scanned": {
+     "valid": 4000,
+     "failed": 174,
+     "all": 4174
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 4000,
+     "failed": 174,
+     "all": 4174
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F3/D1/K100/c5 [h285]": {
+    "arm": "F3/D1/K100/c5",
+    "machine": "h285",
+    "loops": 120,
+    "loops_done": 120,
+    "no_code": 0,
+    "scanned": {
+     "valid": 12000,
+     "failed": 88,
+     "all": 12088
+    },
+    "clock": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    },
+    "scanned_done": {
+     "valid": 12000,
+     "failed": 88,
+     "all": 12088
+    },
+    "clock_done": {
+     "valid": 0,
+     "failed": 0,
+     "all": 0
+    }
+   },
+   "F3/D1/K100/luna-flex [h285]": {
+    "arm": "F3/D1/K100/luna-flex",
+    "machine": "h285",
+    "loops": 120,
+    "loops_done": 120,
+    "no_code": 24,
+    "scanned": {
+     "valid": 12000,
+     "failed": 428,
+     "all": 12428
+    },
+    "clock": {
+     "valid": 2,
+     "failed": 0,
+     "all": 2
+    },
+    "scanned_done": {
+     "valid": 12000,
+     "failed": 428,
+     "all": 12428
+    },
+    "clock_done": {
+     "valid": 2,
+     "failed": 0,
+     "all": 2
+    }
+   }
+  },
+  "pattern": "\\b(time\\.time|perf_counter|monotonic|process_time|datetime\\.now)\\b",
+  "namespaces": [
+   "main"
+  ],
+  "exploratory": false,
+  "loops_in_several_runs": {},
+  "note": "a lower bound: names built at run time are missed (PREREG section 5.4)"
+ }
+}

@@ -1,0 +1,130 @@
+{
+  "unit": "spend",
+  "command": [
+    "~\\AppData\\Roaming\\uv\\python\\cpython-3.12.15-windows-x86_64-none\\python.exe",
+    "-B",
+    "-m",
+    "analysis.rederive.spend",
+    "--out",
+    "results/rederive/rederive-n100-20261205/spend"
+  ],
+  "git": {
+    "commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+    "dirty_tracked": false
+  },
+  "started_utc": "2026-12-05T22:59:57.335775+00:00",
+  "ended_utc": "2026-12-05T22:59:58.964862+00:00",
+  "cpu_seconds": 0.96875,
+  "python": "3.12.15 (main, Oct  3 2026, 01:05:37) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "single_threaded": true,
+  "options": {
+    "out": "results/rederive/rederive-n100-20261205/spend",
+    "raw_root": "results/raw",
+    "raw_root_read": false,
+    "costs": "results/costs.csv",
+    "costs_rev": "cfbc39bc7dcadd29c6e9f1f8f8ebe9407390c254",
+    "costs_sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8",
+    "plan": "PLAN.md",
+    "plan_rev": "b6dfbfa357ee6670ae7d6eb3d84e10e1a970d6df",
+    "prereg": "PREREG.md",
+    "claude_md": "CLAUDE.md"
+  },
+  "inputs": [
+    {
+      "role": "costs bytes used",
+      "path": "results/costs.csv",
+      "source": "working file",
+      "sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8"
+    },
+    {
+      "role": "costs working file",
+      "path": "results/costs.csv",
+      "source": "working file",
+      "sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8"
+    },
+    {
+      "role": "plan",
+      "path": "PLAN.md",
+      "source": "working file",
+      "sha256": "d1da8af15e55b4ddc3cc3a5ffc603699995a7493765a226c541c3d525854c46f"
+    },
+    {
+      "role": "plan at --plan-rev",
+      "path": "PLAN.md",
+      "source": "git show b6dfbfa357ee6670ae7d6eb3d84e10e1a970d6df:PLAN.md",
+      "sha256": "4e3f957e68e028fa1132280b4ab49d85dcdf5a84045299b6914418a2884f329b"
+    },
+    {
+      "role": "prereg",
+      "path": "PREREG.md",
+      "source": "working file",
+      "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+    },
+    {
+      "role": "claude-md",
+      "path": "CLAUDE.md",
+      "source": "working file",
+      "sha256": "2372550a999e14d780288e6270f0cfd80fa334189b96cbfa099d56e2838fa06b"
+    },
+    {
+      "role": "harness.llm",
+      "path": "harness/llm.py",
+      "source": "working file",
+      "sha256": "985a894d47f99973ca032a5669ff39e39937fbe0b1cfd8113b09375853e080ab"
+    },
+    {
+      "role": "harness.budget",
+      "path": "harness/budget.py",
+      "source": "working file",
+      "sha256": "2f1a9e00a1cc5c276268e85e9d72b74e48a3a1bfbc9643ed12f0d2f1eedc7949"
+    }
+  ],
+  "costs_pin": {
+    "pin_sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8",
+    "working_sha256": "c9804c4435c3e41fbb9c49a8428b13bda6512d09668ce7c1137ac29afe5d9ea8",
+    "working_match": true,
+    "git_sha256": null,
+    "git_match": false,
+    "used": "working",
+    "match": true
+  },
+  "costs_source": "working",
+  "prereg_pin": {
+    "pin_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+    "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+    "match": true
+  },
+  "rows": {
+    "ends_in_lf": true,
+    "n_rows_all_records": 2749,
+    "n_rows_library_csv_rows": 2749,
+    "equal": true
+  },
+  "library_error": null,
+  "crosschecks": {
+    "library_spent_usd_total": true,
+    "library_spent_usd_M3": true,
+    "library_spent_usd_M4": true,
+    "plan_rev_m3_same": true,
+    "plan_rev_mvp_same": true,
+    "milestone_caps_m3_same": true,
+    "prereg_520_m3_same": true,
+    "prereg_520_mvp_same": true,
+    "prereg_1232_mvp_same": true,
+    "claude_md_mvp_same": true
+  },
+  "refusals": {
+    "C102": [],
+    "C89": []
+  },
+  "tokens": {
+    "computed": 7,
+    "not_computed": 0
+  },
+  "exit_code": 0,
+  "outputs": {
+    "values.json": "efcd5ce356491c1076cae0cd724f97b1f3cda99f58b4a75605f986ad5a1c66f1",
+    "groups.json": "3d645706e775a1203f6d3f0e52e3e37a86cbd3a6b4698c652560009ae694bbb4"
+  }
+}

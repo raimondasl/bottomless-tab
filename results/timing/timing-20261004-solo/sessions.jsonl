@@ -1,0 +1,2 @@
+{"session": "20261004T043227-8848", "event": "start", "utc": "2026-10-04T04:32:27.640091+00:00", "git_commit": "f868bbe1a1825302b3e4dbd20e6215320de59594", "git_dirty": false, "cards": ["pool-000"], "sandbox": false, "workers": 1, "repeats": 3}
+{"session": "20261004T043227-8848", "event": "finish", "utc": "2026-10-04T04:35:29.109893+00:00", "exit_reason": "ok"}

@@ -1,0 +1,25 @@
+{
+ "g0_argmin_instance": "pool-003",
+ "g0_p_recomputed_per_cell": {
+  "pool-000": true,
+  "pool-002": true,
+  "pool-003": true,
+  "pool-004": true,
+  "pool-006": true,
+  "pool-007": true,
+  "pool-008": true,
+  "pool-009": true,
+  "pool-010": true,
+  "pool-013": true,
+  "pool-029": true,
+  "pool-035": true
+ },
+ "recheck": {
+  "instance": "pool-003",
+  "sets": 7,
+  "rows_per_set": 200000,
+  "N": 1400000,
+  "D": 0.0005305995345913084,
+  "p": 0.8252496841304717
+ }
+}

@@ -1,0 +1,17 @@
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-hardening-verify\adversarial\fuzz_diag2.py:41: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  T = integrate.quad(f, a, b, limit=500, epsabs=1e-300, epsrel=1e-14)[0]
+mu [-0.21704288] prior Noise(family='laplace', sd=1.5188132464638617, nu=None) thresholds [-0.5374374160460754, -0.21979777562896421]
+ child 3 mlp Noise(family='gaussian', sd=1.4519261328165671, nu=None) {'W': [[-3.081, -0.164, 28.233, -0.939], [0.532, -0.973, 1.381, -0.988]], 'c': [-0.136, 0.063, -47.057, 0.864], 'v': [0.693, -0.78, -0.36, 0.184]}
+ child 4 mlp Noise(family='gaussian', sd=0.31997741119990847, nu=None) {'W': [[2.745, -16.115, 0.777, 1.412], [0.427, -0.083, -1.116, 1.912]], 'c': [2.276, -11.603, -0.131, -0.092], 'v': [-3.832, 0.489, -0.24, -0.152]}
+ child 5 tanh Noise(family='student_t', sd=0.9903689208542169, nu=11.100906292612832) {'w': [0.859, -0.637], 'b': 0.186}
+hull [-0.81507559] [43.29695664] refined edges [-0.6157 -0.5873 -0.5588 -0.5303 -0.5018 -0.3879 -0.331   0.2386  1.1499]
+total mass (rel. e^m) 1.312937e+00
+  panel [1.14989,1.94193] width 0.7920: K=3.443297e-01 G=3.443190e-01 quad=3.444865e-01 |K-quad|/tot=1.19e-04 |K-G|/tot=8.18e-06
+  panel [1.94193,3.32043] width 1.3785: K=1.676491e-01 G=1.676491e-01 quad=1.676491e-01 |K-quad|/tot=3.04e-14 |K-G|/tot=1.68e-11
+  panel [0.56343,1.14989] width 0.5865: K=5.414476e-01 G=5.414476e-01 quad=5.414476e-01 |K-quad|/tot=5.07e-16 |K-G|/tot=7.54e-11
+  panel [0.23860,0.56343] width 0.3248: K=1.756671e-01 G=1.756671e-01 quad=1.756671e-01 |K-quad|/tot=4.23e-17 |K-G|/tot=7.11e-14
+  panel [3.32043,4.69893] width 1.3785: K=4.284101e-02 G=4.284101e-02 quad=4.284101e-02 |K-quad|/tot=2.64e-17 |K-G|/tot=1.59e-16
+  panel [-0.21704,0.23860] width 0.4556: K=2.443904e-02 G=2.443904e-02 quad=2.443904e-02 |K-quad|/tot=7.93e-18 |K-G|/tot=3.74e-11
+log post (rel m) on [-0.9, 1.6]: [-216.2, -150.23, -77.68, -39.69, -23.82, -15.26, -10.36, -7.29, -5.3, -3.82, -2.67, -1.79, -1.11, -0.62, -0.29, -0.09, 0.0, 0.01, -0.04, -0.13, -0.25, -0.39, -0.53, -0.68, -0.83, -0.97]

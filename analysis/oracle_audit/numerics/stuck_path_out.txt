@@ -1,0 +1,30 @@
+z16=    1e+02 mu=      17.68 child-24 width=2.1e-02: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref 1.000000000000 | brute 1.000000000000 |p-b|=0.0e+00 |p-r|=0.0e+00
+z16=    1e+02 mu=     -15.41 child-24 width=2.1e-02: prod P1=0.000000000000 err=2.2e-16 warn=0 | ref 0.000000000000 | brute 0.000000000000 |p-b|=0.0e+00 |p-r|=0.0e+00
+z16=    1e+02 mu=      36.43 child-24 width=2.1e-02: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref 1.000000000000 | brute 1.000000000000 |p-b|=0.0e+00 |p-r|=0.0e+00
+z16=    1e+03 mu=     -216.9 child-24 width=2.1e-03: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref 0.000000000000 | brute 0.000000000000 |p-b|=1.1e-16 |p-r|=1.1e-16
+z16=    1e+03 mu=     -621.4 child-24 width=2.1e-03: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=    1e+03 mu=      163.9 child-24 width=2.1e-03: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref 1.000000000000 | brute 1.000000000000 |p-b|=0.0e+00 |p-r|=0.0e+00
+z16=    3e+03 mu=      -1089 child-24 width=7.2e-04: prod P1=0.000000000000 err=2.2e-16 warn=0 | ref EXC AssertionError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=    3e+03 mu=     -494.1 child-24 width=7.2e-04: prod P1=0.000000000000 err=2.2e-16 warn=0 | ref EXC AssertionError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=    3e+03 mu=      118.6 child-24 width=7.2e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+04 mu=       2035 child-24 width=2.1e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+04 mu=       1800 child-24 width=2.1e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+04 mu=      -2651 child-24 width=2.1e-04: prod P1=0.000000000000 err=1.1e-16 warn=0 | ref EXC AssertionError | brute 0.000000000000 |p-b|=1.1e-16 
+z16=    3e+04 mu=  1.084e+04 child-24 width=7.2e-05: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    3e+04 mu= -1.798e+04 child-24 width=7.2e-05: prod P1=0.000000000000 err=2.2e-16 warn=0 | ref EXC AssertionError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=    3e+04 mu=       7333 child-24 width=7.2e-05: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+05 mu=       7014 child-24 width=2.1e-05: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+05 mu=  1.808e+04 child-24 width=2.1e-05: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=    1e+05 mu= -1.827e+04 child-24 width=2.1e-05: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=    1e+06 mu=  5.197e+04 child-24 width=2.1e-06: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute -  
+z16=    1e+06 mu= -5.024e+05 child-24 width=2.1e-06: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute -  
+z16=    1e+06 mu=  1.373e+05 child-24 width=2.1e-06: prod EXC FloatingPointError: non-finite log_norm in the posterior | ref EXC RuntimeError | brute -  
+z16=   -1e+04 mu=       4202 child-24 width=2.1e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=   -1e+04 mu=       6638 child-24 width=2.1e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=   -1e+04 mu=       2351 child-24 width=2.1e-04: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=   -1e+05 mu= -1.547e+04 child-24 width=2.1e-05: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=   -1e+05 mu= -2.206e+04 child-24 width=2.1e-05: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC OverflowError | brute 0.000000000000 |p-b|=0.0e+00 
+z16=   -1e+05 mu=       9277 child-24 width=2.1e-05: prod P1=1.000000000000 err=0.0e+00 warn=0 | ref EXC AssertionError | brute 1.000000000000 |p-b|=0.0e+00 
+z16=   -1e+06 mu=  5.368e+05 child-24 width=2.1e-06: prod EXC FloatingPointError: non-finite log_norm in the posterior | ref EXC RuntimeError | brute -  
+z16=   -1e+06 mu= -6.322e+05 child-24 width=2.1e-06: prod EXC FloatingPointError: non-finite log_norm in the posterior | ref EXC RuntimeError | brute -  
+z16=   -1e+06 mu= -4.201e+05 child-24 width=2.1e-06: prod P1=0.000000000000 err=0.0e+00 warn=0 | ref EXC RuntimeError | brute -  

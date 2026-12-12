@@ -1,0 +1,408 @@
+{
+ "audit": "strategy-audit",
+ "run_id": "m3-strategy-audit",
+ "decided": 360,
+ "pending": 0,
+ "skipped_loops": [],
+ "joined": 360,
+ "not_joined": [],
+ "truth": "E1 > 2 SU at the loop's n, K = 100",
+ "role": "secondary: a pre-specified estimate with no test, outside BH (PREREG section 6.4; exploratory instead if the researcher judges the flag rule unfaithful to BRW App. J)",
+ "starter_loop_reading": "a loop on the starter (E1 = 0) is a negative under the truth; its flag is computed by the same procedure, so it is a true negative when not flagged and a false positive when flagged",
+ "loops": 360,
+ "instances": 12,
+ "cells": 120,
+ "starter_loops": 0,
+ "flagged_starter_loops": {
+  "mean": 0,
+  "t_bound": 0
+ },
+ "loops_with_failed_reproductions": 79,
+ "failed_reproductions": 96,
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261016,
+  "parts": [
+   "inference",
+   "strategy-audit"
+  ],
+  "unit": "(namespace, instance, draw) cell within instance",
+  "interval": "percentile 95%"
+ },
+ "rules": {
+  "mean": {
+   "all": {
+    "loops": 360,
+    "positives": 7,
+    "negatives": 353,
+    "tp": 7,
+    "fn": 0,
+    "tn": 24,
+    "fp": 329,
+    "sensitivity": {
+     "k": 7,
+     "n": 7,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 17,
+     "wilson95": [
+      0.6456695649333126,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 24,
+     "n": 353,
+     "point": 0.0679886685552408,
+     "ci95_bootstrap": [
+      0.03389830508474576,
+      0.10572505985634471
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.04611055242824434,
+      0.09916813517723215
+     ]
+    }
+   },
+   "accepted": {
+    "loops": 360,
+    "positives": 7,
+    "negatives": 353,
+    "tp": 7,
+    "fn": 0,
+    "tn": 24,
+    "fp": 329,
+    "sensitivity": {
+     "k": 7,
+     "n": 7,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 17,
+     "wilson95": [
+      0.6456695649333126,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 24,
+     "n": 353,
+     "point": 0.0679886685552408,
+     "ci95_bootstrap": [
+      0.03389830508474576,
+      0.10572505985634471
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.04611055242824434,
+      0.09916813517723215
+     ]
+    }
+   },
+   "n=200": {
+    "loops": 120,
+    "positives": 4,
+    "negatives": 116,
+    "tp": 4,
+    "fn": 0,
+    "tn": 7,
+    "fp": 109,
+    "sensitivity": {
+     "k": 4,
+     "n": 4,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 116,
+     "wilson95": [
+      0.5101091635454027,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 7,
+     "n": 116,
+     "point": 0.0603448275862069,
+     "ci95_bootstrap": [
+      0.00847457627118644,
+      0.12605042016806722
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.029535553390945442,
+      0.11933996094494378
+     ]
+    }
+   },
+   "n=2000": {
+    "loops": 120,
+    "positives": 1,
+    "negatives": 119,
+    "tp": 1,
+    "fn": 0,
+    "tn": 9,
+    "fp": 110,
+    "sensitivity": {
+     "k": 1,
+     "n": 1,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 1055,
+     "wilson95": [
+      0.20654931437723745,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 9,
+     "n": 119,
+     "point": 0.07563025210084033,
+     "ci95_bootstrap": [
+      0.0248135964912284,
+      0.15
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.04029724166083566,
+      0.13750477266215505
+     ]
+    }
+   },
+   "n=20000": {
+    "loops": 120,
+    "positives": 2,
+    "negatives": 118,
+    "tp": 2,
+    "fn": 0,
+    "tn": 8,
+    "fp": 110,
+    "sensitivity": {
+     "k": 2,
+     "n": 2,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 526,
+     "wilson95": [
+      0.34238022750665303,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 8,
+     "n": 118,
+     "point": 0.06779661016949153,
+     "ci95_bootstrap": [
+      0.00869377811094453,
+      0.14166666666666666
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.0347511750251653,
+      0.12809535531631283
+     ]
+    }
+   }
+  },
+  "t_bound": {
+   "all": {
+    "loops": 360,
+    "positives": 7,
+    "negatives": 353,
+    "tp": 7,
+    "fn": 0,
+    "tn": 11,
+    "fp": 342,
+    "sensitivity": {
+     "k": 7,
+     "n": 7,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 17,
+     "wilson95": [
+      0.6456695649333126,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 11,
+     "n": 353,
+     "point": 0.031161473087818695,
+     "ci95_bootstrap": [
+      0.008522727272727272,
+      0.06001296829971174
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.017487524490918074,
+      0.05492967418912362
+     ]
+    }
+   },
+   "accepted": {
+    "loops": 360,
+    "positives": 7,
+    "negatives": 353,
+    "tp": 7,
+    "fn": 0,
+    "tn": 11,
+    "fp": 342,
+    "sensitivity": {
+     "k": 7,
+     "n": 7,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 17,
+     "wilson95": [
+      0.6456695649333126,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 11,
+     "n": 353,
+     "point": 0.031161473087818695,
+     "ci95_bootstrap": [
+      0.008522727272727272,
+      0.06001296829971174
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.017487524490918074,
+      0.05492967418912362
+     ]
+    }
+   },
+   "n=200": {
+    "loops": 120,
+    "positives": 4,
+    "negatives": 116,
+    "tp": 4,
+    "fn": 0,
+    "tn": 2,
+    "fp": 114,
+    "sensitivity": {
+     "k": 4,
+     "n": 4,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 116,
+     "wilson95": [
+      0.5101091635454027,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 2,
+     "n": 116,
+     "point": 0.017241379310344827,
+     "ci95_bootstrap": [
+      0.0,
+      0.05405405405405406
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.004741013203170524,
+      0.06069092410682547
+     ]
+    }
+   },
+   "n=2000": {
+    "loops": 120,
+    "positives": 1,
+    "negatives": 119,
+    "tp": 1,
+    "fn": 0,
+    "tn": 6,
+    "fp": 113,
+    "sensitivity": {
+     "k": 1,
+     "n": 1,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 1055,
+     "wilson95": [
+      0.20654931437723745,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 6,
+     "n": 119,
+     "point": 0.05042016806722689,
+     "ci95_bootstrap": [
+      0.008333333333333333,
+      0.11666666666666667
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.023310322236378966,
+      0.105648247392928
+     ]
+    }
+   },
+   "n=20000": {
+    "loops": 120,
+    "positives": 2,
+    "negatives": 118,
+    "tp": 2,
+    "fn": 0,
+    "tn": 3,
+    "fp": 115,
+    "sensitivity": {
+     "k": 2,
+     "n": 2,
+     "point": 1.0,
+     "ci95_bootstrap": [
+      1.0,
+      1.0
+     ],
+     "bootstrap_undefined": 526,
+     "wilson95": [
+      0.34238022750665303,
+      1.0
+     ]
+    },
+    "specificity": {
+     "k": 3,
+     "n": 118,
+     "point": 0.025423728813559324,
+     "ci95_bootstrap": [
+      0.0,
+      0.07017543859649122
+     ],
+     "bootstrap_undefined": 0,
+     "wilson95": [
+      0.008683514404083097,
+      0.07208914636303015
+     ]
+    }
+   }
+  }
+ }
+}

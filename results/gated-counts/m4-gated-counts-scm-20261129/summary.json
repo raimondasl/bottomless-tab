@@ -1,0 +1,241 @@
+{
+ "format": "bottomless-m4-gated-counts-v1",
+ "run_id": "m4-gated-counts-scm-20261129",
+ "reading": "R32 (with Gap 22a's fix)",
+ "role": "descriptive",
+ "exploratory": false,
+ "namespace": "main",
+ "loops_runs": [
+  "m3-online-confirmation"
+ ],
+ "gated_loops": 240,
+ "groups": [
+  {
+   "run_id": "m3-online-confirmation",
+   "arm": "F1-fresh-seed",
+   "gate": "fresh-seed",
+   "n_val": 200,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 2707,
+    "gate_accepted": 1564,
+    "gate_blocked": 1143,
+    "with_failed_units": 0,
+    "gate_cpu_seconds": 99331.246,
+    "gate_fits": 8133
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 265,
+    "greedy_rejected": 2832,
+    "headroom_blocked": 457,
+    "gate_blocked": 1143,
+    "accepted": 1564
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.5777613594384928,
+    "gate_blocked_of_greedy_accepted": 0.42223864056150723,
+    "with_failed_units_of_greedy_accepted": 0.0
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 2707,
+     "gate_accepted": 1564,
+     "gate_blocked": 1143,
+     "with_failed_units": 0,
+     "gate_cpu_seconds": 99331.246,
+     "gate_fits": 8133
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 265,
+     "greedy_rejected": 2832,
+     "headroom_blocked": 457,
+     "gate_blocked": 1143,
+     "accepted": 1564
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.5777613594384928,
+     "gate_blocked_of_greedy_accepted": 0.42223864056150723,
+     "with_failed_units_of_greedy_accepted": 0.0
+    },
+    "shares_label": "descriptive"
+   }
+  },
+  {
+   "run_id": "m3-online-confirmation",
+   "arm": "F1-fresh-seed",
+   "gate": "fresh-seed",
+   "n_val": 2000,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 2388,
+    "gate_accepted": 1515,
+    "gate_blocked": 873,
+    "with_failed_units": 0,
+    "gate_cpu_seconds": 86506.459,
+    "gate_fits": 7245
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 200,
+    "greedy_rejected": 3098,
+    "headroom_blocked": 514,
+    "gate_blocked": 873,
+    "accepted": 1515
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.6344221105527639,
+    "gate_blocked_of_greedy_accepted": 0.3655778894472362,
+    "with_failed_units_of_greedy_accepted": 0.0
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 2388,
+     "gate_accepted": 1515,
+     "gate_blocked": 873,
+     "with_failed_units": 0,
+     "gate_cpu_seconds": 86506.459,
+     "gate_fits": 7245
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 200,
+     "greedy_rejected": 3098,
+     "headroom_blocked": 514,
+     "gate_blocked": 873,
+     "accepted": 1515
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.6344221105527639,
+     "gate_blocked_of_greedy_accepted": 0.3655778894472362,
+     "with_failed_units_of_greedy_accepted": 0.0
+    },
+    "shares_label": "descriptive"
+   }
+  },
+  {
+   "run_id": "m3-online-confirmation",
+   "arm": "F1-train-cv",
+   "gate": "train-cv",
+   "n_val": 200,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 2787,
+    "gate_accepted": 825,
+    "gate_blocked": 1962,
+    "with_failed_units": 0,
+    "gate_cpu_seconds": 66282.35,
+    "gate_fits": 13815
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 174,
+    "greedy_rejected": 2842,
+    "headroom_blocked": 371,
+    "gate_blocked": 1962,
+    "accepted": 825
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.2960172228202368,
+    "gate_blocked_of_greedy_accepted": 0.7039827771797632,
+    "with_failed_units_of_greedy_accepted": 0.0
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 2787,
+     "gate_accepted": 825,
+     "gate_blocked": 1962,
+     "with_failed_units": 0,
+     "gate_cpu_seconds": 66282.35,
+     "gate_fits": 13815
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 174,
+     "greedy_rejected": 2842,
+     "headroom_blocked": 371,
+     "gate_blocked": 1962,
+     "accepted": 825
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.2960172228202368,
+     "gate_blocked_of_greedy_accepted": 0.7039827771797632,
+     "with_failed_units_of_greedy_accepted": 0.0
+    },
+    "shares_label": "descriptive"
+   }
+  },
+  {
+   "run_id": "m3-online-confirmation",
+   "arm": "F1-train-cv",
+   "gate": "train-cv",
+   "n_val": 2000,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 2931,
+    "gate_accepted": 827,
+    "gate_blocked": 2104,
+    "with_failed_units": 0,
+    "gate_cpu_seconds": 64467.736,
+    "gate_fits": 14610
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 213,
+    "greedy_rejected": 2743,
+    "headroom_blocked": 326,
+    "gate_blocked": 2104,
+    "accepted": 827
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.28215626066189015,
+    "gate_blocked_of_greedy_accepted": 0.7178437393381099,
+    "with_failed_units_of_greedy_accepted": 0.0
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 2931,
+     "gate_accepted": 827,
+     "gate_blocked": 2104,
+     "with_failed_units": 0,
+     "gate_cpu_seconds": 64467.736,
+     "gate_fits": 14610
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 213,
+     "greedy_rejected": 2743,
+     "headroom_blocked": 326,
+     "gate_blocked": 2104,
+     "accepted": 827
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.28215626066189015,
+     "gate_blocked_of_greedy_accepted": 0.7178437393381099,
+     "with_failed_units_of_greedy_accepted": 0.0
+    },
+    "shares_label": "descriptive"
+   }
+  }
+ ],
+ "statistics": {
+  "status": "Claude's proposal: amendment 32 (PREREG.md:1643-1645) names the reader, analysis/gated_summary.py, but fixes no aggregate beyond its per-loop counts; every statistic below is descriptive",
+  "groups": "one group per (run_id, arm, gate, n_val) of the gated rows (analysis/gated_summary.gated_rows); 'loops' every gated loop of the group, 'loops_done' those whose loop.json says done",
+  "sums": "sums over every gated loop of the group, done or not, of records.gate_counts' greedy_accepted (the proposals greedy would accept that the headroom rule let through, i.e. those the gate judged), gate_accepted, gate_blocked, with_failed_units, gate_cpu_seconds and gate_fits (harness/records.py:504-513), and of the records' outcome classes (gated_summary.EDIT_CLASSES)",
+  "shares": "pooled ratios of the group's sums, each over the sum of greedy_accepted: gate_accepted / greedy_accepted, gate_blocked / greedy_accepted and with_failed_units / greedy_accepted; null when greedy_accepted sums to 0; no interval (descriptive)",
+  "done_only": "the same loops count, sums, classes and shares over the group's done loops alone (loop.json says done), beside the all-loops ones; they are equal when every gated loop of the group is done"
+ }
+}

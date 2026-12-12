@@ -1,0 +1,29 @@
+{
+ "experiment": "loop-sample",
+ "run_id": "m2-f1-grid-20261023",
+ "what": "The shared 50% loop sample of the luna F1 grid (decisions 2026-10-15 (later), item 1; PREREG section 7.4): 5 of the 10 draws in each (instance, n) cell, by a sha256 rank under the fixed seed string. Fresh-seed replay, training CV and Occam use it. sample.json is the verbatim printout of the command below. It reads the design config only, and no loop record.",
+ "command": "uv run python -m gates.replay sample --design-config harness/configs/m2-f1-grid.json",
+ "run_utc": "2026-10-23T07:19:16Z",
+ "machine": "n100",
+ "checkout": "the N100's main checkout",
+ "git_commit": "e4ee6aa4b510ff5e421d4ff643f74091d4602b81",
+ "git_dirty_tracked": true,
+ "git_dirty_note": "Only results/costs.csv was modified (the second-proposer pilot's 4 appended rows, committed in #127). gates/, bottomless/, harness/ and the config are identical between e4ee6aa and 4264d93 (git diff --stat empty).",
+ "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "seed": "bottomless-gates-loop-sample-v1",
+ "design_config": "harness/configs/m2-f1-grid.json",
+ "design_sha256": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353",
+ "grid_loops": 360,
+ "sampled_loops": 180,
+ "sampled_ids_sha256": "bfa16915c8c2e6fd2d6f95dfed20641f8f568fa640b45e605daaf1f292d38881",
+ "sampled_ids_sha256_rule": "sha256 of the 180 sorted loop ids joined by LF, no trailing LF",
+ "independent_check": "Two checkers re-derived the sample from gates/common.py's rule with their own hashlib-only scripts, without the repo's code. Both got the same 180 ids (the same sampled_ids_sha256) and the same counts per 285H session list.",
+ "per_session_list": {
+  "m2-f1-grid-draws-0-1.txt": {"sampled": 34, "n200": 14, "n2000": 6, "n20000": 14},
+  "m2-f1-grid-draws-2-3.txt": {"sampled": 34, "n200": 10, "n2000": 13, "n20000": 11},
+  "m2-f1-grid-draws-4-5.txt": {"sampled": 44, "n200": 13, "n2000": 18, "n20000": 13},
+  "m2-f1-grid-draws-6-7.txt": {"sampled": 31, "n200": 12, "n2000": 9, "n20000": 10},
+  "m2-f1-grid-draws-8-9.txt": {"sampled": 37, "n200": 11, "n2000": 14, "n20000": 12}
+ },
+ "disclosure": "PREREG section 7.4 says the sample is drawn before M2. It was fixed before M2, because its seed string is in PREREG and the config and the sampling code predate M2's first loop. But this printout was made and committed only after M2 started, on 2026-10-23. It goes on the list of deviations in the next dated amendment (section 11)."
+}

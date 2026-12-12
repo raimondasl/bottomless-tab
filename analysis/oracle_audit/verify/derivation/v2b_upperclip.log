@@ -1,0 +1,7 @@
+clip_renorm([[1.000999, 0]]) = [[0.9999990000010001, 9.99999000001e-07]]
+clip_renorm([[1.0, 0]])      = [[0.9999990000010001, 9.99999000001e-07]]
+binary P2=1e-09: float64 gain tolerant-F=1.109e-15 sum1-F=1.109e-15 | decimal (with upper clip) tolerant=9.99e-16 sum1=9.99e-16
+binary P2=1e-07: float64 gain tolerant-F=9.014e-14 sum1-F=9.014e-14 | decimal (with upper clip) tolerant=9e-14 sum1=9e-14
+binary P2=5e-07: float64 gain tolerant-F=2.5e-13 sum1-F=2.5e-13 | decimal (with upper clip) tolerant=2.5e-13 sum1=2.5e-13
+K=3 P3=1e-09: gain of F=(0.5005,0.5005,0) over F=P: float64=9.978e-10 decimal=9.978e-10
+K=3 P3=5e-07: gain of F=(0.5005,0.5005,0) over F=P: float64=4.994e-10 decimal=4.994e-10

@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "C04.se_mult",
+  "file": "results/spotcheck/m2-spotcheck/meta.json",
+  "fmt": "fixed:0",
+  "locator": {
+   "json": [
+    "rule",
+    "se_multiple"
+   ]
+  },
+  "note": "C04 interval, 'within 3 combined MC SEs'; the rule's SE multiple in the spot check's meta.json (sibling of the ledger's summary.md, whose rule line 22 prints '3 × sqrt(SE1² + SE2²)'; PREREG.md:345 says the same)"
+ },
+ {
+  "id": "C103.d2_acc",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "edits"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t1",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "1"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 1 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t10",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "10"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 10 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t11",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "11"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 11 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t12",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "12"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 12 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t2",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "2"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 2 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t3",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "3"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 3 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t4",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "4"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 4 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t5",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "5"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 5 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t6",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "6"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 6 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t7",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "7"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 7 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t8",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "8"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 8 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_acc_t9",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "accepted",
+    "shares",
+    "9"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 9 among parsed accepted edits"
+ },
+ {
+  "id": "C103.d2_all_t1",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "1"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 1 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t10",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "10"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 10 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t11",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "11"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 11 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t12",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "12"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 12 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t2",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "2"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 2 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t3",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "3"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 3 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t4",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "4"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 4 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t5",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "5"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 5 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t6",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "6"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 6 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t7",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "7"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 7 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t8",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "8"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 8 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_all_t9",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "9"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 share of primary tag 9 among parsed attempts"
+ },
+ {
+  "id": "C103.d2_loops",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 loops"
+ },
+ {
+  "id": "C103.d2_parse_fail",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "parse_failures"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 tagger replies that did not parse"
+ },
+ {
+  "id": "C103.d2_reply_fail",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "reply_failures_left_out"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 reply failures left out (no code)"
+ },
+ {
+  "id": "C103.d2_tagged",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-d2"
+     }
+    },
+    "attempts_tagged"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-d2 attempts tagged"
+ },
+ {
+  "id": "C103.grid_acc",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "edits"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t1",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "1"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 1 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t10",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "10"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 10 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t11",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "11"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 11 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t12",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "12"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 12 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t2",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "2"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 2 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t3",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "3"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 3 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t4",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "4"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 4 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t5",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "5"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 5 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t6",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "6"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 6 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t7",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "7"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 7 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t8",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "8"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 8 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_acc_t9",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "accepted",
+    "shares",
+    "9"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 9 among parsed accepted edits"
+ },
+ {
+  "id": "C103.grid_all_t1",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "1"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 1 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t10",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "10"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 10 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t11",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "11"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 11 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t12",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "12"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 12 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t2",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "2"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 2 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t3",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "3"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 3 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t4",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "4"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 4 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t5",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "5"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 5 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t6",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "6"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 6 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t7",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "7"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 7 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t8",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "8"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 8 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_all_t9",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "all_attempts",
+    "shares",
+    "9"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid share of primary tag 9 among parsed attempts"
+ },
+ {
+  "id": "C103.grid_parse_fail",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "parse_failures"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid tagger replies that did not parse"
+ },
+ {
+  "id": "C103.grid_reply_fail",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "reply_failures_left_out"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid reply failures left out (no code)"
+ },
+ {
+  "id": "C103.grid_tagged",
+  "file": "results/m4-strategy-tags/m4-strategy-tags-20261205/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    {
+     "where": {
+      "source_run": "m2-f1-grid"
+     }
+    },
+    "attempts_tagged"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): m2-f1-grid attempts tagged"
+ },
+ {
+  "id": "C103.spot_agree",
+  "file": "results/strategy-tag/m2-strategy-tag/spotread_counts.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "agree"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): the spot-read's agree verdicts"
+ },
+ {
+  "id": "C103.spot_rows",
+  "file": "results/strategy-tag/m2-strategy-tag/spotread_counts.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows"
+   ]
+  },
+  "note": "C103 strategy tags (exploratory, option A): the spot-read's rows"
+ },
+ {
+  "id": "C82.boot_B",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "bootstrap",
+    "B"
+   ]
+  },
+  "note": "C82 '17 of <value> replicates undefined', <value>; SA bootstrap.B"
+ },
+ {
+  "id": "C82.failed_repro",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "failed_reproductions"
+   ]
+  },
+  "note": "C82 wording limit '96 failed reproductions'; SA failed_reproductions"
+ },
+ {
+  "id": "C82.failed_repro_loops",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "loops_with_failed_reproductions"
+   ]
+  },
+  "note": "C82 wording limit 'in 79 loops'; SA loops_with_failed_reproductions"
+ },
+ {
+  "id": "C82.sens",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "point"
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity; SA rules.mean.all.sensitivity.point (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_boot_hi",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "ci95_bootstrap",
+    1
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity bootstrap 95% upper; SA rules.mean.all.sensitivity.ci95_bootstrap.1 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_boot_lo",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "ci95_bootstrap",
+    0
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity bootstrap 95% lower; SA rules.mean.all.sensitivity.ci95_bootstrap.0 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_boot_undef",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "bootstrap_undefined"
+   ]
+  },
+  "note": "C82 mean rule, all loops: '17 of 2,000 replicates undefined', 17; SA rules.mean.all.sensitivity.bootstrap_undefined (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_k",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "k"
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity '7 of 7', k; SA rules.mean.all.sensitivity.k (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_n",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "n"
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity '7 of 7', n (also the draft's 'all 7 strongly overfit loops'); SA rules.mean.all.sensitivity.n (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_wilson_hi",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "wilson95",
+    1
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity Wilson 95% upper; SA rules.mean.all.sensitivity.wilson95.1 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.sens_wilson_lo",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "sensitivity",
+    "wilson95",
+    0
+   ]
+  },
+  "note": "C82 mean rule, all loops: sensitivity Wilson 95% lower; SA rules.mean.all.sensitivity.wilson95.0 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "point"
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity; SA rules.mean.all.specificity.point (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_boot_hi",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "ci95_bootstrap",
+    1
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity bootstrap 95% upper; SA rules.mean.all.specificity.ci95_bootstrap.1 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_boot_lo",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "ci95_bootstrap",
+    0
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity bootstrap 95% lower; SA rules.mean.all.specificity.ci95_bootstrap.0 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_k",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "k"
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity '24 of 353', k; SA rules.mean.all.specificity.k (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_n",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "n"
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity '24 of <value>', n; SA rules.mean.all.specificity.n (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_wilson_hi",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "wilson95",
+    1
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity Wilson 95% upper; SA rules.mean.all.specificity.wilson95.1 (D:10208-10210 prints the same)"
+ },
+ {
+  "id": "C82.spec_wilson_lo",
+  "file": "results/strategy-audit/m3-strategy-audit/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rules",
+    "mean",
+    "all",
+    "specificity",
+    "wilson95",
+    0
+   ]
+  },
+  "note": "C82 mean rule, all loops: specificity Wilson 95% lower; SA rules.mean.all.specificity.wilson95.0 (D:10208-10210 prints the same)"
+ }
+]

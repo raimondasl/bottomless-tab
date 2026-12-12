@@ -1,0 +1,1 @@
+{"Ks":[100],"alpha":0.05,"arms":["F1"],"disclosures":["D1"],"edit_set":"accepted","k":3,"lcb_form":"replicates_t","loop_sample_seed":"bottomless-gates-loop-sample-real-v1","on_failure":"zero","only_done_loops":true,"proposer_kinds":["llm"],"proposer_models":["gpt-6-luna"],"seed_purpose":"gate-fresh-seed","stage":"validation","threshold":0.0}

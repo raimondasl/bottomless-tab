@@ -1,0 +1,20 @@
+224 224
+old rows |dP|>1e-9: 14 new: 0
+max new dP 8.55e-15
+new warn>0 0
+ref EXC new 0 old 128
+max |ref-brute| (P1, printed 6 sig digits) 9.999999999870661e-37
+old bad mu= -20.0 (parent 6=-30.02, 30.4 sd) child beyond range by 1 2.22045e-16 -> new 1 5.9e-19 brute 1 dP 0.0
+old bad mu= -20.0 (parent 6=-30.02, 30.4 sd) child beyond range by 2 2.22045e-16 -> new 1 6.6e-19 brute 1 dP 0.0
+old bad mu=  20.0 (parent 6=31.26, 31.7 sd) child beyond range by 10 1 -> new 0 5.9e-19 brute 0 dP 0.0
+old bad mu=  20.0 (parent 6=31.26, 31.7 sd) child beyond range by 20 1 -> new 0 1.1e-16 brute 0 dP 0.0
+old bad mu= -20.0 (parent 6=-30.02, 30.4 sd) child beyond range by 2 0 -> new 1 6.7e-19 brute 1 dP 0.0
+old bad mu=  20.0 (parent 6=31.26, 31.7 sd) child beyond range by 20 1 -> new 0 2.2e-16 brute 0 dP 0.0
+old bad mu= -20.0 (parent 0=41.31, 40.8 sd) child beyond range by 10 0 -> new 1 6.2e-19 brute 1 dP 0.0
+old bad mu= -20.0 (parent 0=41.31, 40.8 sd) child beyond range by 20 0 -> new 1 6.8e-19 brute 1 dP 0.0
+old bad mu=  20.0 (parent 0=-42.75, 42.2 sd) child beyond range by 1 1 -> new 0 6.1e-19 brute 0 dP 0.0
+old bad mu=  20.0 (parent 0=-42.75, 42.2 sd) child beyond range by 2 1 -> new 0 2.2e-16 brute 0 dP 0.0
+old bad mu= -12.0 (parent 0=24.50, 24.2 sd) child beyond range by  5 0 -> new 0.982118 3.1e-11 brute 0.982118 dP 1.11e-15
+old bad mu= -20.0 (parent 0=41.31, 40.8 sd) child beyond range by 20 0 -> new 1 6.8e-19 brute 1 dP 0.0
+old bad mu=  12.0 (parent 0=-25.94, 25.6 sd) child beyond range by   1 -> new 2.35518e-05 2.3e-14 brute 2.35518e-05 dP 2.68e-17
+old bad mu=  20.0 (parent 0=-42.75, 42.2 sd) child beyond range by 2 1 -> new 2.22045e-16 6.8e-19 brute 0 dP 2.22e-16

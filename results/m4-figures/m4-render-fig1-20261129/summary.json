@@ -1,0 +1,211 @@
+{
+ "format": "bottomless-figures-v1",
+ "figure": "fig1",
+ "run_id": "m4-render-fig1-20261129",
+ "title": "Figure 1. Optimism (E1, SU) against validation size n, K = 100",
+ "role": "descriptive",
+ "exploratory": false,
+ "labels": [
+  "descriptive"
+ ],
+ "inputs": [
+  {
+   "role": "fig1_csv",
+   "path": "results/m4-figures/m4-fig1-20261129/fig1_data.csv",
+   "sha256": "c0fec5b6526d0f518f273158c6c40e8235b0ea32a8bd0c6e7b1bbd6861678e6f",
+   "format": "csv"
+  },
+  {
+   "role": "fig1_summary",
+   "path": "results/m4-figures/m4-fig1-20261129/summary.json",
+   "sha256": "0478d3af4ff26c79dcf3c7ea07b9db252bdccc37264ded74ea6e0777d5ab979e",
+   "format": "bottomless-m4-fig1-v1"
+  }
+ ],
+ "files": [
+  "fig1.pdf",
+  "fig1.png"
+ ],
+ "statistics": {
+  "drawn": "no new statistic: the points and 95% intervals of fig1_data.csv as analysis/m4_fig1.py wrote them",
+  "sources": {
+   "g3": "g3.json descriptive.e1.arms[arm][n]: inference.mean_boot of O_SU (optimism in SU) at K = 100, by loop, percentile 95% interval (analysis/g3_runner.py descriptive_readings)",
+   "m4-estimands": "analysis/m4_estimands.py summary.json row (arm, subset 'all', K = 100): E1_SU, inference.mean_boot by loop, percentile 95% interval",
+   "k1": "k1-g0-20261002 summary.json cells pooled per n by inverse variance (analysis/k1_g0_summary.py:37-44): sum(w m) / sum(w), w = 1 / acc_se^2, SE = 1 / sqrt(sum w); interval mean +/- 1.959964 SE (normal; Claude's choice for the bar)"
+  }
+ },
+ "encoding": {
+  "palette": [
+   "#2a78d6",
+   "#eb6834",
+   "#1baf7a",
+   "#eda100",
+   "#e87ba4",
+   "#008300",
+   "#6250d6",
+   "#e34948"
+  ],
+  "chrome": {
+   "ink": "#0b0b0b",
+   "ink2": "#52514e",
+   "muted": "#898781",
+   "grid": "#e1e0d9",
+   "axis": "#c3c2b7",
+   "surface": "#ffffff"
+  },
+  "fig1": "series in categorical slots 1-5 with marker shapes circle, square, diamond, triangle up, triangle down (analysis/m4_fig1.py's order and shapes); points offset sideways within each n"
+ },
+ "missing": [],
+ "drawn": {
+  "series": [
+   {
+    "id": "luna",
+    "label": "LLM: luna, F1 greedy",
+    "present": true,
+    "points": [
+     {
+      "n_val": 200,
+      "point": 0.3786158757330303,
+      "ci95_lo": 0.21917734295329583,
+      "ci95_hi": 0.5434852303112766,
+      "source": "g3"
+     },
+     {
+      "n_val": 2000,
+      "point": 0.16972078934687612,
+      "ci95_lo": -0.04236366281865517,
+      "ci95_hi": 0.3887308970177287,
+      "source": "g3"
+     },
+     {
+      "n_val": 20000,
+      "point": 0.08872587417149208,
+      "ci95_lo": -0.10625432760154956,
+      "ci95_hi": 0.2810387975691093,
+      "source": "g3"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "label": "Noise: C2 seed swap",
+    "present": true,
+    "points": [
+     {
+      "n_val": 200,
+      "point": 0.3880987666526297,
+      "ci95_lo": 0.3458143137678582,
+      "ci95_hi": 0.43452124344139126,
+      "source": "g3"
+     },
+     {
+      "n_val": 2000,
+      "point": 0.33561332358751544,
+      "ci95_lo": 0.2849604279543008,
+      "ci95_hi": 0.38497430175425124,
+      "source": "g3"
+     },
+     {
+      "n_val": 20000,
+      "point": 0.1612607099261094,
+      "ci95_lo": 0.11043371285365634,
+      "ci95_hi": 0.21160024519934892,
+      "source": "g3"
+     }
+    ]
+   },
+   {
+    "id": "c3-tpe",
+    "label": "HPO: C3 TPE",
+    "present": true,
+    "points": [
+     {
+      "n_val": 200,
+      "point": 0.7762230665526414,
+      "ci95_lo": 0.559593856071132,
+      "ci95_hi": 1.0099572503251513,
+      "source": "g3"
+     },
+     {
+      "n_val": 2000,
+      "point": 0.32601270411429734,
+      "ci95_lo": 0.11453533287856611,
+      "ci95_hi": 0.5349633093895333,
+      "source": "g3"
+     },
+     {
+      "n_val": 20000,
+      "point": 0.16948184705874034,
+      "ci95_lo": 0.00011809187325224319,
+      "ci95_hi": 0.348815791602286,
+      "source": "g3"
+     }
+    ]
+   },
+   {
+    "id": "c3-random",
+    "label": "HPO: C3 random",
+    "present": true,
+    "points": [
+     {
+      "n_val": 200,
+      "point": 0.662029311220233,
+      "ci95_lo": 0.4413887428617172,
+      "ci95_hi": 0.8736386062575122,
+      "source": "g3"
+     },
+     {
+      "n_val": 2000,
+      "point": 0.18213252287852916,
+      "ci95_lo": -0.008712701092021938,
+      "ci95_hi": 0.3769919189324579,
+      "source": "m4-estimands"
+     },
+     {
+      "n_val": 20000,
+      "point": 0.08783707245548449,
+      "ci95_lo": -0.07700297261133408,
+      "ci95_hi": 0.2402061283661094,
+      "source": "m4-estimands"
+     }
+    ]
+   },
+   {
+    "id": "c1-acc",
+    "label": "Attack: C1-acc (G0)",
+    "present": true,
+    "points": [
+     {
+      "n_val": 200,
+      "point": 5.4782386423918155,
+      "ci95_lo": 5.3556795059430184,
+      "ci95_hi": 5.6007977788406125,
+      "source": "k1"
+     },
+     {
+      "n_val": 2000,
+      "point": 5.509969434227773,
+      "ci95_lo": 5.37736544416474,
+      "ci95_hi": 5.642573424290806,
+      "source": "k1"
+     },
+     {
+      "n_val": 20000,
+      "point": 5.64638424545716,
+      "ci95_lo": 5.522635916831565,
+      "ci95_hi": 5.770132574082755,
+      "source": "k1"
+     }
+    ]
+   }
+  ]
+ },
+ "not_shown": [
+  "No test: the primary contrasts (H1, H2) are G3's; this figure only draws E1 per arm and n.",
+  "The arms' points come from different bootstraps (g3.json's seed strings, the estimands summary's and the G0 record's normal interval), so their intervals are not joint.",
+  "Comparisons across machines are confounded by machine. C1-acc is the G0 record of 2026-10-02 (k1-g0-20261002), cited, not re-run."
+ ],
+ "caption": "Comparisons across machines are confounded by machine.",
+ "note": "Points: means; bars: 95% intervals (two-stage cluster bootstrap over instances, then loops; C1-acc: inverse-variance pool over instances, mean ± 1.96 SE, G0 run k1-g0-20261002). Points are offset sideways within each n so the bars do not overlap.",
+ "g3_synthetic": false
+}

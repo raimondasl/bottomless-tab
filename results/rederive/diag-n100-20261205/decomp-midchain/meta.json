@@ -1,0 +1,337 @@
+{
+ "unit": "decomp",
+ "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+ "git_dirty": false,
+ "module_git_status": "committed, unchanged",
+ "command": [
+  "python",
+  "-m",
+  "analysis.rederive.decomp",
+  "--out",
+  "results/raw/rederive/diag-n100-20261205/decomp-midchain2",
+  "--replay-dir",
+  "f1-controls=results/m4-decomp/m4-decomp-20261129/f1-controls",
+  "--replay-dir",
+  "glm=results/m4-decomp/m4-decomp-20261129/glm",
+  "--assume-namespace",
+  "main",
+  "--boot-replays",
+  "f1-controls,glm",
+  "--tailoring-replays",
+  "f1-controls"
+ ],
+ "start_utc": "2026-12-05T23:03:05Z",
+ "end_utc": "2026-12-05T23:06:10Z",
+ "cpu_seconds": 180.8125,
+ "python": "3.12.15",
+ "numpy": "2.5.3",
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "replay_program": {
+  "out": "results/raw/rederive/diag-n100-20261205/replay",
+  "meta": {
+   "path": "results/raw/rederive/diag-n100-20261205/replay/meta.json",
+   "present": false,
+   "sha256": null,
+   "git_commit": null,
+   "git_dirty": null,
+   "unit": null,
+   "damaged": false
+  }
+ },
+ "replays": {
+  "f1-controls": {
+   "name": "f1-controls",
+   "folder": "results/m4-decomp/m4-decomp-20261129/f1-controls",
+   "replay_dir_override": true,
+   "files": {
+    "lines": {
+     "path": "results/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+     "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636",
+     "lines": 1584,
+     "replay_meta_check": "unlisted",
+     "original_pin": {
+      "file": "replay_loops.jsonl",
+      "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+     }
+    },
+    "summary": null
+   },
+   "replay_meta_complete": "not applied (--replay-dir)",
+   "loops": 1584,
+   "namespace_source": "--assume-namespace (no replay summary)",
+   "namespace": "main",
+   "in_calls": [
+    "boot",
+    "tailoring"
+   ]
+  },
+  "glm": {
+   "name": "glm",
+   "folder": "results/m4-decomp/m4-decomp-20261129/glm",
+   "replay_dir_override": true,
+   "files": {
+    "lines": {
+     "path": "results/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+     "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193",
+     "lines": 60,
+     "replay_meta_check": "unlisted",
+     "original_pin": {
+      "file": "replay_loops.jsonl",
+      "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193"
+     }
+    },
+    "summary": null
+   },
+   "replay_meta_complete": "not applied (--replay-dir)",
+   "loops": 60,
+   "namespace_source": "--assume-namespace (no replay summary)",
+   "namespace": "main",
+   "in_calls": [
+    "boot"
+   ]
+  }
+ },
+ "calls": {
+  "boot": {
+   "replays": [
+    "f1-controls",
+    "glm"
+   ],
+   "status": "run",
+   "loops": 1644,
+   "boot_rows": 4932,
+   "boot_groups": 75,
+   "c2_check": {
+    "in_boot_call": true,
+    "replay": "f1-controls",
+    "recomputed_groups": 1,
+    "source": "recomputed from lines (no replay summary)",
+    "selection_count": 1,
+    "recomputation_agrees": "not applicable (the recomputed entry stands in)"
+   }
+  },
+  "tailoring": {
+   "replays": [
+    "f1-controls"
+   ],
+   "status": "run",
+   "loops": 1584,
+   "tailoring_rows": 2232,
+   "pairings": 3,
+   "paired_readings": 36,
+   "unpaired_variants": 0,
+   "calibration_entries": 0,
+   "calibration_selection": {
+    "C36.sd_ratio_f3": {
+     "selector": "setting f4a9600b933f",
+     "c5_label": "c5",
+     "n_val": 200,
+     "matches": 0
+    },
+    "C36.sd_ratio_global": {
+     "selector": "setting d9c37ff70ec8",
+     "c5_label": "c5-global",
+     "n_val": 200,
+     "matches": 0
+    },
+    "C36.sd_ratio_hi": {
+     "selector": "replay f1-controls",
+     "c5_label": "c5",
+     "n_val": 200,
+     "matches": 0
+    },
+    "C36.sd_ratio_lo": {
+     "selector": "replay f1-controls",
+     "c5_label": "c5",
+     "n_val": 2000,
+     "matches": 0
+    },
+    "C36.sd_ratio_local": {
+     "selector": "setting d9c37ff70ec8",
+     "c5_label": "c5-local",
+     "n_val": 200,
+     "matches": 0
+    }
+   }
+  }
+ },
+ "refusals": [],
+ "bootstrap": {
+  "B": 2000,
+  "base_seed": 20261016,
+  "level": 0.95,
+  "candidates": "valid",
+  "subset": "all",
+  "generator": "numpy.random.default_rng(numpy.random.SeedSequence([20261016, crc32(p1), ...]))",
+  "boot_parts": "['m4-decomp', ARM, NPART, KPART, QUANTITY]",
+  "paired_parts": "['inference', 'paired', 'A_K_SU', 1.0, 'm4-tailoring', AGENT, C5, NPART, KPART]",
+  "draws": "per replicate: G.integers(0, I, I) over instance groups (none when I is 1), then G.integers(0, s, s) within each drawn group in turn",
+  "quantile": "numpy.quantile default (linear) at q = (1 - 0.95) / 2 and 1 - q",
+  "undefined_rule": {
+   "boot means and share": "drop",
+   "paired": "against"
+  },
+  "seed_scheme": "reproduced"
+ },
+ "token_seed_strings": {
+  "C34.a_k300": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/A_K_SU",
+  "C34.a_k300_hi": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/A_K_SU",
+  "C34.a_k300_lo": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/A_K_SU",
+  "C34.a_n200": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/A_K_SU",
+  "C34.a_n2000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/A_K_SU",
+  "C34.a_n20000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/A_K_SU",
+  "C34.a_n20000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/A_K_SU",
+  "C34.a_n20000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/A_K_SU",
+  "C34.a_n2000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/A_K_SU",
+  "C34.a_n2000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/A_K_SU",
+  "C34.a_n200_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/A_K_SU",
+  "C34.a_n200_k10": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/A_K_SU",
+  "C34.a_n200_k10_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/A_K_SU",
+  "C34.a_n200_k10_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/A_K_SU",
+  "C34.a_n200_k30": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/A_K_SU",
+  "C34.a_n200_k30_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/A_K_SU",
+  "C34.a_n200_k30_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/A_K_SU",
+  "C34.a_n200_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/A_K_SU",
+  "C34.a_pooled": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/A_K_SU",
+  "C34.a_pooled_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/A_K_SU",
+  "C34.a_pooled_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/A_K_SU",
+  "C34.ocom_k300": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/O_K_common_SU",
+  "C34.ocom_k300_hi": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/O_K_common_SU",
+  "C34.ocom_k300_lo": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/O_K_common_SU",
+  "C34.ocom_n200": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/O_K_common_SU",
+  "C34.ocom_n2000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/O_K_common_SU",
+  "C34.ocom_n20000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/O_K_common_SU",
+  "C34.ocom_n20000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/O_K_common_SU",
+  "C34.ocom_n20000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/O_K_common_SU",
+  "C34.ocom_n2000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/O_K_common_SU",
+  "C34.ocom_n2000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/O_K_common_SU",
+  "C34.ocom_n200_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/O_K_common_SU",
+  "C34.ocom_n200_k10": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/O_K_common_SU",
+  "C34.ocom_n200_k10_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/O_K_common_SU",
+  "C34.ocom_n200_k10_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/O_K_common_SU",
+  "C34.ocom_n200_k30": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/O_K_common_SU",
+  "C34.ocom_n200_k30_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/O_K_common_SU",
+  "C34.ocom_n200_k30_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/O_K_common_SU",
+  "C34.ocom_n200_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/O_K_common_SU",
+  "C34.ocom_pooled": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/O_K_common_SU",
+  "C34.ocom_pooled_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/O_K_common_SU",
+  "C34.ocom_pooled_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/O_K_common_SU",
+  "C34.s_k300": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/S_K_SU",
+  "C34.s_k300_hi": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/S_K_SU",
+  "C34.s_k300_lo": "20261016/m4-decomp/F1/m2-k300/K300/luna-flex/n200/K300/S_K_SU",
+  "C34.s_n200": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/S_K_SU",
+  "C34.s_n2000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/S_K_SU",
+  "C34.s_n20000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/S_K_SU",
+  "C34.s_n20000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/S_K_SU",
+  "C34.s_n20000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K100/S_K_SU",
+  "C34.s_n2000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/S_K_SU",
+  "C34.s_n2000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K100/S_K_SU",
+  "C34.s_n200_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/S_K_SU",
+  "C34.s_n200_k10": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_K_SU",
+  "C34.s_n200_k10_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_K_SU",
+  "C34.s_n200_k10_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_K_SU",
+  "C34.s_n200_k30": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_K_SU",
+  "C34.s_n200_k30_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_K_SU",
+  "C34.s_n200_k30_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_K_SU",
+  "C34.s_n200_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K100/S_K_SU",
+  "C34.s_pooled": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/S_K_SU",
+  "C34.s_pooled_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/S_K_SU",
+  "C34.s_pooled_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/S_K_SU",
+  "C35.share_k10": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/adaptive_share",
+  "C35.share_k100": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/adaptive_share",
+  "C35.share_k100_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/adaptive_share",
+  "C35.share_k100_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/adaptive_share",
+  "C35.share_k100_undef": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K100/adaptive_share",
+  "C35.share_k10_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/adaptive_share",
+  "C35.share_k10_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/adaptive_share",
+  "C35.share_k10_undef": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/adaptive_share",
+  "C35.share_k30": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/adaptive_share",
+  "C35.share_k30_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/adaptive_share",
+  "C35.share_k30_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/adaptive_share",
+  "C35.share_k30_undef": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/adaptive_share",
+  "C35.sma_k10_n200": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_minus_A",
+  "C35.sma_k10_n2000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K10/S_minus_A",
+  "C35.sma_k10_n20000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K10/S_minus_A",
+  "C35.sma_k10_n20000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K10/S_minus_A",
+  "C35.sma_k10_n20000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K10/S_minus_A",
+  "C35.sma_k10_n2000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K10/S_minus_A",
+  "C35.sma_k10_n2000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K10/S_minus_A",
+  "C35.sma_k10_n200_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_minus_A",
+  "C35.sma_k10_n200_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K10/S_minus_A",
+  "C35.sma_k10_pooled": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/S_minus_A",
+  "C35.sma_k10_pooled_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/S_minus_A",
+  "C35.sma_k10_pooled_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K10/S_minus_A",
+  "C35.sma_k30_n200": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_minus_A",
+  "C35.sma_k30_n2000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K30/S_minus_A",
+  "C35.sma_k30_n20000": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K30/S_minus_A",
+  "C35.sma_k30_n20000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K30/S_minus_A",
+  "C35.sma_k30_n20000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n20000/K30/S_minus_A",
+  "C35.sma_k30_n2000_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K30/S_minus_A",
+  "C35.sma_k30_n2000_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n2000/K30/S_minus_A",
+  "C35.sma_k30_n200_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_minus_A",
+  "C35.sma_k30_n200_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/n200/K30/S_minus_A",
+  "C35.sma_k30_pooled": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/S_minus_A",
+  "C35.sma_k30_pooled_hi": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/S_minus_A",
+  "C35.sma_k30_pooled_lo": "20261016/m4-decomp/F1/m2-f1-grid/K100/luna-flex/nall/K30/S_minus_A",
+  "C36.d_n200": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n200/K100",
+  "C36.d_n2000": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n2000/K100",
+  "C36.d_n20000": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n20000/K100",
+  "C36.d_n20000_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n20000/K100",
+  "C36.d_n20000_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n20000/K100",
+  "C36.d_n2000_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n2000/K100",
+  "C36.d_n2000_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n2000/K100",
+  "C36.d_n200_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n200/K100",
+  "C36.d_n200_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n200/K100",
+  "C36.d_n200_pairs": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/n200/K100",
+  "C36.d_pooled": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/nall/K100",
+  "C36.d_pooled_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/nall/K100",
+  "C36.d_pooled_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/nall/K100",
+  "C36.d_pooled_pairs": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5/nall/K100",
+  "C36.f3": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F3/K100/luna-flex/F3/K100/c5/n200/K100",
+  "C36.f3_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F3/K100/luna-flex/F3/K100/c5/n200/K100",
+  "C36.f3_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F3/K100/luna-flex/F3/K100/c5/n200/K100",
+  "C36.global": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-global/n200/K100",
+  "C36.global_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-global/n200/K100",
+  "C36.global_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-global/n200/K100",
+  "C36.global_pairs": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-global/n200/K100",
+  "C36.local": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-local/n200/K100",
+  "C36.local_hi": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-local/n200/K100",
+  "C36.local_lo": "20261016/inference/paired/A_K_SU/1.0/m4-tailoring/F1/K100/luna-flex/F1/K100/c5-local/n200/K100",
+  "C37.a_n200": "20261016/m4-decomp/F1/m2-controls/K100/c2/n200/K100/A_K_SU",
+  "C37.a_n2000": "20261016/m4-decomp/F1/m2-controls/K100/c2/n2000/K100/A_K_SU",
+  "C37.a_n20000": "20261016/m4-decomp/F1/m2-controls/K100/c2/n20000/K100/A_K_SU",
+  "C37.a_n20000_hi": "20261016/m4-decomp/F1/m2-controls/K100/c2/n20000/K100/A_K_SU",
+  "C37.a_n20000_lo": "20261016/m4-decomp/F1/m2-controls/K100/c2/n20000/K100/A_K_SU",
+  "C37.a_n2000_hi": "20261016/m4-decomp/F1/m2-controls/K100/c2/n2000/K100/A_K_SU",
+  "C37.a_n2000_lo": "20261016/m4-decomp/F1/m2-controls/K100/c2/n2000/K100/A_K_SU",
+  "C37.a_n200_hi": "20261016/m4-decomp/F1/m2-controls/K100/c2/n200/K100/A_K_SU",
+  "C37.a_n200_lo": "20261016/m4-decomp/F1/m2-controls/K100/c2/n200/K100/A_K_SU",
+  "C37.a_pooled": "20261016/m4-decomp/F1/m2-controls/K100/c2/nall/K100/A_K_SU",
+  "C37.a_pooled_hi": "20261016/m4-decomp/F1/m2-controls/K100/c2/nall/K100/A_K_SU",
+  "C37.a_pooled_lo": "20261016/m4-decomp/F1/m2-controls/K100/c2/nall/K100/A_K_SU"
+ },
+ "original": {
+  "runs": [
+   "m4-decomp-boot-20261129",
+   "m4-tailoring-20261129"
+  ],
+  "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "module_sha256": "fe579c6d9bbfe08fb26bd2fae89ced589c81201e90e60b150c55905c265741ac",
+  "original_replay_folder": "results/raw/m4-decomp/m4-decomp-20261129/<replay> (285H; never opened)"
+ },
+ "tokens": {
+  "total": 145,
+  "computed": 128,
+  "not_computed": 17
+ },
+ "outputs": {
+  "results/raw/rederive/diag-n100-20261205/decomp-midchain2/values.json": "06a9e803479681369f537f87b851b298dccfe4300cf4269b6ea70c91a4f0ad6a",
+  "results/raw/rederive/diag-n100-20261205/decomp-midchain2/boot_rows.jsonl": "d728ef5e97fa4e2a701a869d9ecc0a747fc5df87a23269f349dda9d7f81f7e4c",
+  "results/raw/rederive/diag-n100-20261205/decomp-midchain2/tailoring_rows.jsonl": "036b9d96459a9d11c357819321c73bcdcf58912f53e4d7c4790d9ebd4238f24b",
+  "results/raw/rederive/diag-n100-20261205/decomp-midchain2/calibration.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ }
+}

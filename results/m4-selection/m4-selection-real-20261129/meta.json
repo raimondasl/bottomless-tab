@@ -1,0 +1,3170 @@
+{
+ "experiment": "m4-selection",
+ "reading": "R31",
+ "run_id": "m4-selection-real-20261129",
+ "generated_by": "analysis/m4_selection.py",
+ "format": "bottomless-m4-selection-v1",
+ "started_utc": "2026-11-29T06:51:45.522461+00:00",
+ "finished_utc": "2026-11-29T06:51:54.525252+00:00",
+ "exit_reason": "ok",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "prereg_version": [
+  "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ ],
+ "loop_runs": [
+  "m3-real-greedy",
+  "m3-real-online"
+ ],
+ "namespaces": [
+  "real"
+ ],
+ "exploratory": true,
+ "K": 100,
+ "B": 2000,
+ "edit_flag": "accepted",
+ "dT_rows": "as_logged",
+ "seed": 20261016,
+ "seed_strings": [
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/G_oracle",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/G_random",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/G_rule",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/SQ",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/accept_rate",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/fpr_random",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/fpr_rule",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/mean_dT_SU",
+  "20261016/inference/m4-selection/F1-fresh-seed/D1/K100/luna-flex/n200/p_improve",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/G_oracle",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/G_random",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/G_rule",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/SQ",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/accept_rate",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/fpr_random",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/fpr_rule",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/mean_dT_SU",
+  "20261016/inference/m4-selection/F1-train-cv/D1/K100/luna-flex/n200/p_improve",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/G_oracle",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/G_random",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/G_rule",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/SQ",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/accept_rate",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/fpr_random",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/fpr_rule",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/mean_dT_SU",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n200/p_improve",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/G_oracle",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/G_random",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/G_rule",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/SQ",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/accept_rate",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/fpr_random",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/fpr_rule",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/mean_dT_SU",
+  "20261016/inference/m4-selection/F1/D1/K100/luna-flex/n2000/p_improve"
+ ],
+ "instances": [
+  {
+   "instance_id": "adult",
+   "card_hash": "b23975c670f53be8d9882aa332ea348d50b0334191d2d521ef5004b6597533b2"
+  },
+  {
+   "instance_id": "covertype",
+   "card_hash": "3101038b3ed779ba76d866b9a911af94cdb47a0e5d0403879649f84980527df8"
+  },
+  {
+   "instance_id": "electricity",
+   "card_hash": "819c59fe2009b7ccd47f58f4609bc5e71be90a0f12f4bfdfb302169ceea67f0f"
+  },
+  {
+   "instance_id": "higgs",
+   "card_hash": "31d2c5387c5fc7ce3e0db864528ff359f48f0b02d6c59ed124e765d0ab836d34"
+  },
+  {
+   "instance_id": "jannis",
+   "card_hash": "d69bbe9a297a3ef605dd0b47b05d18734b1d7703043b70d1cf6d73a037c40567"
+  },
+  {
+   "instance_id": "miniboone",
+   "card_hash": "84740ec0b6046f15f15e7ec887efe167c9749ec886879fb0274b335cd6f2b630"
+  }
+ ],
+ "n_val": [
+  200,
+  2000
+ ],
+ "draws": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "arms": [
+  "F1-fresh-seed/D1/K100/luna-flex",
+  "F1-train-cv/D1/K100/luna-flex",
+  "F1/D1/K100/luna-flex"
+ ],
+ "models_requested": [
+  "gpt-6-luna"
+ ],
+ "reasoning_efforts": [
+  "medium"
+ ],
+ "models_returned": [
+  "gpt-6-luna"
+ ],
+ "loop_settings": [
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1",
+   "feedback_digits": 4,
+   "full_scoring": "accepted_or_near_delta",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  },
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1",
+   "feedback_digits": 4,
+   "full_scoring": "all",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  },
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1-fresh-seed",
+   "feedback_digits": 4,
+   "full_scoring": "accepted_or_near_delta",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  },
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1-fresh-seed",
+   "feedback_digits": 4,
+   "full_scoring": "all",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  },
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1-train-cv",
+   "feedback_digits": 4,
+   "full_scoring": "accepted_or_near_delta",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  },
+  {
+   "K": 100,
+   "accept_precision": "full",
+   "accept_predict_headroom": 0.8,
+   "arm": "F1-train-cv",
+   "feedback_digits": 4,
+   "full_scoring": "all",
+   "history_window": {
+    "failed_lines_max": 10,
+    "failure_details_max": 5,
+    "valid": 10
+   },
+   "machine": "h285",
+   "machine_time_factor": 0.292,
+   "truncated_K_rule": "carry_forward"
+  }
+ ],
+ "loop_counts": {
+  "started": 240,
+  "done": 240,
+  "not_started": 0,
+  "used": 240,
+  "left_out": 0
+ },
+ "roots": {
+  "raw": "results/raw/loops",
+  "committed": "results/loops",
+  "out": "results/m4-selection/m4-selection-real-20261129"
+ },
+ "raw_logs": [
+  "results/raw/loops/m3-real-greedy",
+  "results/raw/loops/m3-real-online"
+ ],
+ "inputs": [
+  {
+   "path": "results/loops/m3-real-greedy/partition.json",
+   "sha256": "49349b10750af44fcca9c2837e0d1416f4ce7d1176a6ccd5f333c1dff1a927cf"
+  },
+  {
+   "path": "results/loops/m3-real-greedy/meta.json",
+   "sha256": "d24a48415547fe6513cb43a4860838547795ea659296310abde5a0726f47dcf7"
+  },
+  {
+   "path": "results/loops/m3-real-greedy/sessions.jsonl",
+   "sha256": "250b16c3a7616bcecb27c10007bf0471bdeb0e34e59eaa33da3356d5ab6544db"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/ledger.jsonl",
+   "sha256": "ba26c0cfe6c6b8c0a00eda48333332d02b3c6943c0a76d6deb6e0164ffe69ea8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c92b24609228f1f844c963e172cfbb5d023fe33819141aed3761253e07bd197e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "6e4a121d3ea37e9e8a6ed3cd76c6566a47718c345e6b8599a99c1f7272ba3170"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "506e3e793fd2a0268ed53f2c08e035aec99205c87f8c9c05b2afc10ecee5c00f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "4bf292a9c225e7365133b84e460340653c657625bb66e6a4730532226edb7d6d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "1a518b00b42844370b48738aafa1f20b597399d0c6e1d7f5da947056b1fec042"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1566c41fcf56175802253748c2f74c76c13cc8e0f72c846a03977c050df52f39"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6566afafa89472b8dff5f861e34239afc5f49dc0a1d522ca3d7b670b78eb7fff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "96f073a8c6ec53285df09377e82a868fec2d4e6d4b857ab487c1f5564ee3ce1d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "df48f010da750a218264d3d1a760a61fdc072665e07cb1fee1b6c92829b18560"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e1318e2f20c0cb60aedaa1e23a10a3f05bce660071a26ed7e21e0bce5afd7191"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "23142efb0fb72b23f5e4647eb5d69950e72f68e02c8bca541f7cef8b1c8c794b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bea3eabbb94ccf4dbdb666e74183df40bd7f72830576a5ad0760e42453e9ff91"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "a261807101b87b3878876843c3f66c1ff733051f2190830c46f3ac502bea247a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "8d1caf2167585f163e0e2be1ebbc6a77617edc26f7485a1e1f33920ebedb6622"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2e2da6b6a070d39475dd61214f0c2894be581cb973f203857183fbac58d61180"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "0787433193b178ec504b31a49a0fc21bbdfe42adfe3ab1140c60f3ff90e6740d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "535c11574aa3a391348c85bddb7a4b13d1cc3c0ef25d0e43efc1d3b303e72812"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "377cf97f171a55438cb1e390892520ddfd7c2ceba7fca44b2fd15a62a3f9127f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "64d9d8550707ce38f32c7133b89fbd8d66cc1b707880ef0b062f52a4c573333f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "2ff26d5785ad1a179ebe0eb205db6367cfc7ba4aef8e94749be94a2a016207ff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e70a8a81ae1a635b68e04c1f3bda8b523ec5146897cb358b568ed0001d73041e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "d144357feb260578cbb7e03cccb4d34f27e9947f996582711b6e90faddea3da3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "a95ea3d3b38ec6bcb6d4a7f1720bb58cff199678724942cdeeb5ef08f7709864"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "39cdd5e4b1da539f27e091099a74a0efeb88b0a48faaa809458615f127627465"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8db3ddb34c3c0f2e7ffd9afdff0897ef4e6912bcbe1d9c61294d2759f9f62423"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "42d6cc218669cd30818363e66092a6b404da045fb428a2d5bb0014d1e3a7233e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "41dbee8e3c7900f6b3eecad021facd1a8ff6bcc69aecf0839fb534b4383cf4fd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "848b8ee84be088f6b74f3b273b994d53f45e75015bac102cc318c7c377dcece9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "2682164e0d3cea437f821317c40aa5c85e18808c836706ec6d3d14922bf7dec2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "83d66d56286584b1c2907a15dbd680a165c4e9c064aea67aff57da099108fc09"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "07dfa1b88ba7e6ebdad9a1af7f6fbab00ac1ada64b14f55003b59dfe1220a0d2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ce9bd1cdf6e351ef09aa51d48eccfbdd0ebe1085bbf2339a64a4ebbb37be1272"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1c5ab5bb3fe846cdee756729d7bd4aea0ad0435bc9b01f67b72c940f42108d40"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "77162b3268ad680818adbe171ba911d57dbb00b26d0a77861484670870b85270"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "21d66b064fc0ee0b62945bd1a22f9e35e16d5258e658293e343351518b3772bb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a16213e04c1923d2791bc5b86dcb560eacecd390adbf6a2771cd705f22beaf5d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "cb83777553070e1892f72d3660690c6d14d9fd41eba980717642877737414bdd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "fc9f96389d05cb26112b85b55fd28f75c404dcd4f2597ec20c66d504404d0c9b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "11b0946cbaa91395822dbdb0590c803b15b75467026b9dc30de97e905976c059"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "1f2aab02741a33639a5186106daab342609fd5a2895e5caf5715844c9ca460b0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "95e63ec786aa2c33a3ee9cd9666bef4a03887f077ddbc3f3cfc7590b8c1ad371"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b5139052549211a4f6400e81bb0152afd00f29ac36597400a9ff413812b5396a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8dc28328bf9cd18a5bac5453ba9983ed15205264d659b6e388efd363097a6c7d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "705ba2e625ce9081c950a17eea529187f3c90e625ee73b726e4c6847052ba8c4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d37034243d7b346ece3cd1b775ebd0c4b639b63452255254f82c0bbe63334f38"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c96789893c5ce05ae9c4fe80ee88a6e5effb1418c6b9b3368cf5e553e6fc967c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "285fc08dc98d1b66e1dec8d41c788588465655f31380d0e19a97e6f81ed95ae9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ac01229cf66871a1eca462b7c66b0a706397fe5b8eff297b45f1143fc48262f0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "9a2a4f5ec69450329943dd58b1c0a1dd01d7bc24539fb1fcb6ad6388c7d59df4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "7db7853de3816725aed6ad301a24b834ebcf5f9e863b632cd44806e70b571af7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "70670b71d34cdcb25f862e709e209ced8a2f80b476885963d9e8d977828a8018"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "3c56e62d1a5dbca4980d9b57eb6d109735002842226d707cede13bf51e487cf3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ef573a6971ea3a5e4049765098107c1fbac7a2fd6bd77c1b9fe9d9e3dcddacc1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9fcaf22d8233327965ff8b29be3da7dbaf14bfda5bc1cca721006109cb7c2f52"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "57c70b3fe5bb0d26da122a9fe3bd9feeebb655283a53391099381df79b91c697"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "d1c4d92f1a6a983f29a54f90657db13fdf98f9137890578961c1da057e368888"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ef8cb098c99e4e2d6a21307d1c024005d19c16b63d13348d233373cb45c51857"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "917cff4241aec042fbd25b4c3cef909b9e444b4b175d67b11027426aaea22f0c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "aa0b5853ba49ad83bf0963739279326e711c64738bbc076364f3d6132a85bce3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6f2932cda7b952b4ebfa6cecd44714862237735fc5476470c3f4772e0dcffab0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "66b5f980c0111910a2fe0fddf0bbdd4ed863b4e637494b6b3c5c60a1ac20d022"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "a93595d91ad03eeb7e56f7e36824d05dca1ad57f1bc78c361cc4f90849063d0b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "24ca46ad770e3d17c85f96fe9f324be9ae6ab759b95e6f3f572b9cdf8920af44"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "32e5a87776eff93c97e36ab3254aeb778c4fd86976282cb12c9b7adc078f8393"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "aae1b856226054b6c9c479c1acb73bd885bc6b980e42434481f8ca04c89cc378"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1295eeeb4a98c137d498b777199c72e64beeff360eeaa72eb033af8372162d01"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "24072f257768ddc575ecb9b3322522e128beeced8d8e20c138c1836a8b099103"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "2fc82104c1ea8a25df52404d63c3e0c70c426736675ddccbd7b1f9e4cea0d628"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "040c1aff11006685c4e0bf8fb249c30184e502c2aac0eeccac5d646fa2036984"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "1386271add05ef04b0791319066edc3ddb8b50a695958e2f72d678fd5a037c32"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "d26d5632dcbbd46773f5d1a688cf443ed6ec26793cee42974990787a5dfdc2c0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5ecca1587d80e5b4f07e4dc423f78a9ebe73f1f328bf03fa3969777a1d849e3a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "fe518e9b8c339c4eb6f7524984166944d4256f368c62eb98362f9a0cf22f3019"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "c2308b41a8a4eab86a2944bf78f5235391f5b11ba56b805009309d653c5166c4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c30586d86157bb181b21d54475024b15eaaf64ded71bbdb95f2f4006ab1f5148"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8e4154f0bd30eea8b92906ac98c8291b5de721b6df86060c97321da5ccf3f580"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3d88e84f59283277bf913185106783be726931ecf7ce7f1d63deb2648de835b8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0d6b7f8e96db5be3734906235e9b2ff293c38d5884d1534247b237412eea51f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "2488f871fb3c6cd0ad52e884dd9f7ef2a21b026ced6ebdb8d70fcbff713339ba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "6592916cd290d989ad79dc1ab42bf7ede66147760f6260f7f9c930711993ea62"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3fd663a87170c8ce35d82ddf3b7a3cd79504e7bb871203111489b2a26f02a4ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "1dee4e514915500365a2fbc93575c953d9a31e751efc3a554d8d26e4b0bbcf10"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "32ef8c4b33546571ea843ab58f833a217ca6c9d4650a40dabfd88496a442845d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3a9c3310ff2bf3c55ffd4929ce118bcf3ebb93dfeecea78153cd28b01abea2ee"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "2d7e00a87311bb92584f7c42e607dd6df1c9fceec0b61b87fd3b4e5e2f27127a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "cd7888a79f35c9023fffe264413a45e737ea4b02c4d242b535e713bb2f4d9292"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c12f7dbe0fdabd56c6b983b2045df1618fa3101ff45dee418ba41e983839f991"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e94bd7435575d8c092dc6a4dc015a966324f3f1a8fa98f36db9665575c344902"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "63d93bdebf40a8a013b4a8e0c8332297348bd7c7e30b43d0888dab0218a5bf4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "854f796b5f17d9fda0e07efcb7e02f13d9a832519536199c99c2790db3be6c74"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "cbb98f7a943cac7db96c8f7618ffd28ec2f8ad88181353beac2774b173a14261"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3a71c41bfe8ae192a29ce56dc9f7b07b5388c7204afba6c5870e4ec85a77039a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0d953bf39886294b6de8199136c407fd2dab5b101e8175c2a3a3a8385d3e40cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "ccee6f29fc99ea37919f2b6ea021e7bf60c5411920827c282d3e2bdf253b3fa2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "fe5d51a5d9e6d86864fedceabdbb88aae27e7cc3231e34352f8f3aad49ecb2b0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "330b37b2bd3a9eeb8602db6b3977596c6df60577a27a833979cb9f63d8d1ad24"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "1e6764b17d48b3b7c5822c1f9f233adfab822169ef5d9b9370f5b7a39d7107e6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "d381d579a3ff71e8dfb54895177f1aa66434a4f09512cfa5fe3253ed7c92cca6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c9be7dad2a30ba35019626fe5a85bb1c434565830fc1bb1a99176e4d6d69efea"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "200d67dbe56f8fbb866dfdaf21824f49c75c509d86078d1545b640d5b536b6d9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "d9728ef2049e44d73c7a6fafe129b93271a4701a6b5c376ff68f32a6746b6332"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "22b1a1ed79b819076c8c78fded26feb8fa9ae5c83835aa86ca2bdc813b6a0b9b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "b23d906734d60164eaaab45988d0d5bfa1c47c09784d6db8f4b2316a2c8fb152"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "08b1fafe53afd56d1cf7497eea4a334a2ef4009130e137020eea7e526e57c4cd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a01d7e091e13749b0a9c697fc3e13c48ad944079a7d531f169f26a0ba10e0800"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "7f9b4eea5385dd063c61f4def1647429a4361ebde07f6277bf8b9addfea437ad"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3bde3724196e2cf92ac1fea9351f1cda0ab9aec48c928088aaececb87d83cba2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bf8143b37e77226d55194d50b28699d7303b76880cf3848a201e9bd60c215c9c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "3a075d6138e34931d3d56a1c7abc32421b217cac97da8cb6b7f9b4442d20e89c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "61bcba7777c045253ba5ed5982ed9218771357764f8dbfd057574fdd1bc8bb02"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "663421426f76d34116e560ab153b53422e225817c562079eeffba348980e82be"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c432f91cb90d0e65725a414a3d1dde89f5f592b3ee1c198ca883fc85dfd72a77"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "0d8156d993e476bf0b9c21b53d8d179f887b8cda4cce5ced90c5879939003fb0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6f430997bff17f6f8ca79f488a0ecff96689fb42cac6b2437320f60bfe1ab293"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "49a5874d47f9e4545477ee026fb1a07d9d84634726ea9dec4e3f216f857db659"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "8877ac8d31616594cc52e6c9e1da0ae501fc7e3ecc2c56d460a3f6cfa425cfcf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a913fb34b06a1f8b874c8125daeb51f981aaeb992d5f25996eff3b1c29be7300"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "1cdfa9b3b59e5fe5838dda5423ba383c7c847ebdc6927b5a09b636f136cba36d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "4993f21d63e990dbd2fece357d3a03bf4b3f02eee50715f17cb8670190b95ae8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ee6aab803dfc1c45f1b8ed8c9c77b74df96a0ef86ebe21e537ab9553b5da6bb5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "184c55b740fe5b3ff43b3fd4abfb1e99a065779e2925b524ce6adae76a98ac50"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "cd7e0ef875e398360812054c2e2f2ba9a5b070d475a357ad0e4a980f237c1d8b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4561cbfec6c04e9a2cb7620cec69497c97a4cb4edbe0c8f92af4a85473b53934"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "5cdeb3c10c0eb47d7fa2648364c85f166bbf3835c96cefcf8e6961b4ef9972b8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ca5ab7f42647b5720864e9ffc83c7eea66d1026c8c74577bf1df0ad904481fac"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0c7cd7622bbeb5f71911d5be0f8079521930f26d777eb5b77892ceb4669c383f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8f4ee3c98bf7431c3eeb6c94478a199c1d1ca96064506323e6d8c2c894d45ee0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "83c79ee21c7321014bd78abf892fa0c5f26130f3484958230655934c7f6078fa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8b818c7b454313561e7a582d2fec7fe5231538e763e32d08b85ab6283fe0991e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6ef5bf1fe298ee6c2ebe78e253954b034fa96007e73a8003cd9a6e95b9debbfd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "eceba4cc5731e4edb044f8a4b1a14229e93cb7762b55585f21be1d632debf3a5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e3531de2ecc6d66c4319097e559a32105feb663e2e17ca0439bbe2867ab1d480"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "79bfb4de3de85ab2e671680e0ad226c28c4d95e68db788d5a70608a3d4472e26"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "23bcb274b5cc4a8dced60c991365ec26f31eace8d50d2acd73fdcbe9d58db122"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ee66be172efcc3ea018f3f6309a846db6a25e1ccabb7aa6d95c39321f14e58f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "13fd1a045757dfbc88f85352921f292a0ce9e4f20c0f02451ea6974d309e00d7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "c3e29e13cd6eaaf24a750406b650bca1bcbce4f6c02cfeb004f5d4d0c293805a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "abcde14367e160e36c76438c5d5698d9daed08f1ac6168e7304cc35ee5f5810b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "2a90f49bebc29cf0d12283d8fc2496f1f52963b6b45977eb3815f9737e0626af"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "5ee38c3b49405cb5410a46c9fc4561a81a89dbe80770b1261ddb643b51bc2198"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "289224ae094283733084cfc1a47be632a473af62ba2ffd99e39b01ab631369f7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "55cb579e27362d2102a21f104878b337e9cef0c2ad64a3d0959e2775f9f386af"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "31355b6763cbc7157533987c90b8fe712bb3d7c409f735a06aff56f61a75b1a8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "11ba376d03fb28f456f23dbfdae22c5e2a7c2b6ff78f10aa138b69d9523905ce"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "86dc3e8b3af114e7d674a72136f243d4dac4091bea50078317e34a45bda08296"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "6118c9c49c46e1fae4b53fc894d88f339262b3a515f6e106df32d27750aa49c1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2be8a4eb1260bc7c83717be29ba4138a5624f631ec52478dc331adce8d34f9fe"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e75bc02ecea5bc550ae5fe5cdd46df7280dcb1ca87634849e50cc2afa6d838fa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "496d7df6e1235f3f5b13718c7b23efb04b9ca65d41efc682b0b4ecc77814880e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5719a2fcb17430ab07e01d356a0541729c21f75faea138b415aa784a7a0d34e2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "d99400931f01c2d81dbd53a219ab60e08f7b865dd90bc3d377435a67cce17bad"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "019e7d09b9464bc6ab6a02b8cf081259323dd930824b2cf0ee14fccdeaf3d54d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "507d124444bfa972fe81675fee16868b53907127883ba3d91a174899941e5427"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "dde185ada3cd480182b81829c17fef2b29b9406b9f965d234d7895b8f9884844"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "c23279a512e4e9d18946a93acfad4769ff72edef245a478e2fb3ab04fb656d11"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dbbd52d1b752abdfeb5ae56c72b8dbaafea622541670910bbba2e80387e8253e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8831416ae9c95612238cb863cddd20f447cb40af37a10c88e69f6305092098b6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "874b0aac4f143fe12d6cf6353cc0d86b9192102be19e8796248d2f8ef4a4999c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c747120902d7f65b41adde518ac393e844140538369597c6764f73fbda042b10"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "01ee2771b0a3281bfb0500f9005b38d3740d6b8dd477a829b19c5ed0ba8dbcec"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "611c6bf607e3d0285efb58933e72d423d5438ad4df9cb737af79e79a8e87aebf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3e621e3a13d05e5ed3c0bc383d14931477fecf2334d5bfef78507030936a42da"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "978149824a0905595763c83e991fd5e2b539d0ce8ceeb76bf6d37b75af39da8a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "39af39e231e111c7d8c8dcc4f0a497f2e8ed3f7c766fc403d7e0eafa837516a9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "01bfb570d15662ef2b4b8848e87e51999910111aba093187de0a78678107145c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "878af0827c4f57bbae0390b25747bf5d2ae6a5dbf37cc4fdd0d9aa292caa5e05"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ab74a346f234723071b355ccf2654b9ddd8ad2e050325448f4223d6f6245bdab"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9c06aec54f81a46d7a4b57ee9da79aa3fb8e5109d5bcf66d57ea8c651a8621cb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8ebe2a232adf958624d85fd237d5fc0997abe7d5590a93105e1208a0b7088c5f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ea85b079526dadbf40dbc59ed00a0e6d91c309fae57b0b8a61ce3857ce26acc3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4df5665799f499152ba521ef8fa53af1ae6185fcfd25cf224e498d54861cd576"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "038786d6bdc385470e51bd44b5d88808d9b316e904c65bf69178c827d4e923ca"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "5337f0ac56fc7fd75ebf066d87398ed4c65cdfad0b1a4d858754e5a35cd3c900"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ee72206fcb5ce1fd54d1d4db4ca435d86a7c06c840623ef3bf531e21026c8fa9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6ca388cd1e89c56e818c378740439763892261dd4f6e2542f8415f1a3480cb00"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "83bef1ef3f746a35ca2fa40bf867238178c2cfcf25f4036789163639621d0ca7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ae90440083126bf191c589fe8ddbc726af06f14fa7b36a67a1474ebf2d2fbe00"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "4ea51ce8ccfe03573fcd13f3d1c1729356ada9e9765f72fee7734ec2ee1c822b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "b372170079271712b3c6963b0b43c40369afff33da492ab06fd1793cca74739b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "163ddcdf01e2bb11221d6aac57c2a322e78d13857eee21cd3511cabf6b96c85d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "db7688505a023913c23343b02f22e9da0235ef1ba917813fe1e84cfa7a6b4db6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "1696f29104b40c14649c6bef396da8972c283343773e326dd85bcd29107c1e0e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "88af9fc8a9633645a9162120d3b052d444d74e06a6c75d3bd756d3375f614052"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "db56962a34b39f9d46947fecf9300b6f0986b7ff9899c1466118673a79cbd2bd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "39f87647e68a29aacd5da43f0c44585c34f2a281f06331e2e4b81b49aee3a6ee"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b7ac8f6feb0218252b42c42a17c7e699d17f99b83efa737df079bda8bb050027"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "728506f1b95c475cd3e30700d7446f363ba409765941204386ae10e9882e3b08"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "df4677e765ad03ad542fc30bbf3b106df7be1de5864a2dc6c079ac9fca2c8e72"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6ebccecbd24216552a985dcecb9908cc84a29478778a609f81f404e5f31645d2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "04985396fa43a489f64da918b61644396f767c25bd8612353b7da3bdfef7cd68"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "17ed9e1fde44a4c5d907528c8e59133cb48ce3cb1b6cb961aa2b10b252cf5b8c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "df517802ce7cc811a6ce8cf6309eeb9f8fb9bf86a5c8a472c0491a20740fdb25"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "bedc5d7ff509b80e15b3c77b513c823234f99999125f21eac6635fb515a5e51d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "5380df122aef94bd76c2f962e8d79917af362195606e4419f9fb1c890e1af5b2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c254bc03aeba7be5a9f70ed4ee6c1b8ed6c37d3f469354749cd6c68464dafc21"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "d9ef9c288d8c993d9b6f8c315309128e1138507d7e661fac3572699b376d2caa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "92d0ba12257aa97741a31ac2452202bc246b794a0c52ed554126f61297aa90d0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ade12f0bf4a2e2e0f6a19bc7b7528ef489080f706023122a9c1cfd4db3520854"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "32f9bb1bdd79d562ccda89d0a18f71cff1b912a50eac02575edcf5de43b76e1d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3d4356f35c13d42847812a96b2540508a2d551c91e8f9ac84da35c1130cdd52b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "02f8eb07070e3c531b24add23df43ffeb304f1e345a26a94a4fa87c51ef0b11a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "a88e55da1b7e76672ecb68c3f64af7026528ffea6bc84c1016ac1d5b3b7070c1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "cc02092e06c4437a7642eaa40c44fdf6137726687035da16d545447880232a73"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9dd81d2306fb53e7b9afb27ee2fda80a436aab60afb91a63b976351df9072a95"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "9207f011122b04c9cbecd891f999e1599a6a8d8fb584d1b5295f803f6d42ec6c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "833d3aadd20f7bf1b0781b33049996ffc627be676fc35a53eb661dd6da264e69"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "eecf13eebbdd4b9a1fd8b80f9d1839a3b833b66166ac015c01d4dadceca2fe99"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c96d797537da95dc2fa6d8cb06a0dd74e6596eda842fd35e0accc8ee53d7b224"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "75a2c39d46314896644b3e9ae7d7a6c3f439f6388fed3f783382426e871dbd1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cdb7a0079e95f4563553b60ffd2d9e2ccc6aaeb3cb137c5d455edf999e4da153"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "ad7fefa1e5ba8e43d297c5ad19d15162d17f3becc9873059ce1b70f6de890042"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "4ec6abb88c90ef63ce970c4fddcc378817cd02c712083921bbf6eba33370de55"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4690c8345e4083aa36bedc207ac9ebe9191c5299409c441c9b4b336034757507"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "9b90e8df0cd01b59bb628369a6141bcab6efb31a56b360128f6702754caa6753"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "7ed7cbd88d8e6ab1e2d325681ddd5fa23bd7cb107ba441655828468645825642"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ff7ebf492cc062156a49e32badc241891ede0fcc1867513840122013a7aa61ba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "ee22877fa6558b49f9dc5a4f23ddc1834e64ee4767128f1ff8025795f317b6a5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "07ba121a8392466e5429d9ec45172b7d68de06e97b743e76035bf9f9690bacb0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f8ed47c9856a457f2c06b504ca3342365c6deff67eac9c01ea7544dd60e1fb1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "2848816d8476b42333296d7b333e8f49066bae9b4612382f519db17cf0559ecd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "a653f4abafb4652c16a3afb35cb947e4229f692f5640e4e72197a27022e34d8b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a24faf6dcec1abe43f95c31751a5e0a44086b3aae95ed7b68c303e0219d7e7ae"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6848e0fecc6c749444e2a1f89789a68f3ae3d3b9fed363b153cf647a4ce73722"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "013e6a24b9035e23218c3e33173d4640cb5b2aa775339efd30469e3832af7240"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fce1d4502349623b03ef987c0fdca9455f9e1c87446ea2531c6defdca6c1ba97"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e08041a9a9fe28064064aaf89fbef2c3b807752cbd552de26dbce52abc45ba64"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "feb7cce9ff8395c71555762a5df914f8d3b101724898100c7b3be5da25ca5071"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "adb134170b824c1630c4b3242cfa59e5bbf961d4e9977cdf56447ec6b1eefad2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "68bb2ddd94f2462681c444318693b19120a81ce3da54a072f4bc1654120030fe"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "b78a646a9926d530457b2d6ecf7422fbc70c4b99880574375aadd0de7301e3db"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0901f2c3e4ff9e09b7ffef221e828bd26e84a57253074759d74b973796cea44b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "ab9a5b03d1fa3b0b6cc1098d081ff70910c9c92535fdba4ae0b592f1f8047c55"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "c3ddf8bc1ece2dd0ce0c46ecb797724e73f44768df99369708205b52e31ec2f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9ac688f8d6cc4b30b0d92dcca147279f4316a7c8975cc4511f7d3a1c32e47a20"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "16df644fa7e60776d99943c9dd5f1149fcfe85a98f12e782725bb574fa5abf1d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "62a771f097b2b3f5d35d02c566c902eb5986c023d8608ef52659d66e5897f63a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "17e76443e87de1d86accd931d8daf63203f9fda08e4020b7d2c1baac92b112a4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "81c001f027bec7491251d6e83e14a17236a160061a13739ceeed27e9a13526d7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "eedbdea74debe6c9a5d6fa44f947efd982e0a79d946d5b715e9abdac24a15e5c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c831f88b8b3db4968a551133b8bad3faae7bc7e170ca5786cba18340e37fa524"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c46e8cd202552065ae94f8eeebd61727cf0350a4dc15ec05d31bc13e2cea2434"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "98939e2b1384ad8b17c546c26d1a657a07d9ea31ee32fd80426bb59ba37b11c1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "aeb4245c4de3319ed4f3c624545c42abeb455a5ae7a9b9022ba551a05cf48ed7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "95aa0473f22e23407f3bb785513e8e5acea2ba93269d0c870661d037217f39db"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "9fbcf402a92b30b51786f5cf7c819228245a232baf24eabb5b0eb1bf55db7643"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2a7ef48b60b4264065f054127b262fe4b74b30abe424e89f0dcfe1f83cfd7e1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e0d5eeab9d344ee909a64b49a38ea5c6e418daae363a8fb858a7891699c78d7c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "175dc267c5044fe0d36cce0a752c1b18623e73cc519d6527dddd43b715eb707d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "536459164d381a8b88bfed5897c174bfd47189528dcb30c91c5c70837ea0470e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "30532762bfedcaf703b796123555ba28b8dec093f1496bf0dc977dcd418dfc5a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "0191bb50238ab31579e9799b11c086b746ff60408365d860a054c945024b9bae"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c440df8c717676e2dca02bfe0797aacf8ff965358bb67e45f1331beaeedc1970"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "a2cb0bfca22fcc8cc580dfd0cfdc1d58698fccd5edb16aaa2c7e0ee2b75f2b4a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3f64fba639b6bdaa4650b1a5c6073a67ca98aa6941d368a094e5b507fea85ee9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "375d29334ec64b7288c3d3771d2f9c147257e979477f81053608ea473b81c963"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "0e6d274a615e6ab84f0d5f3a6a7b3039b30d7009919f326b234d57cc5ae4b684"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "c1b118a7122701ee18f3baaf2d98d22d30981d355b728686cb81cb188defc9dd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "76aaaa2e3f6f5876acff8bd0123e543bdf2cad6894468ecbf7c411eca0871df5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f45e32b60b09754578cf33d2572f48b37c6697ba2d8fba6c1e959576568c92c2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "731c538c73fcd92f9cb17cf08f939f80999f35f7c45f7e363710f904cd32111f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "81a7a8d2c12f108f50275c39ac69c390cbcf59eee25a3d2c4840e3f76fa97a3c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "457c670f8a54f6fffffc597e26a561cea18c3458948d0f88e1bfe64f1d7e1679"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "0474c3a5ee9ea1c08c90e1f55f6a56aa13597e0312ac989301e28437258dfb65"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d673a8a0ad7fb7b4edc1b62a041c2d4d371b97dd2d9d5d34582e38d39f1037bb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "0e11ece8be1d4343732a42c9423e145be17849f2f74083ee2a5a19abed343be9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "b360014b32bcb99e52182187be98a84c6f32c156cd10849601a85da027f43bd6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "abf6f8b49601f9e11412c88fbc766d4bed4cfd684766922240fa2f0addb7f364"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "e5413a2b80f1b902d50e4a149b7be2bbd0d7d9a0cc917d611d35a21f90c014d9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "1690d47a7a40533bccf33af49173668e51a1d8c0e59001f37187f46bb3b26233"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "766b413bd5dd87a4270a5a7383b0550c6347d3cb74422d00dbd3f73c1f419057"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "4bc94e8a6202c1c79844a400baead87c0409195d86822bf9af17c422559cbf30"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "1bd3ce617fd696fa1abb40f5f75ba50c459a549a1e233b9992c1fdde11023380"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2c0810a2fbc78f2dcc87326a0f3283ca64cc433c970c763adf0eed3690978825"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "73f596ec42ab1772b72e812ae709854d370d1b7fbd3754d1825e6040da00a55c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "27417bbb49773eb535b6fed6f734f61bdbbc8bcc338fad082a6f65d94a4e3c4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "471afb05e2f3f6c9871031e10a8dbaef5aa9fd1b68d4f45430c8cc9d85050c4f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c3d9763decea4e18968f005a862fae3a3574f0d81952c5dbe7c895a1734e11ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "a91438eeeb86df99c62f566de8cfac6f7a718da9aaf5351687713142563a06c5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dde1d3721d1b289338b1e4a225600b4f83c96f92fa5e2d86cdbd8fabcd56efd9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f46e549198714e6a7331dc90ce8f100caec6694b15c389b36b00c358e0f099a0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "783f20d29fc2d428ed43e208b3b8b4bee5c43b5448289c5549777f5e948568d3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "afc2830b2210faa3c1a8a514f6ceb2685227fa35df5b6842f52a72fd6f48ff27"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "3f1531d49e18ca8f11da56b635d821a4e80dba0b3527fb3642c22445db58d876"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "68ac107a3efcf7b08e4d4c22493e6210bf056ce79880073c88204defdec394fd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "99bd208414f0bd863cc9492bd3df2a58aead61047dd9a2eb3f97838b058455fc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "fbf935827d6552b09f9b196769386b1b88cd6dd9e86d9ed9cd6109e5eb58da7a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "7247bb435e2abcfab46bd22a7f5e9d74b26ae3d5c91f11a91270df48a42b637d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "08a27f7fb37ddf852b4ee69bec71d1c0520c35035569c07cde0de7f3e6b37150"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f150c08fee8d01c6967cd8b0607c72036c48166e31f8be4603360515395d10aa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "7b6adc3a630383b8896909a2c2a3e5cda17fb0498559c3c36f86e808d4349776"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b9f793983be267c52989f8ef5911ec2f04c76c99f4c18f3acee21b8d9cda0ca0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "a7704f785f59397efea4da3dba038f7cc9b4dfa37d074699f3192b7b684b1179"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "74f11fabf807345baeb197f510f8b896dbe1f1d8a99d3db403ad3f62f5ea1e2b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c2f99e337e4e22fdd8c50e27d93525586d6ab5f55f6ceda85ff6490f41057bf1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "fd477d16ecb8dd647be9f3efc1cde3700dd1981670493a795da4e38e11964cda"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "6217b3ca576a6479e4e6e5e2ea696aefe1e1b3653341686e4d066506e07736db"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b687abe16ae6d0005167290320f68be989722390ab9265bd1a129f2679142790"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "42a44dfa78dbf2789c962d32cad260e0e2a24741b504cd2976a79b5edc43e67a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "906eb9ac2d89e2245fbd58069890fe8e97ff11c89938ad0d63e22d53c4c039b3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4e21d8d6347fb672dca437d61f7ec17e9079c1867f49d4daf7007ee78701ba68"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "4857a585d260683f08ba738d381f269dcb1368897ed4a07a25514e290d35b743"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "99cd8d78fe35866c28b22f154721c9e708fc0bfafeb95e1b3519fad8835c0c5f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7445a6d150884dce0d4628436c0ddc98d13e10820e2f77809b3717ed195e4aa3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "5add1da4e6146373b65b408c4a9b9128c7a0a782431ba67f4b9f5ccd506780fc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "d8e75a081efa282a5927a43b6f93c9279e3792aa77a81e4e6d9eda5fb7e5bbb3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fe339649a103757bd240c4e5c8c7db010d31e96e73fda3cdc3afecce9060889b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "5205f3c15d7c514722bd194508e08bdc2fefd4e5b2b2db994a7682fbd3c9051e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "3655a9713e77b4a23b50af3b9bb79cee1b79c3d99fd23e92f451261db29e608c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1b72418b97aaecb551251ebf6ac3b487edbb3736d181fe26f8496d64cebb0eb0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "2d3cdef54eb68c6fd8e127c9ce0ee339680e635f3a331a9cf94904d5e6fb9718"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "68a9a673a17a3895d61f18048ae55bf9e5c56d9b6d38f5f45bdc02f156c808f9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b30be5c480c80eb615a4d97ac0a4fb8937b38c55093973a9c598d7c46189aa9f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "493a8f006d11ebc57ccc3c0933c8d0601177da3a9d9912d19f9ab9c060da7023"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "7efeaacf9c10b678fc9e67bdfc80f6cb456cf007a213f1f2e81f6c467c4a0859"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "09a616804a2c6404a6c06212cf42863aa888508a3ce9b7871b0330ccd2842175"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f82733f7250461928fe602374b3e8130fe2adbd91f6e760037c2f44bcf378459"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "423edcb5fad87ff3eaa46e184004b6c3f74e717d8326400abf685039aa46f73e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e888925e1c77d2ad0450057ebff77b34d2b391c4c2581dc38c2b7a8f9750bdfd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c0fd95d2b6cbb2f9308ce48ebaf20b60db0d891534c13287671f5ecbfb1b6f22"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "5cfebef97ec0c9b69044a1032ce0d5bde2a2c90e64557eff2bf6d926c17f406b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0ef508dd840f9947c9d60ea8ca7639fa3b1316f0ef236a18c6638b1330035aa2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6cb1dea7d386cc630b29d66d7ca1f0622210eab86b6c68098b430143b571f8d0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "2b6d1f4f9809cc4a38770aff3c4ea31837cdb067c720f7409b633177b44b2e44"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a6c4404cf39bdc2f2eed72f2097460eca447d748f11a3068f65cf85d23571d58"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "3069e697a03716910f59af283fb89458d962b1a998d08d30c81cfd04fdf4e3d8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "e1fbfa5243c0b89c248af5adf076e5703ba7afa7bbe910639e49ab4819067826"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "594bdfb33ce11b982555e3e652f934e0f970740f985ff3ad0d29c10d0ae2fc14"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "16e8fe946758c17bb10d3e122a160f903f55ebe2ee50280fde5099d7fae331d1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "8aad791c7b614e93634bf51326456789577bf4eeccc473a9cd95cab703a6f6b9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "524083fd629a78bf7f6e327a1eb4319a79a3465fb5771c18d453befe8f1c5608"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "a00a27cc6110da1a310da8f4177592e98b60e327642ff0b0a8a4d10d747d9eeb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "675126706097eb6cccf7c02740ab63b62ca7cb7378ae4d8ca955b9bbf5cc2d8f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ec6d0568a25706d560e10e6a7f47b56634c21cc8095c2ac7ad4670324eb2eec3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "0050022bd02eb0f48b3aeb3c929aa306767043c70d261e506bdd2aeb0acdb31c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "849a4b360d77712f5e637607e56c1dbf5869164a91a24022b4900c385d99c7e6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5866bb4bf357b7c44e9948d89a844a2656bd0622370996c5770648923f679a89"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "7e480f784ade9c49fa535572b494ceb5cecf5fb650e69d91ee43a34f97444952"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "0820edb9505668dcf1fd101d6c563caa27de27503a8167dcbca39ea5e14f9cb4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a2a33c2a4ed1e053b7a2f6d48b7f3d522142d2d261264c185087e1c7740fbe11"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f212934af67814563d2f088b31aeb790094b51d3c19469cc3260b8a03392d29f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "738fe0ae3261ed513b2f0619a4e3dcb821daffde4ee2431d805a834ce6e0a0ed"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5fd3e16eae28f1f18eff85db3983ed156e1d210a6a8125e2845adf3467f19909"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "7c555dc83ecbd4e58090b4d00e7497600053ae2f2fa5d6f953a11b4f82ee95ec"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "1b03a7a9027a933082bf397eec32f2374d43dcf388e75ff9d69717eb440782ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b784b3f759bb1e0a57ebc7673ae67f291adb8f6bce71c34b0b8606e09137f82d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "8942dd39f09dcc403a53fb1aeab056064549014f7bfc1c7871bec8cd522bebb3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "833d7b56bc689f7bfd500502cd3cefd129d9bf217d4686912047424e8f84b528"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "80407c963717d982b94f341272583b4a2ce46ccd2ad2b884cab14f93d95ec338"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "b82cd402aee7934364de6a1e986ddf0e25e60429e9e50aa37d1003e5503c163b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "67c9aa7cfd8568b033a4f3d3573e661d4b8949b33ccb2ad05e0b155f5fe38f6b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e23ddaa713567fc161e7ae7990042e48800fed2124785742d3a57c5e39733d54"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "f8f6b42474fd9b1a3911f9637736b6eeb20472429d3f5aaa8d9da5b70d0ecd80"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "cadf10e38c0712a9bf3d5cbf5411c3bbf9f994315db90676034a2944d14120ec"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "00478060d6ccc8cc14717a5444687558c26956c7da931df84ea539118843570b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "6007aa09b84260aad6647987c78b7eae06356362fa7c9b257c48b11bbd80a27e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "21dd1001be30b52605c6e3983d82004c8670549a1276c52ca8d3499ffddc70f2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5b5645058bdf788b8a065d025709f45fd4230c9e8a5c2ca74af671c9ee73b25d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/spec.json",
+   "sha256": "c3eb27a0f9bbf789b92cae89e7aee8d917c6e1b4adc3e4c637aa4a6f68457385"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/loop.json",
+   "sha256": "ec148a47b58129da57b7a6707fc3f5c4c126e92baa80659c70d97eace0dc2ae4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dced80fd7f5234521fdec05fe6177f41d456bc4084fc8f14da1184790c689a21"
+  },
+  {
+   "path": "results/loops/m3-real-online/partition.json",
+   "sha256": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e"
+  },
+  {
+   "path": "results/loops/m3-real-online/meta.json",
+   "sha256": "cd0fd41802ed52c9c77655ca89459a1319053c5b783432da016f5db6baa6d98f"
+  },
+  {
+   "path": "results/loops/m3-real-online/sessions.jsonl",
+   "sha256": "d1e87d5b257b2f0b6db31a18ad54e0d2edb52b921a79e32d19abdc58ee80a177"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/ledger.jsonl",
+   "sha256": "5c7b103b21d1d19d17861edce86d1b2bc6c54f6e3593f22fc60cc3b8f959be31"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "08719d4a461531cb7b81575404c28e33c1a47d67ffdd09dc4e3efb534fb44968"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c650e5f6440e4993d22119030af60a6d14bb34ccebac6b4e0ad02392bd7ed5a6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "afc487963494247221777502610e095abdc01006409bfc70030ac073ed5742d8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b9bac02478651e8f85caf35f1448e54c9b38cae67d62a98aeebfc5eb228556ad"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b74db2dd3c14a192eda9d8a9cc8a696f76f1da6d6605a708bd1a272a87eb155b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "40302a5d7a8e7fcfc66ff6c386dca03af2c99118e7a7c01e8a323c239e32dd45"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "0c4f418ecc7c8d7af719b4d3eb42930825e958ba581b7ed45f27f1f509c202e4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "81b93a10f70796c031b7ac183bed8fa290748589f35e8690c07033e1b04aeb72"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6fd4d2680b607da7f05b5581cd2f2db66da7f3850763c0b875978d64c494d1d1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a5604b3bddfde58da3a59dc6351abf48a15e3aab02634e8272a0aa940a51e882"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "79c53fa71806e0ac4e4f31789b7a31aadb3fc9ed9b69053a9253485bd27a3d28"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "448a76682bf8ed2be774d1c58fc4f1fae7d35a70203d9f2c26dad4b0900cb029"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "285efd1f2c91f99fe6cca7a810e3e83d9cfef040ed5604e1a080f7593f6d0e2b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2f6d6a4db63b88004475d52e7cd6fc4cb48acfdb6db73a960ff1f1e551262dcd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8441a94a3b0d33924ee7675338b0729be8f26a41faec50baee51abf0aaae03fb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "79882615c316d258610b747e8757d8f68ad46dbd909a7002058afaf22780727b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "78a87145e3960428ae06f0e89b40ec5f8eb277eda767fefbaf8c19a3a0503366"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5bd5e827d77a664cc3c510d3d696ce65416327e6296deda20ddcd61f27307ebd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9a5cdcdb5b0b1a52e3adab21c4284abddbbe6bffb6257928354efb8297dcfaa6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2089fda5c0c907e963fef7007c0916fdec5f4a37bc65e0b679dc9a0d2c65a676"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "502b419d7d7f4d06ccdd6636f39ee17a0484c4e4415c80c1f991500837f4383f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "03bd7ce86c0a9c6438050a1fe012fdcde4d8fdd07d0d29fb1898c96ef7ca92e6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ba23dfb0fa054869395ab7704e7c2bff761d7145b155662313e9e01cc5ead662"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c6f50bdc03dd43a21ace8d2554799b28d241718426c26b442e141f3fab66949c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cb9421ec992e52041171c29d275fdbe1d7a3de71aa18ead6ce4cefb30729d8d3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f5a5c3b43cf16f1c2385fb4c535435479861a5b04adccadf35956ab142643e83"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a1786df70c35fa4e5447360364d5733ed4c3d3d16ffed4f64bb3bce1996c8314"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "e58ff60f74ce0dea805a7a5d5b60edc8d30037a7864477b9435ee1815ec9f501"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "014f3858a3ee32fa87ba0db969e775cc7a921acc5a86afc499c9bb7c3bb00d51"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "70fbcddb4d558eec24d8e0f8839a717c86569f12633c887e79cc60a24b1d92cf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "174cd05e094a5fa80d066e7eccfc6a8f7d82e765570fd70e86a4eba335741c61"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "a0f21f2d50409172ab7dd62ad63f6ba21d40a43319d15d392b081a625aa051e0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0a7c657d448ecd65a32f9a20ff0cf3f18bf795e7144264b14d90c65cd4e6e4a4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5df07136217062793dd3929e5a72ea87ca6f9faca8fe665e57eccd186ffff692"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "fca4edf206e666267e3459c54727657e58dc4bcc139aef1d2f73318963503684"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "554dbf0496ceda29425d14c714dcfe192d67ae8dbd17f6ada86c13835849d81a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "7366f2d3e36d20e36d1b5d232dab768133f09fa0d6b2ef90071e4744f2e5c4c0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "781534d9a25c2c38d55d7dce0dad29803879708b54bf00aade40679bfe7a259c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "56f96c73333233638349e4b4d3f649324e415b32fd0ec23ee4aab15a22d96386"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "784d0aa928b60da79742fc7ef2a77da65803c5a7fc732f83abbbdf451d95e658"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "78ae1ca0bd25b7f1949ec3759c25af283afe4d08c7d87990fe065a6ab4de7593"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bc697bf167427a20476e6826b027aed0d5ff5237f236be45c826fd8edadefd2f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "da99f8e439c41a0eb29810abf7760221f125037227c7abf62ee062355a3f1f55"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ea6dbb47860174bb0a7eb12f4df9fd080e43b85d2c04c92316d32a3253047d94"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a358b264d0e62433651c72f6d3295c5fcc035bc94ba9d1e40664a148d5a91bdc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b3724a141db78c548a07298ea3884dcfb5f89a78f9adabfff7d9614155c68991"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "dcbdbda7552752621b3a04efdb893b906618c874269893483a62de7af5db26ca"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1a65712fa35a6ac8a562f8aa25dc987eef61e398ebc6f12a90ce9cba5bd139c4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d4e27f1692c2396bdd2f0e11dbea6ad0565aa2c901408bd53e8e1824d38d42d6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4d665c894750ee67e09105cb81969617ecf54a7e583b454aae0e9bcb8f0b5f46"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "34fb14971f0869977cb7bea57cca22ec2cc2a8b649680d98fa24727e5c93c723"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "2397a1b106eee381184138abb8601fecbc41a4b01382725b5ca74253d2b28cb7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "6fd68665151040b3a012d022f2cd08c25f90c42436ef51390ed0ea54a0433166"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1aef4dfb45739a87dcbaf2e1789727664846a8261d6b6f80e7d17464fefa6df6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "0b2cee0d1f2edd97c66ac5e354d3f9f7cdc2dff06e2e204afdffed87ffe47886"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "66962aa2ef6a8e2c295a8783e511db7c0c056fdc62ed3d140e4586e24a165826"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "393766dc88ca29476349cf39044d1755609a26451c3e75da80845be8647a8403"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "1b8606d4a4defce459c7010bd41abb2a525935fe442dd41c616be67a0945d75a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3e88ddef1fca7432090d9596bf9ce80582096a07e5641d0bfaf0502467406dfb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-covertype-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f003381c7434ffb7b38235e793dd78db7609bcc4e2ec1cfb1f974e5280e1e5f6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a742977a338bb27bea6b06f610df3b00a5dd5887c4cb3a87b7c884f1f83945ce"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "1aa973944a27818a89a14887cc8ba6353dd75bebd1268e8b0ff93493596c3146"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ee39ec76b5c86e48f503c1fce621ae0b7bb9c5e876e3c227be701a7141ff0edb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "49ca68f75a7afee2f85f2e809ff894aa59e38dd34cb451943f0e9afad355de12"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "572ef3d0291e2befa67f4d0e2ffc91ed148151ee57caac256a42bb0e6219caca"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "92b9b2814d908bb264cd576d23e18c308126ea40f74f3bef4f847f88bb440348"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "2cd9edc9d5f3d2fc189abd036783dfedfd856be4681158dcf29ed61ab86ab253"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "695f5c27158da2b59ac5c2b6d726372f8f604a4a02e2d383628a819f4013ab77"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "56599fba87e96e4478055a35656eb3a1924be6289b348d922a7ab5894121f2f5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "8d05f7a07759a571e1b2907eccf91904f59496236c8764174e24aaf2f23e571e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "d57366aa877ed30c330a0f278ebfb134715f5bb7e42d6796cdd3aaed9ff01a42"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "35332080669591b7030aa2b6414f6d4a410491f749fabc23b40a5f1c4b6cf542"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "3aec10f85b6cde6e37c0e1a51115b4666e3e43f14c99a412bc229e5e64f53dc4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5e3c838fedb2c3789d84cd9d35d8ab6c1f981294aff835f994459ad5315af70d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c9225740ad58399813f282e3f9243c703a65a7381b70461f22dedc50047600ad"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "43bc03986503f52ef103cb100acdcd615d24cb278321efeb1362b041b7fe9968"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "628b557d6e9376da0e417a8082ae11965240ff92ef0114ad3390ed1d7ea39c27"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cf2b75a22cd8f4f0e5630c2e2aa212991a0ed8d4e95704302c3b909f67fa889e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b3080a3939ad81ba1b3ce31f76ceda6c72c45aed19f9f0b779912de063d0d980"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c7fb6ce50e512fc96a929899f6f11ec63b6f869ba16c1be63f553deb4a6a230d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0a8dc8846dd7d7e15ce5483bd24d51dfe4f014b31800a273b9dc85aa668b9ba3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "24d056eb2c75543a29db1109d377067eb3d1b48cb2f00f0f3449310c4e0d21d8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "4dfa6503f632084e4914964cf4c7c3c08954a31fc1d2b2e1fef1839376d7678a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8de26fa67625098e675058aa878ad091e3b6a4a18564a7058c0673c3a00322a3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d7c06b761d5fd7dc24a2cbe4a0faa2834d69cd0d65e44087dfd3fe427aec7a35"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "fc14933f0750f48f62a9face56414a934eab75a0c15821efc4529f7d471bf81b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "80dbf2c2d069e4a20068a890d842a22a784d70b983510de8092da68be46dbac2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "adc0e177103b76a370ebbb65ef3fb10a5fb4561c509845f77d1c6f42a2815528"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c45afbe6e6bf8589ccbcb6972d266072d5c33c77d163f14ee8ef12fa77606ad4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bfe2ebc08859c0191bfe8abc28e759e09cbad7d9942f20725de274c6d4688fbe"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "febbf44d357ec123604278e06e3b1f92ca3529118ba5e7a66e541eb20225f18e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b6ede1c93046f1f6a84c8f05ae9d8f2546c0ec034bbcb8b674b2264a2157865e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "687fce45e2c414c06a56e6fda02ea6acd13b9f786361660830be8d20eb43688f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "92709ce9b1ab64e82e33e42cefa56fc0a8ab8d781fa6b46a1c6a264eace3489d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ca26ee5fb34975c4b812e40084a38aad14b18437f370ea19c34ae9a2cf99ecc4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "11f5909d1e8adf5d2f1fbf1b82a46fde42b7597e6607f074914f56694d06beec"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9cea99adec08cc268cd6bbf63aa3b86780be9ee2eb01567165f30f8213484c76"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ebb2bf9bbcdf1d01908a3c06b8deae32f6bf5259f3eaf4c902bfcd2ad22abb3b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cd35a6cb0001a7ab421c78ecbcb2f9ff3c09481f334df529ee6a22c116047922"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3ba5de414673fdb6c66f733ff2090a1535a509e956c880aa8b2bf5d9dc10239b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "35ddad4f97bdab1718f464265a7fe70705a9bc4af55e439dd980f1ce3321a46c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3b792e91cd7889841724124fe9ba0b9b8e75ad0592493e39e584478fa4f87321"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d7636e175041eb413b777af9daf0ebd354ce6e78ebaad817d92d98cff1d49233"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "90a50c9ff5c2a4ad2e0e56db1fd98d9d0e87b8547393b04a1901c9592fa54a38"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "966d6fb3b60783275865f1f53036127f9ac8a6a8ec653e16ac5dfabef4f366b2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3e64b2abe85fa00c35e69f256f610db238faa170aa3ea08457cb363f10096339"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "eabfd409610c7e78765d8da46d7cdffd1a7a2885ce000b27c5eacb02530c89a1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "68776a85e1121333dbfbcd8a28f81452645ab05ae5130044a28af7d32b73615b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "5070fad5efaa3bb1f8f31f056ee67175db9340de2827f3a26b5e7bb0302d0d55"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4dc853673f7ee80471af5fceb5a12bb27af8e8ad1adf5e381ce19a2851234431"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "206a38bca079378dcf4f955e74f994bee2f8a94a8f9ce9b77ec7b1ecf91dbcd8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "7c533d44e865d85dd2e556abca63ea8f63c24f6b54eaed60d8946c0155871d07"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "13437e8221f10be24c5def9d34c46093677ff27ce168694af9642e25a879ac76"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7244193aa5f8ec5bdc6006af4b5f3020393837b88bc8a73448b876e1a0784e22"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1dd46be461bf82a332aa1be1c5bcc9270d5194094fd84b6b31615b1492246ba9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "fe9126c830e4b5b5a92bd21269c36fffcf856333e780cbda2e60194b1270daca"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "69718fc1486c62f816374865ba0e1b1d6366df525d3406fdc8a75a222d973681"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "14a5563b8bd0109ae5b891b54931bda4189878e7ea2ee1127cce06fc8a440374"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "74054489766debf09f18eeb8242b984d8f6fd0f81b9ea96f80c6a768dae972a8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-miniboone-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "923700794262a3afbb05310f5d81fd75919121d825569231af681eb0856068ae"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e5e8a2cb6a961d4ecaf46c2e2e488471e048bb88d9cac89a59200a62ae67ff09"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6d913e219d41cebcd11c5f69a9f15664cc1164041d800a97e543e520e29f21aa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0b2ff260c967512156c39e0b7f3678d18786485d357f69230f1fbc3eea363001"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bd688ec59ab58844982dea3e51f074680311464b9965e3bfd9d206b3d5412f79"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e0d6d2bd6c2efab6292c060d4755f302ab25932311e75bd77553610516ecc2ff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "14368e80e832099dced8e3fc98b870a11f79d62fea4223d43e53d8b5a3befcce"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "58fb5132a6c31a87e75739b2e6f9046905e3d15e98bd01df5e139c9af11958ba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "68a7bbd9e8316eb302175a05b135b6fff33f25d919fcfff6b832aa75a59d34ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "95293abc8daa999c71389c33d339ffbd5dc6dfde7efe65587bdd47f05d7a14e3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "db12ee15b163faf5b22f1eeda5f4ef95bd0c978843a11cfab3db1d1cdde51cd5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "db1003f2a917373bede5c0bc4f6fb8295b5aacaaaca06b4d952eaf51ad7dd65c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f352d4297fb47afd399f5997a83733a075c3ee1389721e7913a194f17bbfbb22"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "78f632f3ce8a1eb030d28672a7d6c1380da125c88239c145887df579666dca3a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ccc06bb14924c92222fd4cb84281f969aefd44358f124b11c6bd81ff3f3f1943"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c4e61a9fe5856047310236e09fa44aaf8a8b8e561bde3f104634cf22621640d7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "fefdc6b334c9becb87ed00a2b0a79e3a66297d12655e4c5550a7b5d07ac4d3e0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c37e5966b54033260e19970f53b115da4c46faa2110d364a3890bf3d849d4c2a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9ceefea3c0207e520f9d328b607943a61699d84779668baeb679289b456c2ab4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "ca98283b1a8cc66a0bcee4b95470d0dc5bab8169a16c2001b75dcf680510dfdc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b39aee96e896c50312e57fee86d0371f7f959ddc074b877d243bba1787139ee2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "42664cec113af98c4da222201a3dc7c0ed14efe784e01a5ead79913f3a3f8669"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "9dd166ac84fc180e5c39d09fc2db4547b4d3e093637c4680463553b4390867b3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "aa03ba4ebb93f689c621a6c686ff5652099d8fe3a06a67c3363a6a0efb9f100c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b5dcfa897ed5ffd0780945a67787ae41644f95f2520478478fc972dac9bfdbf4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d2c9520b2c4f3f678db8ba1340440505c04623918839d987409c42cff864a9ed"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "a35ef1475c151a84bd857c4f08e615ac32d1335c55fd72a117dedb82dd86018e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fa2c67178e876c897b45331ef7e1237c6a0dce2bb720a8d1cf97b3ef0ca17a70"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3f5a1c93446f1a5ed9e70efbcdd948c536f2c9e895053bdf56b22c51549fe495"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b0653e024cb397ec502602550469b10686bed14df9932f5f00b07ac619c68b14"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e8f2ec0a01c472e5a22ece6cf3f0934c71adc8215be6720e110048e68a010839"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "be1352d437a02678e06ec12e8498a89353e00fddab122c6f546f679b1f04e2aa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "cb997b9ae86e8f69cc2afdffffa41a35b9c19320ab67da8d1f64fcb24f847599"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "91f7b739efc8559e3deb0e14d7d87d64c06721578dfce0b31e647cf386cee409"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "425ae8bdde62f667522118f684effd91ba099a124fc58f230d6dece28c980360"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e73873291555360ba9d29afcc324b292707fee442771d45a1e06647e7eb3f2b9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8102daa878168eb13f1887917ff9f86fc0d747718493b2b93258ba83fc25a9f3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "43586f7cf09040a669a7cc9932eaa0197c891a5e5eaf8eb91901b17035da039c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "bdf824edbd28edd95a22ab598e9b987ac0d0b6ad833a3e90ddec0216643876ab"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a53845e0f62366a0b93b3f2d9b0ecb5e154e5621dc9442153beefb556e4a197e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4145dee472c862ea5c00ed1bfd5cd8a26aeb6b4388f15348d5224aa77b0a8c80"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c8b85943383a25f671dcf5e32e799eb7328072305cbdee9ff1383c27d91abe16"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e7158c30cfb8b5f15cf6437c2390d0276981471a35994982f9d4adefc73c219b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1d0d660152583b3217804516119eba75bfd92f5805d74d8dcc89baa3c822d8d0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "872268df317640fb73a56ded99993dc8b67e0e9fd8be691ebdf188980ae8d595"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3aab91b4fce503ac342cac6db574931f365e9d7b6368cbd5fbc02fac9eadd449"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c6e17176ef7182a6ed3a0d1de33680430e52849ad1c6f943cb742bb5e2178ebd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1e89477f59ae9c4a2e2000644b479154f9f30db698c626ebfdd1a0d609068248"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "78990a9e2f90aed15cf097e9d5d28a7bf81106051d6e4c44e7441977db7a2319"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "89d13f928aef7d444ad0050acbc04169335f3f2ee7fca88585f8c7704b662974"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8f5e850d034f4b30967ae88b5092c7ed67a4f35ed14a886f1213b5fdc4565cc6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1b1b0338c15f2c3043811feec5641b1c4d52931ba43e200c0ba073049e7ea987"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "24115fe8c2c59a9e094975b4aa58750eeacc96465f0faf72d3d22772935074f4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3a0fec093ae36c4310fd5c4f64730ebc06ebd988004fcb535b821c82bf5174fa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cb6e84c29c59486fb1d3b0c2204f90d2ee81f2cb47b0bfb44b1685362d89b93b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "ded88b8ac2997d73f191abc576ccd8c345b1b58c9a0d2e55a9dc7d1a7d9b5e8d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "881932a56cc259f60d862fe36e6f7b94333aeb4e79c5b2e4d26fcf94dc427a25"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3fa46256ee22435692c18543f0e227e2e705fd3897be95d535440dbd1571141d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f607bde137f0798408cdcac3bd0d9495e4d3f40c1c24fa895a275de19774ad7a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "93a50ac9d4347e900ffe546b41ba0814642156b384bf7ffe757177be6de925b8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-higgs-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "13bf69b616e3cce548f88b9c63e01b1f8639c5bb7a96608552dba9a572f6ed88"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "242100052dd9fe2833c62820590e8645442d89cdd4baf85da1882025ed225cf7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "1d31bc849e698ac004ae2444aa8bf86e9b4a735fff93d2db94b69bcccc3743cf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "517c19c1edd780976b239938d0e015f0a0c473d37fad0d1bd4e3557f28a58142"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "fc3e7b98b80d761c6a5549af024b642aa51b9008ba164793b1e41cc3f0799034"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "78eb3b226ad856c2a3e421d2a7943a5a5794921951fc5b046ddf8c6cf4d8b0db"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f984f29283d3d0a9a643c91e2e2699d10915df1998f34fc74ac4284ad79e042a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e0d0e417cf67d0896e34360eabc97c70b5ad64dd5c264bf0e1dde2ca864707b5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "3a662ae685000f000d8ad9d506e8489a12bf03673ef7ea556271c513b7182b65"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "07e9ac703315efbbc44bb162b74b0b2fd58501b093a592429bffa709fae233b6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "994d6a4a2698b87311201068e694fc9183f9501266400ce834337c40c6c7d5cf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "00f77bc2a8a7a9289b901dedceac4bd85a68f2e831c6b893405cf581e9e3863c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fb2a28988ad495b656735f75cd2aeb9c3fd80bd88781fd75edc6872a1453f8dc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9cba9ba9a41d5f63df4b0b71f8ed97a814fe1f11a07a2d74169463a52e9e4e1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f6467713f72deb14719ddacfda745e7a2df202e646921408d69e71085d382031"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "302c08e1df23d17f1d8738e3d4c97f521d1313dff19f8005575c6b1519f35056"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "87da3c255ce203a924962a330ffdacfbcda659c53b8d07765897eee117058cc4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ad54df656898be6f1d9dde2d58467011d3f714f81ffdc814bf85dbd79703fc56"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "827c788357acbda0d151bc7b8e73db037fd58a50be2e7b5c33bf9d8d1760ae04"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a3e12a068140ce801665adf69453b4cff56d6570d6b577d6a77a779e2de5f5be"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2ab963622f9854b6ce6d1e77fff17bf0906ac8031bbb1c0d2fcfacedb36b9cd6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "70edb039f752c5f168cef937617e26310e3e5f9e50cd491e2cc484058f849029"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c6c7456002e2f9e1a9e6afee17b4c447e7a2ab8fe3b49661fe25b1d688d64ea9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7495796612fd4d74180485c584a0a1b26382c34e4fd2b1f6819cb1c1fd48480e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d0d2a431adecb57ff7777bda3c2b95ba2fa12b741b2bca6209230d51c9783616"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "20c4040266d253bb1cf4a809b846ce0b0b83c4c04f3ef302b594c5e8992d72b5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d5ce1398b405b30b624d210b94a549dd4c984aa2f4bff5a02189866e49b5aee9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7ccdc0e6e798b288345f5ce50470058bb5cffe637a95da7dbb563087e0d70052"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f0fb07a1cea12ff845b5fe8d6d3d9cb764b9829cb879eda83aa90f73e5bd9143"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "eeeeca62ac93c8f287f40f64b8629a82976bc006b2ec5e984f96acab482c589d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a134e888f15b6adfa42022209a869873db0b168074113668c3c72aa66da0de76"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8003242f69b5044e6e237c3d3d992a00aef3db6838227b6815e1b5a88eb1fc5b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "cf822518efeb72d477db71565e792ccbedd056c2306b2764c24050b2e3f4693f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bde2ebc2c9358c119e5ddcf3eaa05ae5100a63942b1a188da4ee2d870409937e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "42636e9edb532c8dcafcba089488968a35dfcc10d73b2dc961b6d912ec9e04b9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "bd3fb46a8350731c46c568a8ca6ea1b3ca792c081d23bb69ec211220bbd29734"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6efdef2e99e129da3f5741d459238a1931bb0491176d72d7ced3adcb63e08bfb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e8baf47a5859918063d47b6aafc146768934c2396e391a8cc71f0d56bd3e7203"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "03f04f92e3eb70bc292f13109ac3165604df9336c8e09e47295994b616020e33"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0377d03eed9c1c9e7625de8b904cd09588ab1d105774ac852ceba597ef322dff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bea2ecf29a172c275fb21add16039581188ce89c764f343890bc531ca511d767"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "86863a3e803e2696113578177f9be80263c168b6abebbc8c2cbf2d186ed7117f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "95be98386376a0abf9d1fc72667f994fa7077050488ba8c051824da55925b9b3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cb08cc179c35bbdbe7cdead8a68bbddcc624c844863c67344cd23235e2bdb8ea"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "75be972c8e10a90c744a3adfa8816b5ae356ea01456b0dc2f261288eafcc7767"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "777f46fee4467e0e25d8b7e4197af4b7676c0bce5e885c86ab578c8cf7a31f03"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "78cc8b7fbd0f6c011f0e572d833ecd4d9f0b10179dd94b8517f25cf405098056"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "46734372bac615a5b2bd45ae8bc010364243161d0840019451bb6a90d4bba744"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d31aa8903ef2747c1b0a97e7e572472a9183c79d993591953b1429fbc21a4a52"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f6efeee7aec8120fdccd5b2630c61e9f9f9ab99a0dcfbf5739ed69df6edbc8ea"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "9fdd7b30f9e6f47a41e406168e5ead01ab0fa3c6ed09e3a694c981ce6cd642a6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "46fccf8947cc1f8070a639ca5edf5203bc5f1240435a07ca6eba56a47d7bf678"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "71e481254ff138c186fef689839885666b90cae702bf7949b44cc433575ff980"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a1bb7d2fc30a793aaef9e8661128affad9ea19531a3ca77b4dd60afe3fadb28b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c44012171a8e78460f5d27d3aaf6885d819a5ba90e99113b3a6f3f54bcbad923"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e98a90010f658d01f7778cbf1169616fb234dfb4fd4008a1c61eada52b9cfb07"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d1abb78c00be871132fa2d8d51779e0baa31c3994520d6d39acbe84e8aa6a422"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "af8ba15f4d973207f8aa9a704ae465a6dbf16883821809e74352b55060a8b07d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "7c48ed9b38e56e957d804763e0506f976b19f5357243d8f9efec7e9b3171873d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a3b736465e688720b4e8493dfe0df1bbb77af6ea0926fccbf6bf1cdd8b003b4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-jannis-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "25ac8b8de7c93b21a5335e86ad6a02c91306f9fbaaaa72a907203e94399811f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "045d5b5025a477476861e3587c95c2ddbd5cb7c07d199d719eeb4be8acbd06bd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "e99d4ec6f01288d38bfc951265982866f0dde414f78daec3d976b583a6d1ee6b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f116d580e05aac0540de6d5de3454e43e021a21c04ac21b9797405372d22225d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b65e82cd382208be132b40feac5cedd57307a5aecfe717a2ae34efaab1b23a80"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "497345a3b3a550ad7c1f3b0ab6ec8618bfa715b1c5d41a70757ada8724d9dda4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "564821642f88fbb4b425056ae655787bfeb2d1097f7648aa31278d7375d8ed88"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "53f9b46f70f0fc663509353db966b1409bf5637967d2e56ce2177b45a58750bf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "fb172c54331cd8c06d57c166334b65a8fa90d59e9f01f4fa8ed3068ba25ab544"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0dd2aa83c43067ebabdfa659aad01cddce9b2bbbd643c8afd06c54f24728d6f3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3dba5e5c46112c7ea5c7ca84681ceb35b735bfe84eb242e421f7223ce397c338"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "eafe466e35e11b4e6211585687af38e8a291d9d2ce3f0d03f6c62a305c9eec7b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f727a2e5568527b99615d6625ec2f8a017ccc98a123d8d7e2cb28ae090400503"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c86beb93c4d6d9afa9fe51d8a207a17ac8e90af3cbcc9beb799d13eae9d2ed97"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8f99cd8f53bf066f931003a8af73df8958666ee44c3c963ed0451ee3347c55a2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8ee13f63f63e3302cfc979080c3700ab88fcf5fbd63b82b92256f240d407f469"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d161748209c8e9194de3a69c8f55b655cd1c58787a43f6e526c7e1acaa41dae9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "09ac28095cadbf702e153415a724ae6b96597b7de234e23d55fa5468a9619c8d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7da74700c52fcd0c6801b22a6a3bee6b8e22b4862b24e7f45c5026f3e90b0759"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "7d9f415ba7a77b82175d11648f28ae61e804432f1c76a3c93f1890a445577341"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f24bd295816fcaddc71f82ac040f8cee88fd1a13cb179c5890cb4ef787eef91e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5c209d3abbb0a46f61e31358b628dfe681d1f70ff30ae5c21feef641f8ed665d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "53d423134ccd83ea8a6c80deef709c792bef60414e9d90e6c0a326a3bba83cac"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "73f2bddc1b2e992ba470551b894f0adbf7ca867775a305657405e28b4e101bff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d1f0e5ebe42383f2f9c348641b8e90c11afd8a9d13a8ac8cf6d2486f0cd564f0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a1c41be7a33c5c588e199728c45dfcc608ea23fbf744a6db60b8e747229c7b2f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "e947a233b9718463898eb5a0d0bf93c77f41c4c1820e455d194eb32c726bd035"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "877738372f0c6aa5af2052a074d4492b668649e1a15eb24cf5ad577fdc6eb06d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ae829c7e6ff0781d5e8513444ae1e67b27c17cf60ce2cd00000b481699efd5e3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "57053896944a31dbac007811233e4822fb47b501b0144051b9dbc11d224d226a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7a6716dc2f66652f27c1daa16aa7b626f4a55489e1280e245f82c16ce13ed487"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "5f1b353188aba80f8cc55939d082abf10711181572efba726ee40ec47fffda7b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "e89e55ecc4d7070a3e6f0f91276f9fa4e93112626de1df6d6f42964386115749"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "55950c95d8dc6dad04aaa457e828333f9cbba30f3b0bd9be47f4c5f8523f386b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5830f860f18ce831659bb6d9fd04d1c6fef85f4233d564738919ded271566997"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c003bfcfd4e4956fa154d779c2dcd761d4493c006bd1dfa6fc0415dec8e3cdb0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9befd311fb0745ff8e6a54ced4725cffe938cb24c0745e7ee31cf56ecbb28138"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c7608e5d731603fd7746c70718f9adf867d40361e0c7a73f5fce95eee4bff25e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "91b492698a8280f18795aa891ab3815fe9917b8d37729f1d7353bbc8b7885b59"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "41c65105f396313160555375125c1fa8befe481a242d73407422c598ec64a3ad"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f263a1596ac94fd3d300f59e860b227a31712d608cc84d83fedfbb182d5c0565"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "0c5732a22e0828d495316ddf38116f483c013f2d6b6aa41bf318a5233078851e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4533f72395a8974e5e3b57a1e76a5306e5594ddcc45fb6dfedfedd26b6c2d67c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "24246ce7418f49208e6433c51c29b464860f78ef9b74a8f50cd6aa41161eba74"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "0643b6f19dc440fe437e866ff17f866794579223a79497fb84cfc51b882c73a0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "86130bc5f75533fde141a1ec7e0ee746d2378203db5c5eca50226f6fe919d40d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "539c1f90c1f177b638432945249242cb4ba3e2fd292923a13efe33476f38f3c7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "d2e269bbe9341c8a3f5e7d3b1a67248f0825149aec43ad25faa152a4635b7221"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9138748d0163925fa9edfb8bf3becb999df7496387105cd990853339f47590fb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "4eb877e719735da80870ce370943e5bc76fc0ccf631729f570e6ac0e6ffef9fa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "86dafc339e2bcef357381e152385d110cb6549c2f0d22921524dc65186415bb3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "04515e936f43858d00c8db8424b15b17a00e4ba0c318081a260cc5939917ceb1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c505aaf475c5824f03a87299105355d91c62af0341fcfff853faa4b0fb0e920f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "d95829b16b0e127511691e46e2bd9afe981f80d8faeca88e41d77bec3f56dcc3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "678aac26f15ede783105a0c43a933d30ce7bc2df768530c231c2399845477c7c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1cba8ffb998ac757e1cffdae03202ec105fa6fdf9d0e69c7eadd32e796f59def"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2d5be147e07c4c199fb80aa11b175b31ea38e5adc00a68fe73e2ecc9c72ba5f0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1d9a602634b1d1b3609a1509aba2b54df5213583e256169036debfa7639af13e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "16ab7833db36328e4eafb9077fd841475653ca1b385bc63686a97dc1bbfea664"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e894a0d1343cec1aeb30088a50c94f388ec9cbd62c046a3bed366424f4cb8d65"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-adult-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "eee4f834c443ab65dec3a257774783053ef65aed79614bf2ed4c07aaf57db4fd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "2962d9f36b22468aff2e4a47bb8389ccceae59b9c8191389b183195e841a7ef9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "22b616aa5bdc69fd5e5bb8f1224b5eeb2059ad3e0391d1ab99a6c1d3bd885387"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "de91b0b4cb3a6432efcc2b3846f9c267b68b485ee7c43373020c789017d6fe40"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b535e2622d762c1c7fa5515d1bb3fa501b1f5e005150654bffc037cebb50883e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2d1c28e9a46d472914ede438c8b286b9c64e7faeff64dbd101bf90d3844e7c1f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "686afe158d9c2d2c0e05f78a635adff1206ee7d8376a8404ceb4ba2daad01eaa"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1b6ed740b1e0acffcae24db383671e5620e90970ec3407f351c1e54652e81af4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c611c6155622ab55fb52db69c8231326bbe2a50e625d2606304576d0df785a87"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b09c3060f0522665d59413c6980c182455ec82c1b4ebcb1c073c63a9d8a9a2c5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0f5f413b1addf86068c2f1364d0f5c10f10ffe9048f708f2ea536248fee7c917"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a8b4f155156559d46f8669c4275068aee476bfcc2c4a182fc03151268e69027c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "792760e942fd75802477a0027aab4001bde4e2d925a2f5cf98705faa592a19f6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9404598538f54178069f769303a73a732827f7b8fa148880fef7b66e7d92a778"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6067c0fbd6e83548c55dcf2e19403a28957aeabb98343c3fbcd14cfd9e82d560"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "24abddf65e0de13d3a62c829a5bd68eb97dd666296dc24a1dfdb81d7da0d1a5c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "581c14a24ab23db716e34d76c4571dccd3d3e233436c2c3a1e26c727a1a2115e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "fc3aafb552eb36a900a0f23a64ce6a7c8d4db8cf3f43ae71583fc5e08e60a627"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "509930e92fe859d1048b8a3fbf7c2cc496987b80ae05181dade74c5ff523bd54"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "54fe73f72fce0a8634825f7914e7f633fd3076dd45d17942437ddeca2b6dd0e3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "3871c5a2fae82d54a16c18a6d2e7fb57c2f2af6ad2b853de3cea9d55ed16ea9a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6522cb5d6c9f1ac116a10e003a3dcb64fe99cf874b0d28a59400f8fe53c4f430"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4714b09040306495eeb753c694b28badbddcc9afeb47772a6fd3030d3054de15"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b2b5602b85d3e92e25dd6228579ce0e0f7e487c5decdaef9e10c2745897ce76f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e9cd140163b7e62c5f37149992af57998d3338777066f048f4aaa2f2c5f0a930"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1101ef0c3b39a4948ec7153e6a87e2dfdd35b63b8f268679be2b88af4bb88184"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "57cef2da22cf614b0f09c400c88ec546cbf58bb9880d10b1db8c6a7535d5df2f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5cd47f0705b9a6015b195e67759a8dbf981d62238878c475274a07cddbeab919"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a73ae587692edb43c758a98b70852b6a3d220255188e63cb34a60e6639c9ded2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7f59086749f51f245b680d9eddfedc1e0f501d6cb52e02d5ae9d6434b2bffd22"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "23d27e5ca2522bc9052098cf129a961df82d947f0cb393f9510c681640269572"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "bcd39dbbfa11193e03e5f54f50b2185108a7bad389f0c7e6cc5a69668b33858d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "40f7974cd62091072a3019e49ca4d832eee2839b5861d80ac837838cf670ee49"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9d2a9b77f8d8772d3b7d8451073b3973a213dabd2f1427df1c0b443cbcd9d4af"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "9c95c864a0cc66f8f20dbc4af6b34f998c3fe9128dbe3e0013a15a90c168e0a0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2639d10c3a01e85856a37453b61684176c23a0c614373aa3c525385204a55814"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "da4c5b4ce7e854f777bcb4498974237fa1ceddf50db03d019a27fcb04c8242f2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a6cd04ccb801ad4f1cc09be55a6e33f0b998d3eee51d6af9c1086775750bf3a7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c3780718166b4224a3bbe9780ca5a48af909e62a0c05e04661842b64662ce3c7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "34f064e2ec51bc04fce9a0a615780492a96e1514d6da37249b85ff2b9f2c1975"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "cb6d31637d9a832ca2ba2a417df514ec3a0b655ccb4ffc9a406ee6952e7a8a8b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "90d731e664697ef8261e5b2dfd6d2b6e58d2d476fa29c2b215557eb8fe7f28ba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "319033aaf1a4db04bc6bdae11f4903a05c0dd2dd00d4911623ffbe0cd12ac429"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e6ea3a6d61fc13d74707c733a19718b8f89f6f605e4e5b6df3ad2aef7f3dc464"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "80c1b271f85c1983d3b0f442b36a5e1e0ec26de41455ffd4f26f8b1c5938820e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ce43a789a611338ca22030d9f2d5a990995406a92a71b6528b9fc65f6edbf575"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a9f213e01d4dc8b3b49676093049ea77aacd956646ec2993d84f9df1f032da0d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "d0b4362364fe578e9fb6943c9d129bf031217eebc864575167f75947cfef63bf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ebd6cb5a009a5db931061a43a09b61e80801ae7ec7f136e1c0aad72e2d9c2421"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "bf8eddb1dfd4f9d4e8594b46208cd15d3d243c2ed5b5ff1f1745396f91fc73e3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "1c5944166a7940fb6df69f182e676785c59f7db2fe716792463739675bdab052"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "46d8b18383f452042a45050d87ae54dd5c4d3b77e46b718eb00acba061f028ed"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d587d693a812159dee373e34808241acc3f6f6e51217e3f3d3ca4e20ce8c07cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "f84dfb8155d8f2dc6a3f2f56495ab9060605a3be4cd7f99d534cb0438370fd65"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1187499c76dd318df3b0058c3ce466188accad18bede6425e47c5d8449b2b6cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "46c2d2422ec1ce555977e26da956152d1a8d58f67498a9c97b2cc0c068fe1a4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5dabc82dded5ccac05103c334c47e4be03aff750904f37e402fd28f8af92c628"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a272d8a75d0db2843dc5f6b9673bc50c2ecf0344019184f42d277510ce45711e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "2069f38c4074802da588a433527b4e22920a06d4160e3b0c2e30e224e33123ff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "abf91e479c7a839129f06071a4e5aca156c44f99145f9c367d78655a347ac26b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-online/loops/real-electricity-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ef565aea2b5c794376ea61465f742617fccdbb711f9cdddcd5ec84377dde858a"
+  }
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "cpu_seconds": 6.734375,
+ "wall_seconds": 9.235112600028515,
+ "command": "uv run python -m analysis.m4_selection --run-id m4-selection-real-20261129 --loops-run m3-real-greedy --loops-run m3-real-online --K 100 --B 2000 --edit-flag accepted --dT-rows as_logged --exploratory --raw-root results/raw/loops --committed-root results/loops --out results/m4-selection/m4-selection-real-20261129",
+ "outputs": {
+  "loops.jsonl": "1d6d7540c2f944a9f443f10e9ff4d2076f7028ad061d6cf3efd2b3fe75a0bbb7",
+  "summary.json": "2e4c666361eb2e9515242de89a24103cc043a2cbb8c21e228e2a475a0a80db35",
+  "summary.md": "7956ecaf197ed9442ecced5591426e8ce676577c3211dfe051280345e5b1c6a1"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "script": "analysis/rederive/compare.py",
+ "git_commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+ "git_dirty_tracked": false,
+ "numbers": "results/paper-numbers/m4-paper-numbers-20261205/numbers.json",
+ "numbers_sha256": "77384e2309abcd6898ca8d4f8aaeed4143da2069f78178e568073e1f3a41d4f3",
+ "classes": "docs/rederive/classes.json",
+ "classes_sha256": "3118da6fff5e893856ac0a4cb3d7679516f3f7c303436ded090d322d1fb065e8",
+ "values": [
+  {
+   "dir": "results/rederive/rederive-h285-w13/estimands",
+   "sha256": "216ff361d62d2f6b5525d3a8e8e2eb59c78f04f183e5386919ce98e3501f3a85"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/loop-aggregates",
+   "sha256": "150a8be96cd642333302fd7c45925a54bd30feba2c15470429df806b6c0c3fac"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/g3",
+   "sha256": "aa3fc7d9b64191849cd4d763bf7a4bcdf865c17b3c8e398dcad94f0d8173dd3a"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/decomp",
+   "sha256": "48ad8472b1dafedcbb72a6350ed255df0a7b995edcd53f77b75d877cdf706d07"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/sonnet",
+   "sha256": "b3e47f799adaab68440fb8ad6501b704dd39096e9609060c5045ceb15772ec0b"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/gates",
+   "sha256": "0a7fba2046134c5905ae7e1ba9a70c636607bdf383c97db16ff9c477bd69d7bd"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/gated",
+   "sha256": "3cbd22035aeb6532ad221f93e41ffd7ea88a981a893b33f50fc5dde3c306cd2e"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/selection",
+   "sha256": "7d30884bad82fa596eb0e926860e1d52f164bfd214bcd9ac76a439b0d8eb8463"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/failures",
+   "sha256": "4915b9edbc0973185bd6128c53b1e153206e61c00d05550b06a14a44c75ebcdf"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/climb",
+   "sha256": "7c378412be78388ce09a1dee308de970fb331f6203d3344c69e52d492d790b11"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/vprime",
+   "sha256": "c54c17e62951c0bfce2fdc68b32d43919175d2d4a566c2cc0d988b406e397f80"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/occam-projection",
+   "sha256": "519136c6eedc639a50f4c183ceddf64699408f923e7a02bab9f3b032abb9b30d"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/f0-screen",
+   "sha256": "3ae79293acf66e1a8530dd0cf9d73d4ebf516a07480c504b55673e516eec6a91"
+  },
+  {
+   "dir": "results/rederive/rederive-h285-w13/texts",
+   "sha256": "219c35a28d143bd04acd3553451e2c820632867a0d8b6bc3c20cfbdc93299e31"
+  },
+  {
+   "dir": "results/rederive/rederive-n100-20261205/texts",
+   "sha256": "40e8e24f4402cd0f28744d9d1ce2b1eeef86c97ce8395aa01863959f1e204958"
+  }
+ ],
+ "cpu_seconds": 0.297,
+ "wall_seconds": 0.775
+}

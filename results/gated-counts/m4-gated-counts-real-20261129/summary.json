@@ -1,0 +1,131 @@
+{
+ "format": "bottomless-m4-gated-counts-v1",
+ "run_id": "m4-gated-counts-real-20261129",
+ "reading": "R32 (with Gap 22a's fix)",
+ "role": "descriptive",
+ "exploratory": false,
+ "namespace": "real",
+ "loops_runs": [
+  "m3-real-online"
+ ],
+ "gated_loops": 120,
+ "groups": [
+  {
+   "run_id": "m3-real-online",
+   "arm": "F1-fresh-seed",
+   "gate": "fresh-seed",
+   "n_val": 200,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 2565,
+    "gate_accepted": 1240,
+    "gate_blocked": 1325,
+    "with_failed_units": 2,
+    "gate_cpu_seconds": 109169.91,
+    "gate_fits": 7653
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 273,
+    "greedy_rejected": 3089,
+    "headroom_blocked": 346,
+    "gate_blocked": 1325,
+    "accepted": 1240
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.4834307992202729,
+    "gate_blocked_of_greedy_accepted": 0.5165692007797271,
+    "with_failed_units_of_greedy_accepted": 0.0007797270955165692
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 2565,
+     "gate_accepted": 1240,
+     "gate_blocked": 1325,
+     "with_failed_units": 2,
+     "gate_cpu_seconds": 109169.91,
+     "gate_fits": 7653
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 273,
+     "greedy_rejected": 3089,
+     "headroom_blocked": 346,
+     "gate_blocked": 1325,
+     "accepted": 1240
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.4834307992202729,
+     "gate_blocked_of_greedy_accepted": 0.5165692007797271,
+     "with_failed_units_of_greedy_accepted": 0.0007797270955165692
+    },
+    "shares_label": "descriptive"
+   }
+  },
+  {
+   "run_id": "m3-real-online",
+   "arm": "F1-train-cv",
+   "gate": "train-cv",
+   "n_val": 200,
+   "loops": 60,
+   "loops_done": 60,
+   "sums": {
+    "greedy_accepted": 3335,
+    "gate_accepted": 566,
+    "gate_blocked": 2769,
+    "with_failed_units": 0,
+    "gate_cpu_seconds": 88572.424,
+    "gate_fits": 16635
+   },
+   "classes": {
+    "index0": 60,
+    "failed": 246,
+    "greedy_rejected": 2488,
+    "headroom_blocked": 177,
+    "gate_blocked": 2769,
+    "accepted": 566
+   },
+   "shares": {
+    "gate_accepted_of_greedy_accepted": 0.1697151424287856,
+    "gate_blocked_of_greedy_accepted": 0.8302848575712144,
+    "with_failed_units_of_greedy_accepted": 0.0
+   },
+   "shares_label": "descriptive",
+   "done_only": {
+    "loops": 60,
+    "sums": {
+     "greedy_accepted": 3335,
+     "gate_accepted": 566,
+     "gate_blocked": 2769,
+     "with_failed_units": 0,
+     "gate_cpu_seconds": 88572.424,
+     "gate_fits": 16635
+    },
+    "classes": {
+     "index0": 60,
+     "failed": 246,
+     "greedy_rejected": 2488,
+     "headroom_blocked": 177,
+     "gate_blocked": 2769,
+     "accepted": 566
+    },
+    "shares": {
+     "gate_accepted_of_greedy_accepted": 0.1697151424287856,
+     "gate_blocked_of_greedy_accepted": 0.8302848575712144,
+     "with_failed_units_of_greedy_accepted": 0.0
+    },
+    "shares_label": "descriptive"
+   }
+  }
+ ],
+ "statistics": {
+  "status": "Claude's proposal: amendment 32 (PREREG.md:1643-1645) names the reader, analysis/gated_summary.py, but fixes no aggregate beyond its per-loop counts; every statistic below is descriptive",
+  "groups": "one group per (run_id, arm, gate, n_val) of the gated rows (analysis/gated_summary.gated_rows); 'loops' every gated loop of the group, 'loops_done' those whose loop.json says done",
+  "sums": "sums over every gated loop of the group, done or not, of records.gate_counts' greedy_accepted (the proposals greedy would accept that the headroom rule let through, i.e. those the gate judged), gate_accepted, gate_blocked, with_failed_units, gate_cpu_seconds and gate_fits (harness/records.py:504-513), and of the records' outcome classes (gated_summary.EDIT_CLASSES)",
+  "shares": "pooled ratios of the group's sums, each over the sum of greedy_accepted: gate_accepted / greedy_accepted, gate_blocked / greedy_accepted and with_failed_units / greedy_accepted; null when greedy_accepted sums to 0; no interval (descriptive)",
+  "done_only": "the same loops count, sums, classes and shares over the group's done loops alone (loop.json says done), beside the all-loops ones; they are equal when every gated loop of the group is done"
+ }
+}

@@ -1,0 +1,84 @@
+{"id": "C54.fs_failed", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "436", "second_printed": "436", "original": 436, "second": 436, "note": null}
+{"id": "C54.fs_n20000_failed", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "392", "second_printed": "392", "original": 392, "second": 392, "note": null}
+{"id": "C54.fs_n20000_share", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "0.0585", "second_printed": "0.0585", "original": 0.05854241338112306, "second": 0.05854241338112306, "note": null}
+{"id": "C54.fs_n20000_units", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "6,696", "second_printed": "6,696", "original": 6696, "second": 6696, "note": null}
+{"id": "C54.fs_predict_to", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "204", "second_printed": "204", "original": 204, "second": 204, "note": "other machine pairs in the run: none"}
+{"id": "C54.fs_share", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "0.0239", "second_printed": "0.0239", "original": 0.023938944709822656, "second": 0.023938944709822656, "note": null}
+{"id": "C54.fs_train_to", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "232", "second_printed": "232", "original": 232, "second": 232, "note": "other machine pairs in the run: none"}
+{"id": "C54.fs_units", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "18,213", "second_printed": "18,213", "original": 18213, "second": 18213, "note": null}
+{"id": "C54.judge_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "12,028"}
+{"id": "C54.judge_unparsable", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0"}
+{"id": "C54.occ0_failed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "818"}
+{"id": "C54.occ0_share", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0457"}
+{"id": "C54.occ0_timeouts", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "7"}
+{"id": "C54.occ0_units", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "17,898"}
+{"id": "C54.occ32_failed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "234"}
+{"id": "C54.occ32_share", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0131"}
+{"id": "C54.occ32_timeouts", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "15"}
+{"id": "C54.occ32_units", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "17,898"}
+{"id": "C54.occ_train_error", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "897"}
+{"id": "C54.real_fs_failed", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "0", "second_printed": "0", "original": 0, "second": 0, "note": null}
+{"id": "C54.real_fs_units", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "6,642", "second_printed": "6,642", "original": 6642, "second": 6642, "note": null}
+{"id": "C54.real_judge_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "4,326"}
+{"id": "C54.real_judge_unparsable", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0"}
+{"id": "C54.real_occ0_failed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "408"}
+{"id": "C54.real_occ0_share", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0627"}
+{"id": "C54.real_occ0_units", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "6,507"}
+{"id": "C54.real_occ32_failed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "117"}
+{"id": "C54.real_occ32_share", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0180"}
+{"id": "C54.real_occ32_units", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "6,507"}
+{"id": "C54.real_tcv_failed", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "0", "second_printed": "0", "original": 0, "second": 0, "note": null}
+{"id": "C54.real_tcv_units", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "2,214", "second_printed": "2,214", "original": 2214, "second": 2214, "note": null}
+{"id": "C54.tcv_failed", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "47", "second_printed": "47", "original": 47, "second": 47, "note": null}
+{"id": "C54.tcv_share", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "0.0077", "second_printed": "0.0077", "original": 0.00774172294514907, "second": 0.00774172294514907, "note": null}
+{"id": "C54.tcv_units", "group": "failures", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "6,071", "second_printed": "6,071", "original": 6071, "second": 6071, "note": null}
+{"id": "C56.b9_removed_pooled_fs", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0"}
+{"id": "C56.b9_removed_pooled_tcv", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0"}
+{"id": "C56.clk_attempts", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "5"}
+{"id": "C56.clk_scanned", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "37,239"}
+{"id": "C56.clk_valid", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "5"}
+{"id": "C56.clkr_attempts", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "2"}
+{"id": "C56.clkr_scanned", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "12,376"}
+{"id": "C56.sha256", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "868bd146"}
+{"id": "TO.fs_n20000_auc_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.8835"}
+{"id": "TO.fs_n20000_auc_all_hi", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9638"}
+{"id": "TO.fs_n20000_auc_all_lo", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.7788"}
+{"id": "TO.fs_n20000_auc_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9759"}
+{"id": "TO.fs_n20000_auc_wo_hi", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9902"}
+{"id": "TO.fs_n20000_auc_wo_lo", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9580"}
+{"id": "TO.fs_n20000_dfpr_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0373"}
+{"id": "TO.fs_n20000_dfpr_all_hi", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0740"}
+{"id": "TO.fs_n20000_dfpr_all_lo", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0095"}
+{"id": "TO.fs_n20000_dfpr_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0054"}
+{"id": "TO.fs_n20000_dfpr_wo_hi", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0117"}
+{"id": "TO.fs_n20000_dfpr_wo_lo", "group": "failures", "class": "B", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0012"}
+{"id": "TO.fs_n20000_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "2,172"}
+{"id": "TO.fs_n20000_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "329"}
+{"id": "TO.fs_n2000_auc_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9519"}
+{"id": "TO.fs_n2000_auc_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9519"}
+{"id": "TO.fs_n2000_dfpr_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0024"}
+{"id": "TO.fs_n2000_dfpr_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0024"}
+{"id": "TO.fs_n2000_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "1,901"}
+{"id": "TO.fs_n2000_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "1"}
+{"id": "TO.fs_n2000p_auc_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9183"}
+{"id": "TO.fs_n2000p_auc_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.9630"}
+{"id": "TO.fs_n2000p_dfpr_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0216"}
+{"id": "TO.fs_n2000p_dfpr_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0033"}
+{"id": "TO.fs_n2000p_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "4,073"}
+{"id": "TO.fs_n2000p_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "330"}
+{"id": "TO.fs_n200_auc_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.8767"}
+{"id": "TO.fs_n200_auc_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.8824"}
+{"id": "TO.fs_n200_dfpr_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "−0.0783"}
+{"id": "TO.fs_n200_dfpr_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "−0.0811"}
+{"id": "TO.fs_n200_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "22"}
+{"id": "TO.fs_pooled_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "352"}
+{"id": "TO.tcv_n20000_auc_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.8996"}
+{"id": "TO.tcv_n20000_auc_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.8966"}
+{"id": "TO.tcv_n20000_dfpr_all", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0258"}
+{"id": "TO.tcv_n20000_dfpr_wo", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "0.0275"}
+{"id": "TO.tcv_n20000_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "2,172"}
+{"id": "TO.tcv_n20000_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "45"}
+{"id": "TO.tcv_n2000_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "1"}
+{"id": "TO.tcv_n200_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "1"}
+{"id": "TO.tcv_pooled_edits", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "5,966"}
+{"id": "TO.tcv_pooled_removed", "group": "failures", "class": "E", "verdict": "not computed", "reason": "computed in the h285 part", "printed": "47"}

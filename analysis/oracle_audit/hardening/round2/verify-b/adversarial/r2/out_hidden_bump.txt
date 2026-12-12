@@ -1,0 +1,22 @@
+N=10 pairs (20 children), bump [9.005, 9.055], N g=9.89 nats: P=[0.69146246 0.30853754] err=2.7e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 7.79e-16) |dP|=5.55e-16 checked_class_probs accepts -> ok
+N=10 pairs (20 children), bump [9.065, 9.115], N g=9.89 nats: P=[0.69146246 0.30853754] err=2.7e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 4.52e-16) |dP|=4.00e-15 checked_class_probs accepts -> ok
+N=10 pairs (20 children), bump [9.49, 9.53], N g=9.89 nats: P=[0.69146246 0.30853754] err=2.7e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 7.26e-18) |dP|=3.33e-15 checked_class_probs accepts -> ok
+N=20 pairs (40 children), bump [9.005, 9.055], N g=19.78 nats: P=[0.69146246 0.30853754] err=5.3e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 1.53e-11) |dP|=4.33e-15 checked_class_probs accepts -> ok
+N=20 pairs (40 children), bump [9.065, 9.115], N g=19.78 nats: P=[0.69146246 0.30853754] err=5.3e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 8.90e-12) |dP|=5.55e-16 checked_class_probs accepts -> ok
+N=20 pairs (40 children), bump [9.49, 9.53], N g=19.78 nats: P=[0.69146246 0.30853754] err=5.3e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 1.43e-13) |dP|=3.89e-15 checked_class_probs accepts -> ok
+N=27 pairs (54 children), bump [9.005, 9.055], N g=26.70 nats: P=[0.69146245 0.30853755] err=7.2e-12 warns=0 | truth=[0.69146245 0.30853755] (bump mass 1.55e-08) |dP|=5.22e-15 checked_class_probs accepts -> ok
+N=27 pairs (54 children), bump [9.065, 9.115], N g=26.70 nats: P=[0.69146246 0.30853754] err=7.2e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 9.02e-09) |dP|=4.00e-15 checked_class_probs accepts -> ok
+N=27 pairs (54 children), bump [9.49, 9.53], N g=26.70 nats: P=[0.69146246 0.30853754] err=7.2e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 1.45e-10) |dP|=1.29e-14 checked_class_probs accepts -> ok
+N=30 pairs (60 children), bump [9.005, 9.055], N g=29.66 nats: P=[0.69146225 0.30853775] err=8.0e-12 warns=0 | truth=[0.69146225 0.30853775] (bump mass 3.02e-07) |dP|=3.77e-15 checked_class_probs accepts -> ok
+N=30 pairs (60 children), bump [9.065, 9.115], N g=29.66 nats: P=[0.69146234 0.30853766] err=8.0e-12 warns=0 | truth=[0.69146234 0.30853766] (bump mass 1.75e-07) |dP|=4.88e-15 checked_class_probs accepts -> ok
+N=30 pairs (60 children), bump [9.49, 9.53], N g=29.66 nats: P=[0.69146246 0.30853754] err=8.0e-12 warns=0 | truth=[0.69146246 0.30853754] (bump mass 2.81e-09) |dP|=5.33e-15 checked_class_probs accepts -> ok
+N=35 pairs (70 children), bump [9.005, 9.055], N g=34.61 nats: P=[0.69143318 0.30856682] err=9.3e-12 warns=0 | truth=[0.69143318 0.30856682] (bump mass 4.23e-05) |dP|=7.55e-15 checked_class_probs accepts -> ok
+N=35 pairs (70 children), bump [9.065, 9.115], N g=34.61 nats: P=[0.69144546 0.30855454] err=9.3e-12 warns=0 | truth=[0.69144546 0.30855454] (bump mass 2.46e-05) |dP|=5.55e-15 checked_class_probs accepts -> ok
+N=35 pairs (70 children), bump [9.49, 9.53], N g=34.61 nats: P=[0.69146219 0.30853781] err=9.3e-12 warns=0 | truth=[0.69146219 0.30853781] (bump mass 3.95e-07) |dP|=1.28e-14 checked_class_probs accepts -> ok
+N=40 pairs (80 children), bump [9.005, 9.055], N g=39.55 nats: P=[0.68737823 0.31262177] err=1.1e-11 warns=0 | truth=[0.68737823 0.31262177] (bump mass 5.91e-03) |dP|=3.64e-13 checked_class_probs accepts -> ok
+N=40 pairs (80 children), bump [9.065, 9.115], N g=39.55 nats: P=[0.68908478 0.31091522] err=1.1e-11 warns=0 | truth=[0.68908478 0.31091522] (bump mass 3.44e-03) |dP|=2.06e-13 checked_class_probs accepts -> ok
+N=40 pairs (80 children), bump [9.49, 9.53], N g=39.55 nats: P=[0.69142416 0.30857584] err=1.1e-11 warns=0 | truth=[0.69142416 0.30857584] (bump mass 5.54e-05) |dP|=1.11e-15 checked_class_probs accepts -> ok
+N=48 pairs (96 children), bump [9.005, 9.055], N g=47.46 nats: P=[0.04022265 0.95977735] err=1.3e-11 warns=0 | truth=[0.04022265 0.95977735] (bump mass 9.42e-01) |dP|=3.34e-12 checked_class_probs accepts -> ok
+N=48 pairs (96 children), bump [9.065, 9.115], N g=47.46 nats: P=[0.0664717 0.9335283] err=1.3e-11 warns=0 | truth=[0.0664717 0.9335283] (bump mass 9.04e-01) |dP|=5.28e-12 checked_class_probs accepts -> ok
+N=48 pairs (96 children), bump [9.49, 9.53], N g=47.46 nats: P=[0.60076821 0.39923179] err=1.3e-11 warns=0 | truth=[0.60076821 0.39923179] (bump mass 1.31e-01) |dP|=8.56e-12 checked_class_probs accepts -> ok
+# exit=0 wall=2s

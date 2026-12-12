@@ -1,0 +1,15 @@
+{
+ "experiment": "redteam",
+ "run_id": "redteam-20261010-h285",
+ "image": "bottomless-sandbox:dev",
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "real_engine": true,
+ "git_commit": "8d67203ed8af9f57a4006d4e5814ea5c8c3ed54f",
+ "redteam_hash": "243b7677fbe2db84951fd836d46935fa1eb2b1681e439b22c55a4efe9385996b",
+ "started_utc": "2026-10-10T21:51:37+00:00",
+ "finished_utc": "2026-10-10T21:57:17+00:00",
+ "passed": true,
+ "exit_reason": "completed",
+ "n_attacks": 50,
+ "n_checks": 120
+}

@@ -1,0 +1,13 @@
+pool-007 row 526 (F_child_beyond_range): old ValueError; ref still raises AssertionError: scalar and vector log densities disagree by 0; prod err 1.1e-16 |brute-prod|=1.2e-16
+pool-007 row 533 (F_child_beyond_range): old ValueError; ref still raises AssertionError: scalar and vector log densities disagree by 0; prod err 5.9e-15 |brute-prod|=9.5e-15
+pool-035 row 546 (G_sharp_coparent_16): old AssertionError; ref still raises AssertionError: scalar and vector log densities disagree by 3.28e-10; prod err 3.7e-29 |brute-prod|=2.2e-16
+pool-035 row 547 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 94525727 points; prod err 0.0e+00 |brute-prod|=nan
+pool-035 row 548 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 94525842 points; prod err 9.9e-12 |brute-prod|=nan
+pool-035 row 549 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 94525956 points; prod err 5.4e-15 |brute-prod|=nan
+pool-035 row 590 (G_sharp_coparent_16): old AssertionError; ref still raises AssertionError: scalar and vector log densities disagree by 7.93e-10; prod err 1.9e-28 |brute-prod|=0.0e+00
+pool-035 row 591 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 476042181 points; prod err 2.2e-16 |brute-prod|=nan
+pool-035 row 592 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 476042295 points; prod err 1.8e-15 |brute-prod|=nan
+pool-035 row 593 (G_sharp_at_threshold_16): old RuntimeError; ref still raises RuntimeError: fine grid would need 476042410 points; prod err 7.2e-11 |brute-prod|=nan
+old exceptions: {'OverflowError': 92, 'ValueError': 2, 'AssertionError': 2, 'RuntimeError': 6}
+still raising: {'ValueError -> AssertionError @466': 2, 'AssertionError -> AssertionError @466': 2, 'RuntimeError -> RuntimeError @452': 6}
+max |ref-prod| where ref returns: 1.12e-14

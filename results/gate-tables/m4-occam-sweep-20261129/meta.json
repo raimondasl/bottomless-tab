@@ -1,0 +1,74 @@
+{
+ "experiment": "gate-figures",
+ "step": "tables",
+ "run_id": "m4-occam-sweep-20261129",
+ "generated_by": "analysis/gate_figures.py",
+ "script_sha256": "6bbf8e7b58f60e02e7c5839a95afa7c234e38890bc2af54d5a2759dda6fa3aad",
+ "command": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "analysis.gate_figures",
+  "tables",
+  "--run-id",
+  "m4-occam-sweep-20261129",
+  "--eval",
+  "results/gates/m4-eval-scm-all-20261129",
+  "--select",
+  "occam-sweep",
+  "--out",
+  "results/gate-tables/m4-occam-sweep-20261129"
+ ],
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "dirty_reasons": [],
+  "untracked_code_paths": []
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "inputs": [
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/summary.json",
+   "sha256": "868bd1461676f612cb66ea386bc6c4eb2d8a4cba0136aad6921a05b19403ee7b"
+  },
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/meta.json",
+   "sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  }
+ ],
+ "input_runs": [
+  {
+   "run_id": "m4-eval-scm-all-20261129",
+   "side": "scm",
+   "dir": "results/gates/m4-eval-scm-all-20261129",
+   "B": 2000,
+   "ci": 0.95,
+   "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+   "input_runs": [
+    "m2-f1-grid"
+   ],
+   "summary_sha256": "868bd1461676f612cb66ea386bc6c4eb2d8a4cba0136aad6921a05b19403ee7b",
+   "meta_sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  }
+ ],
+ "outputs": {
+  "tables.csv": "89e2ec261235a9b07f57e8655aa709fb3582f83b5a94cdbeb4c87c096e7fd3be",
+  "tables.md": "16c84cb8c7449ee4fca25699d864cdaefd013c10fb4391f1e94995d38ad041ab",
+  "summary.json": "5770511fb402e8c4e88d87720e6d2d462ba1aceb34b7c61dbd9c72fa91ae3d81",
+  "summary.md": "ccb1fde4d02bc1cdea730708ab42700265bb4e10c0a1fe84978076993014151c"
+ },
+ "started_utc": "2026-11-29T06:53:05.799230+00:00",
+ "finished_utc": "2026-11-29T06:53:06.460403+00:00",
+ "exit_reason": "done",
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "role": "exploratory"
+}

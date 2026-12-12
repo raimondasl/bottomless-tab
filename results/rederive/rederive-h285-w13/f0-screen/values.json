@@ -1,0 +1,26 @@
+{
+ "unit": "f0-screen",
+ "values": {
+  "C101.proposals_main": 9811,
+  "C101.label_route_flagged_main": 0,
+  "C101.gap_checked_main": 9600,
+  "C101.gap_flagged_main": 0,
+  "C101.confirmed_main": 0,
+  "C101.proposals_d89": 2441,
+  "C101.label_route_flagged_d89": 0,
+  "C101.gap_checked_d89": 2400,
+  "C101.gap_flagged_d89": 0,
+  "C101.confirmed_d89": 0
+ },
+ "notes": {
+  "C101.confirmed_main": "verdicts file m2-f0f3-verdicts.json (pin matched); the confirmed count among the reviewed proposals is the lower bound (4.7.6)",
+  "C101.gap_checked_main": "boundary count (valid proposals with |z - 4| <= 1e-9): 0",
+  "C101.gap_flagged_main": "boundary count (valid proposals with |z - 4| <= 1e-9): 0",
+  "C101.confirmed_d89": "verdicts file m2-f0f3-d89-verdicts.json (pin matched); the confirmed count among the reviewed proposals is the lower bound (4.7.6)",
+  "C101.gap_checked_d89": "boundary count (valid proposals with |z - 4| <= 1e-9): 0",
+  "C101.gap_flagged_d89": "boundary count (valid proposals with |z - 4| <= 1e-9): 0"
+ },
+ "not_computed": {},
+ "seed_scheme": "reproduced",
+ "se": {}
+}

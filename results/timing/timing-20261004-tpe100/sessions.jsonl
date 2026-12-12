@@ -1,0 +1,6 @@
+{"session": "20261004T125623-16796", "event": "start", "utc": "2026-10-04T12:56:23.462222+00:00", "git_commit": "bc690e25d32e7a94115ed6cef89e03a1eee92096", "git_dirty": false, "cards": ["pool-029"], "sandbox": false, "workers": 3, "repeats": 3, "tpe": "mlp", "trials": 100, "eval_rows": 20000}
+0000}
+{"session": "20261004T125623-2196", "event": "start", "utc": "2026-10-04T12:56:23.462222+00:00", "git_commit": "bc690e25d32e7a94115ed6cef89e03a1eee92096", "git_dirty": false, "cards": ["pool-029"], "sandbox": false, "workers": 3, "repeats": 3, "tpe": "lightgbm", "trials": 100, "eval_rows": 20000}
+{"session": "20261004T125623-16796", "event": "finish", "utc": "2026-10-04T13:00:06.879122+00:00", "exit_reason": "ok"}
+{"session": "20261004T125623-2196", "event": "finish", "utc": "2026-10-04T13:01:05.758186+00:00", "exit_reason": "ok"}
+{"session": "20261004T125623-14728", "event": "finish", "utc": "2026-10-04T13:06:36.524366+00:00", "exit_reason": "ok"}

@@ -1,0 +1,31 @@
+{
+  "run_id": "m4-cvgate-screen-20261211",
+  "experiment": "cv-gate-screen",
+  "script": "analysis/cv_gate_screen.py",
+  "command": "uv run --no-sync python -m analysis.cv_gate_screen",
+  "git_commit": "95990a8ea657a39716e4aa03d66a33d6b5730a81",
+  "git_dirty": false,
+  "started_utc": "2026-12-11T19:13:18.085825+00:00",
+  "finished_utc": "2026-12-11T19:13:21.953683+00:00",
+  "inputs": {
+    "m2-f1-grid": {
+      "design_config": "harness/configs/m2-f1-grid.json",
+      "design_sha256": [
+        "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353"
+      ],
+      "loop_sample_seed": "bottomless-gates-loop-sample-v1",
+      "records_sha256": "28db56ba6294158ae3a5e429c30466ba35511f379fdeb371e2ce6032a30aa4b1"
+    },
+    "m3-real-greedy": {
+      "design_config": "harness/configs/m3-real-greedy.json",
+      "design_sha256": [
+        "e58f44bd2c70971a444a32984978a0c7a7685f9d162824a2338c157a3c320fa9"
+      ],
+      "loop_sample_seed": "bottomless-gates-loop-sample-real-v1",
+      "records_sha256": "87b976780dd0c3bd8b8b84f3deb96ee20b16b325af1ac764f9479643b1646b72"
+    }
+  },
+  "design": "results/decisions.md, 2026-12-11 (afternoon)",
+  "paid_calls": 0,
+  "exit_reason": "done"
+}

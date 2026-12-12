@@ -1,0 +1,19 @@
+(a) MU=1e+09 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.71e-09 (err 1.0e-06), median err 1.0e-06, strict would raise
+(a) MU=1e+10 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=3.24e-09 (err 1.0e-05), median err 1.0e-05, strict would raise
+(a) MU=1e+11 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=3.18e-09 (err 1.0e-04), median err 1.0e-04, strict would raise
+(a) MU=1e+12 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=4.24e-08 (err 1.0e-03), median err 1.0e-03, strict would raise
+(a) MU=1e+13 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=2.00e-07 (err 1.0e-02), median err 1.0e-02, strict would raise
+(a) MU=1e+14 S=1 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=0.00e+00 (err 1.0e-01), median err 1.0e-01, strict would raise
+(a) MU=10000 S=1e-06 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=2.91e-10 (err 1.0e-05), median err 1.0e-05, strict would raise
+(a) MU=100000 S=1e-06 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=5.11e-10 (err 1.0e-04), median err 1.0e-04, strict would raise
+(a) MU=1e+06 S=1e-06 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.04e-08 (err 1.0e-03), median err 1.0e-03, strict would raise
+(a) MU=1e+07 S=1e-06 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=7.79e-09 (err 1.0e-02), median err 1.0e-02, strict would raise
+(a) MU=1e+08 S=1e-06 w=0: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=0.00e+00 (err 1.0e-01), median err 1.0e-01, strict would raise
+(b) MU=0.5 S=1 w=1e+06: 64 SCM rows, flagged 0, SILENT(>1e-8) 0, worst unflagged |dcdf|=6.08e-11 (err 2.1e-09), median err 6.5e-10, strict would accept
+(b) MU=0.5 S=1 w=1e+07: 64 SCM rows, flagged 18, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.21e-10 (err 5.8e-09), median err 6.3e-09, strict would raise
+(b) MU=0.5 S=1 w=1e+08: 64 SCM rows, flagged 57, SILENT(>1e-8) 0, worst unflagged |dcdf|=6.80e-11 (err 4.3e-09), median err 6.4e-08, strict would raise
+(b) MU=0.5 S=1 w=3e+08: 64 SCM rows, flagged 62, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.42e-11 (err 7.1e-09), median err 1.9e-07, strict would raise
+(b) MU=0.5 S=1 w=1e+09: 64 SCM rows, flagged 63, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.07e-10 (err 8.1e-09), median err 6.3e-07, strict would raise
+(b) MU=0.5 S=1 w=1e+10: 64 SCM rows, flagged 64, SILENT(>1e-8) 0, worst unflagged |dcdf|=1.28e-10 (err 5.2e-06), median err 6.3e-06, strict would raise
+WORST SILENT: (0, '')
+# exit=0 wall=13s

@@ -1,0 +1,97 @@
+(a) prior-dominated rows, child uninformative (w = 0)
+  S=1 MU=1e+10 (|MU|/S=1e+10) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.10e-10 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1 MU=1e+10 (|MU|/S=1e+10) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.02e-11 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1 MU=1e+10 (|MU|/S=1e+10) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.12e-10 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1 MU=1e+10 (|MU|/S=1e+10) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.43e-10 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1 MU=1e+11 (|MU|/S=1e+11) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.02e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1 MU=1e+11 (|MU|/S=1e+11) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=9.09e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1 MU=1e+11 (|MU|/S=1e+11) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.38e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1 MU=1e+11 (|MU|/S=1e+11) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.43e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1 MU=1e+12 (|MU|/S=1e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.20e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1 MU=1e+12 (|MU|/S=1e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.52e-09 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1 MU=1e+12 (|MU|/S=1e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.50e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1 MU=1e+12 (|MU|/S=1e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.67e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1 MU=3e+12 (|MU|/S=3e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.22e-08 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1 MU=3e+12 (|MU|/S=3e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=4.20e-08 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1 MU=3e+12 (|MU|/S=3e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.02e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1 MU=3e+12 (|MU|/S=3e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=8.92e-08 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1 MU=1e+13 (|MU|/S=1e+13) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.23e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1 MU=1e+13 (|MU|/S=1e+13) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.49e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1 MU=1e+13 (|MU|/S=1e+13) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=4.55e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1 MU=1e+13 (|MU|/S=1e+13) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.00e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1 MU=1e+14 (|MU|/S=1e+14) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=4.61e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1 MU=1e+14 (|MU|/S=1e+14) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=8.91e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1 MU=1e+14 (|MU|/S=1e+14) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.43e-05 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1 MU=1e+14 (|MU|/S=1e+14) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.11e-16 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+07 (|MU|/S=1e+10) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.69e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+07 (|MU|/S=1e+10) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.32e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+07 (|MU|/S=1e+10) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.43e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+07 (|MU|/S=1e+10) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.11e-10 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+08 (|MU|/S=1e+11) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=4.00e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+08 (|MU|/S=1e+11) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.69e-08 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+08 (|MU|/S=1e+11) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.00e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+08 (|MU|/S=1e+11) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.80e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+09 (|MU|/S=1e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.13e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+09 (|MU|/S=1e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.32e-07 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+09 (|MU|/S=1e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.63e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+09 (|MU|/S=1e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.07e-10 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=3e+09 (|MU|/S=3e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.22e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=3e+09 (|MU|/S=3e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=4.47e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=3e+09 (|MU|/S=3e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.56e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=3e+09 (|MU|/S=3e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.35e-09 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+10 (|MU|/S=1e+13) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.56e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+10 (|MU|/S=1e+13) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.61e-06 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+10 (|MU|/S=1e+13) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.58e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+10 (|MU|/S=1e+13) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.87e-09 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+11 (|MU|/S=1e+14) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=9.02e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+11 (|MU|/S=1e+14) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.70e-05 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+11 (|MU|/S=1e+14) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.87e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=0.001 MU=1e+11 (|MU|/S=1e+14) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1e-06 MU=10000 (|MU|/S=1e+10) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.13e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1e-06 MU=10000 (|MU|/S=1e+10) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.58e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1e-06 MU=10000 (|MU|/S=1e+10) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=9.29e-10 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1e-06 MU=10000 (|MU|/S=1e+10) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.83e-09 (err 1.0e-05); checked_class_probs raises on 8 rows
+  S=1e-06 MU=100000 (|MU|/S=1e+11) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.60e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1e-06 MU=100000 (|MU|/S=1e+11) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=6.68e-08 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1e-06 MU=100000 (|MU|/S=1e+11) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.35e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1e-06 MU=100000 (|MU|/S=1e+11) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.32e-09 (err 1.0e-04); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+06 (|MU|/S=1e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.94e-09 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+06 (|MU|/S=1e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=9.79e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+06 (|MU|/S=1e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.46e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+06 (|MU|/S=1e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.12e-08 (err 1.0e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=3e+06 (|MU|/S=3e+12) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.44e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=3e+06 (|MU|/S=3e+12) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=2.22e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=3e+06 (|MU|/S=3e+12) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.56e-07 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=3e+06 (|MU|/S=3e+12) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=5.07e-09 (err 3.1e-03); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+07 (|MU|/S=1e+13) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.11e-06 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+07 (|MU|/S=1e+13) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.01e-06 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+07 (|MU|/S=1e+13) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.74e-07 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+07 (|MU|/S=1e+13) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=7.79e-09 (err 1.0e-02); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+08 (|MU|/S=1e+14) thr offsets/S=[0.3]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=8.42e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+08 (|MU|/S=1e+14) thr offsets/S=[1e-07, 0.7]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=8.09e-06 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+08 (|MU|/S=1e+14) thr offsets/S=[-0.5, 0.001]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.32e-05 (err 1.0e-01); checked_class_probs raises on 8 rows
+  S=1e-06 MU=1e+08 (|MU|/S=1e+14) thr offsets/S=[0.002]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 1.0e-01); checked_class_probs raises on 8 rows
+(b) informative linear child x_c = w z + N(0,1), mu = 0.5, S = 1, thresholds at 0.5 + offsets
+  w=1e+06 thr=[0.8]: flagged 0/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.33e-16 (err 8.4e-10, P=[1. 0.], truth=[1. 0.]); checked_class_probs accepts
+  w=1e+06 thr=[0.5, 1.2]: flagged 0/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.33e-16 (err 8.4e-10, P=[1. 0. 0.], truth=[1. 0. 0.]); checked_class_probs accepts
+  w=1e+06 thr=[0.0, 0.501]: flagged 0/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=3.33e-16 (err 8.4e-10, P=[1. 0. 0.], truth=[1. 0. 0.]); checked_class_probs accepts
+  w=1e+07 thr=[0.8]: flagged 3/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-09, P=[0. 1.], truth=[0. 1.]); checked_class_probs raises on 3 rows
+  w=1e+07 thr=[0.5, 1.2]: flagged 3/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-09, P=[0. 1. 0.], truth=[0. 1. 0.]); checked_class_probs raises on 3 rows
+  w=1e+07 thr=[0.0, 0.501]: flagged 3/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-09, P=[0. 0. 1.], truth=[0. 0. 1.]); checked_class_probs raises on 3 rows
+  w=1e+08 thr=[0.8]: flagged 7/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 3.9e-09, P=[1. 0.], truth=[1. 0.]); checked_class_probs raises on 7 rows
+  w=1e+08 thr=[0.5, 1.2]: flagged 7/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 3.9e-09, P=[1. 0. 0.], truth=[1. 0. 0.]); checked_class_probs raises on 7 rows
+  w=1e+08 thr=[0.0, 0.501]: flagged 7/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 3.9e-09, P=[1. 0. 0.], truth=[1. 0. 0.]); checked_class_probs raises on 7 rows
+  w=1e+09 thr=[0.8]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-07, P=[0. 1.], truth=[0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+09 thr=[0.5, 1.2]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-07, P=[0. 1. 0.], truth=[0. 1. 0.]); checked_class_probs raises on 8 rows
+  w=1e+09 thr=[0.0, 0.501]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.9e-07, P=[0. 0. 1.], truth=[0. 0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+10 thr=[0.8]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-06, P=[0. 1.], truth=[0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+10 thr=[0.5, 1.2]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-06, P=[0. 1. 0.], truth=[0. 1. 0.]); checked_class_probs raises on 8 rows
+  w=1e+10 thr=[0.0, 0.501]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-06, P=[0. 0. 1.], truth=[0. 0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+11 thr=[0.8]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-05, P=[0. 1.], truth=[0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+11 thr=[0.5, 1.2]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=1.11e-16 (err 8.7e-05, P=[0. 1. 0.], truth=[0. 1. 0.]); checked_class_probs raises on 8 rows
+  w=1e+11 thr=[0.0, 0.501]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-05, P=[0. 0. 1.], truth=[0. 0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+12 thr=[0.8]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-04, P=[0. 1.], truth=[0. 1.]); checked_class_probs raises on 8 rows
+  w=1e+12 thr=[0.5, 1.2]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-04, P=[0. 1. 0.], truth=[0. 1. 0.]); checked_class_probs raises on 8 rows
+  w=1e+12 thr=[0.0, 0.501]: flagged 8/8, SILENT(>1e-8) 0/8, worst unflagged |dP|=0.00e+00 (err 8.7e-04, P=[0. 0. 1.], truth=[0. 0. 1.]); checked_class_probs raises on 8 rows
+WORST SILENT: (0, '')
+# exit=0 wall=14s

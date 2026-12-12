@@ -1,0 +1,23 @@
+== A_old_pieces: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_kink_search_handles_a_child_with_many_hidden_units
+     FAILED tests/test_oracle_hardening.py::test_kink_search_handles_a_child_with_many_hidden_units
+== B_old_pieces_no_column_blocks: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_kink_search_handles_a_child_with_many_hidden_units
+     FAILED tests/test_oracle_hardening.py::test_rows_with_many_hidden_units_are_checked_cell_by_cell[78]
+     FAILED tests/test_oracle_hardening.py::test_rows_with_many_hidden_units_are_checked_cell_by_cell[100]
+     FAILED tests/test_oracle_hardening.py::test_kink_search_handles_a_child_with_many_hidden_units
+== B2_no_column_blocks_only: exit 0 (NOT CAUGHT); ....                                                                     [100%]
+== C_no_live_cells_in_hull: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_bump_from_many_children_between_grid_points_is_found[9.49-9.53-48]
+     FAILED tests/test_oracle_hardening.py::test_bump_from_many_children_between_grid_points_is_found[9.005-9.055-30]
+     FAILED tests/test_oracle_hardening.py::test_bump_from_many_children_between_grid_points_is_found[9.005-9.055-48]
+     FAILED tests/test_oracle_hardening.py::test_bump_from_many_children_between_grid_points_is_found[9.49-9.53-30]
+     FAILED tests/test_oracle_hardening.py::test_bump_from_many_children_between_grid_points_is_found[9.49-9.53-48]
+== D_no_sum_rule: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_fast_path_bounds_the_children_together
+     FAILED tests/test_oracle_hardening.py::test_fast_path_bounds_the_children_together
+== E_no_prior_in_walk: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[gaussian-3000.0-2836.5057-6.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[gaussian-3000.0-2836.5057-4.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+== F_round_off_at_max_node: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000.0-1e-06-16]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000000000.0-1.0-16]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[10000000000.0-1.0-64]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000.0-1e-06-16]
+done

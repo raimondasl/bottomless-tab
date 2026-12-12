@@ -1,0 +1,18 @@
+pool-000: rows=84 flagged=0 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 1.28s
+C:\Users\USER\bottomless\bottomless\components.py:112: RuntimeWarning: overflow encountered in exp
+  return np.exp(self.a * z)
+C:\Users\USER\bottomless\bottomless\components.py:121: RuntimeWarning: divide by zero encountered in log
+  return np.log(x) / self.a
+pool-002: rows=108 flagged=21 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 0.19s
+C:\Users\USER\bottomless\bottomless\components.py:113: RuntimeWarning: overflow encountered in sinh
+  return np.sinh(self.a * z) / self.a
+pool-003: rows=156 flagged=15 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 0.48s
+pool-004: rows=48 flagged=12 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 0.41s
+C:\Users\USER\bottomless\bottomless\components.py:112: RuntimeWarning: overflow encountered in exp
+  return np.exp(self.a * z)
+C:\Users\USER\bottomless\bottomless\components.py:121: RuntimeWarning: divide by zero encountered in log
+  return np.log(x) / self.a
+pool-006: rows=156 flagged=21 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 0.36s
+pool-007: rows=156 flagged=0 silent(>1e-8)=0 under-reported(>1e-10, >10 err)=0 no_truth=0 prod CPU 0.23s
+TOTAL {'rows': 708, 'silent': 0, 'flagged': 69, 'no_truth': 0, 'under': 0}
+EXIT 0 after 344 s

@@ -1,0 +1,69 @@
+sd_l=0.07 delta=1e-04 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901402499 truth=0.998901402499 |dP|=1.55e-14 err=4.82e-11 warn=0 detail_refined=True
+sd_l=0.07 delta=1e-04 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947671372 truth=0.998947671447 |dP|=7.55e-11 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=1e-04 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747347051 truth=0.998747351672 |dP|=4.62e-09 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901413492 truth=0.998901413475 |dP|=1.73e-11 err=7.94e-14 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947681257 truth=0.998947681960 |dP|=7.04e-10 err=inf warn=1 detail_refined=True
+sd_l=0.07 delta=3e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747366265 truth=0.998747364183 |dP|=2.08e-09 err=3.63e-12 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=1e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901414444 truth=0.998901414442 |dP|=1.93e-12 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=1e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947683082 truth=0.998947682887 |dP|=1.95e-10 err=9.08e-32 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=1e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747365517 truth=0.998747365285 |dP|=2.32e-10 err=5.55e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.07 delta=3e-06 z0=+0.0000: roots found 3/3, kink flag False, P0=0.998901414553 truth=0.998901414552 |dP|=1.74e-13 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-06 z0=+0.1234: roots found 1/3, kink flag False, P0=0.998947683010 truth=0.998947682992 |dP|=1.75e-11 err=2.22e-16 warn=0 detail_refined=True
+sd_l=0.07 delta=3e-06 z0=-0.3770: roots found 1/3, kink flag False, P0=0.998747365431 truth=0.998747365411 |dP|=2.09e-11 err=3.33e-16 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-04 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952389439 truth=0.944952388237 |dP|=1.20e-09 err=6.01e-13 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-04 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812079392 truth=0.947812075071 |dP|=4.32e-09 err=inf warn=1 detail_refined=True
+sd_l=0.2 delta=1e-04 z0=-0.3770: roots found 3/3, kink flag False, P0=0.935327386307 truth=0.935327386308 |dP|=4.90e-13 err=4.70e-10 warn=0 detail_refined=True
+sd_l=0.2 delta=3e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952456999 truth=0.944952456891 |dP|=1.08e-10 err=3.33e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812136232 truth=0.947812140140 |dP|=3.91e-09 err=inf warn=1 detail_refined=True
+sd_l=0.2 delta=3e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327480145 truth=0.935327466756 |dP|=1.34e-08 err=1.04e-14 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-05 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952462943 truth=0.944952462931 |dP|=1.20e-11 err=3.33e-16 warn=0 detail_refined=True
+sd_l=0.2 delta=1e-05 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812147069 truth=0.947812145865 |dP|=1.20e-09 err=2.22e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=1e-05 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327475322 truth=0.935327473835 |dP|=1.49e-09 err=2.22e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-06 z0=+0.0000: roots found 3/3, kink flag False, P0=0.944952463620 truth=0.944952463618 |dP|=1.08e-12 err=3.21e-32 warn=0 detail_refined=True
+sd_l=0.2 delta=3e-06 z0=+0.1234: roots found 1/3, kink flag False, P0=0.947812146625 truth=0.947812146517 |dP|=1.08e-10 err=3.23e-32 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-06 z0=-0.3770: roots found 1/3, kink flag False, P0=0.935327474774 truth=0.935327474640 |dP|=1.34e-10 err=1.11e-16 warn=0 detail_refined=True  SILENT
+sd_l=0.2 delta=3e-05 z0=-0.377: |dP|=1.34e-08 err=1.0e-14 warns=1 | REFINED |dP|=5.24e-10 err=inf | prod-vs-REFINED 1.39e-08 | brute-vs-quad truth 1.11e-16
+sd_l=0.07 delta=3e-05 z0=-0.377: |dP|=2.08e-09 err=3.6e-12 warns=1 | REFINED |dP|=7.95e-10 err=inf | prod-vs-REFINED 2.88e-09 | brute-vs-quad truth 2.22e-16
+sd_l=0.2 delta=3e-05 z0=-0.500: |dP|=1.41e-08 err=3.5e-12 warns=1 | REFINED |dP|=1.13e-09 err=inf | prod-vs-REFINED 1.52e-08
+sd_l=0.2 delta=3e-05 z0=-0.450: |dP|=3.52e-09 err=inf warns=2 | REFINED |dP|=1.12e-10 err=inf | prod-vs-REFINED 3.41e-09
+sd_l=0.2 delta=3e-05 z0=-0.400: |dP|=4.67e-09 err=inf warns=2 | REFINED |dP|=2.05e-10 err=inf | prod-vs-REFINED 4.88e-09
+sd_l=0.2 delta=3e-05 z0=-0.350: |dP|=1.32e-08 err=2.8e-11 warns=1 | REFINED |dP|=9.32e-10 err=inf | prod-vs-REFINED 1.23e-08
+sd_l=0.2 delta=3e-05 z0=-0.300: |dP|=1.30e-08 err=1.1e-16 warns=1 | REFINED |dP|=3.28e-09 err=inf | prod-vs-REFINED 1.63e-08
+sd_l=0.2 delta=3e-05 z0=-0.250: |dP|=1.27e-08 err=3.2e-12 warns=0 | REFINED |dP|=1.27e-08 err=1.2e-14 | prod-vs-REFINED 3.17e-12
+sd_l=0.2 delta=3e-05 z0=-0.200: |dP|=1.24e-08 err=2.2e-16 warns=1 | REFINED |dP|=5.02e-11 err=inf | prod-vs-REFINED 1.24e-08
+sd_l=0.2 delta=3e-05 z0=-0.150: |dP|=2.02e-09 err=inf warns=2 | REFINED |dP|=1.71e-09 err=inf | prod-vs-REFINED 3.18e-10
+sd_l=0.2 delta=3e-05 z0=-0.100: |dP|=1.19e-08 err=2.0e-14 warns=1 | REFINED |dP|=1.84e-09 err=inf | prod-vs-REFINED 1.38e-08
+sd_l=0.2 delta=3e-05 z0=-0.050: |dP|=4.03e-09 err=inf warns=2 | REFINED |dP|=4.47e-09 err=inf | prod-vs-REFINED 4.35e-10
+sd_l=0.2 delta=3e-05 z0=+0.000: |dP|=1.08e-10 err=3.3e-16 warns=0 | REFINED |dP|=1.08e-10 err=2.2e-16 | prod-vs-REFINED 6.66e-16
+sd_l=0.2 delta=3e-05 z0=+0.050: |dP|=3.86e-09 err=inf warns=2 | REFINED |dP|=4.28e-09 err=inf | prod-vs-REFINED 4.17e-10
+sd_l=0.2 delta=3e-05 z0=+0.100: |dP|=1.09e-08 err=1.9e-14 warns=1 | REFINED |dP|=3.06e-09 err=inf | prod-vs-REFINED 1.40e-08
+sd_l=0.2 delta=3e-05 z0=+0.150: |dP|=1.78e-09 err=inf warns=2 | REFINED |dP|=1.50e-09 err=inf | prod-vs-REFINED 2.79e-10
+sd_l=0.2 delta=3e-05 z0=+0.200: |dP|=1.04e-08 err=3.6e-11 warns=1 | REFINED |dP|=5.56e-11 err=inf | prod-vs-REFINED 1.05e-08
+sd_l=0.2 delta=3e-05 z0=+0.250: |dP|=1.02e-08 err=2.6e-12 warns=1 | REFINED |dP|=4.94e-09 err=inf | prod-vs-REFINED 5.30e-09
+sd_l=0.2 delta=3e-05 z0=+0.300: |dP|=3.03e-09 err=3.4e-32 warns=1 | REFINED |dP|=2.53e-09 err=inf | prod-vs-REFINED 5.56e-09
+sd_l=0.2 delta=3e-05 z0=+0.350: |dP|=9.77e-09 err=2.1e-11 warns=1 | REFINED |dP|=6.89e-10 err=inf | prod-vs-REFINED 9.08e-09
+sd_l=0.2 delta=3e-05 z0=+0.400: |dP|=9.57e-09 err=1.6e-14 warns=1 | REFINED |dP|=1.45e-10 err=inf | prod-vs-REFINED 9.43e-09
+sd_l=0.2 delta=3e-05 z0=+0.450: |dP|=9.36e-09 err=2.0e-13 warns=1 | REFINED |dP|=2.81e-09 err=inf | prod-vs-REFINED 1.22e-08
+sd_l=0.2 delta=3e-05 z0=+0.500: |dP|=9.14e-09 err=4.1e-15 warns=1 | REFINED |dP|=7.72e-10 err=inf | prod-vs-REFINED 9.92e-09
+sd_l=0.2 delta=5e-05 z0=-0.500: |dP|=6.24e-09 err=inf warns=2 | REFINED |dP|=3.04e-09 err=inf | prod-vs-REFINED 9.29e-09
+sd_l=0.2 delta=5e-05 z0=-0.450: |dP|=1.54e-08 err=inf warns=2 | REFINED |dP|=4.80e-09 err=inf | prod-vs-REFINED 1.06e-08
+sd_l=0.2 delta=5e-05 z0=-0.400: |dP|=2.54e-10 err=inf warns=2 | REFINED |dP|=7.85e-11 err=inf | prod-vs-REFINED 3.32e-10
+sd_l=0.2 delta=5e-05 z0=-0.350: |dP|=2.33e-09 err=inf warns=2 | REFINED |dP|=1.72e-09 err=inf | prod-vs-REFINED 6.05e-10
+sd_l=0.2 delta=5e-05 z0=-0.300: |dP|=3.60e-08 err=1.9e-13 warns=1 | REFINED |dP|=3.13e-08 err=inf | prod-vs-REFINED 4.71e-09
+sd_l=0.2 delta=5e-05 z0=-0.250: |dP|=3.53e-08 err=1.4e-12 warns=1 | REFINED |dP|=1.31e-09 err=inf | prod-vs-REFINED 3.40e-08
+sd_l=0.2 delta=5e-05 z0=-0.200: |dP|=3.46e-08 err=6.1e-13 warns=1 | REFINED |dP|=4.40e-09 err=inf | prod-vs-REFINED 3.90e-08
+sd_l=0.2 delta=5e-05 z0=-0.150: |dP|=3.38e-08 err=1.3e-11 warns=1 | REFINED |dP|=1.21e-09 err=inf | prod-vs-REFINED 3.50e-08
+sd_l=0.2 delta=5e-05 z0=-0.100: |dP|=3.31e-08 err=3.2e-12 warns=1 | REFINED |dP|=1.23e-11 err=inf | prod-vs-REFINED 3.31e-08
+sd_l=0.2 delta=5e-05 z0=-0.050: |dP|=3.24e-08 err=4.7e-11 warns=1 | REFINED |dP|=1.17e-08 err=inf | prod-vs-REFINED 4.41e-08
+sd_l=0.2 delta=5e-05 z0=+0.000: |dP|=3.01e-10 err=1.1e-16 warns=0 | REFINED |dP|=3.01e-10 err=4.8e-14 | prod-vs-REFINED 4.82e-14
+sd_l=0.2 delta=5e-05 z0=+0.050: |dP|=3.10e-08 err=4.5e-11 warns=1 | REFINED |dP|=1.12e-08 err=inf | prod-vs-REFINED 4.22e-08
+sd_l=0.2 delta=5e-05 z0=+0.100: |dP|=3.04e-08 err=1.6e-11 warns=1 | REFINED |dP|=8.01e-09 err=inf | prod-vs-REFINED 3.84e-08
+sd_l=0.2 delta=5e-05 z0=+0.150: |dP|=2.97e-08 err=1.4e-11 warns=1 | REFINED |dP|=1.20e-08 err=inf | prod-vs-REFINED 4.17e-08
+sd_l=0.2 delta=5e-05 z0=+0.200: |dP|=5.68e-09 err=inf warns=2 | REFINED |dP|=1.80e-10 err=inf | prod-vs-REFINED 5.86e-09
+sd_l=0.2 delta=5e-05 z0=+0.250: |dP|=2.84e-08 err=1.1e-12 warns=1 | REFINED |dP|=7.58e-09 err=inf | prod-vs-REFINED 3.60e-08
+sd_l=0.2 delta=5e-05 z0=+0.300: |dP|=8.40e-09 err=3.3e-16 warns=1 | REFINED |dP|=2.42e-08 err=inf | prod-vs-REFINED 1.58e-08
+sd_l=0.2 delta=5e-05 z0=+0.350: |dP|=1.72e-09 err=inf warns=2 | REFINED |dP|=1.27e-09 err=inf | prod-vs-REFINED 4.47e-10
+sd_l=0.2 delta=5e-05 z0=+0.400: |dP|=2.66e-08 err=2.6e-12 warns=1 | REFINED |dP|=5.56e-11 err=inf | prod-vs-REFINED 2.66e-08
+sd_l=0.2 delta=5e-05 z0=+0.450: |dP|=2.60e-08 err=1.0e-11 warns=1 | REFINED |dP|=1.98e-09 err=inf | prod-vs-REFINED 2.40e-08
+sd_l=0.2 delta=5e-05 z0=+0.500: |dP|=2.54e-08 err=2.9e-11 warns=1 | REFINED |dP|=1.87e-09 err=inf | prod-vs-REFINED 2.35e-08
+WORST SILENT: sd_l=0.2 delta=5e-05 z0=-0.300: |dP|=3.60e-08 err=1.9e-13 warns=1 | REFINED |dP|=3.13e-08 err=inf | prod-vs-REFINED 4.71e-09

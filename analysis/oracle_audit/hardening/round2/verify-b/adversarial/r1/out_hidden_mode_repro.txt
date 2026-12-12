@@ -1,0 +1,6 @@
+moved target parent node 6 from -0.54 to -30.02 (30.4 sd); mu(x) = -20.000; child 20 residual vs f(z=+inf): 190 noise sd
+production: P = [0. 1.], err = 1.4e-11, warnings = [], mass window [lo, hi] = [2.549, 5.571]
+brute force: P = [0. 1.], brute err 0.0e+00, rigorous window +-119.1, modes (z, nats rel. max) = [(np.float64(4.018), np.float64(0.0))]
+log posterior at mu, lo, hi, window edges mu-+12sd, far mode: [-560.   -43.2  -42.4 -702.3 -575.6    0. ]
+log posterior from hi to the far mode: [-42. -35. -29. -23. -18. -13.  -9.  -6.  -3.  -2.  -0.   0.]
+# exit=0 wall=6s

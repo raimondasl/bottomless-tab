@@ -1,0 +1,2 @@
+# Frontier pilot, loop 2 of 2 (after loop 1 ends and its costs are merged)
+pilot-pool-007-d0-n2000-F1-D1-K100-sol-flex

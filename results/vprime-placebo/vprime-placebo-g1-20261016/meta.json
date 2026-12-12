@@ -1,0 +1,147 @@
+{
+ "experiment": "vprime-placebo",
+ "run_id": "vprime-placebo-g1-20261016",
+ "generated_by": "analysis/vprime_placebo.py",
+ "started_utc": "2026-10-17T04:15:32.226319+00:00",
+ "finished_utc": "2026-10-17T04:17:37.605997+00:00",
+ "git": {
+  "commit": "b4ec9f68ec0421440cd0459f28b60888a6853dc2",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": null,
+ "loop_runs": [
+  "pilot-luna-20261010",
+  "pilot-controls-20261010",
+  "pilot-c2-20261014"
+ ],
+ "namespaces": [
+  "pilot"
+ ],
+ "instances": [
+  "pool-000",
+  "pool-002",
+  "pool-003",
+  "pool-004",
+  "pool-006",
+  "pool-007",
+  "pool-008",
+  "pool-009",
+  "pool-010",
+  "pool-013",
+  "pool-029",
+  "pool-035"
+ ],
+ "n_val": [
+  200,
+  2000,
+  20000
+ ],
+ "arms": [
+  "F1/D1/K100/c2",
+  "F1/D1/K100/c3r",
+  "F1/D1/K100/c3t",
+  "F1/D1/K100/c5",
+  "F1/D1/K100/luna-flex"
+ ],
+ "loops_used": 80,
+ "loops_left_out": [],
+ "loops_not_started": {
+  "pilot-luna-20261010": 0,
+  "pilot-controls-20261010": 96,
+  "pilot-c2-20261014": 96
+ },
+ "machines": {
+  "n100": 80
+ },
+ "arms_pooling_machines": [],
+ "bootstrap": {
+  "B": 2000,
+  "scheme": "two-stage (instances, then V\u2032 sets) per n: each arm its own sets, all arms every set at n, the adjusted reading the starter arms' sets (n's draw when they are every set at n, else their own)",
+  "seed": 20261016,
+  "seed_strings": {
+   "200": "20261016/vprime-placebo/n200",
+   "2000": "20261016/vprime-placebo/n2000",
+   "20000": "20261016/vprime-placebo/n20000"
+  },
+  "g1_seed_string": "20261016/vprime-placebo/g1-draws",
+  "c2_a_seed_strings": {
+   "200": "20261016/vprime-placebo/c2-a/n200",
+   "2000": "20261016/vprime-placebo/c2-a/n2000",
+   "20000": "20261016/vprime-placebo/c2-a/n20000"
+  }
+ },
+ "flag": "|mean / SE| > 3 (descriptive; never an exclusion)",
+ "mdd": {
+  "multiplier": 2.8015852181129683,
+  "design": {
+   "instances": 12,
+   "sets_per_instance": 10
+  }
+ },
+ "exploratory": true,
+ "exploratory_reasons": [
+  "labelled exploratory (--exploratory)",
+  "pilot-namespace loops, never confirmatory"
+ ],
+ "g1_comparison": true,
+ "inputs": [
+  {
+   "path": "results/loops/pilot-luna-20261010/partition.json",
+   "sha256": "d4bad96c6ff5573b06153843a94a69208d2b1254dc346b89c8a887788c3cba50"
+  },
+  {
+   "path": "results/loops/pilot-luna-20261010/meta.json",
+   "sha256": "67f8983412839b82d3d93c8da60ec1c55349ad6eb472d3274e09762a0dd617b9"
+  },
+  {
+   "path": "results/loops/pilot-luna-20261010/replay_loops.jsonl",
+   "sha256": "33ab6bd7d79f5123012e7347d3408990dd6f5aff0d6276609912487f17d91d81"
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/partition.json",
+   "sha256": "4bb27a837795c33cb916d0b3c44c72cf7fc09fc892fc32e3caee43c845ec53d0"
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/meta.json",
+   "sha256": "e7c432b9c1e6fdb626ca348a0d8e71c6ba43493ba6807c988aba347888df6823"
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/replay_loops.jsonl",
+   "sha256": "bc46d752f81d69facea03c049242fd2ed54486bbc1965c1d49798f3e210b63c8"
+  },
+  {
+   "path": "results/loops/pilot-c2-20261014/partition.json",
+   "sha256": "23ff48a26ef6e0134761b37bcf3d29a13571562a74b20536dde3c9a304118121"
+  },
+  {
+   "path": "results/loops/pilot-c2-20261014/meta.json",
+   "sha256": "47f04cb435d4d2f2908bcab70cbc6851ded6f0e7e4fc919760906e5b9712c285"
+  },
+  {
+   "path": "results/loops/pilot-c2-20261014/replay_loops.jsonl",
+   "sha256": "8f04f904791fc104b9f466072a44151ffd3417d7a1c51d373da0ff897dff40af"
+  }
+ ],
+ "raw_logs": [
+  "~/bottomless/results/raw/loops/pilot-luna-20261010/loops/",
+  "~/bottomless/results/raw/loops/pilot-controls-20261010/loops/",
+  "~/bottomless/results/raw/loops/pilot-c2-20261014/loops/"
+ ],
+ "replay_check": {
+  "compared": 80,
+  "not_in_replay": [],
+  "incumbent_differs": [],
+  "max_abs_diff_SU": 0.0,
+  "c2_A_compared": 24,
+  "c2_A_max_abs_diff_SU": 0.0
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "containers": 0,
+ "command": "uv run python -m analysis.vprime_placebo --run-id vprime-placebo-g1-20261016 --loops-run pilot-luna-20261010 --loops-run pilot-controls-20261010 --loops-run pilot-c2-20261014 --raw-root ~/bottomless/results/raw/loops --exploratory --g1-comparison"
+}

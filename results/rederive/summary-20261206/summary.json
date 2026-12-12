@@ -1,0 +1,161 @@
+{
+ "tokens": 1411,
+ "groups": 18,
+ "verdicts": {
+  "pass": 1407,
+  "tolerance": 4
+ },
+ "printed_match": 1407,
+ "within_tolerance": 4,
+ "not_passed": 0,
+ "by_group": {
+  "climb": {
+   "pass": 26
+  },
+  "decomp": {
+   "pass": 145
+  },
+  "early": {
+   "pass": 65,
+   "tolerance": 3
+  },
+  "estimands": {
+   "pass": 129
+  },
+  "f0-screen": {
+   "pass": 10
+  },
+  "failures": {
+   "pass": 84
+  },
+  "fpr": {
+   "pass": 33
+  },
+  "g3": {
+   "pass": 249,
+   "tolerance": 1
+  },
+  "gated": {
+   "pass": 28
+  },
+  "gates": {
+   "pass": 188
+  },
+  "loop-aggregates": {
+   "pass": 49
+  },
+  "occam-projection": {
+   "pass": 12
+  },
+  "selection": {
+   "pass": 32
+  },
+  "sonnet": {
+   "pass": 213
+  },
+  "spend": {
+   "pass": 7
+  },
+  "strategy": {
+   "pass": 78
+  },
+  "texts": {
+   "pass": 31
+  },
+  "vprime": {
+   "pass": 28
+  }
+ },
+ "by_class": {
+  "B": {
+   "pass": 616
+  },
+  "E": {
+   "pass": 749
+  },
+  "M": {
+   "pass": 15,
+   "tolerance": 1
+  },
+  "S": {
+   "tolerance": 3,
+   "pass": 3
+  },
+  "T": {
+   "pass": 24
+  }
+ },
+ "not_printed_match": [
+  {
+   "id": "C06.sim_200",
+   "group": "early",
+   "class": "S",
+   "verdict": "tolerance",
+   "rule": "S",
+   "printed": "5.39",
+   "second_printed": "5.36",
+   "original": "5.39",
+   "second": 5.355862462967306,
+   "tolerance": 0.20889208941127835,
+   "source": "results/rederive/rederive-n100-20261205/compare-early/compare.jsonl"
+  },
+  {
+   "id": "C06.sim_2000",
+   "group": "early",
+   "class": "S",
+   "verdict": "tolerance",
+   "rule": "S",
+   "printed": "5.60",
+   "second_printed": "5.59",
+   "original": "5.60",
+   "second": 5.589722730153975,
+   "tolerance": 0.21673001010608994,
+   "source": "results/rederive/rederive-n100-20261205/compare-early/compare.jsonl"
+  },
+  {
+   "id": "C06.sim_20000",
+   "group": "early",
+   "class": "S",
+   "verdict": "tolerance",
+   "rule": "S",
+   "printed": "5.63",
+   "second_printed": "5.62",
+   "original": "5.63",
+   "second": 5.616784865225143,
+   "tolerance": 0.2519253116715549,
+   "source": "results/rederive/rederive-n100-20261205/compare-early/compare.jsonl"
+  },
+  {
+   "id": "C20.mixed",
+   "group": "g3",
+   "class": "M",
+   "verdict": "tolerance",
+   "rule": "M",
+   "printed": "−0.5815",
+   "second_printed": "−0.5816",
+   "original": -0.581542998408319,
+   "second": -0.5815537092205817,
+   "tolerance": 0.001,
+   "source": "results/rederive/rederive-h285-w13/compare/compare.jsonl"
+  }
+ ],
+ "sources": [
+  {
+   "file": "results/rederive/rederive-h285-w13/compare/compare.jsonl",
+   "sha256": "fbd38aee8f0fb62b85eef25a1004ff7d82fdb816938d202b635dc703713f8b29"
+  },
+  {
+   "file": "results/rederive/rederive-n100-20261205/compare-spend-fpr/compare.jsonl",
+   "sha256": "4b76f5345d803077d171885025eb76795ee349e3d17fd2ec7ef2ac9d958d9026"
+  },
+  {
+   "file": "results/rederive/rederive-n100-20261205/compare-early/compare.jsonl",
+   "sha256": "cbd726d90200c57846a69ab111cbe17cae3dda10007a6141abe3d4e9a5fd95b1"
+  },
+  {
+   "file": "results/rederive/rederive-n100-20261206/compare-strategy/compare.jsonl",
+   "sha256": "efb7c9062d79b0ecff96727dc93a5dc901bc1629f4022e0957deaa7653224757"
+  }
+ ],
+ "git_commit": "994758771a9380892cd734d87c68d14aef1937ec"
+}

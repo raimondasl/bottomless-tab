@@ -1,0 +1,87 @@
+{
+ "experiment": "m4-figures",
+ "figure": "fig2",
+ "run_id": "m4-paper-fig-sq-20261204",
+ "run_id_rule": "the --out folder's name",
+ "generated_by": "analysis/figures/render.py",
+ "role": "exploratory",
+ "exploratory": true,
+ "script_sha256": "067bc0f9d2309e1b43ad5aa0ece32a830fd3de1ac9928d6edf59903c47b9c3f5",
+ "figdata_sha256": "c10e4ea274135a22c4d7385ea2c542053fcd4dd8f898602bac9d968c88a0576f",
+ "environment": {
+  "pyproject_sha256": "af6ff660f90c9811b660145136ad909adf01be3f865cd0aaad8cd7629db25484",
+  "uv_lock_sha256": "610a7bf931a080d24d863aa72b7c7bfd6a8021f47ad0f28a04456676f422b336"
+ },
+ "inputs": [
+  {
+   "role": "decomposition",
+   "path": "results/m4-decomp/m4-decomp-boot-20261129/summary.json",
+   "sha256": "feadb76c967d4ae8fc44700b3ca11d61b988b07c6ce27402a727dc5a3d46e33b",
+   "format": "bottomless-m4-decomposition-v1"
+  },
+  {
+   "role": "selection",
+   "path": "results/m4-selection/m4-selection-20261129/summary.json",
+   "sha256": "593c693a4dd964d31a0f4bcf06dab1aa8d1ec870c18aecc175e9438b94824142",
+   "format": "bottomless-m4-selection-v1"
+  }
+ ],
+ "outputs": {
+  "fig2.pdf": "5853a1da80640c5c7f624a4f64f4623cab30eff1edd2b80e1f9910b659d1f33d",
+  "fig2.png": "2d356ee1b7a0b52ea085e24fdee20cee3714fa474a3b93a6d487242e8b380d30",
+  "summary.json": "04ae74fd1e93c786f7864b626155b9c740d4d9c1ab2f5fbd831471024f75b56d",
+  "summary.md": "ff7a3de0005f8577d5cb11910468b3ba483391106d9efef315d808d5bbf9166f"
+ },
+ "matplotlib": "3.11.2",
+ "packages": {
+  "python": "3.12.15",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "contourpy": "1.4.0",
+  "cycler": "0.12.1",
+  "fonttools": "4.68.0",
+  "kiwisolver": "1.5.1",
+  "pillow": "13.0.0",
+  "pyparsing": "3.3.3",
+  "python-dateutil": "4.0.0",
+  "packaging": "26.3",
+  "tzdata": "2026.6"
+ },
+ "settings": {
+  "pdf.fonttype": 42,
+  "ps.fonttype": 42,
+  "png_dpi": 300,
+  "pdf_metadata": {
+   "CreationDate": null
+  },
+  "backend": "Agg"
+ },
+ "git": {
+  "commit": "78c446dba3202d66a7ef7c30b8f11f7bcae7273f",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "untracked_code_files": 0,
+  "rule": "harness/gitstate.py's rules, restated: dirty_tracked, git status --porcelain --untracked-files=no lists a path outside results/; untracked_code, its git_untracked_code"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "command": "uv run --project analysis/figures python analysis/figures/render.py fig2 --paper --part sq --in results/m4-decomp/m4-decomp-boot-20261129 --in results/m4-selection/m4-selection-20261129 --out results/m4-figures/m4-paper-fig-sq-20261204",
+ "started_utc": "2026-12-04T05:45:43.806441+00:00",
+ "finished_utc": "2026-12-04T05:45:46.693331+00:00",
+ "exit_reason": "done",
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "paper": {
+  "part": "sq",
+  "png_dpi": 300,
+  "png_px": [
+   1950,
+   2097
+  ],
+  "page_in": [
+   6.5,
+   6.99
+  ],
+  "min_text_pt": 9.0
+ }
+}

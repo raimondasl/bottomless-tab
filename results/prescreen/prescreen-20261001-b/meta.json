@@ -1,0 +1,27 @@
+{
+ "experiment": "prescreen",
+ "run_id": "prescreen-20261001-b",
+ "milestone": "M0",
+ "git_commit": "501fd2eed1e4a11111af3c5239c6fc07badab11e",
+ "git_dirty": true,
+ "prereg_version": null,
+ "seed_key": "PUBLIC_TEST_KEY (pre-screen only; admitted instances use the master seed)",
+ "grid": "b",
+ "n_train": 3000,
+ "n_test_inputs": 20000,
+ "n_val_for_se": 2000,
+ "reps": 3,
+ "python": "3.12.13",
+ "packages": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "started_utc": "2026-10-01T21:02:33.698499+00:00",
+ "threads": 1,
+ "notes": "Generator knob pre-screen with a small fixed reference grid (not TPE). Exact risks via the oracle.",
+ "finished_utc": "2026-10-01T21:29:06.641817+00:00",
+ "exit_reason": "completed",
+ "wall_seconds": 1592.9,
+ "cpu_core_hours": 0.431
+}

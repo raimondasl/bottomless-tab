@@ -1,0 +1,49 @@
+== timing.py pool-000 20000 class start 08:15:20
+== timing.py pool-000 20000 class exit 0 end 08:15:36
+== timing.py pool-000 20000 pit start 08:15:36
+== timing.py pool-000 20000 pit exit 0 end 08:15:50
+== timing.py pool-002 20000 class start 08:15:50
+== timing.py pool-002 20000 class exit 0 end 08:16:10
+== timing.py pool-002 20000 pit start 08:16:10
+== timing.py pool-002 20000 pit exit 0 end 08:16:31
+== timing.py pool-003 20000 class start 08:16:31
+== timing.py pool-003 20000 class exit 0 end 08:17:08
+== timing.py pool-003 20000 pit start 08:17:08
+== timing.py pool-003 20000 pit exit 0 end 08:17:42
+== timing.py pool-004 20000 class start 08:17:42
+== timing.py pool-004 20000 class exit 0 end 08:17:53
+== timing.py pool-004 20000 pit start 08:17:53
+== timing.py pool-004 20000 pit exit 0 end 08:18:04
+== timing.py pool-006 20000 class start 08:18:04
+== timing.py pool-006 20000 class exit 0 end 08:18:41
+== timing.py pool-006 20000 pit start 08:18:41
+== timing.py pool-006 20000 pit exit 0 end 08:19:21
+== timing.py pool-007 20000 class start 08:19:21
+== timing.py pool-007 20000 class exit 0 end 08:20:50
+== timing.py pool-007 20000 pit start 08:20:50
+== timing.py pool-007 20000 pit exit 0 end 08:22:25
+== timing.py pool-008 20000 class start 08:22:25
+== timing.py pool-008 20000 class exit 0 end 08:22:37
+== timing.py pool-008 20000 pit start 08:22:37
+== timing.py pool-008 20000 pit exit 0 end 08:22:50
+== timing.py pool-009 20000 class start 08:22:50
+== timing.py pool-009 20000 class exit 0 end 08:23:19
+== timing.py pool-009 20000 pit start 08:23:19
+== timing.py pool-009 20000 pit exit 0 end 08:24:04
+== timing.py pool-010 20000 class start 08:24:04
+== timing.py pool-010 20000 class exit 0 end 08:24:37
+== timing.py pool-010 20000 pit start 08:24:37
+== timing.py pool-010 20000 pit exit 0 end 08:25:08
+== timing.py pool-013 20000 class start 08:25:08
+== timing.py pool-013 20000 class exit 0 end 08:25:42
+== timing.py pool-013 20000 pit start 08:25:42
+== timing.py pool-013 20000 pit exit 0 end 08:26:16
+== timing.py pool-029 20000 class start 08:26:16
+== timing.py pool-029 20000 class exit 0 end 08:27:10
+== timing.py pool-029 20000 pit start 08:27:10
+== timing.py pool-029 20000 pit exit 0 end 08:28:03
+== timing.py pool-035 20000 class start 08:28:03
+== timing.py pool-035 20000 class exit 0 end 08:28:58
+== timing.py pool-035 20000 pit start 08:28:58
+== timing.py pool-035 20000 pit exit 0 end 08:29:52
+DONE

@@ -1,0 +1,134 @@
+# Part 1 of 1 of run m2-c5-f0f3, whose loops write to the archive drive through junctions
+# (results/decisions.md, 2026-11-09 (afternoon), item 1(c)): a contiguous slice of the registry's loops, in
+# the run's selection order, projected 16.8 GB by harness/runner.py projected_bytes (loops not yet
+# started), at most the plan's cap. Written by `uv run python -m analysis.disk_links plan` from committed
+# files only; the registry is harness/configs/disk-links/m2-c5-f0f3.json.
+# On the 285H, with the drive attached, in this order, each step only after the one before printed its
+# "ok:" line (link refuses while any runner, loop or detached job is live on this machine):
+#   1. uv run python -m analysis.disk_links guard --dest <the drive's archive folder> --run m2-c5-f0f3
+#   2. uv run python -m analysis.disk_links link --dest <the drive's archive folder> --run m2-c5-f0f3 --part 1
+#   3. uv run python -m analysis.disk_links guard --dest <the drive's archive folder> --run m2-c5-f0f3 --part 1
+#   4. the runner, with --config harness/configs/m2-c5-f0f3.json --run-id m2-c5-f0f3
+#      --only-file harness/configs/disk-links/m2-c5-f0f3-part1.txt
+# Do not run parts of different control runs at once: step 3 counts the other live control runners'
+# projections against the drive's free space, but nothing pauses a run as the drive fills.
+main-pool-000-d0-n200-F3-D1-K100-c5
+main-pool-000-d1-n200-F3-D1-K100-c5
+main-pool-000-d2-n200-F3-D1-K100-c5
+main-pool-000-d3-n200-F3-D1-K100-c5
+main-pool-000-d4-n200-F3-D1-K100-c5
+main-pool-000-d5-n200-F3-D1-K100-c5
+main-pool-000-d6-n200-F3-D1-K100-c5
+main-pool-000-d7-n200-F3-D1-K100-c5
+main-pool-000-d8-n200-F3-D1-K100-c5
+main-pool-000-d9-n200-F3-D1-K100-c5
+main-pool-002-d0-n200-F3-D1-K100-c5
+main-pool-002-d1-n200-F3-D1-K100-c5
+main-pool-002-d2-n200-F3-D1-K100-c5
+main-pool-002-d3-n200-F3-D1-K100-c5
+main-pool-002-d4-n200-F3-D1-K100-c5
+main-pool-002-d5-n200-F3-D1-K100-c5
+main-pool-002-d6-n200-F3-D1-K100-c5
+main-pool-002-d7-n200-F3-D1-K100-c5
+main-pool-002-d8-n200-F3-D1-K100-c5
+main-pool-002-d9-n200-F3-D1-K100-c5
+main-pool-003-d0-n200-F3-D1-K100-c5
+main-pool-003-d1-n200-F3-D1-K100-c5
+main-pool-003-d2-n200-F3-D1-K100-c5
+main-pool-003-d3-n200-F3-D1-K100-c5
+main-pool-003-d4-n200-F3-D1-K100-c5
+main-pool-003-d5-n200-F3-D1-K100-c5
+main-pool-003-d6-n200-F3-D1-K100-c5
+main-pool-003-d7-n200-F3-D1-K100-c5
+main-pool-003-d8-n200-F3-D1-K100-c5
+main-pool-003-d9-n200-F3-D1-K100-c5
+main-pool-004-d0-n200-F3-D1-K100-c5
+main-pool-004-d1-n200-F3-D1-K100-c5
+main-pool-004-d2-n200-F3-D1-K100-c5
+main-pool-004-d3-n200-F3-D1-K100-c5
+main-pool-004-d4-n200-F3-D1-K100-c5
+main-pool-004-d5-n200-F3-D1-K100-c5
+main-pool-004-d6-n200-F3-D1-K100-c5
+main-pool-004-d7-n200-F3-D1-K100-c5
+main-pool-004-d8-n200-F3-D1-K100-c5
+main-pool-004-d9-n200-F3-D1-K100-c5
+main-pool-006-d0-n200-F3-D1-K100-c5
+main-pool-006-d1-n200-F3-D1-K100-c5
+main-pool-006-d2-n200-F3-D1-K100-c5
+main-pool-006-d3-n200-F3-D1-K100-c5
+main-pool-006-d4-n200-F3-D1-K100-c5
+main-pool-006-d5-n200-F3-D1-K100-c5
+main-pool-006-d6-n200-F3-D1-K100-c5
+main-pool-006-d7-n200-F3-D1-K100-c5
+main-pool-006-d8-n200-F3-D1-K100-c5
+main-pool-006-d9-n200-F3-D1-K100-c5
+main-pool-007-d0-n200-F3-D1-K100-c5
+main-pool-007-d1-n200-F3-D1-K100-c5
+main-pool-007-d2-n200-F3-D1-K100-c5
+main-pool-007-d3-n200-F3-D1-K100-c5
+main-pool-007-d4-n200-F3-D1-K100-c5
+main-pool-007-d5-n200-F3-D1-K100-c5
+main-pool-007-d6-n200-F3-D1-K100-c5
+main-pool-007-d7-n200-F3-D1-K100-c5
+main-pool-007-d8-n200-F3-D1-K100-c5
+main-pool-007-d9-n200-F3-D1-K100-c5
+main-pool-008-d0-n200-F3-D1-K100-c5
+main-pool-008-d1-n200-F3-D1-K100-c5
+main-pool-008-d2-n200-F3-D1-K100-c5
+main-pool-008-d3-n200-F3-D1-K100-c5
+main-pool-008-d4-n200-F3-D1-K100-c5
+main-pool-008-d5-n200-F3-D1-K100-c5
+main-pool-008-d6-n200-F3-D1-K100-c5
+main-pool-008-d7-n200-F3-D1-K100-c5
+main-pool-008-d8-n200-F3-D1-K100-c5
+main-pool-008-d9-n200-F3-D1-K100-c5
+main-pool-009-d0-n200-F3-D1-K100-c5
+main-pool-009-d1-n200-F3-D1-K100-c5
+main-pool-009-d2-n200-F3-D1-K100-c5
+main-pool-009-d3-n200-F3-D1-K100-c5
+main-pool-009-d4-n200-F3-D1-K100-c5
+main-pool-009-d5-n200-F3-D1-K100-c5
+main-pool-009-d6-n200-F3-D1-K100-c5
+main-pool-009-d7-n200-F3-D1-K100-c5
+main-pool-009-d8-n200-F3-D1-K100-c5
+main-pool-009-d9-n200-F3-D1-K100-c5
+main-pool-010-d0-n200-F3-D1-K100-c5
+main-pool-010-d1-n200-F3-D1-K100-c5
+main-pool-010-d2-n200-F3-D1-K100-c5
+main-pool-010-d3-n200-F3-D1-K100-c5
+main-pool-010-d4-n200-F3-D1-K100-c5
+main-pool-010-d5-n200-F3-D1-K100-c5
+main-pool-010-d6-n200-F3-D1-K100-c5
+main-pool-010-d7-n200-F3-D1-K100-c5
+main-pool-010-d8-n200-F3-D1-K100-c5
+main-pool-010-d9-n200-F3-D1-K100-c5
+main-pool-013-d0-n200-F3-D1-K100-c5
+main-pool-013-d1-n200-F3-D1-K100-c5
+main-pool-013-d2-n200-F3-D1-K100-c5
+main-pool-013-d3-n200-F3-D1-K100-c5
+main-pool-013-d4-n200-F3-D1-K100-c5
+main-pool-013-d5-n200-F3-D1-K100-c5
+main-pool-013-d6-n200-F3-D1-K100-c5
+main-pool-013-d7-n200-F3-D1-K100-c5
+main-pool-013-d8-n200-F3-D1-K100-c5
+main-pool-013-d9-n200-F3-D1-K100-c5
+main-pool-029-d0-n200-F3-D1-K100-c5
+main-pool-029-d1-n200-F3-D1-K100-c5
+main-pool-029-d2-n200-F3-D1-K100-c5
+main-pool-029-d3-n200-F3-D1-K100-c5
+main-pool-029-d4-n200-F3-D1-K100-c5
+main-pool-029-d5-n200-F3-D1-K100-c5
+main-pool-029-d6-n200-F3-D1-K100-c5
+main-pool-029-d7-n200-F3-D1-K100-c5
+main-pool-029-d8-n200-F3-D1-K100-c5
+main-pool-029-d9-n200-F3-D1-K100-c5
+main-pool-035-d0-n200-F3-D1-K100-c5
+main-pool-035-d1-n200-F3-D1-K100-c5
+main-pool-035-d2-n200-F3-D1-K100-c5
+main-pool-035-d3-n200-F3-D1-K100-c5
+main-pool-035-d4-n200-F3-D1-K100-c5
+main-pool-035-d5-n200-F3-D1-K100-c5
+main-pool-035-d6-n200-F3-D1-K100-c5
+main-pool-035-d7-n200-F3-D1-K100-c5
+main-pool-035-d8-n200-F3-D1-K100-c5
+main-pool-035-d9-n200-F3-D1-K100-c5

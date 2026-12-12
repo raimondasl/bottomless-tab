@@ -1,0 +1,27 @@
+# Saved by analysis/leftover_monitors.py extract from Claude Code's session transcript b28861e9-ee47-4c78-844e-193f37a57842.jsonl.
+# What: each one's CPU seconds and age at 03:32 UTC, just before they were killed.
+# Tool call: PowerShell toolu_01DBGnMziFTpBuMfwGByQ7J2, sent 2026-11-01T03:32:07.458Z, result recorded 2026-11-01T03:32:09.506Z.
+# Command:
+# $now = (Get-Date).ToUniversalTime(); $ps = Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^(tail|grep)\.exe$' -and $_.CommandLine -match 'watch-f0f3|line-buffered' }; $tot = 0; foreach ($p in $ps) { $cpu = ($p.KernelModeTime + $p.UserModeTime) / 1e7; $tot += $cpu; $age = ($now - $p.CreationDate.ToUniversalTime()).TotalHours; "{0,6} {1,-9} age {2,5:N2} h  cpu {3,7:N3} s" -f $p.ProcessId, $p.Name, $age, $cpu }; "total cpu seconds: {0:N3} over {1} processes" -f $tot, $ps.Count; $now.ToString('HH:mm:ss') + 'Z'
+# Output, as recorded (the user folder written as ~, line ends as LF):
+ 11124 tail.exe  age  4.14 h  cpu   5.203 s
+  9184 grep.exe  age  4.14 h  cpu  25.672 s
+ 11768 tail.exe  age  3.63 h  cpu   4.234 s
+ 10740 grep.exe  age  3.63 h  cpu  19.469 s
+ 21660 tail.exe  age  3.13 h  cpu   3.500 s
+ 22924 grep.exe  age  3.13 h  cpu  14.422 s
+ 19304 grep.exe  age  3.13 h  cpu  13.781 s
+  4636 tail.exe  age  2.63 h  cpu   3.000 s
+ 23952 grep.exe  age  2.63 h  cpu  11.453 s
+ 25560 tail.exe  age  2.13 h  cpu   2.672 s
+ 20716 grep.exe  age  2.13 h  cpu   6.703 s
+ 23560 tail.exe  age  1.62 h  cpu   2.219 s
+ 23352 grep.exe  age  1.62 h  cpu   4.656 s
+  3508 tail.exe  age  1.12 h  cpu   1.469 s
+  3916 grep.exe  age  1.12 h  cpu   2.891 s
+ 19800 tail.exe  age  0.62 h  cpu   0.828 s
+  5032 grep.exe  age  0.62 h  cpu   1.781 s
+  8048 tail.exe  age  0.12 h  cpu   0.156 s
+  2328 grep.exe  age  0.12 h  cpu   0.266 s
+total cpu seconds: 124.375 over 19 processes
+03:32:09Z

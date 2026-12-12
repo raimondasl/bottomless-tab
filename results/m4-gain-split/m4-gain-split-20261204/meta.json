@@ -1,0 +1,85 @@
+{
+ "experiment": "m4-gain-split",
+ "run_id": "m4-gain-split-20261204",
+ "reading": "comment 94",
+ "format": "bottomless-m4-gain-split-v1",
+ "generated_by": "analysis/m4_gain_split.py",
+ "role": "exploratory, descriptive (not pre-registered; no test; not in Holm or BH)",
+ "exploratory": true,
+ "git": {
+  "commit": "7b57b162e514ac520b0c5941a70962a3576353e5",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_gain_split.py": "f58b0d5946d4f46b68afa1daaf5f6c8865f0bb4a3b284a496028f64b20b11e83",
+  "analysis/m4_fpr_slow.py": "0888f6fb9366215ba8ea9bac437579c09040efd2b61a8422f0a5983afe50aa24"
+ },
+ "command": "uv run python -m analysis.m4_gain_split --run-id m4-gain-split-20261204 --loops results/loops/m2-f1-grid/loops.jsonl --raw-root results/raw/loops --out results/m4-gain-split/m4-gain-split-20261204 --fpr-summary results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+ "command_form": "effective: rebuilt from the parsed arguments, with defaults filled in and paths relative to the repository root; argv holds the arguments as typed, each path value relative to the repository root",
+ "argv": [
+  "--run-id",
+  "m4-gain-split-20261204",
+  "--loops",
+  "results/loops/m2-f1-grid/loops.jsonl"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "loops",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "lines": 360,
+   "committed_unchanged": true
+  },
+  {
+   "role": "fpr_summary",
+   "path": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+   "sha256": "25a8871b51880f34ebcfdb6d70b72dea3a4064c6c011d9a0e4844b941e04a35e",
+   "committed_unchanged": true
+  }
+ ],
+ "raw_records": {
+  "root": "results/raw/loops",
+  "loops": 360,
+  "digest": "20e6e2cecf94a0341c168cb051214f2825d094d49a6209e547d586e9e5610ef8",
+  "digest_form": "sha256 of the sorted lines '<loop_id> <sha256 over spec.json, loop.json and proposals.jsonl>' (m4_gain_split.raw_digest), joined by LF"
+ },
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "settings": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100,
+  "B": 2000,
+  "seed": 20261016,
+  "seed_strings": {
+   "200": "20261016/gain-split/n200",
+   "2000": "20261016/gain-split/n2000",
+   "20000": "20261016/gain-split/n20000"
+  }
+ },
+ "out": "results/m4-gain-split/m4-gain-split-20261204",
+ "started_utc": "2026-12-04T15:42:20.852097+00:00",
+ "finished_utc": "2026-12-04T15:42:53.043189+00:00",
+ "cpu_seconds": 6.03125,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "2425bb2dd2f63679bf1e283e28339b6c5418c3930bd65d7542657f601594e098",
+  "summary.md": "ee0d319418c4da9f02d1576bb5e3f7159e4b3b607095c376b6f0e459beb1624f"
+ }
+}

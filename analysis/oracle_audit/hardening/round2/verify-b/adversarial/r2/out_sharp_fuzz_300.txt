@@ -1,0 +1,3 @@
+seed 319: {'cards': 20, 'rows': 320, 'checked': 312, 'silent': 0, 'flagged': 4, 'no_truth': 4, 'under': 0} 152s
+DONE 300 320 {'cards': 20, 'rows': 320, 'checked': 312, 'silent': 0, 'flagged': 4, 'no_truth': 4, 'under': 0} 152s
+# exit=0 wall=155s

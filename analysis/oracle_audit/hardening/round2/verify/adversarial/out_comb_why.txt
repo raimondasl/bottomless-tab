@@ -1,0 +1,5 @@
+# Recovered from the round-2 adversarial verifier's session transcript; the script printed to the terminal only. Run on r2.
+# Command: uv run python $A/new/comb_why.py 2>&1 | tail -4
+x'=1.0: locate flagged=False dead=False refined edges=400 zone edges=7600 zone flag=False [lo,hi]=[-8.800,9.200]
+x'=0.97: locate flagged=True dead=False refined edges=338 zone edges=7600 zone flag=False [lo,hi]=[-9.350,8.650]
+x'=1.02: locate flagged=True dead=False refined edges=282 zone edges=7600 zone flag=False [lo,hi]=[-8.450,9.550]

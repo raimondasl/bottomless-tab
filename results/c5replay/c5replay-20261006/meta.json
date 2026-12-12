@@ -1,0 +1,489 @@
+{
+ "experiment": "c5replay",
+ "run_id": "c5replay-20261006",
+ "kind": "c5",
+ "settings": {
+  "mix": "global",
+  "grid": false
+ },
+ "K": 10,
+ "n_extra": 0,
+ "instance_id": "c5replay-0",
+ "namespace": "pilot",
+ "draw": 0,
+ "n_val": 200,
+ "n_private": 5000,
+ "oracle_max_err": 1.4915838528241908e-14,
+ "fit_seed_policy": "per_draw",
+ "arm": "F1",
+ "git_commit": "089db8d31a181cfd3f0255deae60657f4f126da8",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "clean_tree": true,
+ "tolerance": 1e-06,
+ "max_abs_diff": 1.9107872950563376e-08,
+ "n_disagree": 0,
+ "within_time_rule": true,
+ "host_within_time_rule": true,
+ "proposals": [
+  {
+   "a": 1,
+   "parent": 0,
+   "factory": "c5",
+   "params": {
+    "transform": "standard",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 1.0
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #0: features raw -> poly2",
+   "proposal_sha256": "63e41e56a98af06bea8654f482239f22fd7e4113ebde89f773b1a26c071ca58a",
+   "accepted": true,
+   "host": {
+    "V_ll": 0.4328674843973731,
+    "V2_ll": 0.40812769696337853,
+    "T_ll": 0.44393289841483846
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.20673090004129335,
+   "host_predict_seconds": 0.010168899956624955,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 2.9091859000036493,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 2.715548200008925,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.9063204126368305e-08,
+   "sandbox_scores": {
+    "V_ll": 0.432867484534323,
+    "V2_ll": 0.40812769710667823,
+    "T_ll": 0.44393289827881327
+   },
+   "agree": true
+  },
+  {
+   "a": 2,
+   "parent": 1,
+   "factory": "c5",
+   "params": {
+    "transform": "standard",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 1.29656
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #1: logistic.C 1 -> 1.29656",
+   "proposal_sha256": "49cf09a5bcfc489a5f74b20154fb09e84e4606adf5801aa46ffa192ed7f816d9",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.4330245439055133,
+    "V2_ll": 0.4080154889218903,
+    "T_ll": 0.4441305446609784
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.24519729998428375,
+   "host_predict_seconds": 0.024346899997908622,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.5358156000147574,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.750988200015854,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.2458634124357104e-10,
+   "sandbox_scores": {
+    "V_ll": 0.4330245439057732,
+    "V2_ll": 0.4080154889231601,
+    "T_ll": 0.44413054465956503
+   },
+   "agree": true
+  },
+  {
+   "a": 3,
+   "parent": 1,
+   "factory": "c5",
+   "params": {
+    "transform": "standard",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 2.66619
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #1: logistic.C 1 -> 2.66619",
+   "proposal_sha256": "ade215cb2e6b433c3e151911188a6ff8912327d6c5041d766659536a134f96c4",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.43323020891194114,
+    "V2_ll": 0.4077572106177418,
+    "T_ll": 0.44472860747569887
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.0989250999991782,
+   "host_predict_seconds": 0.009657700022216886,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.793723599985242,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.529531199950725,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.4458656494298339e-11,
+   "sandbox_scores": {
+    "V_ll": 0.4332302089120823,
+    "V2_ll": 0.40775721061782044,
+    "T_ll": 0.44472860747567583
+   },
+   "agree": true
+  },
+  {
+   "a": 4,
+   "parent": 1,
+   "factory": "c5",
+   "params": {
+    "transform": "standard",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 2.06553
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #1: logistic.C 1 -> 2.06553",
+   "proposal_sha256": "3cfc79ba34a23e69cb28efbf4a2312cb2d1735bcae2c7010c40720848428e6d4",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.43314981803482283,
+    "V2_ll": 0.4078671738283511,
+    "T_ll": 0.44449287634843093
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.0891577999573201,
+   "host_predict_seconds": 0.009118400048464537,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.7198942999821156,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.5309063000022434,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 6.848230871270289e-10,
+   "sandbox_scores": {
+    "V_ll": 0.43314981802632146,
+    "V2_ll": 0.4078671738291699,
+    "T_ll": 0.44449287635023776
+   },
+   "agree": true
+  },
+  {
+   "a": 5,
+   "parent": 1,
+   "factory": "c5",
+   "params": {
+    "transform": "quantile",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 1.0
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #1: transform standard -> quantile",
+   "proposal_sha256": "bdd602910653bf78d00b49ed67a41287f918eee23e5ce5d0bb473d450ca89abf",
+   "accepted": true,
+   "host": {
+    "V_ll": 0.4315177248667112,
+    "V2_ll": 0.4172596602369505,
+    "T_ll": 0.434062972998379
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.2683650000253692,
+   "host_predict_seconds": 0.12934109999332577,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.7445869999937713,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 4.345326100010425,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 5.754230425480955e-12,
+   "sandbox_scores": {
+    "V_ll": 0.43151772486652346,
+    "V2_ll": 0.41725966023716493,
+    "T_ll": 0.4340629729983828
+   },
+   "agree": true
+  },
+  {
+   "a": 6,
+   "parent": 5,
+   "factory": "c5",
+   "params": {
+    "transform": "quantile",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 0.670395
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #5: logistic.C 1 -> 0.670395",
+   "proposal_sha256": "be8f1201e2180ac382dd64a66fe8b532ccd02dc11cc0062172a2622247cd72aa",
+   "accepted": true,
+   "host": {
+    "V_ll": 0.4312131628685157,
+    "V2_ll": 0.41778954136496055,
+    "T_ll": 0.43382742196146135
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.3481622000108473,
+   "host_predict_seconds": 0.13106169999809936,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 4.198298200033605,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.519158500013873,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 2.662392528662849e-11,
+   "sandbox_scores": {
+    "V_ll": 0.4312131628683513,
+    "V2_ll": 0.4177895413646971,
+    "T_ll": 0.43382742196119417
+   },
+   "agree": true
+  },
+  {
+   "a": 7,
+   "parent": 6,
+   "factory": "c5",
+   "params": {
+    "transform": "standard",
+    "features": "poly2",
+    "features_params": {},
+    "model": "extratrees",
+    "model_params": {
+     "min_samples_leaf": 1,
+     "max_features": 0.5
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #6: transform quantile -> standard; model logistic -> extratrees",
+   "proposal_sha256": "0b912ff8071241e8c9f310a658778acc977f8bdeb6b269f847bdef1fcef058eb",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.49535522688913475,
+    "V2_ll": 0.47919818395742925,
+    "T_ll": 0.47021513592553676
+   },
+   "host_error": null,
+   "host_fit_seconds": 14.271471200045198,
+   "host_predict_seconds": 0.34901259996695444,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 9.895494500000495,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 4.34211550001055,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 0.0,
+   "sandbox_scores": {
+    "V_ll": 0.49535522688913475,
+    "V2_ll": 0.47919818395742925,
+    "T_ll": 0.47021513592553676
+   },
+   "agree": true
+  },
+  {
+   "a": 8,
+   "parent": 6,
+   "factory": "c5",
+   "params": {
+    "transform": "quantile",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 0.294094
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #6: logistic.C 0.670395 -> 0.294094",
+   "proposal_sha256": "3b4e24ba14f5c270729b6a457a1625ebc04b3734c00ecfde0434942262015203",
+   "accepted": true,
+   "host": {
+    "V_ll": 0.43053939046715023,
+    "V2_ll": 0.4189653258442476,
+    "T_ll": 0.4332690825324138
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.12242869997862726,
+   "host_predict_seconds": 0.04568219999782741,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.505643400014378,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.50968349998584,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 4.761746552617296e-13,
+   "sandbox_scores": {
+    "V_ll": 0.43053939046714473,
+    "V2_ll": 0.418965325844235,
+    "T_ll": 0.4332690825324111
+   },
+   "agree": true
+  },
+  {
+   "a": 9,
+   "parent": 8,
+   "factory": "c5",
+   "params": {
+    "transform": "power",
+    "features": "raw",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 0.294094
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #8: transform quantile -> power; features poly2 -> raw",
+   "proposal_sha256": "d590369f99c58e7cb4b6cfb8a4cf949e32116e09574cd25054b709ea51669288",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.44003833767950185,
+    "V2_ll": 0.4082338729147817,
+    "T_ll": 0.4259488771774767
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.5414205000270158,
+   "host_predict_seconds": 0.018350399972405285,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.726403600012418,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.5145375999854878,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.9107872950563376e-08,
+   "sandbox_scores": {
+    "V_ll": 0.4400383377292878,
+    "V2_ll": 0.40823387265021366,
+    "T_ll": 0.42594887707649576
+   },
+   "agree": true
+  },
+  {
+   "a": 10,
+   "parent": 8,
+   "factory": "c5",
+   "params": {
+    "transform": "quantile",
+    "features": "poly2",
+    "features_params": {},
+    "model": "logistic",
+    "model_params": {
+     "C": 0.720715
+    }
+   },
+   "seed": 1509912813,
+   "summary": "C5 global edit of #8: logistic.C 0.294094 -> 0.720715",
+   "proposal_sha256": "dbe0246f4d792164d0eaba21b59940667e65555fd90a03528c076fb51dbb4813",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.4314336663664547,
+    "V2_ll": 0.41744826973908433,
+    "T_ll": 0.4338896559666231
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.18400050001218915,
+   "host_predict_seconds": 0.04634419997455552,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.5185337999719195,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.521739099989645,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 9.415446200478073e-11,
+   "sandbox_scores": {
+    "V_ll": 0.4314336663669819,
+    "V2_ll": 0.4174482697390631,
+    "T_ll": 0.43388965596676626
+   },
+   "agree": true
+  }
+ ],
+ "started_utc": "2026-10-06T18:02:19.573155+00:00",
+ "image": "bottomless-sandbox:dev",
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "real_engine": true,
+ "comparisons_passed": true,
+ "passed": true,
+ "finished_utc": "2026-10-06T18:04:22.113434+00:00",
+ "exit_reason": "completed"
+}

@@ -1,0 +1,102 @@
+{
+ "comment": "F1 pilot and criterion-3 probes (design §10.3-§10.4): DeepSeek-V4-Flash-0731 on DeepInfra, effort medium, max_tokens 16,000, tier default; F1, D1, K = 100; A13 provisional values (failures do not count, 150-attempt cap, carry forward, a time-out is a failure). 24 pilot loops (4 instances x 3 n x pilot draws 0-1) and 8 probes (n = 2,000, pilot draw 0). Planning reservation $26.8 for all 32 loops; max_usd 30 (inside the $50 piece and the $40 M1 cap). Staged: m1-pilot-stage1.txt, m1-pilot-stage2.txt, then everything left.",
+ "milestone": "M1",
+ "loops_in_flight": 6,
+ "max_usd": 30.0,
+ "namespace": "pilot",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "max_attempts": 150,
+ "proposer": {
+  "label": "ds",
+  "kind": "llm",
+  "provider": "deepinfra",
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "default",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "m1-pilot",
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n_val": [
+    200,
+    2000,
+    20000
+   ],
+   "draws": [
+    0,
+    1
+   ]
+  },
+  {
+   "experiment": "m1-probe",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    0
+   ]
+  }
+ ]
+}

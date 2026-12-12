@@ -1,0 +1,4 @@
+H=100: 1 row, P=[1. 0.] err=1.5e-15 |dP| vs brute=0.0e+00; CPU 0.2s; tracemalloc peak 32 MiB (point_budget x 8 B = 15 MiB); cell-by-cell rows 0
+H=300: 1 row, P=[1. 0.] err=1.5e-15 |dP| vs brute=0.0e+00; CPU 0.4s; tracemalloc peak 31 MiB (point_budget x 8 B = 15 MiB); cell-by-cell rows 0
+H=1000: 1 row, P=[1. 0.] err=1.5e-15 |dP| vs brute=0.0e+00; CPU 1.4s; tracemalloc peak 31 MiB (point_budget x 8 B = 15 MiB); cell-by-cell rows 0
+EXIT 0 after 60 s

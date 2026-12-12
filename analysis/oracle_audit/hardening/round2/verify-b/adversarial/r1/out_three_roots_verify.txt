@@ -1,0 +1,25 @@
+A=0.02 w=0.004 delta=0.0001 mu=-0.100: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.764625205632 err=1.3e-14 warnings=0 | truth quad=0.764625205632 GL=0.764625205632 |quad-GL|=0.0e+00 | |dP|=2.22e-16
+   hardened with all 3 roots inserted: P0=0.764625205632 err=1.3e-14 |dP|=2.2e-16
+   checked_class_probs ACCEPTS: P0=0.764625205632 err_max=1.3e-14
+   pre-hardening oracle: P0=0.764625216605 err=2.3e-11 warnings=0 |dP|=1.10e-08
+   ref P0=0.764625205632 flags=[] rel_err=4.8e-14 |ref-truth|=3.4e-15
+A=0.02 w=0.004 delta=0.0001 mu=-0.050: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.751758308248 err=1.3e-14 warnings=0 | truth quad=0.751758308248 GL=0.751758308248 |quad-GL|=0.0e+00 | |dP|=1.11e-16
+   hardened with all 3 roots inserted: P0=0.751758308248 err=1.3e-14 |dP|=1.1e-16
+   checked_class_probs ACCEPTS: P0=0.751758308248 err_max=1.3e-14
+   pre-hardening oracle: P0=0.751758319846 err=1.1e-11 warnings=0 |dP|=1.16e-08
+   ref P0=0.751758308248 flags=[] rel_err=4.8e-14 |ref-truth|=3.8e-15
+A=0.02 w=0.004 delta=0.0001 mu=+0.050: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.724901230947 err=1.3e-14 warnings=0 | truth quad=0.724901230947 GL=0.724901230947 |quad-GL|=1.1e-16 | |dP|=0.00e+00
+   hardened with all 3 roots inserted: P0=0.724901230947 err=1.3e-14 |dP|=0.0e+00
+   checked_class_probs ACCEPTS: P0=0.724901230947 err_max=1.3e-14
+   pre-hardening oracle: P0=0.724901243787 err=1.9e-11 warnings=0 |dP|=1.28e-08
+   ref P0=0.724901230947 flags=[] rel_err=5.8e-14 |ref-truth|=4.6e-15
+A=0.05 w=0.01 delta=0.0001 mu=+0.100: roots=[-0.015524, -0.013407, 0.080185]
+   hardened P0=0.708225645832 err=2.6e-13 warnings=0 | truth quad=0.708225645832 GL=0.708225645832 |quad-GL|=3.3e-16 | |dP|=3.33e-16
+   hardened with all 3 roots inserted: P0=0.708225645832 err=2.6e-13 |dP|=3.3e-16
+   checked_class_probs ACCEPTS: P0=0.708225645832 err_max=2.6e-13
+   pre-hardening oracle: P0=0.708225666970 err=2.9e-12 warnings=0 |dP|=2.11e-08
+   ref P0=0.708225645832 flags=[] rel_err=4.8e-14 |ref-truth|=3.3e-16
+# exit=0 wall=9s

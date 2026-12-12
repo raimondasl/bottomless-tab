@@ -1,0 +1,9 @@
+seed 184: {'cards': 20, 'rows': 320, 'checked': 319, 'silent': 0, 'flagged': 1, 'no_truth': 0, 'under': 0} 76s
+  under-reported seed 189 row 10: |dP|=2.4e-09 err=2.3e-13
+SILENT seed 203 row 9: P=[0.87723691 0.         0.12276309] truth=[9.99973001e-001 4.51593999e-146 2.69986018e-005] |dP|=1.23e-01 err=3.2e-11 kinds=['mlp/laplace', 'product/gaussian']
+seed 204: {'cards': 40, 'rows': 640, 'checked': 636, 'silent': 1, 'flagged': 3, 'no_truth': 1, 'under': 1} 128s
+seed 224: {'cards': 60, 'rows': 960, 'checked': 954, 'silent': 1, 'flagged': 3, 'no_truth': 3, 'under': 1} 182s
+seed 244: {'cards': 80, 'rows': 1280, 'checked': 1272, 'silent': 1, 'flagged': 3, 'no_truth': 5, 'under': 1} 257s
+seed 264: {'cards': 100, 'rows': 1600, 'checked': 1576, 'silent': 1, 'flagged': 5, 'no_truth': 19, 'under': 1} 325s
+DONE 165 265 {'cards': 100, 'rows': 1600, 'checked': 1576, 'silent': 1, 'flagged': 5, 'no_truth': 19, 'under': 1} 325s
+EXIT 0 after 328 s

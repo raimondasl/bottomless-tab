@@ -1,0 +1,11 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/numerics/t_timing.py  (2000 rows)
+pool-007 prod 2k rows 2.53 s; max err 4.440892098500626e-16 []
+  ref 20 rows 0.19 s
+  brute 20 rows 8.75 s; max|prod-ref| 3.8421045425031146e-16 max|prod-brute| 6.106226635438361e-16 brute_err 2.2204460492503132e-17 width 0.1931375215264856
+pool-009 prod 2k rows 0.45 s; max err 6.661338147750939e-16 []
+  ref 20 rows 0.17 s
+  brute 20 rows 5.58 s; max|prod-ref| 4.440892098500626e-16 max|prod-brute| 9.43689570931383e-16 brute_err 7.401486830834377e-18 width 0.23286265857749788
+pool-035 prod 2k rows 0.95 s; max err 4.440892098500626e-16 []
+  ref 20 rows 0.13 s
+  brute 20 rows 5.86 s; max|prod-ref| 1.7455654977016621e-16 max|prod-brute| 2.220446049250313e-16 brute_err 2.4846299786126142e-20 width 0.26703832209574513

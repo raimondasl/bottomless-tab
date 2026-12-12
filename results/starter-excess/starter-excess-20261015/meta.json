@@ -1,0 +1,150 @@
+{
+ "experiment": "starter-excess",
+ "run_id": "starter-excess-20261015",
+ "generated_by": "analysis/starter_excess.py",
+ "started_utc": "2026-10-15T14:30:03.184281+00:00",
+ "finished_utc": "2026-10-15T14:30:03.750276+00:00",
+ "git": {
+  "commit": "72b6b1c969e7d83e540b5ddc4443ffdde6177e96",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": null,
+ "inputs": [
+  {
+   "path": "results/loops/pilot-luna-20261010/loops.jsonl",
+   "sha256": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+   "lines": 32
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/loops.jsonl",
+   "sha256": "96acc1e045c5acae5bb9d7bebf09d5f2cbe40e35525b0c4f2fb07f258e34c3f1",
+   "lines": 24
+  }
+ ],
+ "raw_check": {
+  "checked": 32,
+  "missing": [],
+  "max_abs_diff": 0.0,
+  "agree": true
+ },
+ "result": {
+  "n_val": 200,
+  "K": 100,
+  "loops": 32,
+  "cells": 8,
+  "instances": 4,
+  "per_arm": {
+   "c3r": 8,
+   "c3t": 8,
+   "c5": 8,
+   "luna-flex": 8
+  },
+  "index0_kinds": {
+   "starter": 32
+  },
+  "truncated_reads": 0,
+  "skipped": [],
+  "r": 0.61579343892304,
+  "r_ci95": [
+   -0.10028447648484456,
+   0.8595569856161019
+  ],
+  "bootstrap": 2000,
+  "bootstrap_undefined": 0,
+  "mean_x_over_cells": -0.6232852418525,
+  "cells_table": [
+   {
+    "instance_id": "pool-000",
+    "draw": 0,
+    "x": -1.031526796663,
+    "E1": {
+     "luna-flex": 1.0008931081411616,
+     "c3r": 0.7037465663221764,
+     "c3t": 1.4062571277891522,
+     "c5": 1.0392399167833875
+    }
+   },
+   {
+    "instance_id": "pool-000",
+    "draw": 1,
+    "x": -0.984897973686,
+    "E1": {
+     "luna-flex": -0.5704679565541159,
+     "c3r": -0.08167730483851278,
+     "c3t": 0.44734290017953465,
+     "c5": -1.0487027275876224
+    }
+   },
+   {
+    "instance_id": "pool-003",
+    "draw": 0,
+    "x": -0.793054019908,
+    "E1": {
+     "luna-flex": 0.08634311128435425,
+     "c3r": 0.46177933817106964,
+     "c3t": 0.6925211989499067,
+     "c5": 1.0308594579742654
+    }
+   },
+   {
+    "instance_id": "pool-003",
+    "draw": 1,
+    "x": -0.426764991454,
+    "E1": {
+     "luna-flex": 0.19298563542866035,
+     "c3r": 1.1032574604903158,
+     "c3t": 0.8947265881967422,
+     "c5": 1.0275367741586783
+    }
+   },
+   {
+    "instance_id": "pool-007",
+    "draw": 0,
+    "x": -0.435554349651,
+    "E1": {
+     "luna-flex": 0.346701574809762,
+     "c3r": 0.25477457054902164,
+     "c3t": 0.6612645427835028,
+     "c5": 0.8646386759266653
+    }
+   },
+   {
+    "instance_id": "pool-007",
+    "draw": 1,
+    "x": -1.446860525951,
+    "E1": {
+     "luna-flex": -0.0537228901891189,
+     "c3r": 0.2873079177708688,
+     "c3t": 0.29331655878884433,
+     "c5": 0.6052569684053823
+    }
+   },
+   {
+    "instance_id": "pool-029",
+    "draw": 0,
+    "x": 0.708540459522,
+    "E1": {
+     "luna-flex": 1.362582277299696,
+     "c3r": 2.511075285570902,
+     "c3t": 2.1717787225065557,
+     "c5": 2.068988371519952
+    }
+   },
+   {
+    "instance_id": "pool-029",
+    "draw": 1,
+    "x": -0.576163737029,
+    "E1": {
+     "luna-flex": 0.8065205648824397,
+     "c3r": 1.9765856896981953,
+     "c3t": 1.8601125327842167,
+     "c5": 2.3599985876954306
+    }
+   }
+  ]
+ },
+ "exploratory": false,
+ "descriptive": true,
+ "command": "uv run python analysis/starter_excess.py --run-id starter-excess-20261015 --loops results/loops/pilot-luna-20261010/loops.jsonl --loops results/loops/pilot-controls-20261010/loops.jsonl --raw-root <raw loops folder>"
+}

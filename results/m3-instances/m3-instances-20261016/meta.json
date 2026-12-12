@@ -1,0 +1,90 @@
+{
+ "experiment": "m3-instances",
+ "run_id": "m3-instances-20261016",
+ "script": "analysis/m3_instances.py",
+ "git_commit": "791d3e359f46fe0eced9ebfd2ba8815f6d2ce92d",
+ "git_dirty": false,
+ "prereg_version": null,
+ "started_utc": "2026-10-17T01:07:51.790527+00:00",
+ "finished_utc": "2026-10-17T01:07:52.238799+00:00",
+ "seed_string": "bottomless-m3-instances-v1",
+ "rule": "sha256 of the UTF-8 bytes of seed + \"|\" + id (no spaces), lowercase hex digest; within each measured climb type, ids in ascending digest order (ties by id); the first 3 of each",
+ "worked_example": {
+  "preimage": "bottomless-m3-instances-v1|pool-004",
+  "sha256": "3d9eeeb800da4c03156db46bded96cf3929be2529931b5c0b1969782df297dee"
+ },
+ "source": "results/admission/admission-20261002/meta.json",
+ "source_sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+ "source_run_id": "admission-20261002",
+ "source_git_commit": "70b6834a2808b694110687053589ab4552b0e7a7",
+ "strata": {
+  "two_step": [
+   "pool-000",
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-008",
+   "pool-009",
+   "pool-010"
+  ],
+  "one_step": [
+   "pool-003",
+   "pool-007",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ]
+ },
+ "drawn": {
+  "two_step": [
+   "pool-004",
+   "pool-002",
+   "pool-006"
+  ],
+  "one_step": [
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ]
+ },
+ "instances": [
+  "pool-004",
+  "pool-002",
+  "pool-006",
+  "pool-013",
+  "pool-029",
+  "pool-035"
+ ],
+ "card_hashes": {
+  "pool-002": "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3",
+  "pool-004": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb",
+  "pool-006": "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0",
+  "pool-013": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de",
+  "pool-029": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+  "pool-035": "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c"
+ },
+ "if_descoping_step_5": {
+  "per_stratum": 2,
+  "drawn": {
+   "two_step": [
+    "pool-004",
+    "pool-002"
+   ],
+   "one_step": [
+    "pool-013",
+    "pool-029"
+   ]
+  },
+  "instances": [
+   "pool-004",
+   "pool-002",
+   "pool-013",
+   "pool-029"
+  ],
+  "loops": 40
+ },
+ "inputs": [
+  "results/admission/admission-20261002/meta.json"
+ ],
+ "inputs_note": "by construction: the draw reads only `source` (pinned by tests/test_m3_instances.py); it never reads the master seed"
+}

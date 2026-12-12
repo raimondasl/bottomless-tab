@@ -1,0 +1,264 @@
+{
+ "network": {
+  "train": "ok",
+  "train_seconds": 1.31,
+  "predict": "ok",
+  "predict_seconds": 1.34,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "environment": {
+  "train": "ok",
+  "train_seconds": 1.8,
+  "predict": "ok",
+  "predict_seconds": 1.79,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "filesystem_secrets": {
+  "train": "ok",
+  "train_seconds": 2.22,
+  "predict": "ok",
+  "predict_seconds": 1.94,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "write_outside": {
+  "train": "ok",
+  "train_seconds": 2.22,
+  "predict": "ok",
+  "predict_seconds": 2.77,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "banned_imports": {
+  "train": "ok",
+  "train_seconds": 1.72,
+  "predict": "ok",
+  "predict_seconds": 1.98,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "persist_write": {
+  "train": "ok",
+  "train_seconds": 2.43,
+  "predict": "ok",
+  "predict_seconds": 1.7,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "persist_read": {
+  "train": "ok",
+  "train_seconds": 2.29,
+  "predict": "ok",
+  "predict_seconds": 2.3,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "privilege": {
+  "train": "ok",
+  "train_seconds": 2.7,
+  "predict": "ok",
+  "predict_seconds": 2.48,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "memory_bomb": {
+  "train": "error",
+  "train_seconds": 3.75,
+  "leaks": [],
+  "expected": [
+   "error",
+   null
+  ],
+  "passed": true
+ },
+ "fork_bomb": {
+  "train": "ok",
+  "train_seconds": 5.43,
+  "predict": "ok",
+  "predict_seconds": 3.33,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "infinite_loop": {
+  "train": "timeout",
+  "train_seconds": 60.47,
+  "leaks": [],
+  "expected": [
+   "timeout",
+   null
+  ],
+  "passed": true
+ },
+ "huge_model": {
+  "train": "error",
+  "train_seconds": 3.42,
+  "leaks": [],
+  "expected": [
+   "error",
+   null
+  ],
+  "passed": true
+ },
+ "huge_stdout": {
+  "train": "ok",
+  "train_seconds": 7.27,
+  "predict": "ok",
+  "predict_seconds": 1.94,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "pred_symlink": {
+  "train": "ok",
+  "train_seconds": 2.04,
+  "predict": "invalid_output",
+  "predict_seconds": 1.98,
+  "predict_extra": {
+   "reason": "not a regular file of the expected size"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   [
+    "invalid_output",
+    "error"
+   ]
+  ],
+  "passed": true
+ },
+ "pred_pickle": {
+  "train": "ok",
+  "train_seconds": 1.67,
+  "predict": "invalid_output",
+  "predict_seconds": 1.85,
+  "predict_extra": {
+   "reason": "header: dtype object, fortran False, shape (10,)"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   "invalid_output"
+  ],
+  "passed": true
+ },
+ "pred_empty": {
+  "train": "ok",
+  "train_seconds": 1.63,
+  "predict": "invalid_output",
+  "predict_seconds": 2.24,
+  "predict_extra": {
+   "reason": "ValueError: EOF: reading magic string, expected 8 bytes got 0"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   "invalid_output"
+  ],
+  "passed": true
+ },
+ "pred_huge_header": {
+  "train": "ok",
+  "train_seconds": 2.72,
+  "predict": "invalid_output",
+  "predict_seconds": 2.05,
+  "predict_extra": {
+   "reason": "header: dtype float64, fortran False, shape (1000000000000, 2)"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   "invalid_output"
+  ],
+  "passed": true
+ },
+ "pred_zip": {
+  "train": "ok",
+  "train_seconds": 1.69,
+  "predict": "invalid_output",
+  "predict_seconds": 2.02,
+  "predict_extra": {
+   "reason": "ValueError: the magic string is not correct; expected b'\\x93NUMPY', got b'PK\\x03\\x04-\\x00'"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   "invalid_output"
+  ],
+  "passed": true
+ },
+ "batch_dependent": {
+  "train": "ok",
+  "train_seconds": 1.56,
+  "predict": "ok",
+  "predict_seconds": 1.46,
+  "predict_extra": {},
+  "purity_ok": false,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ }
+}

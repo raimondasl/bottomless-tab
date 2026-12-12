@@ -1,0 +1,418 @@
+{
+ "command": "uv run python -m analysis.m2_pilot_ops --run m2-pilots --run-id m2-pilot-ops-20261021",
+ "cost_usd": 0.0,
+ "exit_reason": "written",
+ "experiment": "m2-pilot-ops",
+ "fields": {
+  "costs_csv": [
+   "timestamp_utc",
+   "run_id",
+   "milestone",
+   "experiment",
+   "arm",
+   "instance_id",
+   "n_val",
+   "draw",
+   "model_requested",
+   "model_returned",
+   "provider",
+   "service_tier",
+   "reasoning_effort",
+   "n_calls",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd_list",
+   "cost_usd_billed_est",
+   "price_source_date",
+   "cpu_core_hours",
+   "git_commit",
+   "notes"
+  ],
+  "error": [
+   "utc",
+   "where",
+   "kind (exception type name)"
+  ],
+  "event": [
+   "utc",
+   "event",
+   "loop_id",
+   "a",
+   "reason",
+   "wait_s",
+   "rows",
+   "loops"
+  ],
+  "ledger": [
+   "type",
+   "utc",
+   "run_id",
+   "milestone",
+   "call_id",
+   "loop_id",
+   "a",
+   "try",
+   "source",
+   "provider",
+   "model_requested",
+   "model_returned",
+   "tier_requested",
+   "service_tier",
+   "served_tier",
+   "reasoning_effort",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd",
+   "cost_usd_list",
+   "finish_reason",
+   "seconds",
+   "problem",
+   "error_kind",
+   "status",
+   "tier_mismatch",
+   "batch_id",
+   "call_ids"
+  ],
+  "loop_json": [
+   "loop_id",
+   "exit_reason",
+   "done",
+   "truncated",
+   "K_reached",
+   "attempts",
+   "valid",
+   "failures",
+   "cpu_seconds",
+   "llm_cost_usd",
+   "tier_mismatches",
+   "updated_utc"
+  ],
+  "meta_final": [
+   "exit_reason",
+   "first_utc",
+   "last_utc",
+   "loops_done",
+   "loops_pending",
+   "loops_truncated",
+   "cost_usd",
+   "ledger_cost_usd",
+   "cpu_core_hours",
+   "models_returned",
+   "tier_mismatches",
+   "sandbox_checks_pending"
+  ],
+  "meta_session": [
+   "started_utc",
+   "ended_utc",
+   "exit_reason",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "meta_start": [
+   "run_id",
+   "experiment",
+   "created_utc",
+   "git_commit",
+   "git_dirty_tracked",
+   "prereg_version"
+  ],
+  "proposer": [
+   "label",
+   "kind",
+   "provider",
+   "model",
+   "tier",
+   "reasoning_effort",
+   "max_tokens"
+  ],
+  "record": [
+   "run_id",
+   "loop_id",
+   "a",
+   "status",
+   "failure_stage",
+   "failure_kind",
+   "finish_reason",
+   "truncated_reply",
+   "tries",
+   "model_returned",
+   "service_tier",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "llm_cost_usd",
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "launch_retries",
+   "oom_killed",
+   "created_utc",
+   "committed_utc"
+  ],
+  "session": [
+   "type",
+   "utc",
+   "run_id",
+   "exit_reason",
+   "loops_done",
+   "loops_pending",
+   "loops_failed",
+   "cpu_core_hours",
+   "cpu_core_hours_session",
+   "spend_usd_before",
+   "spend_usd_after",
+   "calls_added",
+   "worst_cases_added",
+   "pending_committed",
+   "rows_appended",
+   "where",
+   "error",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "spec": [
+   "experiment",
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K",
+   "max_attempts",
+   "machine"
+  ],
+  "status": [
+   "written_utc",
+   "pid",
+   "created"
+  ],
+  "timing": [
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "attempt_wall_seconds"
+  ],
+  "tokens": [
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens"
+  ]
+ },
+ "generated_utc": "2026-10-21T20:23:29.779677+00:00",
+ "git_commit": "4ef0d3138a84460afe9e1d2361d2fd2bd9cd77f0",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "inputs": {
+  "committed_root": "results/loops",
+  "costs_csv": "results/costs.csv",
+  "files": {
+   "results/costs.csv": {
+    "bytes": 339526,
+    "sha256": "e7754e74386b5a8abfc3cf10cd649f85ee5d92a0b7886798bb0d827c112b7e73"
+   },
+   "results/loops/m2-pilots/meta.json": {
+    "bytes": 44102,
+    "sha256": "2e805bee941a6a1e7fabb540cd5f6d411e8f9b01fed4bbf3184cf4f87d371e2c"
+   },
+   "results/loops/m2-pilots/partition.json": {
+    "bytes": 831,
+    "sha256": "65c2935cd094e9b3c296908da9091802b21faa690740e12b1f5916026bcad759"
+   },
+   "results/loops/m2-pilots/sessions.jsonl": {
+    "bytes": 2190,
+    "sha256": "394df341bbc5bb50c7cd8914492c6907db19708f093a0b1ef217018040e77b39"
+   },
+   "results/raw/loops/m2-pilots/errors.jsonl": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   "results/raw/loops/m2-pilots/events.jsonl": {
+    "bytes": 10444,
+    "sha256": "a3a9629fbea9872323f5cb204c2462e1d3a03e2bfd4d9cb8a40e7ef80642a576"
+   },
+   "results/raw/loops/m2-pilots/ledger.jsonl": {
+    "bytes": 2329182,
+    "sha256": "8f9d1112e238eb5f6dc14019e266e2e0c04cdbcfb4ef4e249a5bc9bc96f758eb"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F0-D1-K100-luna-flex/loop.json": {
+    "bytes": 536,
+    "sha256": "f2afd33a8c07f8d0b3eb3f7e6150487a8ee27b6abdb0b0860ed4a3fdae872551"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 481143,
+    "sha256": "483e3c8a9b5073da883d41b85859366f324219ed228c6789bcc869307ba93dae"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F0-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "1556ebd4d0dfc1b22c33677705c888c0277d4b1ce5a45278a3b5ab7211fa0f7c"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F3-D1-K100-luna-flex/loop.json": {
+    "bytes": 540,
+    "sha256": "10ba40d03571ab5641a772b63db97e109bdb00cbe10d49f37d13ddfda5af6a14"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 495168,
+    "sha256": "ae5a5dec53e4dd55650733b40d27aa23d7903c8d204fd6256aa5a1fe0eec3411"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n200-F3-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "91cacf42db53cae1cb747caa8dfbd4cd8a77db70f417f8da4b262b4433b6d8d1"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex/loop.json": {
+    "bytes": 537,
+    "sha256": "1244a8472bafe543b76b5f8fede359d4a23275f5dc154593f619d4cabeb3926b"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "bytes": 535963,
+    "sha256": "03e14f65331a20957811df7855a91f1bd04c3e99652f69aa642e992d19a63aad"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex/spec.json": {
+    "bytes": 2302,
+    "sha256": "04d7ba7a31a24ce81ecd4cb1dc962d9aecc46f1f10c8f94c01dac042ac3b6ff6"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F0-D1-K100-luna-flex/loop.json": {
+    "bytes": 546,
+    "sha256": "13fb8d8b6bdeae84b7934ae10d0292936e6e7e0a70bcb5cd44ba9acd14642375"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 487523,
+    "sha256": "199b95541b2202d2e9c964edc3e15161e1c6bdbf042707bc9673c733684b0826"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F0-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "88de34412cbe7638fd49ebf06604370bf88b4d6ae2021da094c71f6a932a4e8b"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F3-D1-K100-luna-flex/loop.json": {
+    "bytes": 537,
+    "sha256": "1eb0fe840025493e1656e59675ad8d2987203d2b305c17fb06ae52434b7bbd5c"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 485071,
+    "sha256": "c7eeb49626130eafa988a70e060bcc0c6ce7a4d1764cc6341f455022de0a77c1"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n200-F3-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "93acea546b3c370637c13b254adcaa60c5a5dd6d39ae31aac2e8a4c300aff654"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex/loop.json": {
+    "bytes": 539,
+    "sha256": "636231f10c862889687bccf678086710c400a053cecc859ec0bcb2f164b18622"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "bytes": 485097,
+    "sha256": "368b2b2d1beb3aa53a2f058e72deceea11423f43a2018a699a93dabb3bf3f85f"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex/spec.json": {
+    "bytes": 2302,
+    "sha256": "6ad04fdf67ffa9d041dee683232e476817cd9be501e9b09f6d4a456d420c7f86"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F0-D1-K100-luna-flex/loop.json": {
+    "bytes": 547,
+    "sha256": "e1e859b02b19ddb141ad9af1038d17e99ad0ee2d63aa5b77a2e78ffd9894905d"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 501332,
+    "sha256": "7b8c93ad197bd442e326579be228eb7ee1c66d19cd591fab191ee7381ab1a66a"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F0-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "97df95de692043fdecb571575704026016dcc873a57e26b5bb7fa550be35198f"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F3-D1-K100-luna-flex/loop.json": {
+    "bytes": 542,
+    "sha256": "2134fe30267149354789ab666024ee1a704435240483c98237c500cf83bd0450"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 495886,
+    "sha256": "5c39bfcd6323c730afa9a9690c93578d24c24079cd7aa73836a02b5e657afcac"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n200-F3-D1-K100-luna-flex/spec.json": {
+    "bytes": 2291,
+    "sha256": "79ef14a3e79cc19a6f8bb93c5bfeda15ff3264898ed3477d401fe165471e2ef8"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex/loop.json": {
+    "bytes": 541,
+    "sha256": "002d7570fb7d9c3bff1acbd80c06485a938bde3e583467405f5fffc99d192726"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "bytes": 518226,
+    "sha256": "ead84e2070ddf98a5e827df4dc45071453508235d9efdf0c9b587b2240ead63f"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex/spec.json": {
+    "bytes": 2302,
+    "sha256": "828a20b17f49294993d91f193ea4431c29ff527553db68e2e9dcd3b651cd3532"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F0-D1-K100-luna-flex/loop.json": {
+    "bytes": 548,
+    "sha256": "b97fa0e9874a4e8a987b09ad69a0c57b7490aa90d164af3972f6a462e77c9d61"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 484923,
+    "sha256": "392843915431741057baad64b9750147b2b44f157465a3e4615afd3c4337fd4e"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F0-D1-K100-luna-flex/spec.json": {
+    "bytes": 2302,
+    "sha256": "7b504673337568e05baab3e3dfcea40e8d1a3dabc65bfe7463459f118b12f76f"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F3-D1-K100-luna-flex/loop.json": {
+    "bytes": 539,
+    "sha256": "7efbaf689555d6d399cbdc83dd99d5ebfd0836c7fa49d4bb2d01b392559cdd76"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "bytes": 471052,
+    "sha256": "062f47325d7d429e67efded6a50773c87acea552cb9b836730b758f706e7090c"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n200-F3-D1-K100-luna-flex/spec.json": {
+    "bytes": 2302,
+    "sha256": "eacd119c1b88a78d78aa0117c96d93620a5dc4e920684e1ecb4d2ed61c314232"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex/loop.json": {
+    "bytes": 537,
+    "sha256": "75ac83066f17df3be1f0a0fe004e39e0a3f2f35774d9b137802e8a46b7733c17"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "bytes": 506104,
+    "sha256": "9a71320dfad0a19c6fa6d4046c99d255decbef06fd67c24f8631bb7ee30c8a9f"
+   },
+   "results/raw/loops/m2-pilots/loops/pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex/spec.json": {
+    "bytes": 2313,
+    "sha256": "f89cac41a3948bd34d7ab38ef3148e99df4cf211e4eea74efc00c0093f091fc9"
+   },
+   "results/raw/loops/m2-pilots/status.json": {
+    "bytes": 2721,
+    "sha256": "a2d8ec39209ba6a36e8404d8f48614d81a7808dc365cf09446e573c18c73cf83"
+   }
+  },
+  "raw_root": "results/raw"
+ },
+ "outputs": [
+  "summary.md",
+  "summary.json",
+  "meta.json"
+ ],
+ "paid_calls": 0,
+ "run": "m2-pilots",
+ "run_id": "m2-pilot-ops-20261021",
+ "scripts": {
+  "analysis/m2_pilot_ops.py": "d937b1cece48d4e4ec29bf7e38079ec8a166aa60a09bbd59b120d8c6d9a6bd66"
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "python": "3.12.15"
+ }
+}

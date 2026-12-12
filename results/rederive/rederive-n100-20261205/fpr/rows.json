@@ -1,0 +1,192 @@
+{
+ "fpr_slow": [
+  {
+   "n_val": 200,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 4036,
+   "false": 2834,
+   "accepted_unresolved": 0,
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "fpr": {
+    "point": 0.7021803766105055,
+    "ci95": [
+     0.6684427094987693,
+     0.7325606570296614
+    ],
+    "se": 0.016349912924858802,
+    "undefined": 0
+   },
+   "seed_string": "20261016/fpr-slow/n200"
+  },
+  {
+   "n_val": 2000,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 3809,
+   "false": 2649,
+   "accepted_unresolved": 0,
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "fpr": {
+    "point": 0.6954581254922552,
+    "ci95": [
+     0.6638294051765431,
+     0.7253213738877717
+    ],
+    "se": 0.016053814547314634,
+    "undefined": 0
+   },
+   "seed_string": "20261016/fpr-slow/n2000"
+  },
+  {
+   "n_val": 20000,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 4183,
+   "false": 3030,
+   "accepted_unresolved": 0,
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "fpr": {
+    "point": 0.7243605068132919,
+    "ci95": [
+     0.6970190070355633,
+     0.7483286368095545
+    ],
+    "se": 0.01343119941038653,
+    "undefined": 0
+   },
+   "seed_string": "20261016/fpr-slow/n20000"
+  }
+ ],
+ "gain_split": [
+  {
+   "n_val": 200,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4036,
+   "improving": 1202,
+   "false": 2834,
+   "gain_su": {
+    "improving": 332.483760091902,
+    "false": 0.17986195997790858,
+    "all": 332.66362205187994
+   },
+   "gain_nats": {
+    "improving": 13.014079149465267,
+    "false": 0.0022526156159301536
+   },
+   "mean_gain_su_per_loop": 2.7721968504323327,
+   "mean_gain_su_per_edit": {
+    "improving": 0.2766087854341947,
+    "false": 6.346575863722956e-05
+   },
+   "share_improving": {
+    "point": 0.9994593278373249,
+    "ci95": [
+     0.9820320776082571,
+     1.0217530676717332
+    ],
+    "se": 0.010171732450636479,
+    "undefined": 0
+   },
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "seed_string": "20261016/gain-split/n200"
+  },
+  {
+   "n_val": 2000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 3809,
+   "improving": 1160,
+   "false": 2649,
+   "gain_su": {
+    "improving": 1068.5526101883115,
+    "false": 32.35912563961585,
+    "all": 1100.9117358279273
+   },
+   "gain_nats": {
+    "improving": 13.22842708088053,
+    "false": 0.40034059202827355
+   },
+   "mean_gain_su_per_loop": 9.174264465232728,
+   "mean_gain_su_per_edit": {
+    "improving": 0.9211660432657858,
+    "false": 0.012215600467956151
+   },
+   "share_improving": {
+    "point": 0.9706069754853873,
+    "ci95": [
+     0.9629394827090504,
+     0.9777271777732944
+    ],
+    "se": 0.003789656758974924,
+    "undefined": 0
+   },
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "seed_string": "20261016/gain-split/n2000"
+  },
+  {
+   "n_val": 20000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4183,
+   "improving": 1153,
+   "false": 3030,
+   "gain_su": {
+    "improving": 3320.6270950785306,
+    "false": 141.07694420140473,
+    "all": 3461.7040392799354
+   },
+   "gain_nats": {
+    "improving": 13.006351865926014,
+    "false": 0.5511970692790527
+   },
+   "mean_gain_su_per_loop": 28.847533660666127,
+   "mean_gain_su_per_edit": {
+    "improving": 2.879988807526913,
+    "false": 0.04656004759122268
+   },
+   "share_improving": {
+    "point": 0.959246387732572,
+    "ci95": [
+     0.9476800788718622,
+     0.968301364190685
+    ],
+    "se": 0.0052290646702111265,
+    "undefined": 0
+   },
+   "left_out": {
+    "not done": 0,
+    "no read at K = 100": 0,
+    "excluded truncated read": 0,
+    "no incumbent at K = 100": 0
+   },
+   "seed_string": "20261016/gain-split/n20000"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "experiment": "m4-figures",
+ "figure": 1,
+ "run_id": "m4-fig1-20261129",
+ "generated_by": "analysis/m4_fig1.py",
+ "reading": "R30 (figure 1, PLAN.md:474-475)",
+ "role": "descriptive",
+ "caption": "Comparisons across machines are confounded by machine.",
+ "started_utc": "2026-11-29T06:52:50.657133+00:00",
+ "finished_utc": "2026-11-29T06:52:50.835043+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "role": "g3",
+   "path": "results/g3/g3-confirmatory/g3.json",
+   "sha256": "a497b980081f057aed430179392829abdeffcd6e0317f893b5b6044b2d11c5e6"
+  },
+  {
+   "role": "k1",
+   "path": "results/k1/k1-g0-20261002/summary.json",
+   "sha256": "9639cea2fcd4daf798df5c1bf85254d260bf07d3321b46e80f6c36ba638d5cd5"
+  },
+  {
+   "role": "boot",
+   "path": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+   "sha256": "534a5cb289a4d9603742af0d17b35f4e02a3f6da3b6c051fd365219d835fdc8a"
+  }
+ ],
+ "outputs": {
+  "fig1.svg": "4ff07f10a34a9ed80ef6a7a0121637856c75df7423f856df7c88eb7f41c95ead",
+  "fig1_data.csv": "c0fec5b6526d0f518f273158c6c40e8235b0ea32a8bd0c6e7b1bbd6861678e6f",
+  "summary.json": "0478d3af4ff26c79dcf3c7ea07b9db252bdccc37264ded74ea6e0777d5ab979e",
+  "summary.md": "b5fe9825246cd40e26ec7c99980d78b35fa346f5c15306005be840816c07413f"
+ },
+ "plotting": "hand-written SVG (no plotting dependency)",
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_fig1 --run-id m4-fig1-20261129 --g3 results/g3/g3-confirmatory/g3.json --k1 results/k1/k1-g0-20261002/summary.json --boot results/m4-estimands/m4-estimands-boot-20261129/main/summary.json --out results/m4-figures/m4-fig1-20261129"
+}

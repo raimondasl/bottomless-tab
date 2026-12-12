@@ -1,0 +1,80 @@
+{
+ "experiment": "m4-figures",
+ "figure": "fig3",
+ "run_id": "m4-render-fig3-20261129",
+ "run_id_rule": "the --out folder's name",
+ "generated_by": "analysis/figures/render.py",
+ "role": "descriptive; exploratory where labelled",
+ "exploratory": true,
+ "script_sha256": "2e61e2462a43b06decf73b42464834196aacf37a3d812cb4d356ac2165d83a72",
+ "figdata_sha256": "e230ea68b2cef112e1dbdd6f92208c9d0e75a4c64ccc200d7eaa492e0c6b7621",
+ "environment": {
+  "pyproject_sha256": "af6ff660f90c9811b660145136ad909adf01be3f865cd0aaad8cd7629db25484",
+  "uv_lock_sha256": "610a7bf931a080d24d863aa72b7c7bfd6a8021f47ad0f28a04456676f422b336"
+ },
+ "inputs": [
+  {
+   "role": "figure3",
+   "path": "results/gate-figures/m4-fig3-20261129/figure3.json",
+   "sha256": "d6f3401818ab152d279e0c77d5975c6ad16a3076e38c3471968e79a5cee617f5",
+   "format": "bottomless-gate-figure3-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-scm-20261129.roc.json",
+   "sha256": "4e6c7f60acb9493d996088417a565d480df99642af5378376e74b6919f0dc7d0",
+   "format": "bottomless-gate-roc-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-real-20261129.roc.json",
+   "sha256": "3836ed83be48a2085713b911b6a4a0ade939476275548f4e1ace9be395d0efc1",
+   "format": "bottomless-gate-roc-v1"
+  }
+ ],
+ "outputs": {
+  "fig3.pdf": "c6a911a3b0bb11719b557587ceb4bbdeeac50f166e4ba7900f58f760942c68ad",
+  "fig3.png": "39e51134394c63351e70eae7ddd59a2f1359536f2dbfc9e4611ce0c8cce8e4f0",
+  "summary.json": "058d5c0a954bea64e67dd57392a93cd03a5a04e8e51741cffa778492845688b1",
+  "summary.md": "e38ff91428a673154d6db5ca99476f28e675e469354b12dc2aa9d4bacdcb7bb9"
+ },
+ "matplotlib": "3.11.2",
+ "packages": {
+  "python": "3.12.15",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "contourpy": "1.4.0",
+  "cycler": "0.12.1",
+  "fonttools": "4.68.0",
+  "kiwisolver": "1.5.1",
+  "pillow": "13.0.0",
+  "pyparsing": "3.3.3",
+  "python-dateutil": "4.0.0",
+  "packaging": "26.3",
+  "tzdata": "2026.6"
+ },
+ "settings": {
+  "pdf.fonttype": 42,
+  "ps.fonttype": 42,
+  "png_dpi": 200,
+  "pdf_metadata": {
+   "CreationDate": null
+  },
+  "backend": "Agg"
+ },
+ "git": {
+  "commit": "8bf2e6add2913fb4509cfdc6af244bf87c8735ef",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "untracked_code_files": 0,
+  "rule": "harness/gitstate.py's rules, restated: dirty_tracked, git status --porcelain --untracked-files=no lists a path outside results/; untracked_code, its git_untracked_code"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "command": "uv run --project analysis/figures python analysis/figures/render.py fig3 --in results/gate-figures/m4-fig3-20261129 --in outside-repo/m4-w4/m4-gate-roc-scm-20261129.roc.json --in outside-repo/m4-w4/m4-gate-roc-real-20261129.roc.json --out results/m4-figures/m4-render-fig3-20261129",
+ "started_utc": "2026-11-30T04:10:02.096944+00:00",
+ "finished_utc": "2026-11-30T04:10:12.487951+00:00",
+ "exit_reason": "done",
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0
+}

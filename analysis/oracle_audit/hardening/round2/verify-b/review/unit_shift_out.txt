@@ -1,0 +1,30 @@
+row 0: P0 0.996267625209 truth 0.996268038931 |dP| 4.14e-07 err 8.33e-06 offset -1.1230 offset round-off +5.55e-05
+row 1: P0 0.993162783773 truth 0.993162478428 |dP| 3.05e-07 err 2.82e-05 offset -1.9751 offset round-off -4.21e-05
+row 2: P0 0.000000003920 truth 0.000000003921 |dP| 1.59e-12 err 2.27e-05 offset -0.4251 offset round-off +3.11e-05
+row 3: P0 0.993191411838 truth 0.993190993367 |dP| 4.18e-07 err 8.97e-05 offset -1.1490 offset round-off -4.21e-05
+row 4: P0 0.003011522795 truth 0.003011836077 |dP| 3.13e-07 err 3.70e-05 offset +1.6153 offset round-off +5.55e-05
+row 5: P0 0.999970396776 truth 0.999970391751 |dP| 5.02e-09 err 9.54e-06 offset -0.1583 offset round-off -1.77e-05
+row 6: P0 0.999997426016 truth 0.999997427727 |dP| 1.71e-09 err 3.89e-05 offset -0.2529 offset round-off +5.55e-05
+row 7: P0 0.996077168782 truth 0.996077526030 |dP| 3.57e-07 err 3.14e-05 offset -1.5380 offset round-off +5.55e-05
+W=100.0: rows 64, silent (|dP|>1e-8, err<=1e-8) 1, worst |dP| 6.681e-06 at (8, np.float64(0.38960485008335394), 0.3895981692489701, np.float64(4.9066861684821106e-12), 0.28208676115123127, -1.7731036268726517e-05)
+max err 0.0010936100475476562
+row 0: P0 0.999625443847 truth 0.999625485514 |dP| 4.17e-08 err 8.26e-13 offset -1.1230 offset round-off +5.55e-05
+row 1: P0 0.999312221608 truth 0.999312190685 |dP| 3.09e-08 err 1.33e-13 offset -1.9751 offset round-off -4.21e-05
+row 2: P0 0.000000000433 truth 0.000000000433 |dP| 1.58e-13 err 3.77e-15 offset -0.4251 offset round-off +3.11e-05
+row 3: P0 0.999314021770 truth 0.999313979403 |dP| 4.24e-08 err 4.60e-13 offset -1.1490 offset round-off -4.21e-05
+row 4: P0 0.000301643328 truth 0.000301674828 |dP| 3.15e-08 err 1.92e-13 offset +1.6153 offset round-off +5.55e-05
+row 5: P0 0.999997049062 truth 0.999997048561 |dP| 5.01e-10 err 6.11e-15 offset -0.1583 offset round-off -1.77e-05
+row 6: P0 0.999999744546 truth 0.999999744716 |dP| 1.70e-10 err 7.88e-15 offset -0.2529 offset round-off +5.55e-05
+row 7: P0 0.999606577637 truth 0.999606613623 |dP| 3.60e-08 err 3.87e-14 offset -1.5380 offset round-off +5.55e-05
+W=1000.0: rows 64, silent (|dP|>1e-8, err<=1e-8) 18, worst |dP| 1.949e-07 at (8, np.float64(0.004904915281691272), 0.004904720412703572, np.float64(0.00034672911314078997), 0.28208676115123127, -1.7731036268726517e-05)
+max err 0.00034672911314078997
+row 0: P0 0.963967771764 truth 0.963971625099 |dP| 3.85e-06 err 1.10e-03 offset -1.1230 offset round-off +5.55e-05
+row 1: P0 0.935555351496 truth 0.935552662741 |dP| 2.69e-06 err 8.70e-04 offset -1.9751 offset round-off -4.21e-05
+row 2: P0 0.000000043058 truth 0.000000043075 |dP| 1.76e-11 err 1.10e-03 offset -0.4251 offset round-off +3.11e-05
+row 3: P0 0.936680345836 truth 0.936676635066 |dP| 3.71e-06 err 1.30e-03 offset -1.1490 offset round-off -4.21e-05
+row 4: P0 0.029607365870 truth 0.029610327595 |dP| 2.96e-06 err 8.11e-04 offset +1.6153 offset round-off +5.55e-05
+row 5: P0 0.999693360844 truth 0.999693309201 |dP| 5.16e-08 err 1.17e-03 offset -0.1583 offset round-off -1.77e-05
+row 6: P0 0.999972151101 truth 0.999972169487 |dP| 1.84e-08 err 8.63e-04 offset -0.2529 offset round-off +5.55e-05
+row 7: P0 0.961912778273 truth 0.961916096410 |dP| 3.32e-06 err 8.73e-04 offset -1.5380 offset round-off +5.55e-05
+W=10.0: rows 64, silent (|dP|>1e-8, err<=1e-8) 0, worst |dP| 1.775e-05 at (42, np.float64(0.8490507926129777), 0.8490685378593356, np.float64(0.002763356921849919), -0.08236636384876875, 3.109708873125325e-05)
+max err 0.0027951795844576286

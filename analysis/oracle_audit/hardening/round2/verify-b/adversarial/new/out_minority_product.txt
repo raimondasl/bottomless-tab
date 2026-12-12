@@ -1,0 +1,19 @@
+b=1.0 q=1e+10 (spike width 1e-10) roots 0, 1; mu -5: P1=4.0701358348e-03 truth=4.0701377159e-03 |dP|=1.88e-09 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+10 (spike width 1e-10) shifted: roots -1, 0; mu -6: P1=4.0701380001e-03 truth=4.0701377159e-03 |dP|=2.84e-10 err=4.4e-06 checked_class_probs raises -> flagged
+b=1.0 q=1e+10 (spike width 1e-10) roots 0, 3; mu -1 (minority at 3): P1=5.5277845593e-04 truth=5.5277863692e-04 |dP|=1.81e-10 err=1.8e-11 checked_class_probs accepts -> ok
+b=1.0 q=1e+12 (spike width 1e-12) roots 0, 1; mu -5: P1=4.0700725013e-03 truth=4.0701377159e-03 |dP|=6.52e-08 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+12 (spike width 1e-12) shifted: roots -1, 0; mu -6: P1=4.0701397449e-03 truth=4.0701377159e-03 |dP|=2.03e-09 err=4.4e-04 checked_class_probs raises -> flagged
+b=1.0 q=1e+12 (spike width 1e-12) roots 0, 3; mu -1 (minority at 3): P1=5.5284784418e-04 truth=5.5277863692e-04 |dP|=6.92e-08 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+13 (spike width 1e-13) roots 0, 1; mu -5: P1=4.0687972737e-03 truth=4.0701377159e-03 |dP|=1.34e-06 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+13 (spike width 1e-13) shifted: roots -1, 0; mu -6: P1=4.0700698740e-03 truth=4.0701377159e-03 |dP|=6.78e-08 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+13 (spike width 1e-13) roots 0, 3; mu -1 (minority at 3): P1=5.5095578956e-04 truth=5.5277863692e-04 |dP|=1.82e-06 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+14 (spike width 1e-14) roots 0, 1; mu -5: P1=4.0623793312e-03 truth=4.0701377159e-03 |dP|=7.76e-06 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+14 (spike width 1e-14) shifted: roots -1, 0; mu -6: P1=4.0673875725e-03 truth=4.0701377159e-03 |dP|=2.75e-06 err=inf checked_class_probs raises -> flagged
+b=1.0 q=1e+14 (spike width 1e-14) roots 0, 3; mu -1 (minority at 3): P1=5.4255887375e-04 truth=5.5277863692e-04 |dP|=1.02e-05 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+11 (spike width 1e-14) roots 0, 1; mu -5: P1=4.0680385055e-03 truth=4.0701377159e-03 |dP|=2.10e-06 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+11 (spike width 1e-14) shifted: roots -1, 0; mu -6: P1=4.0674200869e-03 truth=4.0701377159e-03 |dP|=2.72e-06 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+11 (spike width 1e-14) roots 0, 3; mu -1 (minority at 3): P1=5.5034245270e-04 truth=5.5277863692e-04 |dP|=2.44e-06 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+12 (spike width 1e-15) roots 0, 1; mu -5: P1=4.0654561379e-03 truth=4.0701377159e-03 |dP|=4.68e-06 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+12 (spike width 1e-15) shifted: roots -1, 0; mu -6: P1=3.8233536388e-03 truth=4.0701377159e-03 |dP|=2.47e-04 err=inf checked_class_probs raises -> flagged
+b=0.001 q=1e+12 (spike width 1e-15) roots 0, 3; mu -1 (minority at 3): P1=7.7072168138e-04 truth=5.5277863692e-04 |dP|=2.18e-04 err=inf checked_class_probs raises -> flagged
+# exit=0 wall=3s

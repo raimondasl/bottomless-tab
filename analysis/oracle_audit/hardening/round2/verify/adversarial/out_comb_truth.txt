@@ -1,0 +1,4 @@
+x'=1.0 z_y=0.3 offset=0.5: oracle P=[0.46012749 0.53987251] err=1.7e-15 warnings=0 | closed form [0.46012749 0.53987251] | |dP|=3.9e-15
+x'=0.97 z_y=-1.2 offset=0.0: oracle P=[0.6871173 0.3128827] err=inf warnings=1 | closed form [0.6871173 0.3128827] | |dP|=4.9e-15
+x'=1.02 z_y=2.0 offset=-0.8: oracle P=[0.32246358 0.67753642] err=inf warnings=1 | closed form [0.32246358 0.67753642] | |dP|=1.3e-14
+EXIT 0 after 24 s

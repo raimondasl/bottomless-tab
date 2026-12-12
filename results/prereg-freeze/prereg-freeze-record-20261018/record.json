@@ -1,0 +1,865 @@
+{
+ "analysis": {
+  "commit": "fa669f026c5f17e903ceb2043462ace73833a013",
+  "how": "sha256 of each file's bytes at the commit (git cat-file blob <commit>:<path>)",
+  "sha256": {
+   "analysis/inference.py": "a9924eb831ae98e7fc8db1bbeca19810f7663dcef3e80c94e5ef25144cac8d40",
+   "analysis/loop_replay.py": "844640cd49417795a9720d3e3ccd1e87d55a73156a117e7cd3b89440c7d7ccb0",
+   "analysis/loop_summary.py": "7a914ec86004d6d6d9c289e3208bc738fbc260d2e4d0d1a41fc646fbc73164ac",
+   "analysis/mixed_model.py": "0f36ff6bca05e76c451f092ad1d3be07ae67278fadc283550b61dc07da8f2c7b"
+  },
+  "working_tree_equal": true
+ },
+ "code_commit": {
+  "commit": "fa669f026c5f17e903ceb2043462ace73833a013",
+  "note": "origin/main at fa669f0, the merge of PR #104 (m1/gates-notes at 818a06f): every pre-freeze gates/ change is in",
+  "subject": "Merge pull request #104 from raimondasl/m1/gates-notes"
+ },
+ "code_hashes": {
+  "code_manifest": {
+   "bottomless/components.py": "39ec880b5b487b006493fbc3daf1e08e6a5487b2d52be33a4dd729d46ccc6887",
+   "bottomless/draws.py": "7899ce127d3b2dabfb55766bd075d04d17f949c046e89ef51b4429186623e675",
+   "bottomless/references.py": "c4b98dc1e6f6d065a4f522b5ec8aa9bbb1ecc7aa0f0de4445de00da57d90e3b2",
+   "bottomless/risk.py": "2ce18c24688253f941f49370324de21acc1ec36d96e05d5ba0a5f57babb5fdfb",
+   "bottomless/scm.py": "f3f4c0cda74679cb512f312d6b66955e72b09f29bbd5984d9a1fe29c659a4d52",
+   "bottomless/seeds.py": "a25cb1d4961c103627547d1813169dee73e223ea25cf5325b367277ed601a42c",
+   "bottomless/tuning.py": "6e7cc837a504fd64f186e04fa29ca45493f9a5b6f290d457704b3ee8a30bc247",
+   "controls/c2.py": "abf23887eb1e5b8b032d48d6240d9364606df5c4b2bc61e53fa79320ce522a55",
+   "controls/c2_proposer.py": "9b5b602515b9f36754367266fee9af2afbb1e4556432849c0aa5319043a7a590",
+   "controls/c3.py": "07ab7801a1423ee11c16363f06e7ba0e9268ccf239c7f65cdd7229fc24b8cbf3",
+   "controls/c5.py": "d2375c7e16b279fcd9f9fc0ce73f54afe74baeee608f5e58d8855c00dfe9e37c",
+   "controls/sandbox_check.py": "d92a44a7ca546f60b992015a09523f629d84a59ebe1c7d075cfb4426586ae09c",
+   "harness/Dockerfile": "cc6cd2d8ae1bb41b07e6985fa0bf0735553c8006a7c1c7d973ba10ab7747e2e2",
+   "harness/budget.py": "4636a41be17cd41592ec95dc3bc84e3ef0b5a020dde197a618bc1ef8aae2cbc2",
+   "harness/config.py": "e09b76b0371830e88fc4a84529c42ba41efa18f9178f61afb65c209cc1442dce",
+   "harness/cvwrap.py": "e83de3668ff0511333e6b89743768da76eb94ceffb8cb7eb998d8e53ad322c16",
+   "harness/entry.py": "b4974e8e7219aa7a936997f08eca706ea754fe0ac38e9586f042d5d00b532d56",
+   "harness/evaluator.py": "5ebf069862fe403e0277900ba23d3b8ee9f1054a6a3f0a463ca9c1cf36739d00",
+   "harness/extract.py": "95bfcd6d079fef663e5fd0e1b1a10ae07efeb7fa8cd63ca3a70086ef1633e086",
+   "harness/fixtures/fake_replies/batch_dependent.md": "a638ac497cb3d259160a24889a5a83178d5d6f25ff1fa4f325847a080bf0f428",
+   "harness/fixtures/fake_replies/custom_class.md": "b6c00a30e4b710262acb5543690de2e704017892c41f95c49bf1ae17a44fc351",
+   "harness/fixtures/fake_replies/default.json": "52a15666ad3790eaf59d350790d944891ec314e685d2c1142d5649094b184681",
+   "harness/fixtures/fake_replies/docker.json": "ce7201a8687616587d3b7a7ca644b3cc4cf3d942f9f6c2d025a2ebf8a87ad5dc",
+   "harness/fixtures/fake_replies/e2e.json": "8dbda30204ac9dfa68440c8ebd580c1b4b7bb1da537556775805df130aeac9e0",
+   "harness/fixtures/fake_replies/empty.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "harness/fixtures/fake_replies/exit_125.md": "a2252acae7fecbc12263234c622411d304646722c7dd035d2c59642029e79aec",
+   "harness/fixtures/fake_replies/invalid_proba.md": "dce8bde2620acfa07a3faca857bf2eea1068450f9688110e653fb31341fce14f",
+   "harness/fixtures/fake_replies/missing_predict.md": "b20f837f8f998d61193aa5c6df5a2e93a26df322cb87d27ead7737845cf866bb",
+   "harness/fixtures/fake_replies/no_code.md": "389086eca440b01f0c3bdd314f2208dea75657b75a9f59501d065e8d578361ee",
+   "harness/fixtures/fake_replies/output_flood.md": "72cd9867435527a988110ed5e67dccd9e7bfd906779a10095511743b713a59fd",
+   "harness/fixtures/fake_replies/parser_bomb.md": "0ecba91fabfb7e7d9587dcb58cf339200819461fd7d8606c979ba79471b07600",
+   "harness/fixtures/fake_replies/slow.md": "f90d21c975c48627b758d01a8f8044649992435b579f8affebde10c0c4692e0a",
+   "harness/fixtures/fake_replies/slow_predict.md": "d1e8d4a1b31329f2aad2c7f769355b41927027d510f289c4d70ae31dd6a0cae1",
+   "harness/fixtures/fake_replies/syntax_error.md": "d2a22cb534476ea14c1e381ec0f44e62a8bc16d463f85affc5098e1b1a2772ce",
+   "harness/fixtures/fake_replies/train_error.md": "e9379d233876d5117ed33e402ade6074098237c4bfa0d6159a0f71db3db70f22",
+   "harness/fixtures/fake_replies/truncated_complete.md": "d23c13a053d5ba21629abcbce819fdd7c24a330039a4e7334bf3035367418b5c",
+   "harness/fixtures/fake_replies/truncated_cut.md": "11cae79ffb9801cc4b17881f114596bb233d94f6023af1f8181ebef1bd504b9e",
+   "harness/fixtures/fake_replies/valid_lgbm.md": "c878c21feb636ef4d4bffc5a1afbe685eec0c8bc92b05a12e821d8fb873f2978",
+   "harness/fixtures/fake_replies/valid_logistic_c.md": "58cda5726cc23891673b5688e94eefa505125d5768eb097acbed1cf8bc4df9da",
+   "harness/fixtures/fake_replies/valid_spline.md": "36e6f197771b755704c1199175e50736966a30381535f0a32fc8ef6fda287c21",
+   "harness/gitstate.py": "4076491256b57437f4457139ac961ba239da228db18479c123dae44ca55e9931",
+   "harness/llm.py": "fc89db75ec98373c0dd680411f05a14d65524a1ebd5a079c754fbb206cfc33f7",
+   "harness/llm_wire.py": "ae53e272b69fbd349aca5c0d82925153d86398ce3f8443469a798ebb7c7f2362",
+   "harness/loop.py": "e8e2c0981f7934a8fccdda2b4323d8ba628288246c00b9a5a4be7bfeb0cab8f3",
+   "harness/loopscore.py": "16a56b0efe0248fa0425b24c8090896f6c8a1de7250545265d1376b8d088ba41",
+   "harness/machines.py": "f26fe04a59f29a3d431ff79bb614d97dd5119e76fc8ec452675b7d0ad180185b",
+   "harness/mounts.py": "34a3bc30d4805e569d5a066ab865ef3b327e4a91f25410b48ef3d54fc3845d7d",
+   "harness/prompt.py": "b4ef88e3d34fc810cd66d5227f8bd2a117ece3fc4c44f2234fc4b4c5138dd70d",
+   "harness/proposer.py": "50d65fd0750e858a24049019dea31387f9b9028245f7a0df37f806afcb7f3c91",
+   "harness/providers.py": "1334fee47ad0f10f4a16c70eec0640199d80c184a75dbb1573bdcf49a13b3108",
+   "harness/records.py": "c2e98e20fc8a36498d59269433de9e78b20f1780ce5ffdcccc7723662ffa7c30",
+   "harness/redteam/attacks.py": "3a56a5ec48e09fd97e0cb0b5e6167cd4b006941feaf68417fe06ce7b14eeeece",
+   "harness/redteam/run.py": "36c6548f1d5a3252f70c8358966a0a00fda1e318842962866494013f653d9cfb",
+   "harness/rules.py": "6c07405ea8ae3197856d3d2aa0371dcbfcf0b2c45bfc0447fadbb653c37b594f",
+   "harness/runner.py": "b9e39246e092e00d9537f8388fde8763e2e00eb7ae2b0c1024c804cc088cdef9",
+   "harness/sandbox-requirements.txt": "fda0b86fe74eda609c09ed98c72af665dbab00c10f16758bb6a863b7cfce7c9e",
+   "harness/sandbox.py": "504396802a7b9e0e67266c5339699433f83beb322a5e5853acc8e5aa63b1bd05",
+   "harness/seeds.py": "3632cf7b5a913ba68b20fb5ce0ea2c38a98212d7dbe9f587b88d7b76132a2a3e",
+   "harness/slots.py": "b9177d317a8f577dbef7b3eb0f83cfa16897df7e7772737fa7e6879e0effbc86",
+   "harness/starter.py": "6703a919ff4c0a9301dbe3580cf94fb9ab03a734c8a3daa780ba295c40bbda49",
+   "harness/streams.py": "2bdb739586645a4c7246b7909a2f02ee355cdcfe9d4c0a23e8154692459e325f"
+  },
+  "file_lists": {
+   "infra": [
+    "harness/runner.py",
+    "harness/budget.py",
+    "harness/records.py",
+    "harness/slots.py",
+    "harness/config.py",
+    "harness/gitstate.py",
+    "harness/llm.py",
+    "harness/providers.py",
+    "harness/mounts.py",
+    "harness/machines.py",
+    "controls/sandbox_check.py"
+   ],
+   "proposer": {
+    "c2": [
+     "controls/c2.py",
+     "controls/c2_proposer.py"
+    ],
+    "c3-random": [
+     "controls/c3.py",
+     "bottomless/tuning.py"
+    ],
+    "c3-tpe": [
+     "controls/c3.py",
+     "bottomless/tuning.py"
+    ],
+    "c5": [
+     "controls/c5.py"
+    ],
+    "llm": [
+     "harness/llm_wire.py"
+    ],
+    "scripted": [
+     "harness/fixtures/fake_replies/batch_dependent.md",
+     "harness/fixtures/fake_replies/custom_class.md",
+     "harness/fixtures/fake_replies/default.json",
+     "harness/fixtures/fake_replies/docker.json",
+     "harness/fixtures/fake_replies/e2e.json",
+     "harness/fixtures/fake_replies/empty.md",
+     "harness/fixtures/fake_replies/exit_125.md",
+     "harness/fixtures/fake_replies/invalid_proba.md",
+     "harness/fixtures/fake_replies/missing_predict.md",
+     "harness/fixtures/fake_replies/no_code.md",
+     "harness/fixtures/fake_replies/output_flood.md",
+     "harness/fixtures/fake_replies/parser_bomb.md",
+     "harness/fixtures/fake_replies/slow.md",
+     "harness/fixtures/fake_replies/slow_predict.md",
+     "harness/fixtures/fake_replies/syntax_error.md",
+     "harness/fixtures/fake_replies/train_error.md",
+     "harness/fixtures/fake_replies/truncated_complete.md",
+     "harness/fixtures/fake_replies/truncated_cut.md",
+     "harness/fixtures/fake_replies/valid_lgbm.md",
+     "harness/fixtures/fake_replies/valid_logistic_c.md",
+     "harness/fixtures/fake_replies/valid_spline.md"
+    ]
+   },
+   "redteam": [
+    "harness/sandbox.py",
+    "harness/entry.py",
+    "harness/evaluator.py",
+    "harness/cvwrap.py",
+    "harness/streams.py",
+    "harness/extract.py",
+    "harness/prompt.py",
+    "harness/loop.py",
+    "harness/rules.py",
+    "harness/records.py",
+    "harness/mounts.py",
+    "harness/redteam/attacks.py",
+    "harness/redteam/run.py",
+    "harness/Dockerfile",
+    "harness/sandbox-requirements.txt"
+   ],
+   "science": [
+    "harness/prompt.py",
+    "harness/extract.py",
+    "harness/rules.py",
+    "harness/loopscore.py",
+    "harness/streams.py",
+    "harness/evaluator.py",
+    "harness/cvwrap.py",
+    "harness/starter.py",
+    "harness/seeds.py",
+    "harness/sandbox.py",
+    "harness/entry.py",
+    "harness/proposer.py",
+    "harness/loop.py",
+    "bottomless/draws.py",
+    "bottomless/risk.py",
+    "bottomless/seeds.py",
+    "bottomless/scm.py",
+    "bottomless/components.py",
+    "bottomless/references.py"
+   ]
+  },
+  "for_reference_not_frozen": {
+   "draw_cache_hash": "42555c09ce9e6f1dd8add86914c8aeb6ee501c93f3972acea88f7d0a019a6aa7",
+   "infra_hash": "53fc8a14aa7f41f7c15b4dec71c296367629ee1a3389b42c40b0545a6e7a9793",
+   "science_hash_scripted": "d8d38e90ad8c2fe077bacd930b2d3f7be54901255c4a0ef6101ea295e2955fce"
+  },
+  "m2_proposer_kinds": [
+   "llm",
+   "c2",
+   "c3-random",
+   "c3-tpe",
+   "c5"
+  ],
+  "proposer_kinds": [
+   "llm",
+   "scripted",
+   "c2",
+   "c3-random",
+   "c3-tpe",
+   "c5"
+  ],
+  "redteam_hash": "eae5b62f7931b46a6bf399094c40d391679ec75c81f3bb5bef78937d0d1b03a8",
+  "science_hash": {
+   "c2": "eb4de026d6911cda019f23b37eb6d6521f03512cbdfcff49844bc9fbeaa4d8dc",
+   "c3-random": "8110c08644fe935499dd0fac9293cc42b342bf22bf3ca693867673c97c8ab577",
+   "c3-tpe": "8110c08644fe935499dd0fac9293cc42b342bf22bf3ca693867673c97c8ab577",
+   "c5": "036430fb62db481787a59af2fc80743fd7cc1e21f56fab27adcc3a590855df92",
+   "llm": "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+  }
+ },
+ "format": "bottomless-prereg-freeze-record-v1",
+ "gaps": [
+  "gates.occam run and gates.judge run require a --settings file, and no committed settings file for the confirmatory Occam or judge runs exists at fa669f0. Recorded: the settings their code builds from an empty object (settings_from_json({})), which are the dataclass defaults, with the models the code pins (gates.paid.LUNA as describer and reproducer, gates.paid.HAIKU as judge: the researcher's choices of 2026-10-13, judge max_tokens of 2026-10-15). A confirmatory run's settings file must give these settings: its meta.json's settings_sha256 must equal the one recorded here."
+ ],
+ "gates": {
+  "code_commit": "fa669f026c5f17e903ceb2043462ace73833a013",
+  "files_sha256": {
+   "gates/__init__.py": "7fbf8c99987e45801be417111cf8892fb1b32d5cacca92e765eb073f4f5c9668",
+   "gates/common.py": "62322080318e36f90a465f8d763d0ae699add615dc395910671cc382ea66106e",
+   "gates/evaluate.py": "fa248ae44d23abd615bf6f452a8b15cd66e0c19351fb3735b90e549855da912e",
+   "gates/judge.py": "4490b04a5d6861be2c07cd59830533baa3019ffbfff9aaef7849450d86c32501",
+   "gates/occam.py": "261a7bf2dd685ae3b27532867cd690dac9fd65cdc95ee63781f6f3ad2265c918",
+   "gates/paid.py": "a457fc959cc212483af505e6558b30141f5f2c747736284d8209dcf6e53f1771",
+   "gates/prereg.py": "ecfe0612f924495e0f377eb33e1a7157156b0113a3a70449ddb67a2950fb4ed7",
+   "gates/prompts.py": "81d4712d8d878dd35b03d9e3999ae8f615e9fde953f9211e4c091b27ad6f4f84",
+   "gates/replay.py": "996a6d3c1bafb5fdc7bda33a0ce5bd2781bd3b7b8c31d7e8ad77d62304deddf0",
+   "gates/scores.py": "cec64d91f1e3446f7c943d98325cfe7c95bc3d5054ce02fc7673c2dff24ab544",
+   "gates/unfrozen.py": "28377cb6bae88c873d0ea6b46092be2659dadfd414415bad19858ea846098e54"
+  },
+  "prompt_version": {
+   "APPROVED": true,
+   "APPROVED_ON": "2026-10-13",
+   "APPROVED_VERSION": "f90abca04714c88ab1ce3438ed1395d3193c4b2481febb0d8f98dc71220fab82",
+   "PROMPT_VERSION": "f90abca04714c88ab1ce3438ed1395d3193c4b2481febb0d8f98dc71220fab82",
+   "equals_approved": true,
+   "matches_prereg_draft_prefix": true,
+   "prereg_draft_prefix": "f90abca04714c88a"
+  },
+  "runner_code_sha256": {
+   "gates.evaluate": {
+    "gates/__init__.py": "7fbf8c99987e45801be417111cf8892fb1b32d5cacca92e765eb073f4f5c9668",
+    "gates/common.py": "62322080318e36f90a465f8d763d0ae699add615dc395910671cc382ea66106e",
+    "gates/evaluate.py": "fa248ae44d23abd615bf6f452a8b15cd66e0c19351fb3735b90e549855da912e",
+    "gates/judge.py": "4490b04a5d6861be2c07cd59830533baa3019ffbfff9aaef7849450d86c32501",
+    "gates/occam.py": "261a7bf2dd685ae3b27532867cd690dac9fd65cdc95ee63781f6f3ad2265c918",
+    "gates/paid.py": "a457fc959cc212483af505e6558b30141f5f2c747736284d8209dcf6e53f1771",
+    "gates/prereg.py": "ecfe0612f924495e0f377eb33e1a7157156b0113a3a70449ddb67a2950fb4ed7",
+    "gates/prompts.py": "81d4712d8d878dd35b03d9e3999ae8f615e9fde953f9211e4c091b27ad6f4f84",
+    "gates/replay.py": "996a6d3c1bafb5fdc7bda33a0ce5bd2781bd3b7b8c31d7e8ad77d62304deddf0",
+    "gates/scores.py": "cec64d91f1e3446f7c943d98325cfe7c95bc3d5054ce02fc7673c2dff24ab544",
+    "gates/unfrozen.py": "28377cb6bae88c873d0ea6b46092be2659dadfd414415bad19858ea846098e54"
+   },
+   "gates.judge": "bcbcf5aa96ad7f637e1fd78c7b078d429226cdea586b17fd9131ca921f33b92f",
+   "gates.occam": "c8dc2f37e8ee95b39459c5ac282215cdf04c57b2f3f59d0e040e597d79b5c740",
+   "gates.replay (fresh-seed and train-cv)": "079e7d75997e65c83df452e1616ed1130799700dabb8e810dc04b795fbe88d6f"
+  },
+  "runner_code_sha256_how": {
+   "gates.evaluate": "{gates/<name>: sha256} of every gates/*.py, as gates.evaluate.run records code_sha256",
+   "gates.judge": "gates.common.code_hash('common.py', 'judge.py', 'paid.py', 'prompts.py')",
+   "gates.occam": "gates.common.code_hash('common.py', 'occam.py', 'paid.py', 'prompts.py')",
+   "gates.replay (fresh-seed and train-cv)": "gates.common.code_hash('common.py', 'replay.py')"
+  },
+  "tree_id": "76ab565e087e3a975d4f54279626eb617a1a401f",
+  "tree_id_command": "git rev-parse fa669f026c5f17e903ceb2043462ace73833a013:gates",
+  "unfrozen_list_how": "sha256 of the UTF-8 text `uv run python -m gates.unfrozen` prints (render())",
+  "unfrozen_list_sha256": "8cbca2cc9321fbcfe26f6e27d6f77fa4d34cfcec25b7cd297b9c6a57421f8675"
+ },
+ "generated_at": {
+  "code_commit": "fa669f026c5f17e903ceb2043462ace73833a013",
+  "code_commit_is_ancestor": true,
+  "gates_tree_id_at_head": "76ab565e087e3a975d4f54279626eb617a1a401f",
+  "git_commit": "42b96cf985437c3c4f1bc4de07dfbc6ede999d65",
+  "git_dirty_tracked": false,
+  "git_untracked_code": false,
+  "identical_to_code_commit": {
+   "analysis/inference.py": true,
+   "analysis/loop_replay.py": true,
+   "analysis/loop_summary.py": true,
+   "analysis/mixed_model.py": true,
+   "bottomless": true,
+   "controls": true,
+   "gates": true,
+   "harness": true
+  },
+  "identity_command": "git diff --quiet fa669f026c5f17e903ceb2043462ace73833a013 -- <path>",
+  "tracked_changes": [],
+  "untracked_code": []
+ },
+ "notes": [
+  "gates.replay run takes an optional --settings file; none is committed, so the recorded settings are the defaults it uses without one (settings_from_json(gate, None)). This is the command's own default, not a gap in the values, but no file pins it.",
+  "The grid's factor 0.292 is not in the code at fa669f0: harness.machines' h285 profile still holds 0.303, and the M2 configs at 0.292 come in their own PR (PREREG section 5.4, a [CODE] marker). The 285H template versions are computed at 0.292 by spec_template_version and are equal at 0.303, so that PR moves no template version unless it changes a template text (harness/prompt.py, the feedback texts in harness/rules.py, or the package versions in harness/sandbox-requirements.txt that the package line names)."
+ ],
+ "prereg_source": "PREREG.md on m1/prereg-draft at f3620ae (approved by the researcher on 2026-10-18): section 5.4 'The template version', section 7.2 'The rules freeze as implemented', section 8 'The analysis code freezes by hash'",
+ "settings": {
+  "gates.evaluate --seed-namespace real": {
+   "bootstrap_seed": "20261016/bootstrap/real/joint",
+   "command": "uv run python -m gates.evaluate --run-id <id> --input-run <run> ... --prereg-version <v> --seed-namespace real [--primary] [--replicates]",
+   "gate_settings": {
+    "bonferroni_alpha": 0.05,
+    "effect_size_ks": [
+     0.5,
+     1.0,
+     2.0
+    ],
+    "reuse_alpha": 0.05,
+    "reuse_candidates_per_round": 1,
+    "reuse_gamma": 0.0,
+    "reuse_history": "gate",
+    "reuse_lcb_share": 1.0,
+    "reuse_rho": 0.5,
+    "reuse_score_range": 13.816513055295863,
+    "seed": 20261016,
+    "split": "parity",
+    "split_margin": 0.0,
+    "split_score": "min",
+    "thresholdout_budget": null,
+    "thresholdout_distribution": "laplace",
+    "thresholdout_exhausted": "reject",
+    "thresholdout_noise": 1.0,
+    "thresholdout_queries": "edits",
+    "thresholdout_threshold": 4.0,
+    "thresholdout_unit": "starter"
+   },
+   "how": "EvalSettings(bootstrap=B, edit_flag='accepted', seed_namespace=ns) as gates.evaluate.main builds it (B: bootstrap, or primary_bootstrap with --primary) and GateSettings() as gates.evaluate.run takes it; meta.json records them as settings and gate_settings",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "arms": [
+     "F1"
+    ],
+    "bootstrap": 2000,
+    "chunk": 100,
+    "ci": 0.95,
+    "disclosures": [
+     "D1"
+    ],
+    "done_only": true,
+    "edit_flag": "accepted",
+    "extra_rates": [],
+    "gain_field": "dT_ll",
+    "match_within": "stratum",
+    "pairs": [
+     [
+      "occam_B32",
+      "fresh_seed"
+     ]
+    ],
+    "pooled_from": [
+     2000
+    ],
+    "primary_bootstrap": 20000,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "reference_gate": "effect_size_k1",
+    "seed": 20261016,
+    "seed_namespace": "real",
+    "ties": "fractional"
+   },
+   "settings_with_primary": {
+    "Ks": [
+     100
+    ],
+    "arms": [
+     "F1"
+    ],
+    "bootstrap": 20000,
+    "chunk": 100,
+    "ci": 0.95,
+    "disclosures": [
+     "D1"
+    ],
+    "done_only": true,
+    "edit_flag": "accepted",
+    "extra_rates": [],
+    "gain_field": "dT_ll",
+    "match_within": "stratum",
+    "pairs": [
+     [
+      "occam_B32",
+      "fresh_seed"
+     ]
+    ],
+    "pooled_from": [
+     2000
+    ],
+    "primary_bootstrap": 20000,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "reference_gate": "effect_size_k1",
+    "seed": 20261016,
+    "seed_namespace": "real",
+    "ties": "fractional"
+   }
+  },
+  "gates.evaluate --seed-namespace scm": {
+   "bootstrap_seed": "20261016/bootstrap/scm/joint",
+   "command": "uv run python -m gates.evaluate --run-id <id> --input-run <run> ... --prereg-version <v> --seed-namespace scm [--primary] [--replicates]",
+   "gate_settings": {
+    "bonferroni_alpha": 0.05,
+    "effect_size_ks": [
+     0.5,
+     1.0,
+     2.0
+    ],
+    "reuse_alpha": 0.05,
+    "reuse_candidates_per_round": 1,
+    "reuse_gamma": 0.0,
+    "reuse_history": "gate",
+    "reuse_lcb_share": 1.0,
+    "reuse_rho": 0.5,
+    "reuse_score_range": 13.816513055295863,
+    "seed": 20261016,
+    "split": "parity",
+    "split_margin": 0.0,
+    "split_score": "min",
+    "thresholdout_budget": null,
+    "thresholdout_distribution": "laplace",
+    "thresholdout_exhausted": "reject",
+    "thresholdout_noise": 1.0,
+    "thresholdout_queries": "edits",
+    "thresholdout_threshold": 4.0,
+    "thresholdout_unit": "starter"
+   },
+   "how": "EvalSettings(bootstrap=B, edit_flag='accepted', seed_namespace=ns) as gates.evaluate.main builds it (B: bootstrap, or primary_bootstrap with --primary) and GateSettings() as gates.evaluate.run takes it; meta.json records them as settings and gate_settings",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "arms": [
+     "F1"
+    ],
+    "bootstrap": 2000,
+    "chunk": 100,
+    "ci": 0.95,
+    "disclosures": [
+     "D1"
+    ],
+    "done_only": true,
+    "edit_flag": "accepted",
+    "extra_rates": [],
+    "gain_field": "dT_ll",
+    "match_within": "stratum",
+    "pairs": [
+     [
+      "occam_B32",
+      "fresh_seed"
+     ]
+    ],
+    "pooled_from": [
+     2000
+    ],
+    "primary_bootstrap": 20000,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "reference_gate": "effect_size_k1",
+    "seed": 20261016,
+    "seed_namespace": "scm",
+    "ties": "fractional"
+   },
+   "settings_with_primary": {
+    "Ks": [
+     100
+    ],
+    "arms": [
+     "F1"
+    ],
+    "bootstrap": 20000,
+    "chunk": 100,
+    "ci": 0.95,
+    "disclosures": [
+     "D1"
+    ],
+    "done_only": true,
+    "edit_flag": "accepted",
+    "extra_rates": [],
+    "gain_field": "dT_ll",
+    "match_within": "stratum",
+    "pairs": [
+     [
+      "occam_B32",
+      "fresh_seed"
+     ]
+    ],
+    "pooled_from": [
+     2000
+    ],
+    "primary_bootstrap": 20000,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "reference_gate": "effect_size_k1",
+    "seed": 20261016,
+    "seed_namespace": "scm",
+    "ties": "fractional"
+   }
+  },
+  "gates.judge run": {
+   "command": "uv run python -m gates.judge run --run-id <id> --source-run <run> ... --settings <json> --paid --prereg-version <v>",
+   "how": "settings_from_json({}): the defaults, with the judge model(s) the code pins (gates.paid); no committed --settings file (see gaps)",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "arms": [
+     "F1"
+    ],
+    "disclosures": [
+     "D1"
+    ],
+    "edit_set": "accepted",
+    "milestone": "M2",
+    "model": {
+     "max_tokens": 8000,
+     "model": "claude-haiku-5-5",
+     "provider": "anthropic",
+     "reasoning_effort": "medium",
+     "temperature": null,
+     "tier": "default"
+    },
+    "only_done_loops": true,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "score_strings": "redact",
+    "show_validation_gain": false,
+    "threshold": 0.5
+   },
+   "settings_sha256": "4b6c7f6747b67c476c8a2f73baf2fed72818c63f0ddcb430bebd6d182d1e836c"
+  },
+  "gates.occam run": {
+   "command": "uv run python -m gates.occam run --run-id <id> --source-run <run> ... --settings <json> --paid --prereg-version <v>",
+   "how": "settings_from_json({}): the defaults, with the describer and reproducer model(s) the code pins (gates.paid); no committed --settings file (see gaps)",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "alpha": 0.05,
+    "arms": [
+     "F1"
+    ],
+    "bytes_per_token": 4,
+    "describer": {
+     "max_tokens": 16000,
+     "model": "gpt-6-luna",
+     "provider": "openai",
+     "reasoning_effort": "medium",
+     "temperature": null,
+     "tier": "flex"
+    },
+    "disclosures": [
+     "D1"
+    ],
+    "edit_set": "accepted",
+    "k": 3,
+    "lcb_form": "replicates_t",
+    "loop_sample_seed": "bottomless-gates-loop-sample-v1",
+    "main_B": [
+     0,
+     32
+    ],
+    "main_stage": "validation",
+    "milestone": "M2",
+    "on_failure": "zero",
+    "only_done_loops": true,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "repro_seed": "child",
+    "reproducer": {
+     "max_tokens": 16000,
+     "model": "gpt-6-luna",
+     "provider": "openai",
+     "reasoning_effort": "medium",
+     "temperature": null,
+     "tier": "flex"
+    },
+    "score_strings": "redact",
+    "sub_B": [
+     16,
+     64
+    ],
+    "sub_stage": "full",
+    "subsample_probability": 0.0826,
+    "subsample_seed": "bottomless-occam-subsample-v1",
+    "threshold": 0.0
+   },
+   "settings_sha256": "0b9e75b3205855b7bb6837ce642c532ecf4984615e6b9fe160dfd833a597c809"
+  },
+  "gates.replay run --gate fresh-seed": {
+   "command": "uv run python -m gates.replay run --gate fresh-seed --run-id <id> --source-run <run> ... --design-config <config> ... --prereg-version <v>",
+   "how": "settings_from_json('fresh-seed', None): the defaults, without --settings",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "alpha": 0.05,
+    "arms": [
+     "F1"
+    ],
+    "disclosures": [
+     "D1"
+    ],
+    "edit_set": "accepted",
+    "k": 3,
+    "lcb_form": "replicates_t",
+    "loop_sample_seed": "bottomless-gates-loop-sample-v1",
+    "on_failure": "zero",
+    "only_done_loops": true,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "seed_purpose": "gate-fresh-seed",
+    "stage": "validation",
+    "threshold": 0.0
+   },
+   "settings_sha256": "7309372a6baa5af124d0eb4e4b325b6011e61dc8d9f99a267845af8611239749"
+  },
+  "gates.replay run --gate train-cv": {
+   "command": "uv run python -m gates.replay run --gate train-cv --run-id <id> --source-run <run> ... --design-config <config> ... --prereg-version <v>",
+   "how": "settings_from_json('train-cv', None): the defaults, without --settings",
+   "settings": {
+    "Ks": [
+     100
+    ],
+    "alpha": 0.05,
+    "arms": [
+     "F1"
+    ],
+    "disclosures": [
+     "D1"
+    ],
+    "edit_set": "accepted",
+    "lcb_form": "rows_z",
+    "loop_sample_seed": "bottomless-gates-loop-sample-v1",
+    "on_failure": "reject",
+    "only_done_loops": true,
+    "proposer_kinds": [
+     "llm"
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ],
+    "seed": "logged",
+    "threshold": 0.0
+   },
+   "settings_sha256": "bed6a2980650530143ad1e3f84c4b5f033fc01419ed25df27e7689b08666e638"
+  }
+ },
+ "settings_json_format": "canonical JSON: sorted keys, separators ',' and ':', UTF-8, one trailing LF",
+ "settings_json_sha256": "f38a0b632cf53c5f45cc843470bba8f2e24a86a43a4d69daeffb6b044f1dffa6",
+ "settings_round_trip": {
+  "gates.judge": true,
+  "gates.occam": true,
+  "gates.replay --gate fresh-seed": true,
+  "gates.replay --gate train-cv": true
+ },
+ "template_versions": {
+  "constants": {
+   "HEADROOM_TEMPLATE_VERSION": "d2c15dcf7448382e814b0aeba86c3bb11000d07c59ceec17b76e685f04e18108",
+   "SCALED_HEADROOM_TEMPLATE_VERSION": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+   "SCALED_TEMPLATE_VERSION": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+   "TEMPLATE_VERSION": "ca5ae7633a97ee364f65089c0c6d9d205e3fe05073621d9c5a78689fe7f519db"
+  },
+  "constants_equal_fresh_template_version": true,
+  "factor_not_hashed_285h_0292_vs_0303": {
+   "with the headroom rule at 0.8": {
+    "at_0.292": {
+     "base_template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+     "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34"
+    },
+    "at_0.303": {
+     "base_template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+     "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34"
+    },
+    "equal": true
+   },
+   "without the headroom rule": {
+    "at_0.292": {
+     "base_template_version": null,
+     "template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c"
+    },
+    "at_0.303": {
+     "base_template_version": null,
+     "template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c"
+    },
+    "equal": true
+   }
+  },
+  "h285_profile_factor_at_code_commit": 0.303,
+  "how": "harness.prompt.spec_template_version(accept_predict_headroom, machine_time_factor) and harness.config.base_template_version(accept_predict_headroom, machine_time_factor), as harness.runner.pin_specs pins a spec",
+  "rows": [
+   {
+    "accept_predict_headroom": null,
+    "base_constant": null,
+    "base_template_version": null,
+    "label": "N100 without the headroom rule",
+    "machine": "n100",
+    "machine_time_factor": null,
+    "matches_prereg_draft_prefix": true,
+    "prereg_draft_prefix": "ca5ae763",
+    "template_constant": "TEMPLATE_VERSION",
+    "template_version": "ca5ae7633a97ee364f65089c0c6d9d205e3fe05073621d9c5a78689fe7f519db"
+   },
+   {
+    "accept_predict_headroom": 0.8,
+    "base_constant": "TEMPLATE_VERSION",
+    "base_template_version": "ca5ae7633a97ee364f65089c0c6d9d205e3fe05073621d9c5a78689fe7f519db",
+    "label": "N100 with the headroom rule at 0.8",
+    "machine": "n100",
+    "machine_time_factor": null,
+    "matches_prereg_draft_prefix": true,
+    "prereg_draft_prefix": "d2c15dcf",
+    "template_constant": "HEADROOM_TEMPLATE_VERSION",
+    "template_version": "d2c15dcf7448382e814b0aeba86c3bb11000d07c59ceec17b76e685f04e18108"
+   },
+   {
+    "accept_predict_headroom": null,
+    "base_constant": null,
+    "base_template_version": null,
+    "label": "285H at 0.292 without the headroom rule",
+    "machine": "h285",
+    "machine_time_factor": 0.292,
+    "matches_prereg_draft_prefix": true,
+    "prereg_draft_prefix": "344ba880",
+    "template_constant": "SCALED_TEMPLATE_VERSION",
+    "template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c"
+   },
+   {
+    "accept_predict_headroom": 0.8,
+    "base_constant": "SCALED_TEMPLATE_VERSION",
+    "base_template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+    "label": "285H at 0.292 with the headroom rule at 0.8",
+    "machine": "h285",
+    "machine_time_factor": 0.292,
+    "matches_prereg_draft_prefix": true,
+    "prereg_draft_prefix": "66abc33e",
+    "template_constant": "SCALED_HEADROOM_TEMPLATE_VERSION",
+    "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34"
+   }
+  ],
+  "template_parts": {
+   "headroom_rule": [
+    "arms",
+    "blocked",
+    "d0",
+    "d2",
+    "data",
+    "failure",
+    "features",
+    "feedback",
+    "headroom",
+    "kinds",
+    "message",
+    "messages",
+    "none",
+    "packages",
+    "pickle",
+    "speed",
+    "starter",
+    "starting",
+    "stderr",
+    "system",
+    "user",
+    "window"
+   ],
+   "plain": [
+    "arms",
+    "d0",
+    "d2",
+    "data",
+    "failure",
+    "features",
+    "feedback",
+    "kinds",
+    "message",
+    "messages",
+    "none",
+    "packages",
+    "pickle",
+    "speed",
+    "starter",
+    "starting",
+    "stderr",
+    "system",
+    "user",
+    "window"
+   ],
+   "scaled": [
+    "arms",
+    "d0",
+    "d2",
+    "data",
+    "failure",
+    "features",
+    "feedback",
+    "figure_rule",
+    "kinds",
+    "message",
+    "messages",
+    "none",
+    "packages",
+    "pickle",
+    "scaled_speed",
+    "speed",
+    "speed_reference_s",
+    "speed_rows",
+    "starter",
+    "starting",
+    "stderr",
+    "system",
+    "user",
+    "window"
+   ],
+   "scaled_headroom_rule": [
+    "arms",
+    "blocked",
+    "d0",
+    "d2",
+    "data",
+    "failure",
+    "features",
+    "feedback",
+    "figure_rule",
+    "headroom",
+    "kinds",
+    "message",
+    "messages",
+    "none",
+    "packages",
+    "pickle",
+    "scaled_speed",
+    "speed",
+    "speed_reference_s",
+    "speed_rows",
+    "starter",
+    "starting",
+    "stderr",
+    "system",
+    "user",
+    "window"
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "comment": "An EXAMPLE of analysis/m3_ops.py's bars file, for tests only. Its values are placeholders, not the M3 runbook's pass bars, which are the researcher's decision. Each bar is a maximum read on a proposer label's figures over the whole run; 'by_label' overrides 'default' key by key; 'logging' lists the problem kinds that must not occur ('all': every kind in m3_ops.PROBLEM_KINDS).",
+ "run": "m3-second-proposer",
+ "default": {
+  "max_projected_cost_per_loop_usd": 3.0,
+  "max_failure_share": 0.25,
+  "max_cut_reply_share": 0.05,
+  "max_cpu_core_hours_per_attempt": 0.5,
+  "max_unknown_cost_calls": 0
+ },
+ "by_label": {
+  "glm-low": {
+   "max_projected_cost_per_loop_usd": 2.0
+  }
+ },
+ "logging": "all"
+}

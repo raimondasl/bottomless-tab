@@ -1,0 +1,4 @@
+oracle from C:\Users\USER\bottomless\bottomless\__init__.py
+D1=90000 D2=90000 a1=504.5 a2=504.5 masses mu/left/right=1.4142/0.7373/0.7373 truth P0=0.7447685788 prod P0=0.7451101486 |dP|=3.416e-04 err=4.957e-02 warnings=1 checked_class_probs raises
+D1=90000 D2=70000 a1=504.5 a2=445.0 masses mu/left/right=1.4142/0.8361/0.7373 truth P0=0.7532023535 prod P0=0.7532359354 |dP|=3.358e-05 err=6.340e-03 warnings=1 checked_class_probs raises
+D1=30000 D2=30000 a1=291.3 a2=291.3 masses mu/left/right=1.4142/1.2771/1.2771 truth P0=0.6781866579 prod P0=0.6781866914 |dP|=3.356e-08 err=2.243e-03 warnings=1 checked_class_probs raises

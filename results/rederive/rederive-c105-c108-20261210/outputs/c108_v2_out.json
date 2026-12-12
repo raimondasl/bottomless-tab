@@ -1,0 +1,39 @@
+{
+ "values": {
+  "C108.grid_accepted": 12028,
+  "C108.wa_edits_pooled": 15355,
+  "C108.wa_edits_n200": 5211,
+  "C108.wa_edits_n2000": 5060,
+  "C108.wa_edits_n20000": 5084,
+  "C108.cap_wa_n200": 1175,
+  "C108.cap_wa_n2000": 1251,
+  "C108.cap_wa_n20000": 901,
+  "C108.wa_fpr_n200": 0.7369027058146229,
+  "C108.wa_fpr_n200_lo": 0.7052634499225057,
+  "C108.wa_fpr_n200_hi": 0.7674073571778663
+ },
+ "printed": {
+  "C108.grid_accepted": "12,028",
+  "C108.wa_edits_pooled": "15,355",
+  "C108.wa_edits_n200": "5,211",
+  "C108.wa_edits_n2000": "5,060",
+  "C108.wa_edits_n20000": "5,084",
+  "C108.cap_wa_n200": "1,175",
+  "C108.cap_wa_n2000": "1,251",
+  "C108.cap_wa_n20000": "901",
+  "C108.wa_fpr_n200": "0.7369",
+  "C108.wa_fpr_n200_lo": "0.7053",
+  "C108.wa_fpr_n200_hi": "0.7674"
+ },
+ "own_seed_ci": {
+  "edits_resolved": 5211,
+  "false": 3840,
+  "point": 0.7369027058146229,
+  "lo": 0.7065313104500276,
+  "hi": 0.7667231724442934,
+  "undefined": 0
+ },
+ "W_hash_match": [
+  "float64_C"
+ ]
+}

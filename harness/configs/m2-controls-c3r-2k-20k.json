@@ -1,0 +1,95 @@
+{
+ "comment": "C3-random at n = 2,000 and 20,000 (PREREG section 5.9: C3-random runs at every n, cut first to n = 200 if room is needed): 12 instances x n in {2,000, 20,000} x main draws 0-9, 240 loops under F1's acceptance. Second in PREREG section 9.7's drop order (after C5 under F0/F3), dropped only under the compute-only trigger of analysis/m2_progress.py (PREREG section 9.7's script, built in #107). It is held until analysis/m2_progress.py's reading before K = 300, and launched with K = 300 only if that reading leaves it undropped (option 7b, the researcher's decision of 2026-10-19 on PR #108 question 7 and #107's reading 7; results/decisions.md, 2026-10-19), and the script stops and asks if it has loops earlier: PREREG section 9.7 can drop an item only before it starts, so it has its own config and run id, apart from the controls that start with M2 (m2-controls.json), and does not start with M2. Host-evaluated, CPU only ($0), prefix-scored (near_delta), with an end-of-loop sandbox check of its incumbents (PREREG section 5.9; at K = 10, 30 and 100, controls/sandbox_check.py); no predict headroom rule (the harness refuses it on host-run controls, the researcher's decision of 2026-10-09 (evening), item 3); K = 100, failures do not count toward K, a 150-attempt cap, carry forward, a time-out is a failure. machine h285 at the profile's factor 0.292, the grid's factor (the researcher's decision of 2026-10-17, results/decisions.md, 2026-10-17, item 1; PREREG section 5.4; harness/machines.py), 6 slots: the config's timing settings are N100 seconds, scaled by 0.292 to fit 87.6 s, predict 8.8 s + 78.8 s per 10^6 rows (floor 17.5 s) and the CV limit 438.0 s, the same limits as the LLM loops on the machine (PREREG section 5.4, A14); a host-run control renders no prompt. 6 loops in flight (PR #108 question 5). Run id 'm2-controls-c3r-2k-20k' (the file's name, PR #108 question 2). No paid call, so no max_usd.",
+ "milestone": "M2",
+ "loops_in_flight": 6,
+ "namespace": "main",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "accepted_or_near_delta",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": null,
+ "max_attempts": 150,
+ "groups": [
+  {
+   "experiment": "m2-controls",
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    2000,
+    20000
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "proposers": [
+    {
+     "label": "c3r",
+     "kind": "c3-random"
+    }
+   ]
+  }
+ ],
+ "machine": "h285"
+}

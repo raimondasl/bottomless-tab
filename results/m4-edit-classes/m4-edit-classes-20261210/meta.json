@@ -1,0 +1,138 @@
+{
+ "experiment": "m4-edit-classes",
+ "run_id": "m4-edit-classes-20261210",
+ "reading": "analysis C1",
+ "format": "bottomless-m4-edit-classes-v1",
+ "generated_by": "analysis/m4_edit_classes.py",
+ "role": "exploratory, descriptive (not pre-registered; no test; not in Holm or BH)",
+ "exploratory": true,
+ "git": {
+  "commit": "07ebb38b895b2beeb7d4b8b217bec71de20d16e7",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_edit_classes.py": "cdf0b6f1b2131e07e4c2ff43d0798d0782078a8a733f0b4e82836926ef7fd346",
+  "analysis/m4_fpr_slow.py": "0888f6fb9366215ba8ea9bac437579c09040efd2b61a8422f0a5983afe50aa24",
+  "analysis/m4_gain_split.py": "f58b0d5946d4f46b68afa1daaf5f6c8865f0bb4a3b284a496028f64b20b11e83",
+  "analysis/loop_summary.py": "7a914ec86004d6d6d9c289e3208bc738fbc260d2e4d0d1a41fc646fbc73164ac",
+  "harness/rules.py": "a28178c1946ac7c0e527e1875776df24e7334b64e62269d14045b9971f424076",
+  "analysis/inference.py": "a9924eb831ae98e7fc8db1bbeca19810f7663dcef3e80c94e5ef25144cac8d40"
+ },
+ "command": "uv run python -m analysis.m4_edit_classes --run-id m4-edit-classes-20261210 --loops results/loops/m2-f1-grid/loops.jsonl --raw-root results/raw/loops --out results/m4-edit-classes/m4-edit-classes-20261210 --fpr-summary results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json --gain-split-summary results/m4-gain-split/m4-gain-split-20261204/summary.json",
+ "command_form": "effective: rebuilt from the parsed arguments, with defaults filled in and paths relative to the repository root; argv holds the arguments as typed, each path value relative to the repository root",
+ "argv": [
+  "--run-id",
+  "m4-edit-classes-20261210",
+  "--loops",
+  "results/loops/m2-f1-grid/loops.jsonl"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "loops",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "lines": 360,
+   "committed_unchanged": true
+  },
+  {
+   "role": "delta_floor",
+   "path": "results/delta/delta-floor-20261004/delta_floor.csv",
+   "sha256": "0f05e76c3258628bcb7b203666c9b99ba14921635fca5f79e362b9e8d808c3b4",
+   "committed_unchanged": true
+  },
+  {
+   "role": "fpr_summary",
+   "path": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+   "sha256": "25a8871b51880f34ebcfdb6d70b72dea3a4064c6c011d9a0e4844b941e04a35e",
+   "committed_unchanged": true
+  },
+  {
+   "role": "gain_split_summary",
+   "path": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+   "sha256": "2425bb2dd2f63679bf1e283e28339b6c5418c3930bd65d7542657f601594e098",
+   "committed_unchanged": true
+  },
+  {
+   "role": "gain_split_meta",
+   "path": "results/m4-gain-split/m4-gain-split-20261204/meta.json",
+   "sha256": "6e877a8a86dd9689ed3234ee94009c0892e4ed583a7a056b57c33c26637c17dc",
+   "committed_unchanged": true
+  }
+ ],
+ "raw_records": {
+  "root": "results/raw/loops",
+  "loops": 360,
+  "digest": "20e6e2cecf94a0341c168cb051214f2825d094d49a6209e547d586e9e5610ef8",
+  "digest_form": "sha256 of the sorted lines '<loop_id> <sha256 over spec.json, loop.json and proposals.jsonl>' (m4_gain_split.raw_digest), joined by LF, with a final LF"
+ },
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "settings": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100,
+  "B": 2000,
+  "seed": 20261016,
+  "z": 1.96,
+  "c_grid": [
+   {
+    "c": "0",
+    "multiplier": 0.0
+   },
+   {
+    "c": "0.1",
+    "multiplier": 0.1
+   },
+   {
+    "c": "0.5",
+    "multiplier": 0.5
+   },
+   {
+    "c": "1",
+    "multiplier": 1.0
+   },
+   {
+    "c": "2",
+    "multiplier": 2.0
+   }
+  ],
+  "delta_floor": "results/delta/delta-floor-20261004/delta_floor.csv",
+  "seed_strings": {
+   "classes": {
+    "200": "20261016/edit-classes/n200",
+    "2000": "20261016/edit-classes/n2000",
+    "20000": "20261016/edit-classes/n20000"
+   },
+   "thresholds": {
+    "200": "20261016/fpr-slow/n200",
+    "2000": "20261016/fpr-slow/n2000",
+    "20000": "20261016/fpr-slow/n20000"
+   }
+  }
+ },
+ "out": "results/m4-edit-classes/m4-edit-classes-20261210",
+ "started_utc": "2026-12-10T01:37:42.498237+00:00",
+ "finished_utc": "2026-12-10T01:37:53.238296+00:00",
+ "cpu_seconds": 8.875,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "738930418520a93a4d325dc7fc754d9d5dc7bfc2b66b35dce4c6370d8db5a80e",
+  "summary.md": "c2cdeebc87ae1a69bf0619e292896e9c3f57f9854e3a81cae5bac20ef49b7010"
+ }
+}

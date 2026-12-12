@@ -1,0 +1,853 @@
+[
+ {
+  "id": "pool-000",
+  "family": "skew_interact",
+  "dv": "3",
+  "d": 18,
+  "target": 11,
+  "target_parents": 11,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3553,
+  "n_children": 2,
+  "children": [
+   {
+    "node": 12,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7046,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 14,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6625,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 18
+  },
+  "warp_counts": {
+   "identity": 7,
+   "affine": 5,
+   "exp": 5
+  },
+  "max_exp_a": 1.3884222484246407,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.002622789773302492
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-002",
+  "family": "warp_interact",
+  "dv": "0.6",
+  "d": 19,
+  "target": 15,
+  "target_parents": 13,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3496,
+  "n_children": 3,
+  "children": [
+   {
+    "node": 16,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6412,
+    "warp": "exp",
+    "warp_a": 0.596,
+    "pairs_with_t": []
+   },
+   {
+    "node": 17,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6626,
+    "warp": "exp",
+    "warp_a": 0.419,
+    "pairs_with_t": []
+   },
+   {
+    "node": 18,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7065,
+    "warp": "exp",
+    "warp_a": 0.507,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 16,
+   "student_t": 1,
+   "laplace": 2
+  },
+  "warp_counts": {
+   "exp": 18
+  },
+  "max_exp_a": 1.5887586041662782,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.07214611262524023
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-003",
+  "family": "interactions",
+  "dv": "0.4",
+  "d": 17,
+  "target": 10,
+  "target_parents": 8,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3193,
+  "n_children": 5,
+  "children": [
+   {
+    "node": 11,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "laplace",
+    "nu": null,
+    "sd": 0.6559,
+    "warp": "exp",
+    "warp_a": 0.472,
+    "pairs_with_t": []
+   },
+   {
+    "node": 12,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6014,
+    "warp": "sinh",
+    "warp_a": 1.396,
+    "pairs_with_t": []
+   },
+   {
+    "node": 13,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "student_t",
+    "nu": 9.59827532318331,
+    "sd": 0.5454,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 14,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.636,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 15,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6142,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "laplace": 6,
+   "gaussian": 10,
+   "student_t": 1
+  },
+  "warp_counts": {
+   "exp": 2,
+   "identity": 10,
+   "affine": 3,
+   "sinh": 1
+  },
+  "max_exp_a": 0.581377408272701,
+  "max_sinh_a": 1.3960407629853933,
+  "thresholds": [
+   -0.050302102974111744
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": true,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-004",
+  "family": "skew_interact",
+  "dv": "3",
+  "d": 18,
+  "target": 14,
+  "target_parents": 14,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3714,
+  "n_children": 1,
+  "children": [
+   {
+    "node": 15,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6115,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 18
+  },
+  "warp_counts": {
+   "identity": 6,
+   "exp": 8,
+   "affine": 3
+  },
+  "max_exp_a": 1.3914305654822798,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.00461157279874852
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-006",
+  "family": "warp_interact",
+  "dv": "0.6",
+  "d": 20,
+  "target": 13,
+  "target_parents": 10,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3297,
+  "n_children": 5,
+  "children": [
+   {
+    "node": 14,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7106,
+    "warp": "exp",
+    "warp_a": 0.358,
+    "pairs_with_t": []
+   },
+   {
+    "node": 15,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6699,
+    "warp": "exp",
+    "warp_a": 0.359,
+    "pairs_with_t": []
+   },
+   {
+    "node": 16,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "student_t",
+    "nu": 8.444956506319368,
+    "sd": 0.561,
+    "warp": "exp",
+    "warp_a": 0.595,
+    "pairs_with_t": []
+   },
+   {
+    "node": 17,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "student_t",
+    "nu": 7.905457353753444,
+    "sd": 0.7616,
+    "warp": "exp",
+    "warp_a": 0.511,
+    "pairs_with_t": []
+   },
+   {
+    "node": 18,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "student_t",
+    "nu": 10.990998212812327,
+    "sd": 0.6315,
+    "warp": "exp",
+    "warp_a": 0.415,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 16,
+   "student_t": 4
+  },
+  "warp_counts": {
+   "exp": 19
+  },
+  "max_exp_a": 1.506867697191917,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.002655753660669842
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-007",
+  "family": "additive",
+  "dv": "0.4.0",
+  "d": 24,
+  "target": 14,
+  "target_parents": 7,
+  "target_mech": "mlp",
+  "target_noise": "gaussian",
+  "target_sd": 0.4995,
+  "n_children": 5,
+  "children": [
+   {
+    "node": 15,
+    "mech": "mlp",
+    "n_par": 3,
+    "noise": "student_t",
+    "nu": 6.171609195676469,
+    "sd": 0.6132,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 16,
+    "mech": "product",
+    "n_par": 3,
+    "noise": "laplace",
+    "nu": null,
+    "sd": 0.5814,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 17,
+    "mech": "product",
+    "n_par": 2,
+    "noise": "laplace",
+    "nu": null,
+    "sd": 0.5297,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 18,
+    "mech": "mlp",
+    "n_par": 4,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5657,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 19,
+    "mech": "mlp",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5567,
+    "warp": "exp",
+    "warp_a": 0.41,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 17,
+   "laplace": 6,
+   "student_t": 1
+  },
+  "warp_counts": {
+   "identity": 18,
+   "exp": 3,
+   "affine": 2
+  },
+  "max_exp_a": 0.5914978256075611,
+  "max_sinh_a": null,
+  "thresholds": [
+   -0.014421890513449803
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-008",
+  "family": "skew_interact",
+  "dv": "3",
+  "d": 21,
+  "target": 15,
+  "target_parents": 15,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.3166,
+  "n_children": 1,
+  "children": [
+   {
+    "node": 16,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5879,
+    "warp": "affine",
+    "warp_a": -0.873,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 21
+  },
+  "warp_counts": {
+   "identity": 6,
+   "exp": 8,
+   "affine": 6
+  },
+  "max_exp_a": 1.2836697567366115,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.011913237636405463
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-009",
+  "family": "interactions",
+  "dv": "0.4",
+  "d": 20,
+  "target": 15,
+  "target_parents": 11,
+  "target_mech": "product",
+  "target_noise": "laplace",
+  "target_sd": 0.3293,
+  "n_children": 4,
+  "children": [
+   {
+    "node": 16,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5458,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 17,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "student_t",
+    "nu": 8.994303443700392,
+    "sd": 0.6638,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 18,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "student_t",
+    "nu": 8.435095179342646,
+    "sd": 0.5964,
+    "warp": "sinh",
+    "warp_a": 0.505,
+    "pairs_with_t": []
+   },
+   {
+    "node": 19,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5653,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "student_t": 7,
+   "gaussian": 9,
+   "laplace": 4
+  },
+  "warp_counts": {
+   "identity": 14,
+   "sinh": 3,
+   "affine": 1,
+   "exp": 1
+  },
+  "max_exp_a": 0.37160655643736107,
+  "max_sinh_a": 1.355728283705715,
+  "thresholds": [
+   -0.02669869954256826
+  ],
+  "finite": true,
+  "attempt": 1,
+  "in_band": true,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-010",
+  "family": "warp_interact",
+  "dv": "0.6",
+  "d": 21,
+  "target": 15,
+  "target_parents": 12,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.4416,
+  "n_children": 4,
+  "children": [
+   {
+    "node": 16,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7586,
+    "warp": "exp",
+    "warp_a": 0.623,
+    "pairs_with_t": []
+   },
+   {
+    "node": 17,
+    "mech": "linear",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7283,
+    "warp": "exp",
+    "warp_a": 0.476,
+    "pairs_with_t": []
+   },
+   {
+    "node": 18,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6326,
+    "warp": "exp",
+    "warp_a": 0.573,
+    "pairs_with_t": []
+   },
+   {
+    "node": 19,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7604,
+    "warp": "exp",
+    "warp_a": 0.589,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 15,
+   "student_t": 5,
+   "laplace": 1
+  },
+  "warp_counts": {
+   "exp": 20
+  },
+  "max_exp_a": 1.5907311210982795,
+  "max_sinh_a": null,
+  "thresholds": [
+   0.017176787070596472
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-013",
+  "family": "additive",
+  "dv": "0.4.0",
+  "d": 14,
+  "target": 7,
+  "target_parents": 7,
+  "target_mech": "mlp",
+  "target_noise": "gaussian",
+  "target_sd": 0.4783,
+  "n_children": 3,
+  "children": [
+   {
+    "node": 8,
+    "mech": "mlp",
+    "n_par": 1,
+    "noise": "laplace",
+    "nu": null,
+    "sd": 0.654,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 9,
+    "mech": "mlp",
+    "n_par": 1,
+    "noise": "student_t",
+    "nu": 9.41163655105399,
+    "sd": 0.5293,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 10,
+    "mech": "product",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6575,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "student_t": 3,
+   "gaussian": 9,
+   "laplace": 2
+  },
+  "warp_counts": {
+   "identity": 12,
+   "sinh": 1
+  },
+  "max_exp_a": null,
+  "max_sinh_a": 0.9161322398481251,
+  "thresholds": [
+   -0.04154068030017878
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-029",
+  "family": "regime",
+  "dv": "4",
+  "d": 24,
+  "target": 18,
+  "target_parents": 9,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.4739,
+  "n_children": 3,
+  "children": [
+   {
+    "node": 20,
+    "mech": "mlp",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5267,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 22,
+    "mech": "mlp",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.6048,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 23,
+    "mech": "linear",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.7267,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 24
+  },
+  "warp_counts": {
+   "identity": 15,
+   "affine": 8
+  },
+  "max_exp_a": null,
+  "max_sinh_a": null,
+  "thresholds": [
+   -0.013700871090761318
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ },
+ {
+  "id": "pool-035",
+  "family": "regime",
+  "dv": "4",
+  "d": 25,
+  "target": 19,
+  "target_parents": 10,
+  "target_mech": "product",
+  "target_noise": "gaussian",
+  "target_sd": 0.4395,
+  "n_children": 3,
+  "children": [
+   {
+    "node": 21,
+    "mech": "mlp",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.4672,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 23,
+    "mech": "mlp",
+    "n_par": 2,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.5793,
+    "warp": "identity",
+    "warp_a": 1.0,
+    "pairs_with_t": []
+   },
+   {
+    "node": 24,
+    "mech": "product",
+    "n_par": 3,
+    "noise": "gaussian",
+    "nu": null,
+    "sd": 0.8377,
+    "warp": "affine",
+    "warp_a": 1.304,
+    "pairs_with_t": [
+     [
+      1,
+      2,
+      -1.29864214098692
+     ]
+    ]
+   }
+  ],
+  "noise_counts": {
+   "gaussian": 23,
+   "laplace": 2
+  },
+  "warp_counts": {
+   "identity": 21,
+   "affine": 2,
+   "sinh": 1
+  },
+  "max_exp_a": null,
+  "max_sinh_a": 0.8820977361421439,
+  "thresholds": [
+   0.019340026287501477
+  ],
+  "finite": true,
+  "attempt": 0,
+  "in_band": null,
+  "n_classes": 2,
+  "task": "classification",
+  "schema": 2,
+  "gv": "0.2.0"
+ }
+]

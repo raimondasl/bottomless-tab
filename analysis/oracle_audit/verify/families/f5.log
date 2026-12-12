@@ -1,0 +1,5 @@
+_max_slope identical lines gen: 95 common: 18
+_stability_check identical lines gen: 192 common: 25
+_forward_target identical lines gen: 274 common: 36
+distinct noises: 150
+max |int p - 1| = 8.88e-16; max |var/sd^2 - 1| = 6.66e-16; max |z| of sample-vs-logpdf CDF over 9 quantiles = 3.02; max |logpdf - scipy| = 2.84e-14

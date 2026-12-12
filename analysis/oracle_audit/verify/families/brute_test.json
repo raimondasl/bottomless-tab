@@ -1,0 +1,11 @@
+{
+ "pool-013": {
+  "n_rows": 300,
+  "n_compared": 20,
+  "oracle_err_max": 4.440892098500626e-16,
+  "max_abs_dP_brute": 8.881784197001252e-16,
+  "max_abs_dP_reference": 2.220446049250313e-16,
+  "brute_vs_ref": 7.216449660063518e-16,
+  "seconds": 1.2
+ }
+}

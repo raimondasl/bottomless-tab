@@ -1,0 +1,93 @@
+{
+ "experiment": "m4-figures",
+ "figure": "fig3",
+ "run_id": "m4-paper-fig-gates-dfpr-20261204",
+ "run_id_rule": "the --out folder's name",
+ "generated_by": "analysis/figures/render.py",
+ "role": "descriptive; exploratory where labelled",
+ "exploratory": true,
+ "script_sha256": "067bc0f9d2309e1b43ad5aa0ece32a830fd3de1ac9928d6edf59903c47b9c3f5",
+ "figdata_sha256": "c10e4ea274135a22c4d7385ea2c542053fcd4dd8f898602bac9d968c88a0576f",
+ "environment": {
+  "pyproject_sha256": "af6ff660f90c9811b660145136ad909adf01be3f865cd0aaad8cd7629db25484",
+  "uv_lock_sha256": "610a7bf931a080d24d863aa72b7c7bfd6a8021f47ad0f28a04456676f422b336"
+ },
+ "inputs": [
+  {
+   "role": "figure3",
+   "path": "results/gate-figures/m4-fig3-20261129/figure3.json",
+   "sha256": "d6f3401818ab152d279e0c77d5975c6ad16a3076e38c3471968e79a5cee617f5",
+   "format": "bottomless-gate-figure3-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-scm-20261129.roc.json",
+   "sha256": "4e6c7f60acb9493d996088417a565d480df99642af5378376e74b6919f0dc7d0",
+   "format": "bottomless-gate-roc-v1"
+  },
+  {
+   "role": "roc",
+   "path": "outside-repo/m4-w4/m4-gate-roc-real-20261129.roc.json",
+   "sha256": "3836ed83be48a2085713b911b6a4a0ade939476275548f4e1ace9be395d0efc1",
+   "format": "bottomless-gate-roc-v1"
+  }
+ ],
+ "outputs": {
+  "fig3.pdf": "cba8df006ea6021b491380d53fd7547b31849439635c6092ec91e2536c5e564a",
+  "fig3.png": "12e26d7d59ce31099c349007d97a35a0352d3387671902b481571ebb92f0e70b",
+  "summary.json": "0054e72d747d4097a4fa20d666d4fd31a180a2126f692200e9e30aab9e3a8aa6",
+  "summary.md": "8fe286787a97ea31469b387bf6aaf317b5a090057ec40df732f1b9695b77029d"
+ },
+ "matplotlib": "3.11.2",
+ "packages": {
+  "python": "3.12.15",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "contourpy": "1.4.0",
+  "cycler": "0.12.1",
+  "fonttools": "4.68.0",
+  "kiwisolver": "1.5.1",
+  "pillow": "13.0.0",
+  "pyparsing": "3.3.3",
+  "python-dateutil": "4.0.0",
+  "packaging": "26.3",
+  "tzdata": "2026.6"
+ },
+ "settings": {
+  "pdf.fonttype": 42,
+  "ps.fonttype": 42,
+  "png_dpi": 300,
+  "pdf_metadata": {
+   "CreationDate": null
+  },
+  "backend": "Agg"
+ },
+ "git": {
+  "commit": "78c446dba3202d66a7ef7c30b8f11f7bcae7273f",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "untracked_code_files": 0,
+  "rule": "harness/gitstate.py's rules, restated: dirty_tracked, git status --porcelain --untracked-files=no lists a path outside results/; untracked_code, its git_untracked_code"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "command": "uv run --project analysis/figures python analysis/figures/render.py fig3 --paper --part dfpr --in results/gate-figures/m4-fig3-20261129 --in outside-repo/m4-w4/m4-gate-roc-scm-20261129.roc.json --in outside-repo/m4-w4/m4-gate-roc-real-20261129.roc.json --out results/m4-figures/m4-paper-fig-gates-dfpr-20261204",
+ "started_utc": "2026-12-04T05:45:50.338446+00:00",
+ "finished_utc": "2026-12-04T05:45:54.202349+00:00",
+ "exit_reason": "done",
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "paper": {
+  "part": "dfpr",
+  "png_dpi": 300,
+  "png_px": [
+   1950,
+   853
+  ],
+  "page_in": [
+   6.5,
+   2.846
+  ],
+  "min_text_pt": 9.0
+ }
+}

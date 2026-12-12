@@ -1,0 +1,7 @@
+instance,climb,model,step,seconds,all_seconds,docker_seconds,inner_seconds,overhead_seconds,oracle_max_err
+pool-000,two_step,sandbox:starter_logistic,sandbox_train,15.0814,"[16.8884, 10.8512, 15.0814]",15.0653,0.1,14.7444,
+pool-000,two_step,sandbox:starter_logistic,sandbox_predict_100000,16.4009,"[16.8034, 16.4009, 11.0014]",16.3641,0.247,16.1519,
+pool-000,two_step,sandbox:starter_logistic,sandbox_predict_1000000,19.5252,"[19.5252, 23.4127, 19.1665]",18.8813,1.703,18.1802,
+pool-000,two_step,sandbox:lgbm_default,sandbox_train,19.1726,"[19.1726, 19.3068, 17.8778]",19.1608,1.214,17.9558,
+pool-000,two_step,sandbox:lgbm_default,sandbox_predict_100000,19.9574,"[21.7113, 19.9574, 17.6037]",19.9287,3.808,16.1494,
+pool-000,two_step,sandbox:lgbm_default,sandbox_predict_1000000,45.1786,"[46.6976, 45.1786, 44.2147]",44.5104,30.886,14.2926,

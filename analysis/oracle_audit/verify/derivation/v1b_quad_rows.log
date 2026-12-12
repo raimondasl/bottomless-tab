@@ -1,0 +1,4 @@
+pool-003 max |dP| with exact kinks: (np.float64(2.220446049250313e-16), 3)
+pool-007 max |dP| with exact kinks: (np.float64(3.5273437714808138e-16), 16)
+pool-013 max |dP| with exact kinks: (np.float64(2.7755575615628914e-16), 23)
+pool-009 max |dP| with exact kinks: (np.float64(4.0419056990259605e-16), 15)

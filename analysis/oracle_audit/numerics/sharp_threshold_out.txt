@@ -1,0 +1,61 @@
+z16=   3e+01 mu-thr=     -14.7 width=7.0e-02 k=-2.0: prod P1=0.0000000000 err=3e-16 warn=0 | brute P1=0.0000000000 (bf err 2e-29) | |dP|=2.6e-17
+z16=   3e+01 mu-thr=     -14.7 width=7.0e-02 k=-0.5: prod P1=0.0000000000 err=0e+00 warn=0 | brute P1=0.0000000000 (bf err 5e-25) | |dP|=2.0e-16
+z16=   3e+01 mu-thr=     -14.7 width=7.0e-02 k=+0.0: prod P1=0.0000000006 err=1e-16 warn=0 | brute P1=0.0000000006 (bf err 8e-24) | |dP|=1.4e-16
+z16=   3e+01 mu-thr=     -14.7 width=7.0e-02 k=+0.5: prod P1=0.0000000118 err=1e-16 warn=0 | brute P1=0.0000000118 (bf err 1e-22) | |dP|=1.6e-16
+z16=   3e+01 mu-thr=     -14.7 width=7.0e-02 k=+2.0: prod P1=0.0000195969 err=2e-16 warn=0 | brute P1=0.0000195969 (bf err 5e-20) | |dP|=1.1e-16
+z16=   3e+01 mu-thr=      -4.9 width=7.0e-02 k=-2.0: prod P1=0.0000170356 err=2e-16 warn=0 | brute P1=0.0000170356 (bf err 4e-20) | |dP|=1.6e-16
+z16=   3e+01 mu-thr=      -4.9 width=7.0e-02 k=-0.5: prod P1=0.0037604025 err=0e+00 warn=0 | brute P1=0.0037604025 (bf err 1e-18) | |dP|=2.9e-16
+z16=   3e+01 mu-thr=      -4.9 width=7.0e-02 k=+0.0: prod P1=0.0145429485 err=1e-16 warn=0 | brute P1=0.0145429485 (bf err 1e-18) | |dP|=8.7e-17
+z16=   3e+01 mu-thr=      -4.9 width=7.0e-02 k=+0.5: prod P1=0.0453450531 err=1e-16 warn=0 | brute P1=0.0453450531 (bf err 7e-18) | |dP|=3.5e-17
+z16=   3e+01 mu-thr=      -4.9 width=7.0e-02 k=+2.0: prod P1=0.4129273301 err=9e-16 warn=0 | brute P1=0.4129273301 (bf err 4e-18) | |dP|=7.2e-16
+z16=   3e+02 mu-thr=       192 width=7.1e-03 k=-2.0: prod P1=0.9999998810 err=5e-19 warn=0 | brute P1=0.9999998810 (bf err 4e-21) | |dP|=0.0e+00
+z16=   3e+02 mu-thr=       192 width=7.1e-03 k=-0.5: prod P1=1.0000000000 err=3e-23 warn=0 | brute P1=1.0000000000 (bf err 6e-25) | |dP|=0.0e+00
+z16=   3e+02 mu-thr=       192 width=7.1e-03 k=+0.0: prod P1=1.0000000000 err=3e-24 warn=0 | brute P1=1.0000000000 (bf err 1e-26) | |dP|=0.0e+00
+z16=   3e+02 mu-thr=       192 width=7.1e-03 k=+0.5: prod P1=1.0000000000 err=2e-25 warn=0 | brute P1=1.0000000000 (bf err 6e-28) | |dP|=0.0e+00
+z16=   3e+02 mu-thr=       192 width=7.1e-03 k=+2.0: prod P1=1.0000000000 err=3e-29 warn=0 | brute P1=1.0000000000 (bf err 2e-34) | |dP|=0.0e+00
+z16=   3e+02 mu-thr=     -86.3 width=7.1e-03 k=-2.0: prod P1=0.0000000659 err=0e+00 warn=0 | brute P1=0.0000000659 (bf err 5e-22) | |dP|=1.5e-16
+z16=   3e+02 mu-thr=     -86.3 width=7.1e-03 k=-0.5: prod P1=0.0000794705 err=2e-16 warn=0 | brute P1=0.0000794705 (bf err 1e-20) | |dP|=1.5e-16
+z16=   3e+02 mu-thr=     -86.3 width=7.1e-03 k=+0.0: prod P1=0.0005250125 err=6e-16 warn=0 | brute P1=0.0005250125 (bf err 6e-19) | |dP|=1.2e-15
+z16=   3e+02 mu-thr=     -86.3 width=7.1e-03 k=+0.5: prod P1=0.0027442584 err=2e-15 warn=0 | brute P1=0.0027442584 (bf err 1e-17) | |dP|=4.2e-15
+z16=   3e+02 mu-thr=     -86.3 width=7.1e-03 k=+2.0: prod P1=0.1007704483 err=3e-14 warn=0 | brute P1=0.1007704483 (bf err 2e-16) | |dP|=6.6e-14
+z16=   3e+03 mu-thr= -1.85e+03 width=7.2e-04 k=-2.0: prod P1=0.0000000000 err=0e+00 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.85e+03 width=7.2e-04 k=-0.5: prod P1=0.0000000000 err=7e-14 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.85e+03 width=7.2e-04 k=+0.0: prod P1=0.0000000000 err=3e-12 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.85e+03 width=7.2e-04 k=+0.5: prod P1=0.0000000001 err=7e-11 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.85e+03 width=7.2e-04 k=+2.0: prod P1=0.0000005981 err=2e-12 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.72e+03 width=7.2e-04 k=-2.0: prod P1=0.0000000000 err=1e-16 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.72e+03 width=7.2e-04 k=-0.5: prod P1=0.0000000000 err=1e-12 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.72e+03 width=7.2e-04 k=+0.0: prod P1=0.0000000001 err=3e-11 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.72e+03 width=7.2e-04 k=+0.5: prod P1=0.0000000023 err=3e-12 warn=0 | brute P1=- | |dP|=nan
+z16=   3e+03 mu-thr= -1.72e+03 width=7.2e-04 k=+2.0: prod P1=0.0000064303 err=8e-11 warn=0 | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  3.46e+03 width=2.1e-04 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  3.46e+03 width=2.1e-04 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  3.46e+03 width=2.1e-04 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  3.46e+03 width=2.1e-04 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  3.46e+03 width=2.1e-04 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  -1.3e+03 width=2.1e-04 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  -1.3e+03 width=2.1e-04 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  -1.3e+03 width=2.1e-04 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  -1.3e+03 width=2.1e-04 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+04 mu-thr=  -1.3e+03 width=2.1e-04 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr= -2.48e+03 width=7.2e-05 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr= -2.48e+03 width=7.2e-05 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr= -2.48e+03 width=7.2e-05 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr= -2.48e+03 width=7.2e-05 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr= -2.48e+03 width=7.2e-05 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr=  1.48e+03 width=7.2e-05 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr=  1.48e+03 width=7.2e-05 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr=  1.48e+03 width=7.2e-05 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr=  1.48e+03 width=7.2e-05 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   3e+04 mu-thr=  1.48e+03 width=7.2e-05 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  4.45e+04 width=2.1e-05 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  4.45e+04 width=2.1e-05 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  4.45e+04 width=2.1e-05 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  4.45e+04 width=2.1e-05 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  4.45e+04 width=2.1e-05 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  2.56e+03 width=2.1e-05 k=-2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  2.56e+03 width=2.1e-05 k=-0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  2.56e+03 width=2.1e-05 k=+0.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  2.56e+03 width=2.1e-05 k=+0.5: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+z16=   1e+05 mu-thr=  2.56e+03 width=2.1e-05 k=+2.0: prod P1=EXC FloatingPointError | brute P1=- | |dP|=nan
+worst |dP| 6.634970350916092e-14

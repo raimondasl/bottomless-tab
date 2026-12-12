@@ -1,0 +1,17 @@
+{
+ "copies": {
+  "m3-real-fresh-seed/results.jsonl": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba",
+  "m3-real-judge/results.jsonl": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758",
+  "m3-real-occam/results.jsonl": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71",
+  "m3-real-train-cv/results.jsonl": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61"
+ },
+ "design_config": "harness/configs/m3-real-greedy.json",
+ "format": "bottomless-g3-real-eval-v1",
+ "gate_results": "all",
+ "input_runs": [
+  "m3-real-greedy"
+ ],
+ "not_complete": [],
+ "run_id": "m3-eval-real",
+ "runlist_sha256": "2ac47b1f5860922ecd9fb8a373dd4e46dff48bcf0f720754918b52da162e48db"
+}

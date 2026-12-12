@@ -1,0 +1,13 @@
+{
+ "tokens": 26,
+ "verdicts": {
+  "pass": 18,
+  "not computed": 8
+ },
+ "by_group": {
+  "climb": {
+   "pass": 18,
+   "not computed": 8
+  }
+ }
+}

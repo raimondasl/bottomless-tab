@@ -1,0 +1,1532 @@
+[
+ {
+  "id": "C54.fs_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "totals",
+    "failed"
+   ]
+  },
+  "note": "C54 SCM fresh-seed replay, failed units, all n (FAILC line 44; summary.json runs.m2-fresh-seed.totals.failed)"
+ },
+ {
+  "id": "C54.fs_n20000_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "by_n",
+    "20000",
+    "failed"
+   ]
+  },
+  "note": "C54 SCM fresh-seed failed units at n = 20,000 (FAILC line 43)"
+ },
+ {
+  "id": "C54.fs_n20000_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "by_n",
+    "20000",
+    "failed_share"
+   ]
+  },
+  "note": "C54 SCM fresh-seed failed share at n = 20,000 (FAILC line 43)"
+ },
+ {
+  "id": "C54.fs_n20000_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "by_n",
+    "20000",
+    "units"
+   ]
+  },
+  "note": "C54 SCM fresh-seed units at n = 20,000 (FAILC line 43)"
+ },
+ {
+  "id": "C54.fs_predict_to",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "totals",
+    "by_pair",
+    {
+     "where": {
+      "source_machine": "h285",
+      "machine": "n100"
+     }
+    },
+    "failed_by_kind",
+    "predict_timeout"
+   ]
+  },
+  "note": "C54 SCM fresh-seed predict time-outs (FAILC line 44, column 'predict t/o')"
+ },
+ {
+  "id": "C54.fs_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "totals",
+    "failed_share"
+   ]
+  },
+  "note": "C54 SCM fresh-seed failed share (FAILC line 44)"
+ },
+ {
+  "id": "C54.fs_train_to",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "totals",
+    "by_pair",
+    {
+     "where": {
+      "source_machine": "h285",
+      "machine": "n100"
+     }
+    },
+    "failed_by_kind",
+    "train_timeout"
+   ]
+  },
+  "note": "C54 SCM fresh-seed train time-outs (FAILC line 44, column 'train t/o')"
+ },
+ {
+  "id": "C54.fs_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-fresh-seed",
+    "totals",
+    "units"
+   ]
+  },
+  "note": "C54 SCM fresh-seed units, all n (FAILC line 44)"
+ },
+ {
+  "id": "C54.judge_edits",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-judge",
+    "totals",
+    "edits"
+   ]
+  },
+  "note": "C54 judge edits judged, SCM, all n (FAILC line 109)"
+ },
+ {
+  "id": "C54.judge_unparsable",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-judge",
+    "totals",
+    "unparsable"
+   ]
+  },
+  "note": "C54 judge unparsable replies, SCM, all n (FAILC line 109)"
+ },
+ {
+  "id": "C54.occ0_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "failed"
+   ]
+  },
+  "note": "C54 SCM Occam B = 0 reproductions failed, all n (FAILC line 173)"
+ },
+ {
+  "id": "C54.occ0_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "failed_share"
+   ]
+  },
+  "note": "C54 SCM Occam B = 0 reproductions' failed share (FAILC line 173)"
+ },
+ {
+  "id": "C54.occ0_timeouts",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "timeouts"
+   ]
+  },
+  "note": "C54 SCM Occam B = 0 reproductions' time-outs (FAILC line 173)"
+ },
+ {
+  "id": "C54.occ0_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "units"
+   ]
+  },
+  "note": "C54 SCM Occam B = 0 reproductions, all n (FAILC line 173)"
+ },
+ {
+  "id": "C54.occ32_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "failed"
+   ]
+  },
+  "note": "C54 SCM Occam B = 32 reproductions failed, all n (FAILC line 175)"
+ },
+ {
+  "id": "C54.occ32_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "failed_share"
+   ]
+  },
+  "note": "C54 SCM Occam B = 32 reproductions' failed share (FAILC line 175)"
+ },
+ {
+  "id": "C54.occ32_timeouts",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "timeouts"
+   ]
+  },
+  "note": "C54 SCM Occam B = 32 reproductions' time-outs (FAILC line 175)"
+ },
+ {
+  "id": "C54.occ32_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "units"
+   ]
+  },
+  "note": "C54 SCM Occam B = 32 reproductions, all n (FAILC line 175)"
+ },
+ {
+  "id": "C54.occ_train_error",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-occam",
+    "totals",
+    "failure_kinds",
+    "train/train_error"
+   ]
+  },
+  "note": "C54 SCM Occam failed listed units of kind train/train_error, each once (FAILC line 180)"
+ },
+ {
+  "id": "C54.real_fs_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-fresh-seed",
+    "totals",
+    "failed"
+   ]
+  },
+  "note": "C54 real fresh-seed replay failed units (FAILC line 244)"
+ },
+ {
+  "id": "C54.real_fs_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-fresh-seed",
+    "totals",
+    "units"
+   ]
+  },
+  "note": "C54 real fresh-seed replay units (FAILC line 244)"
+ },
+ {
+  "id": "C54.real_judge_edits",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-judge",
+    "totals",
+    "edits"
+   ]
+  },
+  "note": "C54 judge edits judged, real, all n (FAILC line 303)"
+ },
+ {
+  "id": "C54.real_judge_unparsable",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-judge",
+    "totals",
+    "unparsable"
+   ]
+  },
+  "note": "C54 judge unparsable replies, real, all n (FAILC line 303)"
+ },
+ {
+  "id": "C54.real_occ0_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "failed"
+   ]
+  },
+  "note": "C54 real Occam B = 0 reproductions failed, all n (FAILC line 354)"
+ },
+ {
+  "id": "C54.real_occ0_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "failed_share"
+   ]
+  },
+  "note": "C54 real Occam B = 0 reproductions' failed share (FAILC line 354)"
+ },
+ {
+  "id": "C54.real_occ0_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "0",
+    "reproduce",
+    "units"
+   ]
+  },
+  "note": "C54 real Occam B = 0 reproductions, all n (FAILC line 354)"
+ },
+ {
+  "id": "C54.real_occ32_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "failed"
+   ]
+  },
+  "note": "C54 real Occam B = 32 reproductions failed, all n (FAILC line 355)"
+ },
+ {
+  "id": "C54.real_occ32_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "failed_share"
+   ]
+  },
+  "note": "C54 real Occam B = 32 reproductions' failed share (FAILC line 355)"
+ },
+ {
+  "id": "C54.real_occ32_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-occam",
+    "totals",
+    "occam",
+    "32",
+    "reproduce",
+    "units"
+   ]
+  },
+  "note": "C54 real Occam B = 32 reproductions, all n (FAILC line 355)"
+ },
+ {
+  "id": "C54.real_tcv_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-train-cv",
+    "totals",
+    "failed"
+   ]
+  },
+  "note": "C54 real training CV failed units (FAILC line 376)"
+ },
+ {
+  "id": "C54.real_tcv_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m3-real-train-cv",
+    "totals",
+    "units"
+   ]
+  },
+  "note": "C54 real training CV units (FAILC line 376)"
+ },
+ {
+  "id": "C54.tcv_failed",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-train-cv",
+    "totals",
+    "failed"
+   ]
+  },
+  "note": "C54 SCM training CV failed units, all n (FAILC line 198)"
+ },
+ {
+  "id": "C54.tcv_share",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-train-cv",
+    "totals",
+    "failed_share"
+   ]
+  },
+  "note": "C54 SCM training CV failed share (FAILC line 198)"
+ },
+ {
+  "id": "C54.tcv_units",
+  "file": "results/m4-failures/m4-failures-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-train-cv",
+    "totals",
+    "units"
+   ]
+  },
+  "note": "C54 SCM training CV units, all n (FAILC line 198)"
+ },
+ {
+  "id": "C56.b9_removed_pooled_fs",
+  "file": "results/m4-clock/m4-clock-b9-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "C56 R47 (B9) edits removed, pooled, fresh_seed (B9 line 139, 'Edits removed'; summary.json)"
+ },
+ {
+  "id": "C56.b9_removed_pooled_tcv",
+  "file": "results/m4-clock/m4-clock-b9-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "train_cv"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "C56 R47 (B9) edits removed, pooled, train_cv (B9 line 155, 'Edits removed'; summary.json)"
+ },
+ {
+  "id": "C56.clk_attempts",
+  "file": "results/m4-clock/m4-clock-scm-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "count",
+    "per_arm",
+    "F1/D1/K100/luna-flex [h285]",
+    "clock",
+    "all"
+   ]
+  },
+  "note": "C56 R29 luna F1 grid clock-reading attempts (CLK line 21, 'Clock all'; summary.json)"
+ },
+ {
+  "id": "C56.clk_scanned",
+  "file": "results/m4-clock/m4-clock-scm-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "count",
+    "per_arm",
+    "F1/D1/K100/luna-flex [h285]",
+    "scanned",
+    "all"
+   ]
+  },
+  "note": "C56 R29 luna F1 grid attempts scanned (CLK line 21, 'Scanned all')"
+ },
+ {
+  "id": "C56.clk_valid",
+  "file": "results/m4-clock/m4-clock-scm-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "count",
+    "per_arm",
+    "F1/D1/K100/luna-flex [h285]",
+    "clock",
+    "valid"
+   ]
+  },
+  "note": "C56 '(all 5 valid)': luna F1 grid clock-reading attempts that were valid (CLK line 21, 'Clock valid')"
+ },
+ {
+  "id": "C56.clkr_attempts",
+  "file": "results/m4-clock/m4-clock-real-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "count",
+    "per_arm",
+    "F1/D1/K100/luna-flex [h285]",
+    "clock",
+    "all"
+   ]
+  },
+  "note": "C56 R29 real greedy clock-reading attempts (CLKR line 13, 'Clock all')"
+ },
+ {
+  "id": "C56.clkr_scanned",
+  "file": "results/m4-clock/m4-clock-real-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "count",
+    "per_arm",
+    "F1/D1/K100/luna-flex [h285]",
+    "scanned",
+    "all"
+   ]
+  },
+  "note": "C56 R29 real greedy attempts scanned (CLKR line 13, 'Scanned all')"
+ },
+ {
+  "id": "C56.sha256",
+  "file": "results/m4-clock/m4-clock-b9-20261129/meta.json",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 34,
+    "regex": "\"sha256\": \"([0-9a-f]{8})[0-9a-f]{56}\""
+   }
+  },
+  "note": "C56 'sha256 <value>...': the first 8 hex digits as the outline prints them, of m4-eval-scm-noclock-20261129's summary.json as B9's meta.json records it (inputs, line 34; line 33 names the path). No file holds this short form; the full hashes are C56.noclock_sha256_full and C56.all_sha256_full"
+ },
+ {
+  "id": "TO.fs_n20000_auc_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC on all edits; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n20000_auc_all_hi",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "ci95",
+    "hi"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC on all edits, 95% interval, upper; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_auc_all_lo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "ci95",
+    "lo"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC on all edits, 95% interval, lower; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_auc_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC without time-out edits; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n20000_auc_wo_hi",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "ci95",
+    "hi"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC without time-out edits, 95% interval, upper; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_auc_wo_lo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "ci95",
+    "lo"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: AUC without time-out edits, 95% interval, lower; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR on all edits; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_all_hi",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "ci95",
+    "hi"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR on all edits, 95% interval, upper; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_all_lo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "ci95",
+    "lo"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR on all edits, 95% interval, lower; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR without time-out edits; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_wo_hi",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "ci95",
+    "hi"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR without time-out edits, 95% interval, upper; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_dfpr_wo_lo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "ci95",
+    "lo"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: matched ΔFPR without time-out edits, 95% interval, lower; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.fs_n20000_edits",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "n_edits",
+    "all"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: edits in the all-edits run; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n20000_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, fresh_seed: time-out edits removed; draft 06a-results.md:141, A6a-results.md:118"
+ },
+ {
+  "id": "TO.fs_n2000_auc_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: AUC on all edits; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000_auc_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: AUC without time-out edits; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000_dfpr_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: matched ΔFPR on all edits; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000_dfpr_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: matched ΔFPR without time-out edits; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000_edits",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "n_edits",
+    "all"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: edits in the all-edits run; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, fresh_seed: time-out edits removed; draft A6a-results.md:117"
+ },
+ {
+  "id": "TO.fs_n2000p_auc_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: AUC on all edits; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n2000p_auc_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: AUC without time-out edits; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n2000p_dfpr_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: matched ΔFPR on all edits; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n2000p_dfpr_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: matched ΔFPR without time-out edits; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n2000p_edits",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "n_edits",
+    "all"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: edits in the all-edits run; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n2000p_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n>=2000",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n >= 2,000, fresh_seed: time-out edits removed; draft A6a-results.md:119"
+ },
+ {
+  "id": "TO.fs_n200_auc_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 200, fresh_seed: AUC on all edits; draft A6a-results.md:116"
+ },
+ {
+  "id": "TO.fs_n200_auc_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "fresh_seed"
+     }
+    },
+    "auc",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 200, fresh_seed: AUC without time-out edits; draft A6a-results.md:116"
+ },
+ {
+  "id": "TO.fs_n200_dfpr_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 200, fresh_seed: matched ΔFPR on all edits; draft A6a-results.md:116"
+ },
+ {
+  "id": "TO.fs_n200_dfpr_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "fresh_seed"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 200, fresh_seed: matched ΔFPR without time-out edits; draft A6a-results.md:116"
+ },
+ {
+  "id": "TO.fs_n200_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 200, fresh_seed: time-out edits removed; draft A6a-results.md:116"
+ },
+ {
+  "id": "TO.fs_pooled_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_seed"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, pooled, fresh_seed: time-out edits removed; draft A6a-results.md:110"
+ },
+ {
+  "id": "TO.tcv_n20000_auc_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "auc",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: AUC on all edits; draft A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n20000_auc_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "auc",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: AUC without time-out edits; draft A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n20000_dfpr_all",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "matched_dfpr",
+    "all",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: matched ΔFPR on all edits; draft A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n20000_dfpr_wo",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "matched_dfpr",
+    "without",
+    "point"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: matched ΔFPR without time-out edits; draft A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n20000_edits",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "n_edits",
+    "all"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: edits in the all-edits run; draft A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n20000_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=20000",
+      "gate": "train_cv"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 20000, train_cv: time-out edits removed; draft A6a-results.md:110, A6a-results.md:120"
+ },
+ {
+  "id": "TO.tcv_n2000_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=2000",
+      "gate": "train_cv"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 2000, train_cv: time-out edits removed; draft A6a-results.md:110"
+ },
+ {
+  "id": "TO.tcv_n200_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "n=200",
+      "gate": "train_cv"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading, n = 200, train_cv: time-out edits removed; draft A6a-results.md:110"
+ },
+ {
+  "id": "TO.tcv_pooled_edits",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "train_cv"
+     }
+    },
+    "n_edits",
+    "all"
+   ]
+  },
+  "note": "Time-out reading, pooled, train_cv: edits in the all-edits run; draft 06a-results.md:141"
+ },
+ {
+  "id": "TO.tcv_pooled_removed",
+  "file": "results/m4-timeout/m4-timeout-20261129/reading/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "reading",
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "train_cv"
+     }
+    },
+    "edits_removed"
+   ]
+  },
+  "note": "Time-out reading (exploratory), pooled, train_cv: time-out edits removed; draft 06a-results.md:141"
+ }
+]

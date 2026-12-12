@@ -1,0 +1,16 @@
+seed 1535 row 10: target laplace sd 0.770, children [('product', 'student_t', 0.055), ('threshold', 'laplace', 0.149), ('tanh', 'student_t', 0.232)], thr [0.5874 0.8469]
+   production P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=1.9e-15 warnings=0 panels=32 window lo,hi=[-6.03768,6.68210] m=-17.87 refined=yes flagged=False
+   GL truth   P=[3.97646047e-04 1.78909110e-34 9.99602354e-01] (resolution 6e-17), mass region [-6.4741,7.4277], cuts [-1.00606, -0.47762, 0.5874, 0.84691]
+   reference  P=[3.97639576e-04 1.78909111e-34 9.99602360e-01] rel_err=1.8e-11 flags=[]
+   |prod-GL|=5.55e-16  |ref-GL|=6.47e-09
+   production max_panels=8192,tol=1e-13: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=1.9e-15 |dP|=5.6e-16
+   production coarse_points=1601: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=2.1e-13 |dP|=5.6e-16
+   production panels=256: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=1.9e-15 |dP|=5.6e-16
+seed 1996 row 2: target laplace sd 1.519, children [('mlp', 'gaussian', 1.452), ('mlp', 'gaussian', 0.32), ('tanh', 'student_t', 0.99)], thr [-0.5374 -0.2198]
+   production P=[1.94329356e-15 1.03092688e-05 9.99989691e-01] err=8.4e-11 warnings=0 panels=32 window lo,hi=[-0.81508,43.29696] m=-4.42 refined=yes flagged=False
+   GL truth   P=[1.94306147e-15 1.03080375e-05 9.99989692e-01] (resolution 1e-29), mass region [-0.7042,60.5355], cuts [-0.53744, -0.2198, -0.21704]
+   reference  P=[1.94306147e-15 1.03080375e-05 9.99989692e-01] rel_err=3.7e-14 flags=[]
+   |prod-GL|=1.23e-09  |ref-GL|=4.44e-16
+   production max_panels=8192,tol=1e-13: P=[1.94306147e-15 1.03080375e-05 9.99989692e-01] err=1.2e-14 |dP|=3.3e-16
+   production coarse_points=1601: P=[1.94306147e-15 1.03080375e-05 9.99989692e-01] err=2.1e-11 |dP|=6.1e-15
+   production panels=256: P=[1.94306147e-15 1.03080375e-05 9.99989692e-01] err=1.4e-11 |dP|=2.5e-15

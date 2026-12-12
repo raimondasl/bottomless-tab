@@ -1,0 +1,6 @@
+rep 0: n=50000 KS p=0.3562 mean z=-0.83
+rep 1: n=50000 KS p=0.3470 mean z=-0.84
+rep 2: n=50000 KS p=0.7763 mean z=+0.09
+pooled: n=150000 KS p=0.3378 mean z=-0.92
+diag seed: KS p=0.0037
+diag-seed rows 0..299: max |PIT_oracle - PIT_reference| = 1.55e-15

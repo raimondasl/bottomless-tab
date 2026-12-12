@@ -1,0 +1,230 @@
+{
+ "B": 32,
+ "exploratory_by_B": {
+  "0": {
+   "B": 0,
+   "label": "exploratory: fresh-agent recovery's projection (B = 0; the reproducer gets no description)",
+   "per_n": {
+    "200": {
+     "ci95": [
+      -0.013349270951413304,
+      0.0034497422275348295
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": -0.0045599786067098,
+     "no_projection": 0,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n200/B0",
+     "subsample_edits": 156,
+     "with_projection": 156
+    },
+    "2000": {
+     "ci95": [
+      -0.007032254645765411,
+      0.006093241212413728
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": -9.652671599205383e-05,
+     "no_projection": 0,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n2000/B0",
+     "subsample_edits": 146,
+     "with_projection": 146
+    },
+    "20000": {
+     "ci95": [
+      -0.011215038791289432,
+      0.0060516776661492895
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": -0.0018446686480060414,
+     "no_projection": 0,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n20000/B0",
+     "subsample_edits": 160,
+     "with_projection": 160
+    }
+   },
+   "role": "descriptive (no test; not in Holm or BH); exploratory (section 7.3)",
+   "run_id": "m2-eval-scm",
+   "unit": "T(child) - T(projection) in nats of exact log-loss on the label rows; positive when the projection is better"
+  },
+  "16": {
+   "B": 16,
+   "label": "exploratory: the projection at B = 16",
+   "per_n": {
+    "200": {
+     "ci95": [
+      -0.002006354520487205,
+      0.0007547806052437718
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": -0.000494090698153663,
+     "no_projection": 2,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n200/B16",
+     "subsample_edits": 156,
+     "with_projection": 154
+    },
+    "2000": {
+     "ci95": [
+      0.00024030300584323232,
+      0.0018568100976745262
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": 0.0009433450278257082,
+     "no_projection": 5,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n2000/B16",
+     "subsample_edits": 146,
+     "with_projection": 141
+    },
+    "20000": {
+     "ci95": [
+      -0.00061572374484598,
+      0.0015897122065846139
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": 0.00041389260400046874,
+     "no_projection": 8,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n20000/B16",
+     "subsample_edits": 160,
+     "with_projection": 152
+    }
+   },
+   "role": "descriptive (no test; not in Holm or BH); exploratory (section 7.3)",
+   "run_id": "m2-eval-scm",
+   "unit": "T(child) - T(projection) in nats of exact log-loss on the label rows; positive when the projection is better"
+  },
+  "64": {
+   "B": 64,
+   "label": "exploratory: the projection at B = 64",
+   "per_n": {
+    "200": {
+     "ci95": [
+      -0.0017502481743859276,
+      0.000243508595346814
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": -0.000346448225480604,
+     "no_projection": 2,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n200/B64",
+     "subsample_edits": 156,
+     "with_projection": 154
+    },
+    "2000": {
+     "ci95": [
+      -2.1302971729078896e-05,
+      0.0019642775877862038
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": 0.0007742837184424119,
+     "no_projection": 5,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n2000/B64",
+     "subsample_edits": 146,
+     "with_projection": 141
+    },
+    "20000": {
+     "ci95": [
+      -0.00048330055260040775,
+      0.0010247248394200919
+     ],
+     "dropped": 0,
+     "frame_instances": 12,
+     "frame_loops": 60,
+     "mean": 0.00019446203646712122,
+     "no_projection": 6,
+     "pending": 0,
+     "replicates": 2000,
+     "seed_string": "20261016/inference/occam-projection/n20000/B64",
+     "subsample_edits": 160,
+     "with_projection": 154
+    }
+   },
+   "role": "descriptive (no test; not in Holm or BH); exploratory (section 7.3)",
+   "run_id": "m2-eval-scm",
+   "unit": "T(child) - T(projection) in nats of exact log-loss on the label rows; positive when the projection is better"
+  }
+ },
+ "label": "the projection (B = 32, the Occam gate's: section 7.2, ranked gate 10; exploratory, section 7.3)",
+ "per_n": {
+  "200": {
+   "ci95": [
+    -0.00011465745828970349,
+    0.001019916985864769
+   ],
+   "dropped": 0,
+   "frame_instances": 12,
+   "frame_loops": 60,
+   "mean": 0.0003442888848571116,
+   "no_projection": 2,
+   "pending": 0,
+   "replicates": 2000,
+   "seed_string": "20261016/inference/occam-projection/n200/B32",
+   "subsample_edits": 156,
+   "with_projection": 154
+  },
+  "2000": {
+   "ci95": [
+    0.00014575101594274493,
+    0.0015531180347257523
+   ],
+   "dropped": 0,
+   "frame_instances": 12,
+   "frame_loops": 60,
+   "mean": 0.0006866369621052707,
+   "no_projection": 3,
+   "pending": 0,
+   "replicates": 2000,
+   "seed_string": "20261016/inference/occam-projection/n2000/B32",
+   "subsample_edits": 146,
+   "with_projection": 143
+  },
+  "20000": {
+   "ci95": [
+    -1.3540544553977883e-05,
+    0.0013904303503884184
+   ],
+   "dropped": 0,
+   "frame_instances": 12,
+   "frame_loops": 60,
+   "mean": 0.0005227963594094095,
+   "no_projection": 7,
+   "pending": 0,
+   "replicates": 2000,
+   "seed_string": "20261016/inference/occam-projection/n20000/B32",
+   "subsample_edits": 160,
+   "with_projection": 153
+  }
+ },
+ "role": "descriptive (no test; not in Holm or BH); exploratory (section 7.3)",
+ "run_id": "m2-eval-scm",
+ "unit": "T(child) - T(projection) in nats of exact log-loss on the label rows; positive when the projection is better"
+}

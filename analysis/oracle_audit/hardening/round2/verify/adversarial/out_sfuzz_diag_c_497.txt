@@ -1,0 +1,10 @@
+target noise Noise(family='gaussian', sd=1.344756153669619, nu=None) mu 0.01732573369089769 thresholds [0.010610185492328145, 0.0852210713972321]
+child 3: product noise Noise(family='gaussian', sd=0.014091699745197169, nu=None) value 284.587; unit centres [] |W| [] params {'w': [-3.2336, 0.5602], 'b': 0.7916} scale 1.0
+production [0.50067406 0.         0.49932594] err 9.479372842235989e-11 truth [0.50067406 0.         0.49932594] |dP| 4.565237077258644e-13
+[lo,hi]=[-1.690566,1.728074] m=1.316 refined edges 17 flagged False
+kinks [] flag False; zone edges 0 flag False
+  panels=256: P=[0.50067406 0.         0.49932594] err=9.5e-11 |dP| vs truth 4.5e-13
+  cell_nats=0.1,panel_tv=0.5: P=[0.50067406 0.         0.49932594] err=3.8e-14 |dP| vs truth 1.5e-13
+  unit_width=0.5,unit_nats=1e-16: P=[0.50067406 0.         0.49932594] err=9.5e-11 |dP| vs truth 4.6e-13
+  tol=1e-14,max_panels=8192: P=[0.50067406 0.         0.49932594] err=8.5e-14 |dP| vs truth 3.6e-14
+EXIT 0 after 3 s

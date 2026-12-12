@@ -1,0 +1,1370 @@
+{
+ "experiment": "compute-measured",
+ "run_id": "measured-20261008",
+ "milestone": "M1",
+ "git_commit": "0f6cb89766bde679fd8b78e8b95b6aafeaf19a6c",
+ "git_dirty": false,
+ "prereg_version": null,
+ "raw_root": "~\\bottomless\\results\\raw",
+ "inputs": {
+  "analysis/compute_items.json": {
+   "sha256": "5cdc57c771729077e84f7e563caea38413531b39bc80b9d751a56cc9abb5f579"
+  },
+  "analysis/compute_items_m3.json": {
+   "sha256": "d2cb9e8101dc4ef7bd9b14322834ba1997acc0acc81b4db36a864b98e5d1c63e"
+  },
+  "analysis/compute_measured.py": {
+   "sha256": "d2f415a141fd4dc0f2985d7154781135f8c54e03803cd2b8ca82d011ad953ff8"
+  },
+  "analysis/compute_projection.py": {
+   "sha256": "f935d10ddcd2e3029d75cbec874fee6eff9efd03bfe6a411658658f3191e25fb"
+  },
+  "harness/configs/m1-controls.json": {
+   "sha256": "256dfaea087088ac0f66d8866446b419647cdf596067d9bbb985414089a6bf3e"
+  },
+  "harness/configs/m1-dryrun.json": {
+   "sha256": "17ce90142c0d90f5e17e892699bbce9127c0f8e6895cc64f17fe9a9d09c830f6"
+  },
+  "harness/configs/m1-frontier.json": {
+   "sha256": "381f0378ddb6edcde1421a6569bf769551bd8742e4a172c41fc05cee96db6950"
+  },
+  "harness/configs/m1-pilot.json": {
+   "sha256": "e02bf8f244f754fdaf5dbfa20a7b31612cccf2e552e0e00c71730246e8025045"
+  },
+  "harness/configs/m1-shakedown.json": {
+   "sha256": "9afb353d1b05469a7faf18a33dfc274664d7b17e330e3417c7d8b93a8f22ae5f"
+  },
+  "harness/configs/m1-smoke2.json": {
+   "sha256": "2cf63af4316c26475271d48d7590a92c8b9f4bedf853af475c222b44a3865f60"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/proposals.jsonl": {
+   "sha256": "a95baa225415baa538a9ded594c8476c880f8aba285bb53249337e2bb2cee94a"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/sandbox_check.json": {
+   "sha256": "78b24f36c3e8cf8975c098e47dc1146230e2910abe6d3293279040102945e01a"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/proposals.jsonl": {
+   "sha256": "efd35f9096ca18dd1de9830f5018a75791fb6bdbca74c8020d8e2049d982c23f"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/sandbox_check.json": {
+   "sha256": "a182f2b111144e0a8290a1022a12638d8f0240f0ae29e3a318fc35cde09aab6b"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/proposals.jsonl": {
+   "sha256": "433eec8a106ec39bd968aec52205a163dfa80a6579dbd9d56bda532b189c3e4a"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/sandbox_check.json": {
+   "sha256": "f26b2a083ae88db7abb851bc5958d606a99fc29264dd01cc546409da25c663d3"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/proposals.jsonl": {
+   "sha256": "b20df10c957fdeaca7d94a2dd4ce492b377f2ba42c745a3dc232c1e79ac02a63"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/sandbox_check.json": {
+   "sha256": "5aa5e10ecd9d379fed4bdaba5d8c49986660fb551afe25262c731e52653f1b0e"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "b6d92ff3850260c9d0b347e38f55008a01d84eac64e0834f9a22d92083f56723"
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n20000-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "250c21e897b48e8d40cc9b2e9fe2c21d5e11c804864d9540d937fd280acfbdb7"
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "5f7ea1a0028ed2c078b0fa7d86bcabf5ae6e0530e7c360c2e849eeadb12a2145"
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-003-d0-n2000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "b3eaf26f3a915a0a8aea0a98df89449e65273c57a3d46e0285599f77207c996c"
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-007-d0-n20000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "12ee20cb0ad178d21595a86fb5cecfe87adbdb939aaa6b2aabfccf99cbe70d27"
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-029-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "50bb795e84461726ce825a5a6c9afa204b695dd3ec95879854aaad088fd64554"
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds-flex/proposals.jsonl": {
+   "sha256": "3a3066ca7da42baf3cda62d044add7e1960c8bd72f5b06a36d918bc2cab7a6e9"
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds/proposals.jsonl": {
+   "sha256": "14fb370301fe5d63a0fbd3f8dee46eb90e5fc97cd1b6c19c9920bf4e1fa8e3c0"
+  },
+  "results/compute-projection/projection-20261004/meta.json": {
+   "sha256": "21846b4b93cb993795f6591357b34dc8c7451ed2bdf295bb1937b3b43fb28e01"
+  },
+  "results/diag/diag-20261007-probe/meta.json": {
+   "sha256": "3273f45ba4c092831245b40f9030d40bf168f59b305eafdd69d4f0cd6ea73be1"
+  },
+  "results/diag/diag-20261007-probe/units.jsonl": {
+   "sha256": "5b1800afaf75903e3b625b5dd6cfe3515cb782acf924d2c098c957776a1986a4"
+  },
+  "results/diag/diag-20261007-probe2/meta.json": {
+   "sha256": "4ed0007085f50536bb0bda221a1a38ae85006320ff15d1dec13a9e1ffef08b89"
+  },
+  "results/diag/diag-20261007-probe2/units.jsonl": {
+   "sha256": "0ceade13eaa79b8e10fc61fb78738d7f181da4b90b6c7cea2f129ba392e365f0"
+  },
+  "results/diag/diag-20261007-probe3/meta.json": {
+   "sha256": "feade0449af45740c67793c9691a3ffd2ca05b6c56a0b1c268b6e440c8634318"
+  },
+  "results/diag/diag-20261007-probe3/units.jsonl": {
+   "sha256": "e61aed0f8029a77445eaabaadf1dcb936be55f8d64bbd39ca24a1e06534c6582"
+  },
+  "results/diag/diag-20261007/meta.json": {
+   "sha256": "8b431accd630d9d1bc57870e890cde846feeac869aeaba2a202bef0fe539a298"
+  },
+  "results/diag/diag-20261007/recheck-2-meta.json": {
+   "sha256": "3819cd5d4a74f37c72a5442ac56aa0d8b1eceeb7915d69ccda0bf29b89a68c01"
+  },
+  "results/diag/diag-20261007/recheck-2.jsonl": {
+   "sha256": "08ce8dc4e974443f6deed4b1bf54b45d830b9d1aedc48cf5831dfed587523229"
+  },
+  "results/diag/diag-20261007/sample.json": {
+   "sha256": "0ed0d14a3d92fab5e8ea3bd7bee64960087938fed578dd4f4e9be06f1a2246b8"
+  },
+  "results/diag/diag-20261007/summary.md": {
+   "sha256": "8a7ef667d549288e9a4ca621c7f605b24fa8534afe50f442d013f0b8c7f53ed5"
+  },
+  "results/diag/diag-20261007/units.jsonl": {
+   "sha256": "810b5e3edc76009a89988ed870baf4f885996aa4fed6934fbf9fbfeeac08fbdf"
+  },
+  "results/loops/dryrun-20261006/sessions.jsonl": {
+   "sha256": "bd40e915ee0f35cbec01be193ad3b2c3ef9ae53130a38348dd4de7fd0bde1a1a"
+  },
+  "results/loops/pilot-f1-20261006/sessions.jsonl": {
+   "sha256": "65dff7a3ba43a7dc834163034c7f478a46be09ea48ffbe45fcec0981549e43a9"
+  },
+  "results/loops/shakedown-20261006/sessions.jsonl": {
+   "sha256": "987adca740c7695c0ea193237310eed4efa6ac2b494bac99535d8676683ee1c6"
+  },
+  "results/real-check/real-check-20261004b/datasets.jsonl": {
+   "sha256": "99dda7e95712c5a6fbcc92cc63b6df552acf77ede16b0864710c0e5632e39770"
+  },
+  "results/redteam/redteam-20261006b-loops/meta.json": {
+   "sha256": "6b170cf073626c23de1989e07a0e412c6b426cbc4ddefb922b51992012dbd1e1"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w0.jsonl": {
+   "sha256": "e6bf6be91e5616e09c7562746b9186205ee4eb39bbfd2f218bb3a7120efc7603"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w1.jsonl": {
+   "sha256": "ba3316f474714b8e932fc98a6d2caaaaa00f109eea425251db92360037d8c1df"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w2.jsonl": {
+   "sha256": "09c0d31724f702061418308740dd1882dee2e1e297382912f5f06b4006159e7f"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w0.jsonl": {
+   "sha256": "b66903ddb30c63c6cc19e5f184b2015a14aeb653235e1fc2ead8966860ce1f3b"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w1.jsonl": {
+   "sha256": "8244beb7fc9a6cd1710efbfb30ee3d7a6a887278692b01e106fa3f0a9f3affb5"
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w2.jsonl": {
+   "sha256": "1f324497a92ad4ffe699c37d125eb8f05e21c889833ce864edd7de386ae12759"
+  },
+  "results/timing/timing-20261003/units-imports.jsonl": {
+   "sha256": "b802ecd4fa629f2df71a902e3d4a3b5c4251a0bb081115e1d79a33ec6e3f7b04"
+  },
+  "results/timing/timing-20261003/units-pool-000.jsonl": {
+   "sha256": "dd4ace49085302293339239eafaeeaccfeeb5c0d271cc8e62bf78003e7834a31"
+  },
+  "results/timing/timing-20261003/units-pool-003.jsonl": {
+   "sha256": "570721bd055a762b38ff5901c84ddd5293c08733d62335b5c25b537c38d07bdf"
+  },
+  "results/timing/timing-20261003/units-pool-007.jsonl": {
+   "sha256": "78e2dce672ebbfd66d548342a90ae96e69b8b426794c9fe954256ab59aa3ed44"
+  },
+  "results/timing/timing-20261003/units-pool-029.jsonl": {
+   "sha256": "c1d9872717360b9f43b4d5c1fed666cc76c53dbf13c45a62ce9fe842b349bb61"
+  },
+  "results/timing/timing-20261003/units-sandbox.jsonl": {
+   "sha256": "08b58a077d96edc8d436c49c2d7cf2e059a61e9d23ce61ab1ccc06da538ee403"
+  },
+  "results/timing/timing-20261004-bytecode3-a/units-sandbox.jsonl": {
+   "sha256": "77e87a0505ede87020bb5c59e855ac284a0e4aeabc6f3af6d0552b07155f829f"
+  },
+  "results/timing/timing-20261004-bytecode3-b/units-sandbox.jsonl": {
+   "sha256": "d8c0b4411bc78491848df4333c6a3d639166fe517220786271eaaa0cb5f7c40f"
+  },
+  "results/timing/timing-20261004-bytecode3-c/units-sandbox.jsonl": {
+   "sha256": "caa107b4ae316fa9004a646a93857d5cabe61a6815ac55d4c88678bf360e6fb1"
+  },
+  "results/timing/timing-20261004-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "8b17f34359bd637a4e9ba50b99a9022a9e4a92c41d79dab96bebd5739fd3e7dd"
+  },
+  "results/timing/timing-20261004-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "ddbe7438bff97cabcaef351c93ea38e5ad680e2f806dbccfc982d6a27301261b"
+  },
+  "results/timing/timing-20261004-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "f20f0f6ac3c80814f5e38627d90d407b849b5744fdc2a2633be135f62732ecb1"
+  },
+  "results/timing/timing-20261004-solo/units-pool-000.jsonl": {
+   "sha256": "aa41b7902a3d2f0802679912c22f6e46f71bd7a26d4599c04f4c46890936d2de"
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-16692.jsonl": {
+   "sha256": "70e6546c695bdc5f849f1c891995d0e13b7712725d0dcc05b7316521e32d1a04"
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-17508.jsonl": {
+   "sha256": "47ccc971e27225f7db1a4605aca214e310775e5c1d040b91c7233ee54da0d092"
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-19432.jsonl": {
+   "sha256": "ba84a4ff95786a4a322e47757a0f4514a56b24f470cb57b68cf2b352f6f7378c"
+  }
+ },
+ "windows": {
+  "M1-remaining": {
+   "start": "2026-10-09T00:00:00+00:00",
+   "end": "2026-10-16T00:00:00+00:00",
+   "slot_hours": 504.0
+  },
+  "G1-to-M2": {
+   "start": "2026-10-16T00:00:00+00:00",
+   "end": "2026-10-19T00:00:00+00:00",
+   "slot_hours": 216.0
+  },
+  "M2": {
+   "start": "2026-10-19T00:00:00+00:00",
+   "end": "2026-11-02T00:00:00+00:00",
+   "slot_hours": 1008.0
+  },
+  "M3": {
+   "start": "2026-11-02T00:00:00+00:00",
+   "end": "2026-11-11T00:00:00+00:00",
+   "slot_hours": 648.0
+  }
+ },
+ "workers": 3,
+ "proposers": {
+  "primary": "v8s",
+  "second": "v7s",
+  "frontier": "v4s",
+  "deepseek": "v0"
+ },
+ "fixed_predict": {
+  "F": 7.584882114818585,
+  "io_per_row": 2.5266445185097266e-06,
+  "F_train": 8.562069033332927,
+  "lines": 6
+ },
+ "time_rule": {
+  "n_full": 1043000,
+  "prefix_rows": 200000,
+  "shadow_R": 30,
+  "overhead_s": 30.0,
+  "per_million_rows_s": 270.0,
+  "floor_s": 60.0,
+  "r_timeout_per_row": {
+   "v4": 0.0005398727892475197,
+   "all": 0.00047114851019671003,
+   "v7": 0.0004139526804268299,
+   "v5": 0.0004884422778860665,
+   "v8": 0.00047676553531655766
+  }
+ },
+ "per_attempt_full_s": {
+  "v0": 199.63819367750403,
+  "v1": 166.78432222000265,
+  "v2": 226.794376012501,
+  "v3": 166.50025745750318,
+  "v4": 311.41949136000767,
+  "v4s": 295.4494882450002,
+  "v5": 285.6728969775024,
+  "v5s": 163.21556927500205,
+  "v6": 281.7783364428532,
+  "v7": 252.71077185250178,
+  "v7s": 165.82661938748643,
+  "v8": 282.3537264050101,
+  "v8s": 244.50522983250704,
+  "pilot-ds": 231.37193235317324
+ },
+ "failure_rates": {
+  "v0": 0.725,
+  "v1": 0.575,
+  "v2": 0.675,
+  "v3": 0.675,
+  "v4": 0.15,
+  "v4s": 0.2,
+  "v5": 0.775,
+  "v5s": 0.35,
+  "v6": 0.5714285714285714,
+  "v7": 0.65,
+  "v7s": 0.3,
+  "v8": 0.325,
+  "v8s": 0.15,
+  "pilot-ds": 0.6805555555555556
+ },
+ "shares": {
+  "accept_loop": 0.13664596273291926,
+  "accept_diag_primary": 0.4411764705882353,
+  "near_loop": 0.018633540372670808,
+  "union_loop": 0.15527950310559005
+ },
+ "utilisation": {
+  "pilot S2": 0.8191619352670987,
+  "diag luna session": 0.799773807162991
+ },
+ "totals": {
+  "M1-remaining": [
+   343.3369999056259,
+   373.83890285345564
+  ],
+  "M2": [
+   5720.761119549947,
+   16844.36711517195
+  ],
+  "M3": [
+   2266.4916110793915,
+   6558.656422945896
+  ],
+  "M3 core": [
+   2070.2498381694404,
+   3922.702181921619
+  ],
+  "M3 implied": [
+   196.2417729099512,
+   2635.9542410242775
+  ],
+  "not counted": [
+   0.0,
+   0.0
+  ],
+  "G1-to-M2": [
+   5.022145159337433,
+   149.02975406529762
+  ]
+ },
+ "totals_a11_pilots_in_m1": {
+  "M1-remaining": [
+   364.2437002488218,
+   473.39032347252885
+  ],
+  "M2": [
+   5720.761119549947,
+   16744.815694552875
+  ],
+  "M3": [
+   2266.4916110793915,
+   6558.656422945896
+  ],
+  "M3 core": [
+   2070.2498381694404,
+   3922.702181921619
+  ],
+  "M3 implied": [
+   196.2417729099512,
+   2635.9542410242775
+  ],
+  "not counted": [
+   0.0,
+   0.0
+  ],
+  "G1-to-M2": [
+   5.022145159337433,
+   149.02975406529762
+  ]
+ },
+ "m1_schedule": {
+  "base": {
+   "measured": [
+    {
+     "first_h": 121.36079965550907,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 24.577231798948066,
+     "fill_beside_slot_h": 24.577231798948066,
+     "beside_capacity_slot_h": 37.4350107807402,
+     "wall_h": 144.21037870030074,
+     "finish": "2026-10-15T00:12:37.363321+00:00"
+    },
+    {
+     "first_h": 128.54054568878655,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 55.07913474677778,
+     "fill_beside_slot_h": 37.4350107807402,
+     "beside_capacity_slot_h": 37.4350107807402,
+     "wall_h": 151.39012473357823,
+     "finish": "2026-10-15T07:23:24.449041+00:00"
+    }
+   ],
+   "full": [
+    {
+     "first_h": 99.41414751136945,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 24.577231798948066,
+     "fill_beside_slot_h": 24.577231798948066,
+     "beside_capacity_slot_h": 45.699158089583364,
+     "wall_h": 122.26372655616113,
+     "finish": "2026-10-14T02:15:49.415602+00:00"
+    },
+    {
+     "first_h": 102.54080639710094,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 55.07913474677778,
+     "fill_beside_slot_h": 45.699158089583364,
+     "beside_capacity_slot_h": 45.699158089583364,
+     "wall_h": 125.39038544189262,
+     "finish": "2026-10-14T05:23:25.387591+00:00"
+    }
+   ]
+  },
+  "a11": {
+   "measured": [
+    {
+     "first_h": 129.8681531034282,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 24.577231798948066,
+     "fill_beside_slot_h": 24.577231798948066,
+     "beside_capacity_slot_h": 37.4350107807402,
+     "wall_h": 152.71773214821988,
+     "finish": "2026-10-15T08:43:03.835734+00:00"
+    },
+    {
+     "first_h": 169.05000474001113,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 55.07913474677778,
+     "fill_beside_slot_h": 37.4350107807402,
+     "beside_capacity_slot_h": 37.4350107807402,
+     "wall_h": 191.89958378480281,
+     "finish": "2026-10-16T23:53:58.501625+00:00"
+    }
+   ],
+   "full": [
+    {
+     "first_h": 106.3830476257681,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 24.577231798948066,
+     "fill_beside_slot_h": 24.577231798948066,
+     "beside_capacity_slot_h": 45.699158089583364,
+     "wall_h": 129.2326266705598,
+     "finish": "2026-10-14T09:13:57.456014+00:00"
+    },
+    {
+     "first_h": 135.72461327012536,
+     "tail_h": 22.849579044791682,
+     "sol_api_s": 33.58445,
+     "sol_slot_s": 295.4494882450002,
+     "sol_attempts": 250.0,
+     "fill_slot_h": 55.07913474677778,
+     "fill_beside_slot_h": 45.699158089583364,
+     "beside_capacity_slot_h": 45.699158089583364,
+     "wall_h": 158.57419231491704,
+     "finish": "2026-10-15T14:34:27.092334+00:00"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "drift": 1.0949465715467308,
+  "luna_ci": [
+   212.34277353249928,
+   280.6727895725024
+  ],
+  "luna_mean": 244.50522983250704,
+  "fail_wilson": [
+   0.07061187676107432,
+   0.29072324495985025
+  ],
+  "joint_loop_h": [
+   6.426474592763287,
+   10.368154818948419,
+   7.990366987990427
+  ]
+ },
+ "sensitivities": {
+  "F0, F3 and D2 pilots late in M1 (A11's recommendation, open), not in M2": {
+   "M1-remaining": [
+    364.2437002488218,
+    473.39032347252885
+   ],
+   "M2": [
+    5720.761119549947,
+    16744.815694552875
+   ],
+   "M3": [
+    2266.4916110793915,
+    6558.656422945896
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "F1 under accepted_or_near_delta (design \u00a74.5's M2 option)": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4249.401929383102,
+    15246.346885564006
+   ],
+   "M3": [
+    2081.782286209728,
+    5722.332711347389
+   ],
+   "M3 core": [
+    1885.540513299777,
+    3109.191399375439
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2613.1413119719496
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "DeepSeek-V4-Flash-0731 (v0) in place of luna": {
+   "M1-remaining": [
+    353.82951452660427,
+    384.33141747443403
+   ],
+   "M2": [
+    6045.320623565154,
+    18067.56779412184
+   ],
+   "M3": [
+    2829.2723165814064,
+    7066.670497459373
+   ],
+   "M3 core": [
+    2561.6419946923097,
+    3960.468605781961
+   ],
+   "M3 implied": [
+    267.6303218890964,
+    3106.2018916774114
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "DeepSeek in-loop pilot records in place of luna": {
+   "M1-remaining": [
+    396.1411660941632,
+    426.643069041993
+   ],
+   "M2": [
+    7227.0857468609065,
+    21360.354501985377
+   ],
+   "M3": [
+    3283.6554983850892,
+    7998.891046300711
+   ],
+   "M3 core": [
+    2950.325080714113,
+    4232.894447797718
+   ],
+   "M3 implied": [
+    333.33041767097626,
+    3765.996598502992
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "GLM-5.3 with the speed line (v7s) in place of luna": {
+   "M1-remaining": [
+    298.2187412264229,
+    328.72064417425264
+   ],
+   "M2": [
+    4881.833883251842,
+    14463.485672593972
+   ],
+   "M3": [
+    1992.4975400922688,
+    5608.976599518162
+   ],
+   "M3 core": [
+    1816.1676220012473,
+    3397.135958776029
+   ],
+   "M3 implied": [
+    176.32991809102148,
+    2211.8406407421344
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "gpt-6.1-sol with the speed line (v4s) in place of luna": {
+   "M1-remaining": [
+    415.9224654510436,
+    446.42436839887336
+   ],
+   "M2": [
+    7853.5187809579675,
+    22669.176542426056
+   ],
+   "M3": [
+    3088.042022405667,
+    9647.634711323162
+   ],
+   "M3 core": [
+    2781.4392417962763,
+    5908.5456686558655
+   ],
+   "M3 implied": [
+    306.60278060939055,
+    3739.0890426672972
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna per-attempt cost at its bootstrap 95% bounds (212-281 s vs 245 s; failure rate fixed)": {
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "M3 implied": [
+    171.684579960182,
+    3019.130025789741
+   ],
+   "M2": [
+    4974.4352760802285,
+    19122.548485710417
+   ],
+   "M3": [
+    1969.6117361328616,
+    7522.083867784432
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ],
+   "M3 core": [
+    1797.9271561726794,
+    4502.95384199469
+   ],
+   "M1-remaining": [
+    301.4532587626039,
+    420.93831266825833
+   ]
+  },
+  "luna failure rate at its Wilson 95% bounds (0.07-0.29 vs 0.15; per-attempt cost fixed)": {
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "M3 implied": [
+    195.3008056629399,
+    2654.3338591518163
+   ],
+   "M2": [
+    5282.5880542096,
+    18319.07396524313
+   ],
+   "M3": [
+    2124.020371574076,
+    7250.552306538329
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ],
+   "M3 core": [
+    1928.7195659111364,
+    4596.218447386513
+   ],
+   "M1-remaining": [
+    321.49586900909935,
+    424.56913137899875
+   ]
+  },
+  "luna resampled jointly, failure rate and cost (the resamples at the 2.5th and 97.5th percentiles of slot-h per K = 100 loop: 6.43-10.37 vs 7.99)": {
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "M3 implied": [
+    180.68092563310591,
+    2536.1858755382377
+   ],
+   "M2": [
+    4764.004241497645,
+    18126.155638479075
+   ],
+   "M3": [
+    1962.971480025522,
+    7163.137282517976
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ],
+   "M3 core": [
+    1782.290554392416,
+    4626.951406979738
+   ],
+   "M1-remaining": [
+    293.0177788276907,
+    450.11447201750025
+   ]
+  },
+  "in-loop drift: every LLM cost x 1.09 (the DeepSeek pilot's last-third / all-attempts mean)": {
+   "M1-remaining": [
+    373.56877846848084,
+    404.0706814163106
+   ],
+   "M2": [
+    6259.46079201871,
+    18306.667279674104
+   ],
+   "M3": [
+    2480.7801725644704,
+    7177.053241255537
+   ],
+   "M3 core": [
+    2266.812962548803,
+    4295.149305293957
+   ],
+   "M3 implied": [
+    213.96721001566726,
+    2881.9039359615795
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "F0's CV and the training-CV gate at the 2026-10-04 placeholder (mixed model; 1 or 10 extra containers)": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5114.39452949451,
+    15081.62065860113
+   ],
+   "M3": [
+    2218.6611675890135,
+    6121.239536360721
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    148.41132941957332,
+    2198.5373544391027
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "gate re-runs, spot check and near-delta rescoring at the old placeholder": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5488.140420505998,
+    12783.92578107293
+   ],
+   "M3": [
+    2193.6583679202968,
+    5309.041700646063
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    123.4085297508561,
+    1386.339518724444
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "C2, C3 and C5 at the dry run's measured host cost (instead of compute_projection's)": {
+   "M1-remaining": [
+    407.93256900539797,
+    407.93256900539797
+   ],
+   "M2": [
+    5896.55949883418,
+    17405.51780946548
+   ],
+   "M3": [
+    2266.4916110793915,
+    6558.656422945896
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  }
+ },
+ "descoping": {
+  "0. as projected": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5720.761119549947,
+    16844.36711517195
+   ],
+   "M3": [
+    2266.4916110793915,
+    6558.656422945896
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "1. drop the K = 300 subset": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5336.823504126406,
+    16171.176288180752
+   ],
+   "M3": [
+    2266.4916110793915,
+    6553.841832222595
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3917.8875911983187
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "2. drop D2": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5016.542157940122,
+    15816.266807375841
+   ],
+   "M3": [
+    2266.4916110793915,
+    6545.817514350429
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3909.863273326152
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "3. F0/F3 draws 10 -> 8": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4702.478189583939,
+    15328.979827909117
+   ],
+   "M3": [
+    2266.4916110793915,
+    6536.188332903828
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3900.2340918795517
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "4. online confirmation at n = 200 only": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4702.478189583939,
+    15328.979827909117
+   ],
+   "M3": [
+    1773.0352174601837,
+    5332.0648231191935
+   ],
+   "M3 core": [
+    1576.7934445502326,
+    2696.110582094916
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "5. second-proposer subset 60 -> 40 loops": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4702.478189583939,
+    15328.979827909117
+   ],
+   "M3": [
+    1641.426789374877,
+    5200.456395033887
+   ],
+   "M3 core": [
+    1445.1850164649259,
+    2564.5021540096095
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  }
+ },
+ "sessions": [
+  {
+   "run": "pilot-f1-20261006",
+   "session": 1,
+   "start": "2026-10-06T23:03:23.025548+00:00",
+   "end": "2026-10-07T05:11:05.507891+00:00",
+   "end_recorded": true,
+   "wall_h": 6.1284673175,
+   "eligible_slot_h": 16.102463652500003,
+   "in_flight": 4,
+   "attempts": 224,
+   "attempts_per_h": 36.55073746748426,
+   "slot_h": 13.476835371555417,
+   "util3": 0.7330182612473627,
+   "util_eligible": 0.8369424494532587,
+   "api_mean": 115.87928433035684,
+   "slot_s_mean": 216.59199704285493,
+   "model_busy": 2.6058430809212916,
+   "exit": "stopped by request",
+   "variants": null
+  },
+  {
+   "run": "pilot-f1-20261006",
+   "session": 2,
+   "start": "2026-10-07T09:39:50.766933+00:00",
+   "end": "2026-10-07T17:21:39.918460+00:00",
+   "end_recorded": true,
+   "wall_h": 7.696986535277778,
+   "eligible_slot_h": 23.090959605833334,
+   "in_flight": 4,
+   "attempts": 280,
+   "attempts_per_h": 36.37787317369849,
+   "slot_h": 18.915235157888837,
+   "util3": 0.8191619352670987,
+   "util_eligible": 0.8191619352670987,
+   "api_mean": 126.00624299464066,
+   "slot_s_mean": 243.1958806014279,
+   "model_busy": 2.6348264547633016,
+   "exit": "stopped by request",
+   "variants": null
+  },
+  {
+   "run": "shakedown-20261006",
+   "session": 1,
+   "start": "2026-10-06T18:11:28.417651+00:00",
+   "end": "2026-10-06T18:50:03.734090+00:00",
+   "end_recorded": true,
+   "wall_h": 0.6431434552777778,
+   "eligible_slot_h": 1.9294303658333334,
+   "in_flight": 2,
+   "attempts": 15,
+   "attempts_per_h": 23.322945879191764,
+   "slot_h": 0.6975757935555561,
+   "util3": 0.3615449439940107,
+   "util_eligible": 0.3615449439940107,
+   "api_mean": 116.3978132400002,
+   "slot_s_mean": 167.41819045333347,
+   "model_busy": 1.179765681108178,
+   "exit": "done",
+   "variants": null
+  },
+  {
+   "run": "dryrun-20261006",
+   "session": 1,
+   "start": "2026-10-06T17:15:05.789672+00:00",
+   "end": "2026-10-06T17:20:05.564893+00:00",
+   "end_recorded": false,
+   "wall_h": 0.08327089472222222,
+   "eligible_slot_h": 0.24981268416666666,
+   "in_flight": 6,
+   "attempts": 29,
+   "attempts_per_h": 348.2609391521389,
+   "slot_h": 0.1665285691943912,
+   "util3": 0.6666137460149498,
+   "util_eligible": 0.6666137460149498,
+   "api_mean": NaN,
+   "slot_s_mean": 19.05288615171669,
+   "model_busy": NaN,
+   "exit": "no exit record (hard kill)",
+   "variants": null
+  },
+  {
+   "run": "dryrun-20261006",
+   "session": 2,
+   "start": "2026-10-06T17:20:05.564893+00:00",
+   "end": "2026-10-06T17:39:57.935107+00:00",
+   "end_recorded": true,
+   "wall_h": 0.33121394833333334,
+   "eligible_slot_h": 0.9936418450000001,
+   "in_flight": 6,
+   "attempts": 57,
+   "attempts_per_h": 172.09420160842762,
+   "slot_h": 0.6566173998887663,
+   "util3": 0.6608189894506369,
+   "util_eligible": 0.6608189894506369,
+   "api_mean": NaN,
+   "slot_s_mean": 41.47057262455367,
+   "model_busy": NaN,
+   "exit": "done",
+   "variants": null
+  },
+  {
+   "run": "diag-20261007",
+   "session": 1,
+   "start": "2026-10-07T05:27:01.309100+00:00",
+   "end": "2026-10-07T09:38:46.197760+00:00",
+   "end_recorded": true,
+   "wall_h": 4.195802405555556,
+   "eligible_slot_h": 12.587407216666668,
+   "in_flight": 4,
+   "attempts": 180,
+   "attempts_per_h": 42.90001830440503,
+   "slot_h": 10.171409944972385,
+   "util3": 0.8080623570757828,
+   "util_eligible": 0.8080623570757828,
+   "api_mean": 117.15303333333333,
+   "slot_s_mean": 203.42819889944772,
+   "model_busy": 2.538242148270664,
+   "exit": "completed",
+   "variants": null
+  },
+  {
+   "run": "diag-20261007",
+   "session": 2,
+   "start": "2026-10-07T18:05:13.657145+00:00",
+   "end": "2026-10-07T20:17:39.985759+00:00",
+   "end_recorded": true,
+   "wall_h": 2.207313503888889,
+   "eligible_slot_h": 6.621940511666667,
+   "in_flight": 4,
+   "attempts": 61,
+   "attempts_per_h": 27.63540380309774,
+   "slot_h": 4.243271617888855,
+   "util3": 0.6407897519485374,
+   "util_eligible": 0.6407897519485374,
+   "api_mean": 180.15986885245903,
+   "slot_s_mean": 250.42258728524388,
+   "model_busy": 2.3263612691656643,
+   "exit": "api errors",
+   "variants": [
+    "v5",
+    "v6",
+    "v7",
+    "v8"
+   ]
+  },
+  {
+   "run": "diag-20261007",
+   "session": 3,
+   "start": "2026-10-07T20:20:36.443652+00:00",
+   "end": "2026-10-07T22:33:29.420464+00:00",
+   "end_recorded": true,
+   "wall_h": 2.214715781111111,
+   "eligible_slot_h": 6.644147343333333,
+   "in_flight": 4,
+   "attempts": 73,
+   "attempts_per_h": 32.96134006115055,
+   "slot_h": 5.9718374153335105,
+   "util3": 0.8988117070169416,
+   "util_eligible": 0.8988117070169416,
+   "api_mean": 93.03569863013698,
+   "slot_s_mean": 294.50157116713206,
+   "model_busy": 3,
+   "exit": "completed",
+   "variants": [
+    "v5",
+    "v7",
+    "v8"
+   ]
+  },
+  {
+   "run": "diag-20261007",
+   "session": 4,
+   "start": "2026-10-08T03:39:13.381096+00:00",
+   "end": "2026-10-08T06:59:37.983655+00:00",
+   "end_recorded": true,
+   "wall_h": 3.3401673775000003,
+   "eligible_slot_h": 10.0205021325,
+   "in_flight": 4,
+   "attempts": 140,
+   "attempts_per_h": 41.91406722401593,
+   "slot_h": 8.014135140194396,
+   "util3": 0.799773807162991,
+   "util_eligible": 0.799773807162991,
+   "api_mean": 115.41343571428571,
+   "slot_s_mean": 206.0777607478559,
+   "model_busy": 2.564023687312674,
+   "exit": "completed",
+   "variants": [
+    "v4s",
+    "v5s",
+    "v7s",
+    "v8s"
+   ]
+  },
+  {
+   "run": "diag-20261007-probe",
+   "session": 1,
+   "start": "2026-10-07T05:12:20.091589+00:00",
+   "end": "2026-10-07T05:25:50.248869+00:00",
+   "end_recorded": true,
+   "wall_h": 0.2250436888888889,
+   "eligible_slot_h": 0.6751310666666667,
+   "in_flight": 4,
+   "attempts": 8,
+   "attempts_per_h": 35.548652972667234,
+   "slot_h": 0.5522061699722124,
+   "util3": 0.8179243960711614,
+   "util_eligible": 0.8179243960711614,
+   "api_mean": 40.646,
+   "slot_s_mean": 248.49277648749558,
+   "model_busy": 3,
+   "exit": "completed",
+   "variants": null
+  },
+  {
+   "run": "diag-20261007-probe2",
+   "session": 1,
+   "start": "2026-10-07T17:22:52.156054+00:00",
+   "end": "2026-10-07T18:03:21.356419+00:00",
+   "end_recorded": true,
+   "wall_h": 0.6747778791666668,
+   "eligible_slot_h": 2.0243336375,
+   "in_flight": 4,
+   "attempts": 16,
+   "attempts_per_h": 23.711506399349645,
+   "slot_h": 1.4769646649167245,
+   "util3": 0.7296053563288797,
+   "util_eligible": 0.7296053563288797,
+   "api_mean": 171.1834375,
+   "slot_s_mean": 332.317049606263,
+   "model_busy": 2.64005345072191,
+   "exit": "completed",
+   "variants": [
+    "v5",
+    "v6",
+    "v7",
+    "v8"
+   ]
+  },
+  {
+   "run": "diag-20261007-probe3",
+   "session": 1,
+   "start": "2026-10-08T02:08:37.558867+00:00",
+   "end": "2026-10-08T03:36:26.105415+00:00",
+   "end_recorded": true,
+   "wall_h": 1.4634851522222223,
+   "eligible_slot_h": 4.3904554566666665,
+   "in_flight": 4,
+   "attempts": 16,
+   "attempts_per_h": 10.93280651033929,
+   "slot_h": 1.4200643853055792,
+   "util3": 0.3234435240993708,
+   "util_eligible": 0.3234435240993708,
+   "api_mean": 92.030375,
+   "slot_s_mean": 319.5144866937553,
+   "model_busy": 3,
+   "exit": "completed",
+   "variants": [
+    "v4s",
+    "v5s",
+    "v7s",
+    "v8s"
+   ]
+  },
+  {
+   "run": "diag-20261007 recheck",
+   "session": 1,
+   "start": "2026-10-08T02:08:30.227583+00:00",
+   "end": "2026-10-08T03:36:35.426098+00:00",
+   "end_recorded": false,
+   "wall_h": 1.4681106986111112,
+   "eligible_slot_h": 4.404332095833333,
+   "in_flight": 2,
+   "attempts": 16,
+   "attempts_per_h": 10.898360740192556,
+   "slot_h": 2.689413632305514,
+   "util3": 0.6106291655095223,
+   "util_eligible": 0.6106291655095223,
+   "api_mean": NaN,
+   "slot_s_mean": 605.1180672687406,
+   "model_busy": NaN,
+   "exit": "no end record",
+   "variants": null
+  },
+  {
+   "run": "diag-20261007 recheck",
+   "session": 2,
+   "start": "2026-10-08T07:00:54.664219+00:00",
+   "end": "2026-10-08T09:07:55.623054+00:00",
+   "end_recorded": true,
+   "wall_h": 2.1169330097222225,
+   "eligible_slot_h": 6.350799029166667,
+   "in_flight": 3,
+   "attempts": 38,
+   "attempts_per_h": 17.950497169953547,
+   "slot_h": 6.186983956333263,
+   "util3": 0.9742055964798969,
+   "util_eligible": 0.9742055964798969,
+   "api_mean": NaN,
+   "slot_s_mean": 586.1353221789407,
+   "model_busy": NaN,
+   "exit": "completed",
+   "variants": null
+  }
+ ],
+ "finished_utc": "2026-10-08T17:33:41.368260+00:00",
+ "exit_reason": "completed"
+}

@@ -1,0 +1,497 @@
+{
+ "name": "r1",
+ "source": "results/raw/typeperf/r1.csv",
+ "source_sha256": "4fa0a13a41e17b4be7565fe38364f23a55cc11577ce98f38f271e6241d5b5602",
+ "header": "(PDH-CSV 4.0) (Eastern Daylight Time)(240)",
+ "samples": 301,
+ "first_sample": "10/10/2026 23:58:18.001",
+ "last_sample": "10/11/2026 00:48:21.281",
+ "counters": [
+  "% Processor Performance",
+  "% Processor Time",
+  "Actual Frequency",
+  "Processor Frequency"
+ ],
+ "processors": {
+  "0,0": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 130.06178019765974,
+     "max": 158.66323731121997
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 26.32000950549379,
+     "max": 64.3864579448854
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 3771.794027983408,
+     "max": 4601.233468855579
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 26.32000950549379,
+   "busy_n": 300,
+   "clock_max_mhz": 4601.233468855579,
+   "clock_mean_mhz": 3771.794027983408,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,1": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 133.09428574883947,
+     "max": 168.9274523049547
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 36.71301428378083,
+     "max": 75.82288178870394
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 3859.7376975713523,
+     "max": 4898.862990447478
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 36.71301428378083,
+   "busy_n": 300,
+   "clock_max_mhz": 4898.862990447478,
+   "clock_mean_mhz": 3859.7376975713523,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,2": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 90.92105008658534,
+     "max": 137.92833207357017
+    },
+    "% Processor Time": {
+     "n": 298,
+     "mean": 3.3068031060903276,
+     "max": 16.970228505522446
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2454.8732457466526,
+     "max": 3724.0650415721843
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 3.3068031060903276,
+   "busy_n": 298,
+   "clock_max_mhz": 3724.0650415721843,
+   "clock_mean_mhz": 2454.8732457466526,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,3": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 91.43085311921136,
+     "max": 125.68421672555948
+    },
+    "% Processor Time": {
+     "n": 297,
+     "mean": 2.9684471803426185,
+     "max": 58.947536052467385
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2468.633441138396,
+     "max": 3393.4738632136878
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.9684471803426185,
+   "busy_n": 297,
+   "clock_max_mhz": 3393.4738632136878,
+   "clock_mean_mhz": 2468.633441138396,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,4": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 92.81426359065031,
+     "max": 129.0997152369023
+    },
+    "% Processor Time": {
+     "n": 296,
+     "mean": 2.8364885149821872,
+     "max": 33.50437398612589
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2505.9809259293984,
+     "max": 3485.692308988727
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.8364885149821872,
+   "busy_n": 296,
+   "clock_max_mhz": 3485.692308988727,
+   "clock_mean_mhz": 2505.9809259293984,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,5": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 92.61411371763457,
+     "max": 131.4919738017147
+    },
+    "% Processor Time": {
+     "n": 296,
+     "mean": 2.606641372849783,
+     "max": 19.156557303405354
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2500.5840408642184,
+     "max": 3550.2832946621697
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.606641372849783,
+   "busy_n": 296,
+   "clock_max_mhz": 3550.2832946621697,
+   "clock_mean_mhz": 2500.5840408642184,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,6": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 90.69982557260195,
+     "max": 124.11590137821179
+    },
+    "% Processor Time": {
+     "n": 299,
+     "mean": 3.825256720690561,
+     "max": 54.57693152573388
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2448.897923847935,
+     "max": 3350.898330909343
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 3.825256720690561,
+   "busy_n": 299,
+   "clock_max_mhz": 3350.898330909343,
+   "clock_mean_mhz": 2448.897923847935,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,7": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 92.93784645891999,
+     "max": 121.58442683832632
+    },
+    "% Processor Time": {
+     "n": 297,
+     "mean": 2.4762579890046403,
+     "max": 21.662380464907237
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2509.348109561188,
+     "max": 3282.344932920537
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.4762579890046403,
+   "busy_n": 297,
+   "clock_max_mhz": 3282.344932920537,
+   "clock_mean_mhz": 2509.348109561188,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,8": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 94.05645888356237,
+     "max": 129.97721034038287
+    },
+    "% Processor Time": {
+     "n": 299,
+     "mean": 2.2921014655222143,
+     "max": 20.66433224400339
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2539.523802270629,
+     "max": 3509.4107583984724
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.2921014655222143,
+   "busy_n": 299,
+   "clock_max_mhz": 3509.4107583984724,
+   "clock_mean_mhz": 2539.523802270629,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,9": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 94.0689200124006,
+     "max": 125.73414032860454
+    },
+    "% Processor Time": {
+     "n": 294,
+     "mean": 2.2997610925708956,
+     "max": 21.82397571045397
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 2539.8787922225924,
+     "max": 3394.821765252949
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2700.0,
+     "max": 2700.0
+    }
+   },
+   "busy_mean_pct": 2.2997610925708956,
+   "busy_n": 294,
+   "clock_max_mhz": 3394.821765252949,
+   "clock_mean_mhz": 2539.8787922225924,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,10": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 130.44689132911427,
+     "max": 163.42108959929936
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 25.404653423130856,
+     "max": 64.89614951761506
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 3782.957820704793,
+     "max": 4739.228748332608
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 25.404653423130856,
+   "busy_n": 300,
+   "clock_max_mhz": 4739.228748332608,
+   "clock_mean_mhz": 3782.957820704793,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,11": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 141.49629329225183,
+     "max": 165.1886254438012
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 88.37127790571292,
+     "max": 98.43897838113436
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 4103.392526885821,
+     "max": 4790.469790588867
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 88.37127790571292,
+   "busy_n": 300,
+   "clock_max_mhz": 4790.469790588867,
+   "clock_mean_mhz": 4103.392526885821,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,12": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 141.35553389066882,
+     "max": 160.47578715453508
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 89.27816622834479,
+     "max": 99.37578294920463
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 4099.307684655975,
+     "max": 4653.7978390251865
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 89.27816622834479,
+   "busy_n": 300,
+   "clock_max_mhz": 4653.7978390251865,
+   "clock_mean_mhz": 4099.307684655975,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,13": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 133.89335039290214,
+     "max": 166.09971188197727
+    },
+    "% Processor Time": {
+     "n": 299,
+     "mean": 38.75655914062772,
+     "max": 74.08514543651175
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 3882.8860740248756,
+     "max": 4816.888903217594
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 2900.0,
+     "max": 2900.0
+    }
+   },
+   "busy_mean_pct": 38.75655914062772,
+   "busy_n": 299,
+   "clock_max_mhz": 4816.888903217594,
+   "clock_mean_mhz": 3882.8860740248756,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,14": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 113.98331951234952,
+     "max": 131.3788328387735
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 0.04174701922042864,
+     "max": 0.2592273607114337
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 1139.8331708589028,
+     "max": 1313.7875865479723
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 1000.0,
+     "max": 1000.0
+    }
+   },
+   "busy_mean_pct": 0.04174701922042864,
+   "busy_n": 300,
+   "clock_max_mhz": 1313.7875865479723,
+   "clock_mean_mhz": 1139.8331708589028,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  },
+  "0,15": {
+   "counters": {
+    "% Processor Performance": {
+     "n": 300,
+     "mean": 111.34345715505083,
+     "max": 117.00299986957089
+    },
+    "% Processor Time": {
+     "n": 300,
+     "mean": 0.11447641894013676,
+     "max": 0.6667477792433374
+    },
+    "Actual Frequency": {
+     "n": 300,
+     "mean": 1113.4353144543038,
+     "max": 1170.0298030520412
+    },
+    "Processor Frequency": {
+     "n": 301,
+     "mean": 1000.0,
+     "max": 1000.0
+    }
+   },
+   "busy_mean_pct": 0.11447641894013676,
+   "busy_n": 300,
+   "clock_max_mhz": 1170.0298030520412,
+   "clock_mean_mhz": 1113.4353144543038,
+   "clock_n": 300,
+   "clock_source": "Actual Frequency"
+  }
+ }
+}

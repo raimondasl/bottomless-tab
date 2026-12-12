@@ -1,0 +1,184 @@
+{
+ "experiment": "m1-budget-order",
+ "run_id": "m1-budget-order-20261008b",
+ "milestone": "M1",
+ "git_commit": "20bed241cd957ae54d534d5ee2e21e076ea850c0",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_version": null,
+ "args": {
+  "unrecorded_usd": 0.0
+ },
+ "inputs": {
+  "harness/configs/m1-pilot-luna.json": "ac44a6d7ac994b457ef1e17760e943f5ce5953ffe99603616c811fad84f95589",
+  "harness/configs/m1-pilot-luna-stage1.txt": "4834a6e6b072913b27f606043a8fe40801b07b41414528a547dae819fcb528a1",
+  "harness/configs/m1-pilot-luna-stage2.txt": "a09628848dee68928ed48181ee3492569614ad2642fdba4d3d9909bb25ebc805",
+  "harness/configs/m1-frontier.json": "be116a0399cb89dc00f5001bb8551d281a0e99a2edbe758123b0cebe4351859c",
+  "harness/configs/m1-frontier-loop1.txt": "5302e5e1ee729b06277e8e619e814a007c0075dbf35dfc638f475f336a33ef8d",
+  "harness/configs/m1-frontier-loop2.txt": "8c91913467cb475f1c08ecb3c85a3fc535280d9ab26673e04aacf19d7662f09a",
+  "harness/configs/m1-smoke2.json": "02b5457c032f1b69b9ba0d49e3c43aae835d9287099868b283b6b32059c169b4",
+  "harness/configs/m1-pilot.json": "e02bf8f244f754fdaf5dbfa20a7b31612cccf2e552e0e00c71730246e8025045",
+  "results/costs.csv": "d7739b59de81f02b2893b830be44993c0127a06dd5610df739a5e4a3457dc996",
+  "results/diag/diag-20261007/proposers.csv": "3f1fd0f934e584427c15f4a406764db156d1284c3b978344ec9fccef1bbbd77d"
+ },
+ "costs_csv_rows": 527,
+ "spend": {
+  "costs_csv_usd": 4.418949923,
+  "costs_csv_M1_usd": 4.411329911,
+  "unbatched_usd": 0.0,
+  "unbatched_M1_usd": 0.0
+ },
+ "kinds": {
+  "L1": {
+   "key": "L1",
+   "name": "luna stage 1",
+   "loops": 4,
+   "reserve": 4.1458725,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 0.38055511764705885,
+   "billed": 0.38055511764705885
+  },
+  "L2": {
+   "key": "L2",
+   "name": "luna stage 2",
+   "loops": 24,
+   "reserve": 24.875235000000004,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 2.283330705882353,
+   "billed": 2.283330705882353
+  },
+  "L3": {
+   "key": "L3",
+   "name": "luna stage 3 (the probes left)",
+   "loops": 4,
+   "reserve": 4.1458725,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 0.38055511764705885,
+   "billed": 0.38055511764705885
+  },
+  "L2/3": {
+   "key": "L2/3",
+   "name": "a third of luna stage 2",
+   "loops": 8,
+   "reserve": 8.291745,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 0.7611102352941177,
+   "billed": 0.7611102352941177
+  },
+  "F": {
+   "key": "F",
+   "name": "frontier loop (gpt-6.1-sol)",
+   "loops": 1,
+   "reserve": 20.729362500000004,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 1.8849206250000001,
+   "billed": 1.8849206250000001
+  },
+  "G": {
+   "key": "G",
+   "name": "GLM-5.3 smoke loop",
+   "loops": 1,
+   "reserve": 15.981141000000001,
+   "limit": 40.0,
+   "cap": 40.0,
+   "cost": 2.9211435714285714,
+   "billed": 1.8257147321331426
+  }
+ },
+ "facts": {
+  "start_total_usd": 4.418949923,
+  "start_M1_usd": 4.411329911,
+  "proposed": {
+   "loops": 39,
+   "refused": [
+    "G"
+   ],
+   "short_usd": 1.8200909713193312
+  },
+  "frontier_last_glm_loops": 3,
+  "committed": {
+   "max_loops": 39,
+   "all_loops": 40
+  },
+  "restaged": {
+   "all_fit_orders": 2700,
+   "best_min_margin_usd": 1.224349969857144
+  },
+  "phases": {
+   "M0": {
+    "list": [
+     0.0,
+     10.0
+    ],
+    "billed": [
+     0.0,
+     10.0
+    ],
+    "cap": 15.0
+   },
+   "M1": {
+    "list": [
+     28.7524735307479,
+     28.7524735307479
+    ],
+    "billed": [
+     22.179900494975325,
+     22.179900494975325
+    ],
+    "cap": 40.0
+   },
+   "M2": {
+    "list": [
+     92.73881094117648,
+     182.7388109411765
+    ],
+    "billed": [
+     92.73881094117648,
+     182.7388109411765
+    ],
+    "cap": 320.0
+   },
+   "M3": {
+    "list": [
+     225.93522840336135,
+     275.93522840336135
+    ],
+    "billed": [
+     160.20949804563563,
+     210.20949804563563
+    ],
+    "cap": 250.0
+   },
+   "M4": {
+    "list": [
+     10.0,
+     30.0
+    ],
+    "billed": [
+     10.0,
+     30.0
+    ],
+    "cap": 40.0
+   },
+   "MVP": {
+    "list": [
+     357.4265128752857,
+     527.4265128752858
+    ],
+    "billed": [
+     285.12820948178745,
+     455.12820948178745
+    ],
+    "cap": 500.0
+   }
+  }
+ },
+ "started_utc": "2026-10-08T17:52:59.508045+00:00",
+ "finished_utc": "2026-10-08T17:53:12.507809+00:00",
+ "exit_reason": "completed"
+}

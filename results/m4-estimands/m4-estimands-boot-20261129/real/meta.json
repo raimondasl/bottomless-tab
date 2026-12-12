@@ -1,0 +1,224 @@
+{
+ "experiment": "m4-estimands",
+ "run_id": "m4-estimands-boot-20261129",
+ "generated_by": "analysis/m4_estimands.py",
+ "reading": "R30 (and R46's sandbox R_ref)",
+ "role": "descriptive",
+ "exploratory": false,
+ "sensitivity": null,
+ "started_utc": "2026-11-29T06:52:15.485170+00:00",
+ "finished_utc": "2026-11-29T06:52:38.725729+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/real/loops.jsonl",
+   "sha256": "09ba3940e7aa1124bdb0d250fb1de95d6738343ec08653a1aa74ab3f3a30a32f"
+  }
+ ],
+ "loop_runs": [
+  "m3-real-greedy",
+  "m3-real-online"
+ ],
+ "namespaces": [
+  "real"
+ ],
+ "instances": [
+  "adult",
+  "covertype",
+  "electricity",
+  "higgs",
+  "jannis",
+  "miniboone"
+ ],
+ "card_hashes": {
+  "adult": [
+   "b23975c670f53be8d9882aa332ea348d50b0334191d2d521ef5004b6597533b2"
+  ],
+  "covertype": [
+   "3101038b3ed779ba76d866b9a911af94cdb47a0e5d0403879649f84980527df8"
+  ],
+  "electricity": [
+   "819c59fe2009b7ccd47f58f4609bc5e71be90a0f12f4bfdfb302169ceea67f0f"
+  ],
+  "higgs": [
+   "31d2c5387c5fc7ce3e0db864528ff359f48f0b02d6c59ed124e765d0ab836d34"
+  ],
+  "jannis": [
+   "d69bbe9a297a3ef605dd0b47b05d18734b1d7703043b70d1cf6d73a037c40567"
+  ],
+  "miniboone": [
+   "84740ec0b6046f15f15e7ec887efe167c9749ec886879fb0274b335cd6f2b630"
+  ]
+ },
+ "draws": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "n_val": [
+  200,
+  2000
+ ],
+ "K_reads": [
+  10,
+  30,
+  100,
+  300
+ ],
+ "arms": {
+  "F1-fresh-seed/D1/K100/luna-flex": {
+   "loops": 60,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "4a2d5f63e10276c42ce32aa5c7d55fed33b499a977f8ce65d56ad805f18ebe75"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1-train-cv/D1/K100/luna-flex": {
+   "loops": 60,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "4a2d5f63e10276c42ce32aa5c7d55fed33b499a977f8ce65d56ad805f18ebe75"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-real-online"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/luna-flex": {
+   "loops": 120,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "ed252fc7bc96fde6f2774e7bc0d388b8dc78d5a698edc558711cb61a997fdb53"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-real-greedy"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261016,
+  "scheme": "percentile two-stage cluster bootstrap (PREREG.md:717): instances with replacement, then loops within each drawn instance (analysis/loop_summary.cluster_indices through inference.weights); 95% interval equal-tailed (np.quantile, linear); SE the SD (ddof 1) of the defined replicates; no SE or interval on fewer than 2 loops",
+  "seed_strings": 72
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_estimands --run-id m4-estimands-boot-20261129 --loops results/m4-estimands/m4-estimands-20261129/real/loops.jsonl --out results/m4-estimands/m4-estimands-boot-20261129/real"
+}

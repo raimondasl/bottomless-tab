@@ -1,0 +1,1 @@
+{"unit": "tpe|pool-029|mlp", "finished_utc": "2026-10-04T13:00:06.876121+00:00", "records": [{"instance": "pool-029", "climb": "one_step_boosting", "model": "tpe:mlp", "step": "tpe_trial_20000", "seconds": 1.868942556999973, "all_seconds": [1.8689], "n_trials": 100, "total_seconds": 186.8942556999973}]}

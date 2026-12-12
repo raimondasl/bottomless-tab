@@ -1,0 +1,4 @@
+# Keep LF line endings in the working tree on every OS (scripts run inside Linux containers).
+* text=auto eol=lf
+*.png binary
+*.pdf binary

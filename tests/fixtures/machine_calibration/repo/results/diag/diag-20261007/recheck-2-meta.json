@@ -1,0 +1,35 @@
+{
+ "run_id": "diag-20261007",
+ "factor": 2.0,
+ "sessions": [
+  {
+   "started_utc": "2026-10-08T02:08:30.227583+00:00",
+   "git_commit": "a2e0cddfc59436565754496abbd4f4c905eaf44f",
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "redteam_run_id": "redteam-20261006b-loops",
+   "workers": 2,
+   "items": 6,
+   "todo": 6,
+   "token": "a76154c9"
+  },
+  {
+   "started_utc": "2026-10-08T07:00:54.664219+00:00",
+   "git_commit": "a2e0cddfc59436565754496abbd4f4c905eaf44f",
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "redteam_run_id": "redteam-20261006b-loops",
+   "workers": 3,
+   "items": 6,
+   "todo": 4,
+   "token": "a5d1334a",
+   "ended_utc": "2026-10-08T09:07:55.623054+00:00",
+   "exit_reason": "completed",
+   "done": 6,
+   "not_reached": {}
+  }
+ ],
+ "exit_reason": "completed"
+}

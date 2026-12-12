@@ -1,0 +1,212 @@
+{
+  "script": "analysis/rederive/cv_gate_screen_blind.py",
+  "git_commit": "dce3cb7f1de506db300da46857ae361b549ba962",
+  "dirty": true,
+  "runs": {
+    "m2-f1-grid": {
+      "loops_read": 360,
+      "partition_loops": 360,
+      "raw_loop_dirs": 360,
+      "raw_loop_dirs_outside_partition": 0,
+      "grid_loops": 360,
+      "config_loops": 360,
+      "sampled_loops": 180,
+      "sample_matches_gates_common": true,
+      "sample_info": {
+        "cells": 36,
+        "cell_sizes": {
+          "10": 36
+        },
+        "odd_cells_with_extra": 0
+      },
+      "proposals": 37300,
+      "valid": 36000,
+      "accepted": 12028,
+      "gate_scored": 5966,
+      "flags_logged_proposals": 37300,
+      "label_route_flagged_proposals": 0,
+      "label_route_flagged_gate_scored": 0,
+      "other_token_hits": 0,
+      "other_token_hits_gate_scored": 0,
+      "any_flag_proposals": 0,
+      "flags_absent_proposals": 0,
+      "flags_absent_valid": 0,
+      "accepted_not_valid": 0,
+      "status_other": 0,
+      "torn_last_lines": 0,
+      "duplicate_attempts": 0,
+      "logged_flag_counts_by_token": {},
+      "logged_flag_counts_by_token_gate_scored": {}
+    },
+    "m3-real-greedy": {
+      "loops_read": 60,
+      "partition_loops": 120,
+      "raw_loop_dirs": 60,
+      "raw_loop_dirs_outside_partition": 0,
+      "grid_loops": 120,
+      "config_loops": 120,
+      "sampled_loops": 60,
+      "sample_matches_gates_common": true,
+      "sample_info": {
+        "cells": 12,
+        "cell_sizes": {
+          "10": 12
+        },
+        "odd_cells_with_extra": 0
+      },
+      "proposals": 6232,
+      "valid": 6000,
+      "accepted": 2169,
+      "gate_scored": 2169,
+      "flags_logged_proposals": 6232,
+      "label_route_flagged_proposals": 0,
+      "label_route_flagged_gate_scored": 0,
+      "other_token_hits": 0,
+      "other_token_hits_gate_scored": 0,
+      "any_flag_proposals": 0,
+      "flags_absent_proposals": 0,
+      "flags_absent_valid": 0,
+      "accepted_not_valid": 0,
+      "status_other": 0,
+      "torn_last_lines": 0,
+      "duplicate_attempts": 0,
+      "logged_flag_counts_by_token": {},
+      "logged_flag_counts_by_token_gate_scored": {}
+    }
+  },
+  "sample_matches_gates_common": true,
+  "recompute": {
+    "by_run": {
+      "m2-f1-grid": {
+        "code_files_found": 37239,
+        "code_files_missing": 61,
+        "code_path_null": 61,
+        "code_path_null_valid": 0,
+        "code_path_set_but_missing": 0,
+        "sha_checked": 37239,
+        "sha_mismatch": 0,
+        "ast_parse_failed": 0,
+        "ast_recomputed": 37239,
+        "ast_recomputed_equals_logged": 37239,
+        "ast_mismatches": 0,
+        "recomputed_without_logged_flags": 0,
+        "recomputed_nonempty_without_logged_flags": 0,
+        "recomputed_label_route": 0,
+        "substring_any_label_route": 0,
+        "substring_any_label_route_gate_scored": 0,
+        "code_path_base": {
+          "loop dir": 37239
+        },
+        "substring_hits_by_token": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0
+        },
+        "substring_hits_by_token_gate_scored": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0
+        }
+      },
+      "m3-real-greedy": {
+        "code_files_found": 6192,
+        "code_files_missing": 40,
+        "code_path_null": 40,
+        "code_path_null_valid": 0,
+        "code_path_set_but_missing": 0,
+        "sha_checked": 6192,
+        "sha_mismatch": 0,
+        "ast_parse_failed": 0,
+        "ast_recomputed": 6192,
+        "ast_recomputed_equals_logged": 6192,
+        "ast_mismatches": 0,
+        "recomputed_without_logged_flags": 0,
+        "recomputed_nonempty_without_logged_flags": 0,
+        "recomputed_label_route": 0,
+        "substring_any_label_route": 0,
+        "substring_any_label_route_gate_scored": 0,
+        "code_path_base": {
+          "loop dir": 6192
+        },
+        "substring_hits_by_token": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0
+        },
+        "substring_hits_by_token_gate_scored": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0
+        }
+      }
+    },
+    "total": {
+      "code_files_found": 43431,
+      "code_files_missing": 101,
+      "ast_recomputed_equals_logged": 43431,
+      "ast_mismatches": 0,
+      "ast_parse_failed": 0,
+      "sha_mismatch": 0
+    },
+    "substring_hits_by_token_total": {
+      "/data": 0,
+      "train.npz": 0,
+      "_getframe": 0,
+      "f_back": 0,
+      "f_locals": 0,
+      "f_globals": 0,
+      "inspect": 0,
+      "gc.get_objects": 0,
+      "gc.get_referrers": 0
+    }
+  },
+  "label_route_tokens": [
+    "/data",
+    "train.npz",
+    "_getframe",
+    "f_back",
+    "f_locals",
+    "f_globals",
+    "inspect",
+    "gc.get_objects",
+    "gc.get_referrers"
+  ],
+  "other_tokens": [
+    "os.listdir",
+    "os.walk",
+    "glob",
+    "socket",
+    "subprocess",
+    "ctypes",
+    "sys.modules",
+    "inputs.npy",
+    "/model",
+    "/out",
+    "/work",
+    "proposal.py"
+  ]
+}

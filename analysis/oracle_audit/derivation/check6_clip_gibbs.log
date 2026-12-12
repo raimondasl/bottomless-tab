@@ -1,0 +1,30 @@
+{
+ "binary_gain_over_F=P": {
+  "1e-09": {
+   "gain_rowsum1": 9.989990010004985e-16,
+   "gain_rowsum_tol": 9.970044951714094e-10,
+   "analytic_P1(eps-P1)": 9.989999999999999e-16
+  },
+  "1e-07": {
+   "gain_rowsum1": 8.999990950008597e-14,
+   "gain_rowsum_tol": 8.982418642549411e-10,
+   "analytic_P1(eps-P1)": 9e-14
+  },
+  "5e-07": {
+   "gain_rowsum1": 2.499996875002292e-13,
+   "gain_rowsum_tol": 4.990013313987291e-10,
+   "analytic_P1(eps-P1)": 2.5e-13
+  },
+  "9e-07": {
+   "gain_rowsum1": 8.99995455001953e-14,
+   "gain_rowsum_tol": 9.94407986225169e-11,
+   "analytic_P1(eps-P1)": 9e-14
+  },
+  "2e-06": {
+   "gain_rowsum1": 0.0,
+   "gain_rowsum_tol": 0.0,
+   "analytic_P1(eps-P1)": 0.0
+  }
+ },
+ "float64_exact_ll_P_minus_F": 2.500448900531879e-13
+}

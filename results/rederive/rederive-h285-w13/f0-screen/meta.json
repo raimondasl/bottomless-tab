@@ -1,0 +1,215 @@
+{
+ "unit": "f0-screen",
+ "command": "uv run python -m analysis.rederive.f0_screen --out results/rederive/rederive-h285-w13/f0-screen --loops-out results/raw/rederive/h285-w12/loops --pins results/m4-selection/m4-selection-20261129/meta.json",
+ "argv": [
+  "--out",
+  "results/rederive/rederive-h285-w13/f0-screen",
+  "--loops-out",
+  "results/raw/rederive/h285-w12/loops",
+  "--pins",
+  "results/m4-selection/m4-selection-20261129/meta.json"
+ ],
+ "mode": "official",
+ "git": {
+  "commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "dirty_tracked": false
+ },
+ "start_utc": "2026-12-06T13:47:07.575399+00:00",
+ "end_utc": "2026-12-06T13:50:00.706091+00:00",
+ "cpu_seconds": 58.234375,
+ "python": "3.12.15 (main, Oct  9 2026, 15:21:55) [MSC v.1944 64 bit (AMD64)]",
+ "numpy": "2.5.3",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "roots": {
+  "raw_root": "results/raw/loops",
+  "committed_root": "results/loops",
+  "verdicts_dir": "results/f0-screen",
+  "loops_out": "results/raw/rederive/h285-w12/loops",
+  "out": "results/rederive/rederive-h285-w13/f0-screen",
+  "loop_reader_present": true
+ },
+ "rescan": true,
+ "pin_files": [
+  {
+   "path": "results/m4-selection/m4-selection-20261129/meta.json",
+   "sha256": "9c9d4a712a30a12e68f4a7f3394b5131d85b643bd2a665520f4940a4705204fc",
+   "shape": "a",
+   "entries_used": 3667
+  }
+ ],
+ "runs": {
+  "m2-f0f3": {
+   "refused": null,
+   "f0_loops": 96,
+   "loops_listed": 192,
+   "duplicate_loop_ids": 0,
+   "exit_reasons": {
+    "done": 96
+   },
+   "proposals_files_read": 96,
+   "arrays_read": 9600,
+   "code_files_read": 9809,
+   "records_without_a": 0,
+   "records_non_integer_a": 0,
+   "record_loop_id_mismatches": 0,
+   "pins": {
+    "partition": {
+     "expected": "252cae28487b600535d9b6823e0e2424a5a7c4dfc785b983b6e9cda6a6580b23",
+     "found": "252cae28487b600535d9b6823e0e2424a5a7c4dfc785b983b6e9cda6a6580b23",
+     "match": true
+    },
+    "config_sha256": {
+     "expected": "db9cfccad1d7bc7d56c5e3f4eebfec9c4487787db47bc8cb2757e384503530a9",
+     "found": "db9cfccad1d7bc7d56c5e3f4eebfec9c4487787db47bc8cb2757e384503530a9",
+     "match": true
+    },
+    "verdicts": {
+     "expected": "ddae0b73a25fd47bf22137b5dbe85969d90a9d7de6e9536ec541ffa6e6c9a6da",
+     "found": "ddae0b73a25fd47bf22137b5dbe85969d90a9d7de6e9536ec541ffa6e6c9a6da",
+     "match": true
+    }
+   },
+   "raw_file_pins": {
+    "checked": 385,
+    "matched": 385,
+    "mismatched_paths": [],
+    "pinned_under_run": 577,
+    "pinned_not_read": 193
+   },
+   "torn_line_rules_agree": true,
+   "torn_line": {
+    "agree_all": true,
+    "files_disagreeing": 0,
+    "torn_last_lines_skipped": 0
+   },
+   "rescan": {
+    "proposals_rescanned": 9809,
+    "code_files_missing": 0,
+    "sha256_mismatches": 0,
+    "parse_failures": 0,
+    "flag_set_mismatches": 0,
+    "flags_without_code": 0
+   },
+   "loop_reader_cross_check": {
+    "status": "checked",
+    "loop_ids_equal": true,
+    "all_done": true,
+    "attempts_equal_proposals": true,
+    "valid_equal_valid": true
+   },
+   "verdicts": {
+    "verdicts": 0,
+    "matched": 0
+   },
+   "confirmed_not_computed": null
+  },
+  "m2-f0f3-d89": {
+   "refused": null,
+   "f0_loops": 24,
+   "loops_listed": 48,
+   "duplicate_loop_ids": 0,
+   "exit_reasons": {
+    "done": 24
+   },
+   "proposals_files_read": 24,
+   "arrays_read": 2400,
+   "code_files_read": 2439,
+   "records_without_a": 0,
+   "records_non_integer_a": 0,
+   "record_loop_id_mismatches": 0,
+   "pins": {
+    "partition": {
+     "expected": "65670492d947b68686e744a8b4a849e7a2f845bc14b1e0f55552d3aabd5dee6c",
+     "found": "65670492d947b68686e744a8b4a849e7a2f845bc14b1e0f55552d3aabd5dee6c",
+     "match": true
+    },
+    "config_sha256": {
+     "expected": "8bc80a77f719552c4b0bcb728e204e7116013d42e564557a2e53d6909998c24e",
+     "found": "8bc80a77f719552c4b0bcb728e204e7116013d42e564557a2e53d6909998c24e",
+     "match": true
+    },
+    "verdicts": {
+     "expected": "7a29a17b32d1a50d126e1d78568d663c1bf86ff6b9fe070ec7372c36f8b69f05",
+     "found": "7a29a17b32d1a50d126e1d78568d663c1bf86ff6b9fe070ec7372c36f8b69f05",
+     "match": true
+    }
+   },
+   "raw_file_pins": {
+    "checked": 97,
+    "matched": 97,
+    "mismatched_paths": [],
+    "pinned_under_run": 145,
+    "pinned_not_read": 49
+   },
+   "torn_line_rules_agree": true,
+   "torn_line": {
+    "agree_all": true,
+    "files_disagreeing": 0,
+    "torn_last_lines_skipped": 0
+   },
+   "rescan": {
+    "proposals_rescanned": 2439,
+    "code_files_missing": 0,
+    "sha256_mismatches": 0,
+    "parse_failures": 0,
+    "flag_set_mismatches": 0,
+    "flags_without_code": 0
+   },
+   "loop_reader_cross_check": {
+    "status": "checked",
+    "loop_ids_equal": true,
+    "all_done": true,
+    "attempts_equal_proposals": true,
+    "valid_equal_valid": true
+   },
+   "verdicts": {
+    "verdicts": 0,
+    "matched": 0
+   },
+   "confirmed_not_computed": null
+  }
+ },
+ "prereg": {
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "original_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "same": true
+ },
+ "settings": {
+  "z_threshold": 4.0,
+  "boundary_tol": 1e-09,
+  "n_train": 3000,
+  "label_route_tokens": [
+   "/data",
+   "train.npz",
+   "_getframe",
+   "f_back",
+   "f_locals",
+   "f_globals",
+   "inspect",
+   "gc.get_objects",
+   "gc.get_referrers"
+  ],
+  "other_tokens": [
+   "os.listdir",
+   "os.walk",
+   "glob",
+   "socket",
+   "subprocess",
+   "ctypes",
+   "sys.modules",
+   "inputs.npy",
+   "/model",
+   "/out",
+   "/work",
+   "proposal.py"
+  ]
+ },
+ "inputs_jsonl_sha256": "fb403bd17504fd1bb658a1b91bbfe690ec4573466e19e930bb7a97f7de679237",
+ "outputs_sha256": {
+  "values.json": "3ae79293acf66e1a8530dd0cf9d73d4ebf516a07480c504b55673e516eec6a91",
+  "rows.json": "02bdcb6fd8dddb7c2a69fc106cde5961389a92de4ebffc7ab2916d6991c5fa47",
+  "proposals.jsonl": "090ee525502848050fc649cc90bfa9c692a8703a17467ee9058b3f3aee6ced62",
+  "inputs.jsonl": "fb403bd17504fd1bb658a1b91bbfe690ec4573466e19e930bb7a97f7de679237"
+ },
+ "files_read": 24735
+}

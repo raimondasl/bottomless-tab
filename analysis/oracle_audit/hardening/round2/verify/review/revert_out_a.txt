@@ -1,0 +1,40 @@
+== K1_bracket_once: exit 1
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-5e-05--0.3]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.07-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-1e-05-0.1234]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_near_a_local_maximum_are_found
+== K2_mlp_mono_vacuous: exit 1
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-5e-05--0.3]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.07-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-1e-05-0.1234]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-0.0001-0.0]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_near_a_local_maximum_are_found
+== K3_product_no_vertex: exit 1
+    FAILED tests/test_oracle_hardening.py::test_close_kinks_are_found[0.001] - Va...
+    FAILED tests/test_oracle_hardening.py::test_close_kinks_are_found[0.002] - Va...
+== K4_kink_cap_unflagged: exit 0
+== N1_node_check_no_edges: exit 1
+    FAILED tests/test_oracle_hardening.py::test_missed_kink_next_to_a_panel_edge_is_flagged
+== Z1_no_zones: exit 1
+    FAILED tests/test_oracle_hardening.py::test_narrow_peak_is_resolved_or_flagged[0.06-1000000.0]
+    FAILED tests/test_oracle_hardening.py::test_narrow_peak_is_resolved_or_flagged[0.0137-1000000.0]
+    FAILED tests/test_oracle_hardening.py::test_narrow_peak_is_resolved_or_flagged[0.03-8192.0]
+    FAILED tests/test_oracle_hardening.py::test_narrow_peak_is_resolved_or_flagged[0.03-1000000.0]
+    FAILED tests/test_oracle_hardening.py::test_sharp_step_is_resolved[1000.0-gaussian]
+    FAILED tests/test_oracle_hardening.py::test_sharp_step_is_resolved[1000.0-laplace]
+    FAILED tests/test_oracle_hardening.py::test_sharp_step_is_resolved[1000000.0-gaussian]
+    FAILED tests/test_oracle_hardening.py::test_sharp_step_is_resolved[1000000.0-laplace]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-5e-05--0.3]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.07-3e-05--0.377]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-1e-05-0.1234]
+    FAILED tests/test_oracle_hardening.py::test_three_roots_in_one_cell_are_found[0.2-0.0001-0.0]
+    FAILED tests/test_oracle_hardening.py::test_pathological_row_does_not_pad_the_batch
+== Z2_zone_cap_unflagged: exit 0
+== R1_variation_tv_only: exit 0
+== R3_fast_path_R0: exit 0
+== R4_fast_path_always: exit 1
+    FAILED tests/test_oracle_hardening.py::test_dominant_peak_outside_the_hull_is_found
+== R5_depth_cap_unflagged: exit 0

@@ -1,0 +1,13 @@
+pool-000: before 0.391s after 0.375s ratio 0.959
+pool-002: before 0.469s after 0.484s ratio 1.032
+pool-003: before 1.172s after 0.797s ratio 0.680
+pool-004: before 0.281s after 0.266s ratio 0.947
+pool-006: before 0.844s after 0.875s ratio 1.037
+pool-007: before 3.375s after 2.188s ratio 0.648
+pool-008: before 0.266s after 0.281s ratio 1.056
+pool-009: before 0.703s after 0.734s ratio 1.044
+pool-010: before 0.625s after 0.609s ratio 0.974
+pool-013: before 1.141s after 0.781s ratio 0.684
+pool-029: before 1.359s after 1.422s ratio 1.046
+pool-035: before 1.391s after 1.422s ratio 1.022
+max|dP| after vs before 9.992007221626409e-16 max err after 6.661338147750939e-16

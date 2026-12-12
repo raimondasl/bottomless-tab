@@ -1,0 +1,175 @@
+{
+ "experiment": "admission",
+ "run_id": "admission-20261002",
+ "milestone": "M0",
+ "seed_key": "master",
+ "git_commit": "70b6834a2808b694110687053589ab4552b0e7a7",
+ "git_dirty": false,
+ "prereg_version": null,
+ "docker_image": null,
+ "run_location": "host (library models only)",
+ "params": {
+  "n_max": 48,
+  "n_train": 3000,
+  "n_test_inputs": 20000,
+  "n_val_for_se": 2000,
+  "quotas": {
+   "two_step": 6,
+   "one_step_spline": 2,
+   "one_step_poly2": 2,
+   "one_step_boosting": 2
+  },
+  "cycle": [
+   "skew_interact",
+   "additive",
+   "warp_interact",
+   "interactions",
+   "skew_interact",
+   "regime",
+   "warp_interact",
+   "additive",
+   "skew_interact",
+   "interactions",
+   "warp_interact",
+   "regime"
+  ],
+  "design_versions": {
+   "additive": "0.4.0",
+   "interactions": "0.4",
+   "regime": "4",
+   "skew_interact": "3",
+   "warp_interact": "0.6"
+  }
+ },
+ "statistics": "evaluate_candidate_v3 (fixed grid + combined recipes; conservative vs TPE)",
+ "admission_rule": "rule 1 >= 5 paired SE at n_val = 2,000 and default LightGBM, RF, MLP each close <= 0.6",
+ "environment": {
+  "packages": {
+   "python": "3.12.13",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.9.1",
+   "lightgbm": "4.7.0",
+   "optuna": "5.0.0",
+   "threadpoolctl": "3.7.0"
+  },
+  "threadpool": [
+   {
+    "internal_api": "openblas",
+    "version": "0.3.34.106.0",
+    "architecture": "Haswell",
+    "num_threads": 1
+   },
+   {
+    "internal_api": "openblas",
+    "version": "0.3.31.dev",
+    "architecture": "Haswell",
+    "num_threads": 1
+   },
+   {
+    "internal_api": "openmp",
+    "version": null,
+    "architecture": null,
+    "num_threads": 1
+   }
+  ],
+  "threads": 1
+ },
+ "started_utc": "2026-10-03T00:57:50.106656+00:00",
+ "exit_reason": "completed",
+ "finished_utc": "2026-10-03T01:06:36.203701+00:00",
+ "wall_seconds": 526.1,
+ "counts": {
+  "two_step": 6,
+  "one_step_spline": 2,
+  "one_step_poly2": 2,
+  "one_step_boosting": 2
+ },
+ "quotas_met": true,
+ "admitted": [
+  {
+   "id": "pool-000",
+   "family": "skew_interact",
+   "climb_type": "two_step",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-002",
+   "family": "warp_interact",
+   "climb_type": "two_step",
+   "card_hash": "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-003",
+   "family": "interactions",
+   "climb_type": "one_step_poly2",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39",
+   "measured_climb": "one_step"
+  },
+  {
+   "id": "pool-004",
+   "family": "skew_interact",
+   "climb_type": "two_step",
+   "card_hash": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-006",
+   "family": "warp_interact",
+   "climb_type": "two_step",
+   "card_hash": "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-007",
+   "family": "additive",
+   "climb_type": "one_step_spline",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a",
+   "measured_climb": "one_step"
+  },
+  {
+   "id": "pool-008",
+   "family": "skew_interact",
+   "climb_type": "two_step",
+   "card_hash": "37cd9353638a968cf335e00c9ba664b9d1076508d216fbbccc273433f64fce5c",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-009",
+   "family": "interactions",
+   "climb_type": "one_step_poly2",
+   "card_hash": "a6ac9be3c7af495d2b9c9df69ca7ef2e261d251c5172be92556949cd1ee39fd0",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-010",
+   "family": "warp_interact",
+   "climb_type": "two_step",
+   "card_hash": "cc0719b61bcdba0117e850bb20697089e706dd09cb7e74e692d60683d066eb3f",
+   "measured_climb": "two_step"
+  },
+  {
+   "id": "pool-013",
+   "family": "additive",
+   "climb_type": "one_step_spline",
+   "card_hash": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de",
+   "measured_climb": "one_step"
+  },
+  {
+   "id": "pool-029",
+   "family": "regime",
+   "climb_type": "one_step_boosting",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+   "measured_climb": "one_step"
+  },
+  {
+   "id": "pool-035",
+   "family": "regime",
+   "climb_type": "one_step_boosting",
+   "card_hash": "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c",
+   "measured_climb": "one_step"
+  }
+ ]
+}

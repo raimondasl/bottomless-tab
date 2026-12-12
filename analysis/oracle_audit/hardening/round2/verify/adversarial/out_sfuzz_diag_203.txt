@@ -1,0 +1,11 @@
+target noise Noise(family='laplace', sd=0.354134183086922, nu=None) mu -0.265398969809491 thresholds [-0.3408897045834358, 2.068890915160798]
+child 3: mlp noise Noise(family='laplace', sd=0.514738769793315, nu=None) value -4.84132; unit centres [-2.044926, 0.717856, -1.029533] |W| [108364.71629633705, 2126.8951157043675, 10037.107717553281] params {'W': [[108364.7163, -2126.8951, 10037.1077], [-0.0997, -0.5514, -1.512]], 'c': [221597.8447, 1527.0012, 10334.0687], 'v': [-3.8957, -0.0118, -0.8809]} scale 1.0
+child 4: product noise Noise(family='gaussian', sd=1.822677690435649, nu=None) value -53.0674; unit centres [] |W| [] params {'w': [2.2768, -1.7752], 'b': -0.5914} scale 1.0
+production [0.87723691 0.         0.12276309] err 3.164490891549576e-11 truth [9.99973001e-001 4.51593999e-146 2.69986018e-005] |dP| 0.12273609248804829
+[lo,hi]=[-9.760622,16.241681] m=-58.416 refined edges 17 flagged False
+kinks [] flag False; zone edges 53 flag False
+  panels=256: P=[0.87723691 0.         0.12276309] err=3.6e-14 |dP| vs truth 1.2e-01
+  cell_nats=0.1,panel_tv=0.5: P=[0.87723691 0.         0.12276309] err=3.6e-14 |dP| vs truth 1.2e-01
+  unit_width=0.5,unit_nats=1e-16: P=[0.87723691 0.         0.12276309] err=3.2e-11 |dP| vs truth 1.2e-01
+  tol=1e-14,max_panels=8192: P=[0.87723691 0.         0.12276309] err=3.6e-14 |dP| vs truth 1.2e-01
+EXIT 0 after 3 s

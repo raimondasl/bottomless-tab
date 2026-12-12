@@ -1,0 +1,17 @@
+{
+ "unit": "texts",
+ "part": "h285",
+ "values": {
+  "C43.gain_pts": 0.10205817319999999,
+  "C44.gain_pts": 7.8250863061,
+  "C85.export_trunc": "none",
+  "C91.agree": "true",
+  "C91.lines": 30
+ },
+ "notes": {
+  "C85.export_trunc": "truncated lines per run: m2-f1-grid 0, m3-real-greedy 0",
+  "C91.agree": "cross-check 4N.keys_in_order: no",
+  "C91.lines": "cross-check 4N.keys_in_order: no"
+ },
+ "not_computed": {}
+}

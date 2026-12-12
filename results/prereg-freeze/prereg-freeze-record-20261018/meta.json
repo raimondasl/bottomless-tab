@@ -1,0 +1,60 @@
+{
+ "experiment": "prereg-freeze",
+ "run_id": "prereg-freeze-record-20261018",
+ "script": "analysis/prereg_freeze_record.py",
+ "command": "uv run python -m analysis.prereg_freeze_record --run-id prereg-freeze-record-20261018",
+ "git_commit": "42b96cf985437c3c4f1bc4de07dfbc6ede999d65",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "code_commit": "fa669f026c5f17e903ceb2043462ace73833a013",
+ "prereg_version": null,
+ "prereg_note": "PREREG.md is not frozen yet; this record lists what its freeze commit records (PREREG.md on m1/prereg-draft at f3620ae (approved by the researcher on 2026-10-18): section 5.4 'The template version', section 7.2 'The rules freeze as implemented', section 8 'The analysis code freezes by hash')",
+ "started_utc": "2026-10-18T06:34:55.828986+00:00",
+ "finished_utc": "2026-10-18T06:35:04.279726+00:00",
+ "exit_reason": "done",
+ "python": "3.12.15",
+ "host_packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "optuna": "5.0.0",
+  "pandas": null
+ },
+ "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378",
+ "image_id_pinned": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "docker_used": false,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "cpu_core_hours": null,
+ "raw_log": null,
+ "loop_records_read": false,
+ "private_read_by_design": false,
+ "bll_machine_for_this_process": "n100",
+ "outputs_sha256": {
+  "record.json": "9da1e8a06b48ac12216d8c951b71c086ec876a0285a90e6ffb42b42266d191c2",
+  "settings.json": "f38a0b632cf53c5f45cc843470bba8f2e24a86a43a4d69daeffb6b044f1dffa6",
+  "summary.md": "615d4b9529b10c5f44c520435a51c8496fbf46f1af61bc166a2a2ef052326dfb"
+ },
+ "redteam_records_at_this_hash": [
+  {
+   "run_id": "redteam-20261014-h285",
+   "machine": "h285",
+   "passed": true,
+   "real_engine": true,
+   "image_approved": true,
+   "clean_tree": true,
+   "git_commit": "15f65fc3ef91c58615f8ab197dcf1364ab8e7266"
+  },
+  {
+   "run_id": "redteam-20261014-loops",
+   "machine": "n100",
+   "passed": true,
+   "real_engine": true,
+   "image_approved": true,
+   "clean_tree": true,
+   "git_commit": "248618670d3aa44a47011a766fac32ef6e7c8ddf"
+  }
+ ]
+}

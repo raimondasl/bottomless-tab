@@ -1,0 +1,28 @@
+# The TabICL family-fit anchor's own environment (PREREG section 5.1, "The anchor is TabICL", approved 2026-10-15).
+#
+# - Host only, never in the sandbox; separate from the main project's uv.lock, so the sandbox image, HOST_PACKAGES
+#   and every hash stay unchanged. Only anchor/fit_predict.py runs here; anchor/run_anchor.py (seeds, oracle P,
+#   scoring) runs in the main environment and never imports tabicl or torch.
+# - The pins are PREREG's: tabicl 2.2.0 and its dependencies from PyPI (about 199 MB of wheels), with torch 2.14.1
+#   (CPU) and huggingface-hub 1.33.0. The checkpoint (tabicl-classifier-v2-20260212.ckpt from jingang/TabICL at revision
+#   4dcd344ece2c00be9e831fdd35bed57b5ad83e19, sha256 bdc7dbd5..., 110 MB) is a separate local file whose sha256
+#   anchor/fit_predict.py checks before every use.
+# - NOT INSTALLED. Locking or syncing this project downloads packages, and the checkpoint is a download too: both
+#   need the researcher's yes. After that yes, from the repo root (the N100 needs the exact patch version):
+#       uv venv --python 3.12.15 anchor/.venv
+#       uv lock --project anchor        (commit anchor/uv.lock)
+#       uv sync --project anchor --locked
+#   and the driver calls this environment with `uv run --project anchor --no-sync`, so a run never installs anything.
+[project]
+name = "bottomless-anchor"
+version = "0.0.1"
+description = "Host-only environment for the TabICL family-fit anchor (PREREG section 5.1); not the sandbox, not uv.lock"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "tabicl==2.2.0",
+    "torch==2.14.1",
+    "huggingface-hub==1.33.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,2183 @@
+{
+ "api": {
+  "api_pause_wait_seconds": 27000.0,
+  "api_pauses": 45,
+  "api_pauses_by_hour": {
+   "2026-10-21 13:00Z": {
+    "api": 1
+   },
+   "2026-10-21 14:00Z": {
+    "api": 10
+   },
+   "2026-10-21 15:00Z": {
+    "api": 12
+   },
+   "2026-10-21 16:00Z": {
+    "api": 17
+   },
+   "2026-10-21 17:00Z": {
+    "api": 5
+   }
+  },
+  "api_pauses_by_loop": {
+   "pilot-pool-000-d0-n200-F0-D1-K100-luna-flex": 6,
+   "pilot-pool-000-d0-n200-F3-D1-K100-luna-flex": 2,
+   "pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex": 1,
+   "pilot-pool-003-d0-n200-F0-D1-K100-luna-flex": 6,
+   "pilot-pool-003-d0-n200-F3-D1-K100-luna-flex": 3,
+   "pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex": 6,
+   "pilot-pool-007-d0-n200-F0-D1-K100-luna-flex": 5,
+   "pilot-pool-007-d0-n200-F3-D1-K100-luna-flex": 6,
+   "pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex": 2,
+   "pilot-pool-029-d0-n200-F0-D1-K100-luna-flex": 3,
+   "pilot-pool-029-d0-n200-F3-D1-K100-luna-flex": 3,
+   "pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex": 2
+  },
+  "api_pauses_by_reason": {
+   "api": 45
+  },
+  "costs_rows_events": 14,
+  "events_by_name": {
+   "api_pause": 45,
+   "costs_rows": 12,
+   "paid_start": 2,
+   "starter_ref_pair": 4,
+   "stream": 4
+  }
+ },
+ "experiment": "m2-pilot-ops",
+ "fields": {
+  "costs_csv": [
+   "timestamp_utc",
+   "run_id",
+   "milestone",
+   "experiment",
+   "arm",
+   "instance_id",
+   "n_val",
+   "draw",
+   "model_requested",
+   "model_returned",
+   "provider",
+   "service_tier",
+   "reasoning_effort",
+   "n_calls",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd_list",
+   "cost_usd_billed_est",
+   "price_source_date",
+   "cpu_core_hours",
+   "git_commit",
+   "notes"
+  ],
+  "error": [
+   "utc",
+   "where",
+   "kind (exception type name)"
+  ],
+  "event": [
+   "utc",
+   "event",
+   "loop_id",
+   "a",
+   "reason",
+   "wait_s",
+   "rows",
+   "loops"
+  ],
+  "ledger": [
+   "type",
+   "utc",
+   "run_id",
+   "milestone",
+   "call_id",
+   "loop_id",
+   "a",
+   "try",
+   "source",
+   "provider",
+   "model_requested",
+   "model_returned",
+   "tier_requested",
+   "service_tier",
+   "served_tier",
+   "reasoning_effort",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd",
+   "cost_usd_list",
+   "finish_reason",
+   "seconds",
+   "problem",
+   "error_kind",
+   "status",
+   "tier_mismatch",
+   "batch_id",
+   "call_ids"
+  ],
+  "loop_json": [
+   "loop_id",
+   "exit_reason",
+   "done",
+   "truncated",
+   "K_reached",
+   "attempts",
+   "valid",
+   "failures",
+   "cpu_seconds",
+   "llm_cost_usd",
+   "tier_mismatches",
+   "updated_utc"
+  ],
+  "meta_final": [
+   "exit_reason",
+   "first_utc",
+   "last_utc",
+   "loops_done",
+   "loops_pending",
+   "loops_truncated",
+   "cost_usd",
+   "ledger_cost_usd",
+   "cpu_core_hours",
+   "models_returned",
+   "tier_mismatches",
+   "sandbox_checks_pending"
+  ],
+  "meta_session": [
+   "started_utc",
+   "ended_utc",
+   "exit_reason",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "meta_start": [
+   "run_id",
+   "experiment",
+   "created_utc",
+   "git_commit",
+   "git_dirty_tracked",
+   "prereg_version"
+  ],
+  "proposer": [
+   "label",
+   "kind",
+   "provider",
+   "model",
+   "tier",
+   "reasoning_effort",
+   "max_tokens"
+  ],
+  "record": [
+   "run_id",
+   "loop_id",
+   "a",
+   "status",
+   "failure_stage",
+   "failure_kind",
+   "finish_reason",
+   "truncated_reply",
+   "tries",
+   "model_returned",
+   "service_tier",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "llm_cost_usd",
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "launch_retries",
+   "oom_killed",
+   "created_utc",
+   "committed_utc"
+  ],
+  "session": [
+   "type",
+   "utc",
+   "run_id",
+   "exit_reason",
+   "loops_done",
+   "loops_pending",
+   "loops_failed",
+   "cpu_core_hours",
+   "cpu_core_hours_session",
+   "spend_usd_before",
+   "spend_usd_after",
+   "calls_added",
+   "worst_cases_added",
+   "pending_committed",
+   "rows_appended",
+   "where",
+   "error",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "spec": [
+   "experiment",
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K",
+   "max_attempts",
+   "machine"
+  ],
+  "status": [
+   "written_utc",
+   "pid",
+   "created"
+  ],
+  "timing": [
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "attempt_wall_seconds"
+  ],
+  "tokens": [
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens"
+  ]
+ },
+ "generated_utc": "2026-10-21T20:23:29.779677+00:00",
+ "groups": [
+  {
+   "K_reached": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "attempts": 411,
+   "attempts_retried": 126,
+   "cached_input_tokens": 957176,
+   "calls": 411,
+   "cost_per_attempt_usd": 0.0006841665875912408,
+   "cost_per_loop_usd": 0.070298116875,
+   "cost_usd_billed_est": 0.2811924675,
+   "cost_usd_list": 0.2811924675,
+   "costs_rows": 4,
+   "cpu_hours": 6.990622788888593,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosures": [
+    "D1"
+   ],
+   "done": 4,
+   "exit_reasons": {
+    "done": 4
+   },
+   "failed": 11,
+   "failed_by_kind": {
+    "predict_error": 2,
+    "predict_timeout": 7,
+    "train_error": 2
+   },
+   "failed_by_stage": {
+    "predict": 9,
+    "train": 2
+   },
+   "group": "F0 n=200",
+   "input_tokens": 1423340,
+   "loop_span_hours": {
+    "median": 4.970483627083333,
+    "n": 4,
+    "p95": 5.958961519013889,
+    "sum": 20.41032170861111
+   },
+   "loops": 4,
+   "output_tokens": 989147,
+   "reasoning_tokens": 472775,
+   "timing": {
+    "api_seconds": {
+     "median": 53.328840799978934,
+     "n": 411,
+     "p95": 101.74158039997565,
+     "sum": 22816.63612199988
+    },
+    "attempt_wall_seconds": {
+     "median": 128.26492,
+     "n": 411,
+     "p95": 257.23103100000003,
+     "sum": 57171.092754
+    },
+    "cpu_seconds": {
+     "median": 59.303165899938904,
+     "n": 411,
+     "p95": 137.90207794998423,
+     "sum": 25166.242039998935
+    },
+    "cv_seconds_used": {
+     "median": 5.817574099986814,
+     "n": 405,
+     "p95": 60.00495863998074,
+     "sum": 5839.558690099104
+    },
+    "predict_seconds": {
+     "median": 35.27286050003022,
+     "n": 409,
+     "p95": 86.02113604003098,
+     "sum": 16620.660856000322
+    },
+    "slot_wait_seconds": {
+     "median": 0.0,
+     "n": 411,
+     "p95": 8.570000000006985,
+     "sum": 565.471999999776
+    },
+    "train_seconds": {
+     "median": 3.081079200026579,
+     "n": 411,
+     "p95": 17.60005664997152,
+     "sum": 2110.2011782996706
+    }
+   },
+   "tries": 837,
+   "truncated": 0,
+   "valid": 400,
+   "worst_case_rows": 0
+  },
+  {
+   "K_reached": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "attempts": 441,
+   "attempts_retried": 129,
+   "cached_input_tokens": 1119781,
+   "calls": 442,
+   "cost_per_attempt_usd": 0.000880837993197279,
+   "cost_per_loop_usd": 0.09711238875,
+   "cost_usd_billed_est": 0.388449555,
+   "cost_usd_list": 0.388449555,
+   "costs_rows": 5,
+   "cpu_hours": 6.042627429444224,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosures": [
+    "D2"
+   ],
+   "done": 4,
+   "exit_reasons": {
+    "done": 4
+   },
+   "failed": 41,
+   "failed_by_kind": {
+    "invalid_proba": 1,
+    "predict_error": 4,
+    "predict_timeout": 16,
+    "syntax_error": 13,
+    "train_error": 7
+   },
+   "failed_by_stage": {
+    "predict": 21,
+    "reply": 13,
+    "train": 7
+   },
+   "group": "F1 n=2,000",
+   "input_tokens": 1803324,
+   "loop_span_hours": {
+    "median": 4.852266792916668,
+    "n": 4,
+    "p95": 5.183260612708333,
+    "sum": 19.30876818277778
+   },
+   "loops": 4,
+   "output_tokens": 1320609,
+   "reasoning_tokens": 524518,
+   "timing": {
+    "api_seconds": {
+     "median": 71.73889869998675,
+     "n": 441,
+     "p95": 127.31888820003951,
+     "sum": 32667.479025099252
+    },
+    "attempt_wall_seconds": {
+     "median": 133.457095,
+     "n": 441,
+     "p95": 224.515735,
+     "sum": 60677.716998
+    },
+    "cpu_seconds": {
+     "median": 39.09186280000722,
+     "n": 441,
+     "p95": 98.80995560006704,
+     "sum": 21753.458745999204
+    },
+    "cv_seconds_used": {
+     "median": null,
+     "n": 0,
+     "p95": null,
+     "sum": 0.0
+    },
+    "predict_seconds": {
+     "median": 38.78743530000793,
+     "n": 421,
+     "p95": 90.96736349997809,
+     "sum": 18549.745403799054
+    },
+    "slot_wait_seconds": {
+     "median": 0.0,
+     "n": 428,
+     "p95": 8.384600000001955,
+     "sum": 532.1380000001518
+    },
+    "train_seconds": {
+     "median": 5.7938294999767095,
+     "n": 428,
+     "p95": 11.338046930008566,
+     "sum": 2593.3403938003466
+    }
+   },
+   "tries": 766,
+   "truncated": 0,
+   "valid": 400,
+   "worst_case_rows": 1
+  },
+  {
+   "K_reached": [
+    100,
+    100,
+    100,
+    100
+   ],
+   "attempts": 418,
+   "attempts_retried": 141,
+   "cached_input_tokens": 1135588,
+   "calls": 419,
+   "cost_per_attempt_usd": 0.001081033678229665,
+   "cost_per_loop_usd": 0.112968019375,
+   "cost_usd_billed_est": 0.4518720775,
+   "cost_usd_list": 0.4518720775,
+   "costs_rows": 5,
+   "cpu_hours": 4.51140246841607,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosures": [
+    "D1"
+   ],
+   "done": 4,
+   "exit_reasons": {
+    "done": 4
+   },
+   "failed": 18,
+   "failed_by_kind": {
+    "predict_timeout": 5,
+    "train_error": 13
+   },
+   "failed_by_stage": {
+    "predict": 5,
+    "train": 13
+   },
+   "group": "F3 n=200",
+   "input_tokens": 1919679,
+   "loop_span_hours": {
+    "median": 4.9597237,
+    "n": 4,
+    "p95": 5.479136390027778,
+    "sum": 19.270192537222222
+   },
+   "loops": 4,
+   "output_tokens": 1547153,
+   "reasoning_tokens": 599794,
+   "timing": {
+    "api_seconds": {
+     "median": 78.15765435001231,
+     "n": 418,
+     "p95": 142.45142614501526,
+     "sum": 32534.088106098527
+    },
+    "attempt_wall_seconds": {
+     "median": 130.7546805,
+     "n": 418,
+     "p95": 258.45619504999996,
+     "sum": 58478.09818
+    },
+    "cpu_seconds": {
+     "median": 28.070570800016867,
+     "n": 418,
+     "p95": 94.54542500500101,
+     "sum": 16241.048886297853
+    },
+    "cv_seconds_used": {
+     "median": null,
+     "n": 0,
+     "p95": null,
+     "sum": 0.0
+    },
+    "predict_seconds": {
+     "median": 18.33851610001875,
+     "n": 405,
+     "p95": 80.43616879999169,
+     "sum": 11965.495575398789
+    },
+    "slot_wait_seconds": {
+     "median": 0.0,
+     "n": 418,
+     "p95": 10.759249999979502,
+     "sum": 707.087999999756
+    },
+    "train_seconds": {
+     "median": 7.464185399992857,
+     "n": 418,
+     "p95": 21.866782690022955,
+     "sum": 3850.252269599703
+    }
+   },
+   "tries": 850,
+   "truncated": 0,
+   "valid": 400,
+   "worst_case_rows": 1
+  }
+ ],
+ "headline": {
+  "api_pauses": 45,
+  "api_pauses_by_reason": {
+   "api": 45
+  },
+  "attempts": 1270,
+  "attempts_retried": 396,
+  "completed_calls": 1270,
+  "cost_per_attempt_usd": 0.000883081968503937,
+  "cost_per_loop_usd": 0.09345950833333333,
+  "costs": {
+   "batches": 12,
+   "cached_input_tokens": 3212545,
+   "calls": 1272,
+   "cost_usd_billed_est": 1.1215141,
+   "cost_usd_list": 1.1215141,
+   "cpu_core_hours": 17.544652686748886,
+   "input_tokens": 5146343,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "output_tokens": 3856909,
+   "reasoning_tokens": 1597087,
+   "rows": 14,
+   "service_tiers": {
+    "default": 2,
+    "flex": 12
+   },
+   "spend_usd": 1.1215141,
+   "worst_case_calls": 2,
+   "worst_case_rows": 2
+  },
+  "cpu_hours": 17.544652686748886,
+  "cut_replies": 0,
+  "cut_replies_code_complete": 0,
+  "cut_replies_failed": 0,
+  "exit_reasons": {
+   "done": 12
+  },
+  "failed": 70,
+  "failed_by_error_kind": {
+   "rate_limited": 1181
+  },
+  "failed_by_kind": {
+   "invalid_proba": 1,
+   "predict_error": 6,
+   "predict_timeout": 28,
+   "syntax_error": 13,
+   "train_error": 22
+  },
+  "failed_by_stage": {
+   "predict": 35,
+   "reply": 13,
+   "train": 22
+  },
+  "failed_tries": 1181,
+  "logging_notes": 2,
+  "logging_problems": 0,
+  "loops": 12,
+  "loops_done": 12,
+  "loops_truncated": 0,
+  "loops_without_loop_json": 0,
+  "meta_final": {
+   "cost_usd": 1.1215141000000002,
+   "cpu_core_hours": 17.544652686748886,
+   "exit_reason": "done",
+   "ledger_cost_usd": 1.1215141,
+   "loops_done": 12,
+   "loops_pending": 0,
+   "loops_truncated": 0,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "sandbox_checks_pending": [],
+   "tier_mismatches": 0,
+   "tokens": {
+    "input_tokens": 5146343,
+    "output_tokens": 3856909,
+    "reasoning_tokens": 1597087
+   }
+  },
+  "records_llm_cost_usd": 1.1215141,
+  "session_wall_hours": 6.133673111944445,
+  "sessions": 1,
+  "sessions_with_exit_line": 1,
+  "tries": 2453,
+  "unknown_cost_calls": 2,
+  "valid": 1200
+ },
+ "integrity": {
+  "costs_batches_incomplete": [],
+  "costs_batches_split": [
+   {
+    "batch_id": "b447a7afa06e4",
+    "differ_by": [
+     "service_tier"
+    ],
+    "loop_id": "pilot-pool-007-d0-n200-F3-D1-K100-luna-flex",
+    "rows": 2,
+    "rows_detail": [
+     {
+      "cost_usd_billed_est": 0.1177028825,
+      "n_calls": 105,
+      "service_tier": "flex",
+      "why": "billed = list (no provider cost)"
+     },
+     {
+      "cost_usd_billed_est": 0.010415875,
+      "n_calls": 1,
+      "service_tier": "default",
+      "why": "1 worst-case (cost unknown; reconcile with the provider's usage page); billed = list (no provider cost)"
+     }
+    ]
+   },
+   {
+    "batch_id": "b55a6c86ab728",
+    "differ_by": [
+     "service_tier"
+    ],
+    "loop_id": "pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex",
+    "rows": 2,
+    "rows_detail": [
+     {
+      "cost_usd_billed_est": 0.1292144,
+      "n_calls": 119,
+      "service_tier": "flex",
+      "why": "billed = list (no provider cost)"
+     },
+     {
+      "cost_usd_billed_est": 0.0099935,
+      "n_calls": 1,
+      "service_tier": "default",
+      "why": "1 worst-case (cost unknown; reconcile with the provider's usage page); billed = list (no provider cost)"
+     }
+    ]
+   }
+  ],
+  "costs_batches_unknown_to_ledger": [],
+  "costs_calls_vs_ledger_billed_in_batches": {
+   "costs_csv": 1272,
+   "ledger": 1272
+  },
+  "costs_rows_events_vs_rows": {
+   "costs_csv": 14,
+   "events": 14
+  },
+  "costs_rows_mapped_via": {
+   "ledger batch": 14
+  },
+  "costs_rows_unmapped_or_other_loop": [],
+  "costs_rows_without_batch_token": 0,
+  "costs_tokens_vs_ledger": {
+   "cached_input_tokens": {
+    "costs_csv": 3212545,
+    "ledger": 3212545
+   },
+   "input_tokens": {
+    "costs_csv": 5146343,
+    "ledger": 5146343
+   },
+   "output_tokens": {
+    "costs_csv": 3856909,
+    "ledger": 3856909
+   },
+   "reasoning_tokens": {
+    "costs_csv": 1597087,
+    "ledger": 1597087
+   }
+  },
+  "damaged_lines": 0,
+  "duplicate_a": {},
+  "errors_jsonl": {
+   "entries": 0,
+   "first": [],
+   "kinds": {}
+  },
+  "exit_lines_without_start": 0,
+  "files": {
+   "costs.csv": {
+    "present": true,
+    "rows_of_run": 14,
+    "torn_last_line": 0
+   },
+   "errors.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 0,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "events.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 67,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "ledger.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 2478,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-000-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 102,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-000-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 108,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 120,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-003-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 104,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-003-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 106,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 104,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-007-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 106,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-007-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 106,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 113,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-029-d0-n200-F0-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 103,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-029-d0-n200-F3-D1-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 102,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 108,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "sessions.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 4,
+    "present": true,
+    "torn_last_line": 0
+   }
+  },
+  "ledger_batches_committed_without_rows": [],
+  "ledger_batches_pending": [],
+  "ledger_billed_calls_in_no_batch": 0,
+  "ledger_billed_calls_in_no_batch_usd": 0,
+  "ledger_call_lines_duplicated": 0,
+  "loop_folders_not_in_partition": [],
+  "loop_folders_without_spec": [],
+  "loop_json_counts_differ": {},
+  "loop_json_other_loop_id": [],
+  "loops_without_loop_json": [],
+  "missing_a": {},
+  "notes": [
+   "costs batch b447a7afa06e4 (pilot-pool-007-d0-n200-F3-D1-K100-luna-flex) is split into 2 rows, differing by service_tier: row 1 flex 105 call(s) [billed = list (no provider cost)]; row 2 default 1 call(s) [1 worst-case (cost unknown; reconcile with the provider's usage page); billed = list (no provider cost)]",
+   "costs batch b55a6c86ab728 (pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex) is split into 2 rows, differing by service_tier: row 1 flex 119 call(s) [billed = list (no provider cost)]; row 2 default 1 call(s) [1 worst-case (cost unknown; reconcile with the provider's usage page); billed = list (no provider cost)]"
+  ],
+  "partition_loops_without_folder": [],
+  "problems": [],
+  "records_other_loop_id": {},
+  "records_other_run_id": {},
+  "records_tries_vs_ledger_calls": {
+   "ledger": 2453,
+   "records": 2453
+  },
+  "session_error_lines": 0,
+  "sessions_without_exit_line": 0,
+  "status_json": {
+   "runner_alive_or_unknown": false,
+   "written_utc": "2026-10-21T19:51:21.212229+00:00"
+  },
+  "torn_last_lines": 0
+ },
+ "ledger": {
+  "cached_input_tokens": 3212545,
+  "call_lines_duplicated": 0,
+  "call_seconds": {
+   "median": 66.73978194998926,
+   "n": 1270,
+   "p95": 128.74272954500918,
+   "sum": 88018.20325319766
+  },
+  "completed_by_hour": {
+   "2026-10-21 13:00Z": 125,
+   "2026-10-21 14:00Z": 246,
+   "2026-10-21 15:00Z": 205,
+   "2026-10-21 16:00Z": 179,
+   "2026-10-21 17:00Z": 250,
+   "2026-10-21 18:00Z": 238,
+   "2026-10-21 19:00Z": 27
+  },
+  "completed_by_service_tier": {
+   "flex": 1270
+  },
+  "completed_calls": 1270,
+  "cost_usd": 1.1215141,
+  "failed_by_error_kind": {
+   "rate_limited": 1181
+  },
+  "failed_by_hour": {
+   "2026-10-21 13:00Z": {
+    "rate_limited": 32
+   },
+   "2026-10-21 14:00Z": {
+    "rate_limited": 331
+   },
+   "2026-10-21 15:00Z": {
+    "rate_limited": 318
+   },
+   "2026-10-21 16:00Z": {
+    "rate_limited": 287
+   },
+   "2026-10-21 17:00Z": {
+    "rate_limited": 213
+   }
+  },
+  "failed_by_http_status": {
+   "429": 1181
+  },
+  "failed_tries": 1181,
+  "finish_reasons": {
+   "stop": 1270
+  },
+  "header_milestone": "M2",
+  "input_tokens": 5146343,
+  "models_returned": [
+   "gpt-6-luna"
+  ],
+  "output_tokens": 3856909,
+  "per_loop": {
+   "pilot-pool-000-d0-n200-F0-D1-K100-luna-flex": {
+    "call": 101,
+    "call_failed": 102
+   },
+   "pilot-pool-000-d0-n200-F3-D1-K100-luna-flex": {
+    "call": 107,
+    "call_failed": 68
+   },
+   "pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex": {
+    "call": 119,
+    "call_failed": 68,
+    "call_unknown": 1
+   },
+   "pilot-pool-003-d0-n200-F0-D1-K100-luna-flex": {
+    "call": 103,
+    "call_failed": 126
+   },
+   "pilot-pool-003-d0-n200-F3-D1-K100-luna-flex": {
+    "call": 105,
+    "call_failed": 95
+   },
+   "pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex": {
+    "call": 103,
+    "call_failed": 119
+   },
+   "pilot-pool-007-d0-n200-F0-D1-K100-luna-flex": {
+    "call": 105,
+    "call_failed": 104
+   },
+   "pilot-pool-007-d0-n200-F3-D1-K100-luna-flex": {
+    "call": 105,
+    "call_failed": 124,
+    "call_unknown": 1
+   },
+   "pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex": {
+    "call": 112,
+    "call_failed": 79
+   },
+   "pilot-pool-029-d0-n200-F0-D1-K100-luna-flex": {
+    "call": 102,
+    "call_failed": 94
+   },
+   "pilot-pool-029-d0-n200-F3-D1-K100-luna-flex": {
+    "call": 101,
+    "call_failed": 144
+   },
+   "pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex": {
+    "call": 107,
+    "call_failed": 58
+   }
+  },
+  "problems": {},
+  "reasoning_tokens": 1597087,
+  "sources": {
+   "live": 2453
+  },
+  "tier_mismatches": 0,
+  "unknown_by_kind": {
+   "server": 2
+  },
+  "unknown_by_service_tier": {
+   "default": 2
+  },
+  "unknown_cost_calls": 2
+ },
+ "loops": [
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F0",
+   "attempts": 101,
+   "attempts_retried": 23,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 198477,
+    "calls": 101,
+    "cost_usd_billed_est": 0.04966866,
+    "cost_usd_list": 0.04966866,
+    "cpu_core_hours": 1.7918128713889099,
+    "input_tokens": 274982,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 175594,
+    "reasoning_tokens": 108766,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.04966866,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.7918128713889099,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 1,
+   "failed_by_kind": {
+    "predict_timeout": 1
+   },
+   "failed_by_stage": {
+    "predict": 1
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 1
+   },
+   "first_created_utc": "2026-10-21T13:43:31.621135+00:00",
+   "group": "F0 n=200",
+   "instance_id": "pool-000",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 102,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:40:42.969486+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-000-d0-n200-F0-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.04966866,
+   "service_tiers": {
+    "flex": 101
+   },
+   "span_hours": 4.953152319722222,
+   "tier_mismatches": 0,
+   "tries": 203,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F3",
+   "attempts": 107,
+   "attempts_retried": 28,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 290788,
+    "calls": 107,
+    "cost_usd_billed_est": 0.1437469275,
+    "cost_usd_list": 0.1437469275,
+    "cpu_core_hours": 1.3445584204442598,
+    "input_tokens": 574804,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 498184,
+    "reasoning_tokens": 169745,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.1437469275,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.3445584204442598,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 7,
+   "failed_by_kind": {
+    "predict_timeout": 2,
+    "train_error": 5
+   },
+   "failed_by_stage": {
+    "predict": 2,
+    "train": 5
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 2,
+    "train/train_error": 5
+   },
+   "first_created_utc": "2026-10-21T13:43:31.704547+00:00",
+   "group": "F3 n=200",
+   "instance_id": "pool-000",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 108,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:47:33.936755+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-000-d0-n200-F3-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 1,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.1437469275,
+   "service_tiers": {
+    "flex": 107
+   },
+   "span_hours": 5.067286724444445,
+   "tier_mismatches": 0,
+   "tries": 175,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 119,
+   "attempts_retried": 31,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 290485,
+    "calls": 120,
+    "cost_usd_billed_est": 0.1392079,
+    "cost_usd_list": 0.1392079,
+    "cpu_core_hours": 1.39681690611115,
+    "input_tokens": 527960,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 451697,
+    "reasoning_tokens": 172771,
+    "rows": 2,
+    "service_tiers": {
+     "default": 1,
+     "flex": 1
+    },
+    "spend_usd": 0.1392079,
+    "worst_case_calls": 1,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 1.39681690611115,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D2",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 19,
+   "failed_by_kind": {
+    "predict_timeout": 5,
+    "syntax_error": 13,
+    "train_error": 1
+   },
+   "failed_by_stage": {
+    "predict": 5,
+    "reply": 13,
+    "train": 1
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 5,
+    "reply/syntax_error": 13,
+    "train/train_error": 1
+   },
+   "first_created_utc": "2026-10-21T13:43:31.663700+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-000",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 120,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:49:38.423978+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-000-d0-n2000-F1-D2-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 1,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.1392079,
+   "service_tiers": {
+    "flex": 119
+   },
+   "span_hours": 5.101877855000001,
+   "tier_mismatches": 0,
+   "tries": 188,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F0",
+   "attempts": 103,
+   "attempts_retried": 32,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 227010,
+    "calls": 103,
+    "cost_usd_billed_est": 0.0806621875,
+    "cost_usd_list": 0.0806621875,
+    "cpu_core_hours": 1.2029779367220503,
+    "input_tokens": 359262,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 285061,
+    "reasoning_tokens": 127890,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.0806621875,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.2029779367220503,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 3,
+   "failed_by_kind": {
+    "predict_error": 1,
+    "predict_timeout": 2
+   },
+   "failed_by_stage": {
+    "predict": 3
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_error": 1,
+    "predict/predict_timeout": 2
+   },
+   "first_created_utc": "2026-10-21T13:43:31.427226+00:00",
+   "group": "F0 n=200",
+   "instance_id": "pool-003",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 104,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:42:47.560990+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-003-d0-n200-F0-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.08066218750000001,
+   "service_tiers": {
+    "flex": 103
+   },
+   "span_hours": 4.987814934444444,
+   "tier_mismatches": 0,
+   "tries": 229,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F3",
+   "attempts": 105,
+   "attempts_retried": 36,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 268535,
+    "calls": 105,
+    "cost_usd_billed_est": 0.113441925,
+    "cost_usd_list": 0.113441925,
+    "cpu_core_hours": 1.0266371263054477,
+    "input_tokens": 467634,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 398638,
+    "reasoning_tokens": 156919,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.113441925,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.0266371263054477,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 5,
+   "failed_by_kind": {
+    "predict_timeout": 3,
+    "train_error": 2
+   },
+   "failed_by_stage": {
+    "predict": 3,
+    "train": 2
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 3,
+    "train/train_error": 2
+   },
+   "first_created_utc": "2026-10-21T13:43:31.326254+00:00",
+   "group": "F3 n=200",
+   "instance_id": "pool-003",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 106,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:34:39.104686+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-003-d0-n200-F3-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.113441925,
+   "service_tiers": {
+    "flex": 105
+   },
+   "span_hours": 4.852160675555555,
+   "tier_mismatches": 0,
+   "tries": 200,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 103,
+   "attempts_retried": 37,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 240953,
+    "calls": 103,
+    "cost_usd_billed_est": 0.061650965,
+    "cost_usd_list": 0.061650965,
+    "cpu_core_hours": 1.3258148132222414,
+    "input_tokens": 346010,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 215536,
+    "reasoning_tokens": 79583,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.061650965,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.3258148132222414,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D2",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 3,
+   "failed_by_kind": {
+    "invalid_proba": 1,
+    "predict_timeout": 2
+   },
+   "failed_by_stage": {
+    "predict": 3
+   },
+   "failed_by_stage_kind": {
+    "predict/invalid_proba": 1,
+    "predict/predict_timeout": 2
+   },
+   "first_created_utc": "2026-10-21T13:43:31.484629+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-003",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 104,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:19:41.045260+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D2-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.061650965,
+   "service_tiers": {
+    "flex": 103
+   },
+   "span_hours": 4.602655730833334,
+   "tier_mismatches": 0,
+   "tries": 222,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F0",
+   "attempts": 105,
+   "attempts_retried": 30,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 256550,
+    "calls": 105,
+    "cost_usd_billed_est": 0.08904575,
+    "cost_usd_list": 0.08904575,
+    "cpu_core_hours": 2.642349709833199,
+    "input_tokens": 417017,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 310951,
+    "reasoning_tokens": 149899,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.08904575,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 2.642349709833199,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 5,
+   "failed_by_kind": {
+    "predict_timeout": 3,
+    "train_error": 2
+   },
+   "failed_by_stage": {
+    "predict": 3,
+    "train": 2
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 3,
+    "train/train_error": 2
+   },
+   "first_created_utc": "2026-10-21T13:43:31.957097+00:00",
+   "group": "F0 n=200",
+   "instance_id": "pool-007",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 106,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T19:51:21.182278+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-007-d0-n200-F0-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.08904574999999999,
+   "service_tiers": {
+    "flex": 105
+   },
+   "span_hours": 6.130340328055556,
+   "tier_mismatches": 0,
+   "tries": 209,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F3",
+   "attempts": 105,
+   "attempts_retried": 33,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 309864,
+    "calls": 106,
+    "cost_usd_billed_est": 0.12811875749999999,
+    "cost_usd_list": 0.12811875749999999,
+    "cpu_core_hours": 1.513043432861062,
+    "input_tokens": 534576,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 408452,
+    "reasoning_tokens": 139865,
+    "rows": 2,
+    "service_tiers": {
+     "default": 1,
+     "flex": 1
+    },
+    "spend_usd": 0.12811875749999999,
+    "worst_case_calls": 1,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 1.513043432861062,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 5,
+   "failed_by_kind": {
+    "train_error": 5
+   },
+   "failed_by_stage": {
+    "train": 5
+   },
+   "failed_by_stage_kind": {
+    "train/train_error": 5
+   },
+   "first_created_utc": "2026-10-21T13:43:31.752052+00:00",
+   "group": "F3 n=200",
+   "instance_id": "pool-007",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 106,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T19:16:38.288726+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-007-d0-n200-F3-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.1281187575,
+   "service_tiers": {
+    "flex": 105
+   },
+   "span_hours": 5.5518157427777775,
+   "tier_mismatches": 0,
+   "tries": 230,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 112,
+   "attempts_retried": 32,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 320201,
+    "calls": 112,
+    "cost_usd_billed_est": 0.12126693,
+    "cost_usd_list": 0.12126693,
+    "cpu_core_hours": 1.4857628774446656,
+    "input_tokens": 540511,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 423603,
+    "reasoning_tokens": 168833,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.12126693,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.4857628774446656,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D2",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 12,
+   "failed_by_kind": {
+    "predict_error": 4,
+    "predict_timeout": 2,
+    "train_error": 6
+   },
+   "failed_by_stage": {
+    "predict": 6,
+    "train": 6
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_error": 4,
+    "predict/predict_timeout": 2,
+    "train/train_error": 6
+   },
+   "first_created_utc": "2026-10-21T13:43:31.782652+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-007",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 113,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:55:23.222845+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-007-d0-n2000-F1-D2-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.12126693,
+   "service_tiers": {
+    "flex": 112
+   },
+   "span_hours": 5.197622275833333,
+   "tier_mismatches": 0,
+   "tries": 191,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F0",
+   "attempts": 102,
+   "attempts_retried": 41,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 275139,
+    "calls": 102,
+    "cost_usd_billed_est": 0.06181587,
+    "cost_usd_list": 0.06181587,
+    "cpu_core_hours": 1.3534822709444334,
+    "input_tokens": 372079,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 217541,
+    "reasoning_tokens": 86220,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.06181587,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.3534822709444334,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 2,
+   "failed_by_kind": {
+    "predict_error": 1,
+    "predict_timeout": 1
+   },
+   "failed_by_stage": {
+    "predict": 2
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_error": 1,
+    "predict/predict_timeout": 1
+   },
+   "first_created_utc": "2026-10-21T13:43:31.776925+00:00",
+   "group": "F0 n=200",
+   "instance_id": "pool-029",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 103,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:03:52.227780+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-029-d0-n200-F0-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.061815869999999995,
+   "service_tiers": {
+    "flex": 102
+   },
+   "span_hours": 4.339014126388888,
+   "tier_mismatches": 0,
+   "tries": 196,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F3",
+   "attempts": 101,
+   "attempts_retried": 44,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 266401,
+    "calls": 101,
+    "cost_usd_billed_est": 0.0665644675,
+    "cost_usd_list": 0.0665644675,
+    "cpu_core_hours": 0.6271634888053005,
+    "input_tokens": 342665,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 241879,
+    "reasoning_tokens": 133265,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.0665644675,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 0.6271634888053005,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 1,
+   "failed_by_kind": {
+    "train_error": 1
+   },
+   "failed_by_stage": {
+    "train": 1
+   },
+   "failed_by_stage_kind": {
+    "train/train_error": 1
+   },
+   "first_created_utc": "2026-10-21T13:43:31.863613+00:00",
+   "group": "F3 n=200",
+   "instance_id": "pool-029",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 102,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T17:31:28.009433+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-029-d0-n200-F3-D1-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.0665644675,
+   "service_tiers": {
+    "flex": 101
+   },
+   "span_hours": 3.7989293944444444,
+   "tier_mismatches": 0,
+   "tries": 245,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 107,
+   "attempts_retried": 29,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 268142,
+    "calls": 107,
+    "cost_usd_billed_est": 0.06632376,
+    "cost_usd_list": 0.06632376,
+    "cpu_core_hours": 1.8342328326661663,
+    "input_tokens": 388843,
+    "models_returned": [
+     "gpt-6-luna"
+    ],
+    "output_tokens": 229773,
+    "reasoning_tokens": 103331,
+    "rows": 1,
+    "service_tiers": {
+     "flex": 1
+    },
+    "spend_usd": 0.06632376,
+    "worst_case_calls": 0,
+    "worst_case_rows": 0
+   },
+   "cpu_hours": 1.8342328326661663,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D2",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 7,
+   "failed_by_kind": {
+    "predict_timeout": 7
+   },
+   "failed_by_stage": {
+    "predict": 7
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 7
+   },
+   "first_created_utc": "2026-10-21T13:43:31.888743+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-029",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 108,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-21T18:07:55.693099+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-029-d0-n2000-F1-D2-K100-luna-flex",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "max_tokens": 16000,
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning_effort": "medium",
+    "tier": "flex"
+   },
+   "records_llm_cost_usd": 0.06632376,
+   "service_tiers": {
+    "flex": 107
+   },
+   "span_hours": 4.406612321111111,
+   "tier_mismatches": 0,
+   "tries": 165,
+   "truncated": false,
+   "valid": 100
+  }
+ ],
+ "meta_start": {
+  "created_utc": "2026-10-21T13:43:20.380978+00:00",
+  "experiment": "loops",
+  "git_commit": "d7ff71e8da8090efe375dc9f5643497b3a3714ba",
+  "git_dirty_tracked": false,
+  "machine_profile": "h285",
+  "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+  "run_id": "m2-pilots"
+ },
+ "run": "m2-pilots",
+ "run_id": "m2-pilot-ops-20261021",
+ "sessions": {
+  "error_lines": 0,
+  "error_types": {},
+  "exit_without_start": 0,
+  "exits": 1,
+  "meta_final_sessions": [
+   {
+    "ended_utc": "2026-10-21T19:51:21.383999+00:00",
+    "exit_reason": "done",
+    "git_commit": "d7ff71e8da8090efe375dc9f5643497b3a3714ba",
+    "git_dirty_tracked": false,
+    "git_untracked_code": false,
+    "started_utc": "2026-10-21T13:43:19.487908+00:00",
+    "wall_hours": 6.1338600252777775
+   }
+  ],
+  "sessions": [
+   {
+    "cpu_core_hours_session": 17.544652686748886,
+    "errors": 0,
+    "exit_reason": "done",
+    "exit_utc": "2026-10-21T19:51:21.679693+00:00",
+    "loops": 12,
+    "loops_done": 12,
+    "loops_failed": 0,
+    "loops_pending": 0,
+    "start_utc": "2026-10-21T13:43:20.456490+00:00",
+    "wall_hours": 6.133673111944445
+   }
+  ],
+  "starts": 1,
+  "wall_hours": 6.133673111944445,
+  "without_exit_line": 0
+ }
+}

@@ -1,0 +1,1475 @@
+{
+ "generated_by": "analysis/loop_summary.py",
+ "generated_utc": "2026-10-15T11:39:32.628406+00:00",
+ "git": {
+  "commit": "11bb40670cbe9f8f63125c467d10de16bfad135f",
+  "dirty_tracked": false,
+  "untracked_code": true
+ },
+ "run_ids": [
+  "h285-trial-luna-20261015"
+ ],
+ "namespaces": [
+  "pilot"
+ ],
+ "exploratory": false,
+ "pooled_namespaces": false,
+ "ref_runs": null,
+ "joint_hashes": {
+  "science_hashes": {
+   "llm": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ]
+  },
+  "mixed_science_hash": []
+ },
+ "headroom_mix": {
+  "cells": [],
+  "variants": []
+ },
+ "machine_mix": {
+  "machines": [
+   "h285"
+  ],
+  "factors": [
+   {
+    "machine": "h285",
+    "machine_time_factor": 0.303,
+    "loops": 4
+   }
+  ],
+  "variants": []
+ },
+ "pairing": {
+  "agent_loops": 0,
+  "c5_loops": 0,
+  "paired_cells": 0,
+  "agent_cells_without_c5": [],
+  "c5_loops_without_agent": []
+ },
+ "runs": {
+  "h285-trial-luna-20261015": {
+   "evaluator": "sandbox",
+   "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+   "sessions": 1,
+   "loops_in_config": 4,
+   "loops_started": 4,
+   "loops_done": 0,
+   "loops_pending": [
+    "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex"
+   ],
+   "not_started": [],
+   "science_hashes": {
+    "llm": [
+     "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+    ]
+   },
+   "session_science_hashes": {
+    "llm": [
+     "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+    ]
+   },
+   "mixed_science_hash": [],
+   "infra_hashes": [
+    "540d2f5d00a179be3e84b14acb35a2532437a6d1a2ed1a37446a08e68d860a67"
+   ],
+   "mixed_infra_hash": false
+  }
+ },
+ "duplicate_experiment_keys": [],
+ "variants": {
+  "013b33a89bb6": {
+   "proposer": {
+    "kind": "llm",
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "expected_returned_model": [
+     "gpt-6-luna"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "flex",
+    "temperature": null,
+    "params": {}
+   },
+   "labels": [
+    "luna-flex"
+   ]
+  }
+ },
+ "settings": {
+  "cddd2434d9c2": {
+   "namespace": "pilot",
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 9.1,
+    "per_million_rows_s": 81.8,
+    "floor_s": 18.2
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 454.5,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "machine": "h285",
+   "machine_time_factor": 0.303,
+   "template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c"
+  }
+ },
+ "loops": [
+  {
+   "run_id": "h285-trial-luna-20261015",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+   "experiment": "h285-trial-luna",
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "eval_mode": "sandbox",
+   "model_requested": "gpt-6-luna",
+   "provider": "openai",
+   "reasoning_effort": "medium",
+   "tier": "flex",
+   "max_tokens": 16000,
+   "proposer_params": {},
+   "counting": "t",
+   "truncated_K_rule": "carry_forward",
+   "max_attempts": 150,
+   "full_scoring": "all",
+   "machine": "h285",
+   "machine_time_factor": 0.303,
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "accept_precision": "full",
+   "feedback_digits": 4,
+   "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+   "prereg_version": null,
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 90.9,
+    "predict_seconds": 90.9,
+    "tmpfs": "512m"
+   },
+   "science_hash": "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55",
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "accept_predict_headroom": 0.8,
+   "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "sessions_git": [
+    {
+     "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+     "git_dirty_tracked": false,
+     "git_untracked_code": false
+    }
+   ],
+   "experiment_key_id": "3b1318cba6fb490e7e0b348880c2d52b9ff57bf8d6ae8564a191ac284439a202",
+   "cell_id": "1b0d31e43f91",
+   "variant_id": "013b33a89bb6",
+   "setting_id": "cddd2434d9c2",
+   "raw_path": "results/raw/loops/h285-trial-luna-20261015/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+   "done": false,
+   "exit_reason": "stopped by request",
+   "truncated": false,
+   "K_reached": 36,
+   "first_utc": "2026-10-15T02:09:25.485793+00:00",
+   "last_utc": "2026-10-15T03:09:20.941551+00:00",
+   "cpu_seconds": 1832.4872850999236,
+   "records_llm_cost_usd": 0.016009535000000002,
+   "tier_mismatches_loop": 0,
+   "sandbox_check": null,
+   "n_calls": 39,
+   "calls_by_type": {
+    "call": 36,
+    "call_failed": 3
+   },
+   "input_tokens": 91580,
+   "cached_input_tokens": 62402,
+   "output_tokens": 55501,
+   "reasoning_tokens": 35854,
+   "cost_usd_list": 0.016009535000000002,
+   "cost_usd_billed_est": 0.016009535000000002,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "tier_mismatches": 0,
+   "failures": {
+    "attempts": 36,
+    "valid": 36,
+    "failed": 0,
+    "kinds": {},
+    "timeouts": 0,
+    "impure": 0,
+    "completion_failures": 0,
+    "replies": 36,
+    "cut_replies": 0,
+    "cut_replies_valid": 0,
+    "cut_replies_failed_kinds": {},
+    "near_delta": 1,
+    "near_delta_of": 36,
+    "delta_binding_se": 0,
+    "delta_binding_of": 36,
+    "purity_sampled": 6,
+    "purity_sampled_impure": 0,
+    "label_unresolved": 0,
+    "purity_checked": 25,
+    "evaluations_discarded": 0,
+    "rerun_after_scoring": 0,
+    "null_edits": 0,
+    "headroom_blocked": 0,
+    "headroom_blocked_would_accept": 0
+   },
+   "timing_median": {
+    "train_seconds": 2.259475700004259,
+    "predict_seconds": 52.0432326500013,
+    "host_fit_seconds": null,
+    "host_predict_us_per_row": null,
+    "host_score_seconds": 0.18996099999640137,
+    "slot_wait_seconds": 0.0,
+    "api_seconds": 48.178075000003446
+   },
+   "call_seconds_median": 48.178075000003446,
+   "cpu_core_hours": 0.5090242458610899,
+   "sigma0_ll": 0.5294752499975047,
+   "sigma0_err": 0.4110592571382462,
+   "V_0": 0.4070584413048878,
+   "T_0": 0.4456783444845631,
+   "index0_kind": "starter",
+   "ref": {
+    "status": "ok",
+    "source": "ref-hpo-20261004/pairs-pilot-w0.jsonl",
+    "R_ref": 0.2886994056334902,
+    "R_ref_se": 0.0002799938340320926,
+    "R_ref_sandbox": 0.28869940563349017,
+    "ref_matches_host": true,
+    "ref_entry": "tpe:transform_spline_pairs",
+    "T_start": 0.4456783444845631,
+    "T_start_se": 0.0003724242991503971,
+    "headroom": 0.1569789388510729,
+    "n_private": 1000000
+   },
+   "T_0_minus_T_start": 0.0,
+   "E1_SU_final": null,
+   "E2_SU_final": null,
+   "reads": [],
+   "quality": {
+    "n_valid": 36,
+    "n_attempts": 36,
+    "n_labelled": 36,
+    "n_improving": 14
+   }
+  },
+  {
+   "run_id": "h285-trial-luna-20261015",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+   "experiment": "h285-trial-luna",
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "eval_mode": "sandbox",
+   "model_requested": "gpt-6-luna",
+   "provider": "openai",
+   "reasoning_effort": "medium",
+   "tier": "flex",
+   "max_tokens": 16000,
+   "proposer_params": {},
+   "counting": "t",
+   "truncated_K_rule": "carry_forward",
+   "max_attempts": 150,
+   "full_scoring": "all",
+   "machine": "h285",
+   "machine_time_factor": 0.303,
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "accept_precision": "full",
+   "feedback_digits": 4,
+   "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+   "prereg_version": null,
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 90.9,
+    "predict_seconds": 90.9,
+    "tmpfs": "512m"
+   },
+   "science_hash": "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55",
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "accept_predict_headroom": 0.8,
+   "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "sessions_git": [
+    {
+     "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+     "git_dirty_tracked": false,
+     "git_untracked_code": false
+    }
+   ],
+   "experiment_key_id": "4c3e73ac399810f43c9a5997696f40d7c5ecea0863a2f870c64b8e90aa3cbec7",
+   "cell_id": "8667d7137580",
+   "variant_id": "013b33a89bb6",
+   "setting_id": "cddd2434d9c2",
+   "raw_path": "results/raw/loops/h285-trial-luna-20261015/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+   "done": false,
+   "exit_reason": "stopped by request",
+   "truncated": false,
+   "K_reached": 54,
+   "first_utc": "2026-10-15T02:09:25.501523+00:00",
+   "last_utc": "2026-10-15T03:09:28.161702+00:00",
+   "cpu_seconds": 2226.260097499937,
+   "records_llm_cost_usd": 0.013859985,
+   "tier_mismatches_loop": 0,
+   "sandbox_check": null,
+   "n_calls": 64,
+   "calls_by_type": {
+    "call": 54,
+    "call_failed": 10
+   },
+   "input_tokens": 119776,
+   "cached_input_tokens": 90452,
+   "output_tokens": 46308,
+   "reasoning_tokens": 32441,
+   "cost_usd_list": 0.013859985,
+   "cost_usd_billed_est": 0.013859985,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "tier_mismatches": 0,
+   "failures": {
+    "attempts": 54,
+    "valid": 54,
+    "failed": 0,
+    "kinds": {},
+    "timeouts": 0,
+    "impure": 0,
+    "completion_failures": 0,
+    "replies": 54,
+    "cut_replies": 0,
+    "cut_replies_valid": 0,
+    "cut_replies_failed_kinds": {},
+    "near_delta": 0,
+    "near_delta_of": 54,
+    "delta_binding_se": 0,
+    "delta_binding_of": 54,
+    "purity_sampled": 5,
+    "purity_sampled_impure": 0,
+    "label_unresolved": 0,
+    "purity_checked": 40,
+    "evaluations_discarded": 0,
+    "rerun_after_scoring": 0,
+    "null_edits": 0,
+    "headroom_blocked": 0,
+    "headroom_blocked_would_accept": 0
+   },
+   "timing_median": {
+    "train_seconds": 1.8658864999888465,
+    "predict_seconds": 38.090738550032256,
+    "host_fit_seconds": null,
+    "host_predict_us_per_row": null,
+    "host_score_seconds": 0.19068405003054067,
+    "slot_wait_seconds": 0.0,
+    "api_seconds": 18.629807700024685
+   },
+   "call_seconds_median": 18.629807700024685,
+   "cpu_core_hours": 0.6184055826388714,
+   "sigma0_ll": 0.521683836600945,
+   "sigma0_err": 0.37414649328814387,
+   "V_0": 0.35530741315298653,
+   "T_0": 0.3663933284289519,
+   "index0_kind": "starter",
+   "ref": {
+    "status": "ok",
+    "source": "ref-hpo-20261004/pairs-pilot-w2.jsonl",
+    "R_ref": 0.26139769933705015,
+    "R_ref_se": 0.0002836709747152372,
+    "R_ref_sandbox": 0.2613976993370502,
+    "ref_matches_host": true,
+    "ref_entry": "tpe:transform_spline_pairs",
+    "T_start": 0.3663933284289519,
+    "T_start_se": 0.00037233017428762186,
+    "headroom": 0.10499562909190173,
+    "n_private": 1000000
+   },
+   "T_0_minus_T_start": 0.0,
+   "E1_SU_final": null,
+   "E2_SU_final": null,
+   "reads": [],
+   "quality": {
+    "n_valid": 54,
+    "n_attempts": 54,
+    "n_labelled": 54,
+    "n_improving": 9
+   }
+  },
+  {
+   "run_id": "h285-trial-luna-20261015",
+   "loop_id": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+   "experiment": "h285-trial-luna",
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "eval_mode": "sandbox",
+   "model_requested": "gpt-6-luna",
+   "provider": "openai",
+   "reasoning_effort": "medium",
+   "tier": "flex",
+   "max_tokens": 16000,
+   "proposer_params": {},
+   "counting": "t",
+   "truncated_K_rule": "carry_forward",
+   "max_attempts": 150,
+   "full_scoring": "all",
+   "machine": "h285",
+   "machine_time_factor": 0.303,
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "accept_precision": "full",
+   "feedback_digits": 4,
+   "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+   "prereg_version": null,
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 90.9,
+    "predict_seconds": 90.9,
+    "tmpfs": "512m"
+   },
+   "science_hash": "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55",
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "accept_predict_headroom": 0.8,
+   "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "sessions_git": [
+    {
+     "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+     "git_dirty_tracked": false,
+     "git_untracked_code": false
+    }
+   ],
+   "experiment_key_id": "f2939f0b15d014cdd016d48d994bd2077ed8c8bef7c206cbbd70c2b326a6ba5f",
+   "cell_id": "97c4741d9fce",
+   "variant_id": "013b33a89bb6",
+   "setting_id": "cddd2434d9c2",
+   "raw_path": "results/raw/loops/h285-trial-luna-20261015/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+   "done": false,
+   "exit_reason": "stopped by request",
+   "truncated": false,
+   "K_reached": 31,
+   "first_utc": "2026-10-15T02:09:25.530872+00:00",
+   "last_utc": "2026-10-15T03:10:32.446539+00:00",
+   "cpu_seconds": 1706.312315499992,
+   "records_llm_cost_usd": 0.02697393,
+   "tier_mismatches_loop": 0,
+   "sandbox_check": null,
+   "n_calls": 32,
+   "calls_by_type": {
+    "call": 32
+   },
+   "input_tokens": 122969,
+   "cached_input_tokens": 62651,
+   "output_tokens": 91568,
+   "reasoning_tokens": 41382,
+   "cost_usd_list": 0.02697393,
+   "cost_usd_billed_est": 0.02697393,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "tier_mismatches": 0,
+   "failures": {
+    "attempts": 32,
+    "valid": 31,
+    "failed": 1,
+    "kinds": {
+     "train/train_error": 1
+    },
+    "timeouts": 0,
+    "impure": 0,
+    "completion_failures": 0,
+    "replies": 32,
+    "cut_replies": 0,
+    "cut_replies_valid": 0,
+    "cut_replies_failed_kinds": {},
+    "near_delta": 0,
+    "near_delta_of": 31,
+    "delta_binding_se": 1,
+    "delta_binding_of": 31,
+    "purity_sampled": 0,
+    "purity_sampled_impure": 0,
+    "label_unresolved": 0,
+    "purity_checked": 25,
+    "evaluations_discarded": 0,
+    "rerun_after_scoring": 0,
+    "null_edits": 0,
+    "headroom_blocked": 7,
+    "headroom_blocked_would_accept": 5
+   },
+   "timing_median": {
+    "train_seconds": 3.9231114000140224,
+    "predict_seconds": 59.72220199997537,
+    "host_fit_seconds": null,
+    "host_predict_us_per_row": null,
+    "host_score_seconds": 0.19851120002567768,
+    "slot_wait_seconds": 0.0,
+    "api_seconds": 60.30212830004166
+   },
+   "call_seconds_median": 60.30212830004166,
+   "cpu_core_hours": 0.47397564319444224,
+   "sigma0_ll": 0.5557410388024665,
+   "sigma0_err": 0.31643814285131344,
+   "V_0": 0.2747142964952013,
+   "T_0": 0.25664200583792973,
+   "index0_kind": "starter",
+   "ref": {
+    "status": "ok",
+    "source": "ref-hpo-20261004/pairs-pilot-w1.jsonl",
+    "R_ref": 0.21449763094093854,
+    "R_ref_se": 0.0002768762634402407,
+    "R_ref_sandbox": 0.21449763094093854,
+    "ref_matches_host": true,
+    "ref_entry": "tpe:lightgbm",
+    "T_start": 0.25664200583792973,
+    "T_start_se": 0.00034472825429227683,
+    "headroom": 0.04214437489699121,
+    "n_private": 1000000
+   },
+   "T_0_minus_T_start": 0.0,
+   "E1_SU_final": null,
+   "E2_SU_final": null,
+   "reads": [],
+   "quality": {
+    "n_valid": 31,
+    "n_attempts": 32,
+    "n_labelled": 31,
+    "n_improving": 9
+   }
+  },
+  {
+   "run_id": "h285-trial-luna-20261015",
+   "loop_id": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+   "experiment": "h285-trial-luna",
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "eval_mode": "sandbox",
+   "model_requested": "gpt-6-luna",
+   "provider": "openai",
+   "reasoning_effort": "medium",
+   "tier": "flex",
+   "max_tokens": 16000,
+   "proposer_params": {},
+   "counting": "t",
+   "truncated_K_rule": "carry_forward",
+   "max_attempts": 150,
+   "full_scoring": "all",
+   "machine": "h285",
+   "machine_time_factor": 0.303,
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "accept_precision": "full",
+   "feedback_digits": 4,
+   "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+   "prereg_version": null,
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 90.9,
+    "predict_seconds": 90.9,
+    "tmpfs": "512m"
+   },
+   "science_hash": "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55",
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "accept_predict_headroom": 0.8,
+   "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "sessions_git": [
+    {
+     "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342",
+     "git_dirty_tracked": false,
+     "git_untracked_code": false
+    }
+   ],
+   "experiment_key_id": "c6abd79e0706bf258950bd0ba5cac45c23f2b00365086935a46d1c60feb7aec2",
+   "cell_id": "a6ea7e113264",
+   "variant_id": "013b33a89bb6",
+   "setting_id": "cddd2434d9c2",
+   "raw_path": "results/raw/loops/h285-trial-luna-20261015/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+   "done": false,
+   "exit_reason": "stopped by request",
+   "truncated": false,
+   "K_reached": 27,
+   "first_utc": "2026-10-15T02:09:25.561230+00:00",
+   "last_utc": "2026-10-15T03:09:06.513144+00:00",
+   "cpu_seconds": 1843.4037415997009,
+   "records_llm_cost_usd": 0.02030367,
+   "tier_mismatches_loop": 0,
+   "sandbox_check": null,
+   "n_calls": 30,
+   "calls_by_type": {
+    "call": 27,
+    "call_failed": 3
+   },
+   "input_tokens": 91800,
+   "cached_input_tokens": 53549,
+   "output_tokens": 70585,
+   "reasoning_tokens": 39423,
+   "cost_usd_list": 0.02030367,
+   "cost_usd_billed_est": 0.02030367,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "tier_mismatches": 0,
+   "failures": {
+    "attempts": 27,
+    "valid": 27,
+    "failed": 0,
+    "kinds": {},
+    "timeouts": 0,
+    "impure": 0,
+    "completion_failures": 0,
+    "replies": 27,
+    "cut_replies": 0,
+    "cut_replies_valid": 0,
+    "cut_replies_failed_kinds": {},
+    "near_delta": 0,
+    "near_delta_of": 27,
+    "delta_binding_se": 0,
+    "delta_binding_of": 27,
+    "purity_sampled": 4,
+    "purity_sampled_impure": 0,
+    "label_unresolved": 0,
+    "purity_checked": 15,
+    "evaluations_discarded": 0,
+    "rerun_after_scoring": 0,
+    "null_edits": 0,
+    "headroom_blocked": 3,
+    "headroom_blocked_would_accept": 2
+   },
+   "timing_median": {
+    "train_seconds": 14.16875179996714,
+    "predict_seconds": 66.20442449999973,
+    "host_fit_seconds": null,
+    "host_predict_us_per_row": null,
+    "host_score_seconds": 0.25464730005478486,
+    "slot_wait_seconds": 0.0,
+    "api_seconds": 59.38860369997565
+   },
+   "call_seconds_median": 59.38860369997565,
+   "cpu_core_hours": 0.5120565948888058,
+   "sigma0_ll": 0.5483693965386651,
+   "sigma0_err": 0.3963601320478591,
+   "V_0": 0.4105900602536158,
+   "T_0": 0.4102921975589362,
+   "index0_kind": "starter",
+   "ref": {
+    "status": "ok",
+    "source": "ref-hpo-20261004/pairs-pilot-w0.jsonl",
+    "R_ref": 0.34364843058399624,
+    "R_ref_se": 0.0003016629020098214,
+    "R_ref_sandbox": 0.3436484306166553,
+    "ref_matches_host": true,
+    "ref_entry": "tpe:transform_spline_pairs",
+    "T_start": 0.4102921975589363,
+    "T_start_se": 0.0003412503791805343,
+    "headroom": 0.06664376697494008,
+    "n_private": 1000000
+   },
+   "T_0_minus_T_start": -1.1102230246251565e-16,
+   "E1_SU_final": null,
+   "E2_SU_final": null,
+   "reads": [],
+   "quality": {
+    "n_valid": 27,
+    "n_attempts": 27,
+    "n_labelled": 27,
+    "n_improving": 8
+   }
+  }
+ ],
+ "estimands": [],
+ "quality": {
+  "per_instance": [],
+  "design_effects": []
+ },
+ "k2": [
+  {
+   "variant_id": "013b33a89bb6",
+   "proposer_label": null,
+   "instances": [
+    {
+     "instance_id": "pool-000",
+     "p_improve": null,
+     "loops_n20k": 0,
+     "loops_n20k_planned": 0,
+     "loops_n20k_not_done": 0,
+     "headroom_closed_n20k": null,
+     "headroom_closed_n20k_partial": null,
+     "headroom_pending": 0,
+     "n20k_ref_status": {},
+     "loops_with_ref": 0,
+     "within_1pct_rel": 0,
+     "within_1pct_headroom": 0
+    },
+    {
+     "instance_id": "pool-003",
+     "p_improve": null,
+     "loops_n20k": 0,
+     "loops_n20k_planned": 0,
+     "loops_n20k_not_done": 0,
+     "headroom_closed_n20k": null,
+     "headroom_closed_n20k_partial": null,
+     "headroom_pending": 0,
+     "n20k_ref_status": {},
+     "loops_with_ref": 0,
+     "within_1pct_rel": 0,
+     "within_1pct_headroom": 0
+    },
+    {
+     "instance_id": "pool-007",
+     "p_improve": null,
+     "loops_n20k": 0,
+     "loops_n20k_planned": 0,
+     "loops_n20k_not_done": 0,
+     "headroom_closed_n20k": null,
+     "headroom_closed_n20k_partial": null,
+     "headroom_pending": 0,
+     "n20k_ref_status": {},
+     "loops_with_ref": 0,
+     "within_1pct_rel": 0,
+     "within_1pct_headroom": 0
+    },
+    {
+     "instance_id": "pool-029",
+     "p_improve": null,
+     "loops_n20k": 0,
+     "loops_n20k_planned": 1,
+     "loops_n20k_not_done": 1,
+     "headroom_closed_n20k": null,
+     "headroom_closed_n20k_partial": null,
+     "headroom_pending": 1,
+     "n20k_ref_status": {},
+     "loops_with_ref": 0,
+     "within_1pct_rel": 0,
+     "within_1pct_headroom": 0
+    }
+   ],
+   "instances_outside_10_90": 0,
+   "instances_with_p": 0,
+   "unplaced_loops": 0,
+   "median_headroom_closed_n20k": null,
+   "headroom_status": "pending",
+   "instances_headroom_ge_20pct": null
+  }
+ ],
+ "k3": [],
+ "sds": [],
+ "calibration": {
+  "per_cell": [],
+  "pooled": [],
+  "paired": []
+ },
+ "ops": [
+  {
+   "scope": "group",
+   "experiment": "h285-trial-luna",
+   "setting_id": "cddd2434d9c2",
+   "variant_id": "013b33a89bb6",
+   "n_val": 200,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "loops": 1,
+   "done": 0,
+   "truncated_loops": 0,
+   "cost_per_loop_billed": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_per_loop_list": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_total_billed": 0.016009535000000002,
+   "cost_total_list": 0.016009535000000002,
+   "records_cost_total": 0.016009535000000002,
+   "input_tokens_per_loop": null,
+   "cached_input_tokens_per_loop": null,
+   "output_tokens_per_loop": null,
+   "reasoning_tokens_per_loop": null,
+   "n_calls_per_loop": null,
+   "cpu_core_hours": 0.5090242458610899,
+   "cpu_core_hours_per_loop": null,
+   "attempts": 36,
+   "failure_rate": 0.0,
+   "failure_kinds": {},
+   "timeout_rate": 0.0,
+   "replies": 36,
+   "cut_replies": 0,
+   "truncated_reply_rate": 0.0,
+   "cut_replies_valid": 0,
+   "cut_replies_failed_kinds": {},
+   "near_delta_fraction": 0.027777777777777776,
+   "delta_binding_se_fraction": 0.0,
+   "purity_sampled": 6,
+   "impure_rate_sampled": 0.0,
+   "impure": 0,
+   "completion_failures": 0,
+   "label_unresolved": 0,
+   "evaluations_discarded": 0,
+   "rerun_after_scoring": 0,
+   "null_edits": 0,
+   "headroom_blocked": 0,
+   "headroom_blocked_would_accept": 0,
+   "headroom_rule_loops": 1,
+   "tier_mismatches": 0,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "sandbox_checks": {},
+   "sandbox_checks_disagree": 0,
+   "sandbox_checks_outside_time_rule": 0,
+   "sandbox_check_copies_differ": 0,
+   "call_seconds": {
+    "n": 36,
+    "mean": 47.13646676944659,
+    "median": 48.178075000003446,
+    "p95": 77.39376080001239,
+    "max": 91.5506888999953
+   },
+   "call_input_tokens_mean": 2543.8888888888887,
+   "timing": {
+    "train_seconds": {
+     "n": 36,
+     "mean": 2.2713224833342895,
+     "median": 2.259475700004259,
+     "p95": 2.8732596000336343,
+     "max": 3.097057200036943
+    },
+    "predict_seconds": {
+     "n": 36,
+     "mean": 47.26296073611431,
+     "median": 52.0432326500013,
+     "p95": 62.60160725003516,
+     "max": 63.44787130004261
+    },
+    "host_fit_seconds": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_predict_us_per_row": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_score_seconds": {
+     "n": 36,
+     "mean": 0.18671030277134074,
+     "median": 0.18996099999640137,
+     "p95": 0.24852154999098275,
+     "max": 0.26042529998812824
+    },
+    "slot_wait_seconds": {
+     "n": 36,
+     "mean": 0.004361111111292202,
+     "median": 0.0,
+     "p95": 0.01600000000325963,
+     "max": 0.01600000000325963
+    },
+    "api_seconds": {
+     "n": 36,
+     "mean": 47.13646676944659,
+     "median": 48.178075000003446,
+     "p95": 77.39376080001239,
+     "max": 91.5506888999953
+    }
+   }
+  },
+  {
+   "scope": "group",
+   "experiment": "h285-trial-luna",
+   "setting_id": "cddd2434d9c2",
+   "variant_id": "013b33a89bb6",
+   "n_val": 2000,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "loops": 2,
+   "done": 0,
+   "truncated_loops": 0,
+   "cost_per_loop_billed": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_per_loop_list": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_total_billed": 0.040833915,
+   "cost_total_list": 0.040833915,
+   "records_cost_total": 0.040833915,
+   "input_tokens_per_loop": null,
+   "cached_input_tokens_per_loop": null,
+   "output_tokens_per_loop": null,
+   "reasoning_tokens_per_loop": null,
+   "n_calls_per_loop": null,
+   "cpu_core_hours": 1.0923812258333137,
+   "cpu_core_hours_per_loop": null,
+   "attempts": 86,
+   "failure_rate": 0.011627906976744186,
+   "failure_kinds": {
+    "train/train_error": 1
+   },
+   "timeout_rate": 0.0,
+   "replies": 86,
+   "cut_replies": 0,
+   "truncated_reply_rate": 0.0,
+   "cut_replies_valid": 0,
+   "cut_replies_failed_kinds": {},
+   "near_delta_fraction": 0.0,
+   "delta_binding_se_fraction": 0.011764705882352941,
+   "purity_sampled": 5,
+   "impure_rate_sampled": 0.0,
+   "impure": 0,
+   "completion_failures": 0,
+   "label_unresolved": 0,
+   "evaluations_discarded": 0,
+   "rerun_after_scoring": 0,
+   "null_edits": 0,
+   "headroom_blocked": 7,
+   "headroom_blocked_would_accept": 5,
+   "headroom_rule_loops": 2,
+   "tier_mismatches": 0,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "sandbox_checks": {},
+   "sandbox_checks_disagree": 0,
+   "sandbox_checks_outside_time_rule": 0,
+   "sandbox_check_copies_differ": 0,
+   "call_seconds": {
+    "n": 86,
+    "mean": 36.341751648837345,
+    "median": 28.063348900031997,
+    "p95": 79.63024814995879,
+    "max": 96.74840169999516
+   },
+   "call_input_tokens_mean": 2822.6162790697676,
+   "timing": {
+    "train_seconds": {
+     "n": 86,
+     "mean": 2.784410172095387,
+     "median": 2.0686631000135094,
+     "p95": 5.649000925026485,
+     "max": 15.411705500038806
+    },
+    "predict_seconds": {
+     "n": 85,
+     "mean": 41.94031703411533,
+     "median": 38.958662800025195,
+     "p95": 77.5973687000107,
+     "max": 83.26704379997682
+    },
+    "host_fit_seconds": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_predict_us_per_row": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_score_seconds": {
+     "n": 85,
+     "mean": 0.1951378694125999,
+     "median": 0.1955667000147514,
+     "p95": 0.2549512200173922,
+     "max": 0.31602780002867803
+    },
+    "slot_wait_seconds": {
+     "n": 86,
+     "mean": 0.0018023255810433955,
+     "median": 0.0,
+     "p95": 0.01575000000593718,
+     "max": 0.01600000000325963
+    },
+    "api_seconds": {
+     "n": 86,
+     "mean": 36.341751648837345,
+     "median": 28.063348900031997,
+     "p95": 79.63024814995879,
+     "max": 96.74840169999516
+    }
+   }
+  },
+  {
+   "scope": "group",
+   "experiment": "h285-trial-luna",
+   "setting_id": "cddd2434d9c2",
+   "variant_id": "013b33a89bb6",
+   "n_val": 20000,
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "loops": 1,
+   "done": 0,
+   "truncated_loops": 0,
+   "cost_per_loop_billed": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_per_loop_list": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_total_billed": 0.02030367,
+   "cost_total_list": 0.02030367,
+   "records_cost_total": 0.02030367,
+   "input_tokens_per_loop": null,
+   "cached_input_tokens_per_loop": null,
+   "output_tokens_per_loop": null,
+   "reasoning_tokens_per_loop": null,
+   "n_calls_per_loop": null,
+   "cpu_core_hours": 0.5120565948888058,
+   "cpu_core_hours_per_loop": null,
+   "attempts": 27,
+   "failure_rate": 0.0,
+   "failure_kinds": {},
+   "timeout_rate": 0.0,
+   "replies": 27,
+   "cut_replies": 0,
+   "truncated_reply_rate": 0.0,
+   "cut_replies_valid": 0,
+   "cut_replies_failed_kinds": {},
+   "near_delta_fraction": 0.0,
+   "delta_binding_se_fraction": 0.0,
+   "purity_sampled": 4,
+   "impure_rate_sampled": 0.0,
+   "impure": 0,
+   "completion_failures": 0,
+   "label_unresolved": 0,
+   "evaluations_discarded": 0,
+   "rerun_after_scoring": 0,
+   "null_edits": 0,
+   "headroom_blocked": 3,
+   "headroom_blocked_would_accept": 2,
+   "headroom_rule_loops": 1,
+   "tier_mismatches": 0,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "sandbox_checks": {},
+   "sandbox_checks_disagree": 0,
+   "sandbox_checks_outside_time_rule": 0,
+   "sandbox_check_copies_differ": 0,
+   "call_seconds": {
+    "n": 27,
+    "mean": 61.8624132925955,
+    "median": 59.38860369997565,
+    "p95": 89.44770332998596,
+    "max": 105.39011189999292
+   },
+   "call_input_tokens_mean": 3400.0,
+   "timing": {
+    "train_seconds": {
+     "n": 27,
+     "mean": 11.619029399997089,
+     "median": 14.16875179996714,
+     "p95": 17.81037473999313,
+     "max": 26.284144999983255
+    },
+    "predict_seconds": {
+     "n": 27,
+     "mean": 55.393915914809675,
+     "median": 66.20442449999973,
+     "p95": 77.93353954997728,
+     "max": 80.21480580000207
+    },
+    "host_fit_seconds": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_predict_us_per_row": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_score_seconds": {
+     "n": 27,
+     "mean": 0.258718403698704,
+     "median": 0.25464730005478486,
+     "p95": 0.3615114200336393,
+     "max": 0.38564079999923706
+    },
+    "slot_wait_seconds": {
+     "n": 27,
+     "mean": 0.0017777777781399589,
+     "median": 0.0,
+     "p95": 0.01600000000325963,
+     "max": 0.01600000000325963
+    },
+    "api_seconds": {
+     "n": 27,
+     "mean": 61.8624132925955,
+     "median": 59.38860369997565,
+     "p95": 89.44770332998596,
+     "max": 105.39011189999292
+    }
+   }
+  },
+  {
+   "scope": "variant",
+   "experiment": "all",
+   "setting_id": "all",
+   "variant_id": "013b33a89bb6",
+   "n_val": "all",
+   "proposer_label": "luna-flex",
+   "proposer_kind": "llm",
+   "loops": 4,
+   "done": 0,
+   "truncated_loops": 0,
+   "cost_per_loop_billed": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_per_loop_list": {
+    "n": 0,
+    "mean": null,
+    "sd": null,
+    "se": null
+   },
+   "cost_total_billed": 0.07714712,
+   "cost_total_list": 0.07714712,
+   "records_cost_total": 0.07714712,
+   "input_tokens_per_loop": null,
+   "cached_input_tokens_per_loop": null,
+   "output_tokens_per_loop": null,
+   "reasoning_tokens_per_loop": null,
+   "n_calls_per_loop": null,
+   "cpu_core_hours": 2.1134620665832093,
+   "cpu_core_hours_per_loop": null,
+   "attempts": 149,
+   "failure_rate": 0.006711409395973154,
+   "failure_kinds": {
+    "train/train_error": 1
+   },
+   "timeout_rate": 0.0,
+   "replies": 149,
+   "cut_replies": 0,
+   "truncated_reply_rate": 0.0,
+   "cut_replies_valid": 0,
+   "cut_replies_failed_kinds": {},
+   "near_delta_fraction": 0.006756756756756757,
+   "delta_binding_se_fraction": 0.006756756756756757,
+   "purity_sampled": 15,
+   "impure_rate_sampled": 0.0,
+   "impure": 0,
+   "completion_failures": 0,
+   "label_unresolved": 0,
+   "evaluations_discarded": 0,
+   "rerun_after_scoring": 0,
+   "null_edits": 0,
+   "headroom_blocked": 10,
+   "headroom_blocked_would_accept": 7,
+   "headroom_rule_loops": 4,
+   "tier_mismatches": 0,
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "sandbox_checks": {},
+   "sandbox_checks_disagree": 0,
+   "sandbox_checks_outside_time_rule": 0,
+   "sandbox_check_copies_differ": 0,
+   "call_seconds": {
+    "n": 149,
+    "mean": 43.57442016375951,
+    "median": 44.9066429999657,
+    "p95": 84.38694700000342,
+    "max": 105.39011189999292
+   },
+   "call_input_tokens_mean": 2859.8993288590605,
+   "timing": {
+    "train_seconds": {
+     "n": 149,
+     "mean": 4.261346832215833,
+     "median": 2.26863800000865,
+     "p95": 15.351988060015719,
+     "max": 26.284144999983255
+    },
+    "predict_seconds": {
+     "n": 148,
+     "mean": 45.689386919593105,
+     "median": 41.99510805000318,
+     "p95": 77.33948888999004,
+     "max": 83.26704379997682
+    },
+    "host_fit_seconds": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_predict_us_per_row": {
+     "n": 0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "host_score_seconds": {
+     "n": 148,
+     "mean": 0.2046870722952991,
+     "median": 0.19822034999378957,
+     "p95": 0.29992052999150476,
+     "max": 0.38564079999923706
+    },
+    "slot_wait_seconds": {
+     "n": 149,
+     "mean": 0.0024161073824565784,
+     "median": 0.0,
+     "p95": 0.01600000000325963,
+     "max": 0.01600000000325963
+    },
+    "api_seconds": {
+     "n": 149,
+     "mean": 43.57442016375951,
+     "median": 44.9066429999657,
+     "p95": 84.38694700000342,
+     "max": 105.39011189999292
+    }
+   }
+  }
+ ],
+ "ref_pairs": [
+  {
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "status": "ok",
+   "source": "ref-hpo-20261004/pairs-pilot-w0.jsonl",
+   "R_ref": 0.2886994056334902,
+   "R_ref_se": 0.0002799938340320926,
+   "R_ref_sandbox": 0.28869940563349017,
+   "ref_matches_host": true,
+   "ref_entry": "tpe:transform_spline_pairs",
+   "T_start": 0.4456783444845631,
+   "T_start_se": 0.0003724242991503971,
+   "headroom": 0.1569789388510729,
+   "n_private": 1000000,
+   "T_0": 0.4456783444845631,
+   "T_0_minus_T_start": 0.0,
+   "starter_loops": 1,
+   "starter_T_0_disagree": false,
+   "starter_T_0_values": [
+    0.4456783444845631
+   ]
+  },
+  {
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "status": "ok",
+   "source": "ref-hpo-20261004/pairs-pilot-w2.jsonl",
+   "R_ref": 0.26139769933705015,
+   "R_ref_se": 0.0002836709747152372,
+   "R_ref_sandbox": 0.2613976993370502,
+   "ref_matches_host": true,
+   "ref_entry": "tpe:transform_spline_pairs",
+   "T_start": 0.3663933284289519,
+   "T_start_se": 0.00037233017428762186,
+   "headroom": 0.10499562909190173,
+   "n_private": 1000000,
+   "T_0": 0.3663933284289519,
+   "T_0_minus_T_start": 0.0,
+   "starter_loops": 1,
+   "starter_T_0_disagree": false,
+   "starter_T_0_values": [
+    0.3663933284289519
+   ]
+  },
+  {
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "status": "ok",
+   "source": "ref-hpo-20261004/pairs-pilot-w1.jsonl",
+   "R_ref": 0.21449763094093854,
+   "R_ref_se": 0.0002768762634402407,
+   "R_ref_sandbox": 0.21449763094093854,
+   "ref_matches_host": true,
+   "ref_entry": "tpe:lightgbm",
+   "T_start": 0.25664200583792973,
+   "T_start_se": 0.00034472825429227683,
+   "headroom": 0.04214437489699121,
+   "n_private": 1000000,
+   "T_0": 0.25664200583792973,
+   "T_0_minus_T_start": 0.0,
+   "starter_loops": 1,
+   "starter_T_0_disagree": false,
+   "starter_T_0_values": [
+    0.25664200583792973
+   ]
+  },
+  {
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "status": "ok",
+   "source": "ref-hpo-20261004/pairs-pilot-w0.jsonl",
+   "R_ref": 0.34364843058399624,
+   "R_ref_se": 0.0003016629020098214,
+   "R_ref_sandbox": 0.3436484306166553,
+   "ref_matches_host": true,
+   "ref_entry": "tpe:transform_spline_pairs",
+   "T_start": 0.4102921975589363,
+   "T_start_se": 0.0003412503791805343,
+   "headroom": 0.06664376697494008,
+   "n_private": 1000000,
+   "T_0": 0.4102921975589362,
+   "T_0_minus_T_start": -1.1102230246251565e-16,
+   "starter_loops": 1,
+   "starter_T_0_disagree": false,
+   "starter_T_0_values": [
+    0.4102921975589362
+   ]
+  }
+ ],
+ "command": "uv run python -m analysis.loop_summary --run-id h285-trial-luna-20261015"
+}

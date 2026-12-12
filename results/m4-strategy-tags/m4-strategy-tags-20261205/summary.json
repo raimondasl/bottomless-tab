@@ -1,0 +1,186 @@
+{
+ "format": "bottomless-m4-strategy-tags-v1",
+ "experiment": "m4-strategy-tags",
+ "run_id": "m4-strategy-tags-20261205",
+ "role": "exploratory, descriptive (PREREG section 6.4; no interval, no test; not in Holm or BH)",
+ "exploratory": true,
+ "reading": "For each source run the tagger tagged (the luna F1 grid, m2-f1-grid, and the family-disclosing prompt's loops, m2-d2), the share of each of the twelve primary tags among all tagged attempts whose reply parsed, and among the accepted edits whose reply parsed (records with a > 0 and accepted, up to the read at K = 100, as analysis/loop_summary.py counts them). Descriptive only: no interval and no test.",
+ "reading_source": "results/decisions.md, 2026-12-04 (late): the strategy tags' shares, option A, recorded before first use",
+ "tags": [
+  "seed or randomness only",
+  "hyperparameters within a model class",
+  "model-class change",
+  "ensembling or stacking",
+  "feature engineering",
+  "feature selection or removal",
+  "preprocessing, scaling or encoding",
+  "regularisation or early stopping",
+  "threshold, probability post-processing or calibration",
+  "family identification (code encoding a hypothesis about the data-generating structure)",
+  "bug fix or speed change",
+  "other"
+ ],
+ "tag_run": "m2-strategy-tag",
+ "K": 100,
+ "runs": [
+  {
+   "source_run": "m2-d2",
+   "loops": 40,
+   "loops_by_n": {
+    "2000": 40
+   },
+   "attempts_tagged": 4174,
+   "parsed": 4174,
+   "parse_failures": 0,
+   "reply_failures_left_out": 9,
+   "all_attempts": {
+    "counts": {
+     "1": 5,
+     "2": 431,
+     "3": 1448,
+     "4": 1321,
+     "5": 231,
+     "6": 42,
+     "7": 181,
+     "8": 222,
+     "9": 278,
+     "10": 11,
+     "11": 1,
+     "12": 3
+    },
+    "shares": {
+     "1": 0.0011978917105893627,
+     "2": 0.10325826545280306,
+     "3": 0.34690943938667945,
+     "4": 0.3164829899377096,
+     "5": 0.05534259702922856,
+     "6": 0.010062290368950648,
+     "7": 0.04336367992333493,
+     "8": 0.05318639195016771,
+     "9": 0.06660277910876856,
+     "10": 0.002635361763296598,
+     "11": 0.00023957834211787255,
+     "12": 0.0007187350263536176
+    }
+   },
+   "accepted_source": "accepted file accepted-m2-d2.json (sha256 d95290443ee9a84c3abd3db85eca9a9d9f9698827ea3ce3740bdb53bd5455402)",
+   "accepted": {
+    "edits": 1047,
+    "parsed": 1047,
+    "parse_failures": 0,
+    "cross_checked_with_loops_jsonl": true,
+    "counts": {
+     "1": 0,
+     "2": 101,
+     "3": 246,
+     "4": 446,
+     "5": 40,
+     "6": 7,
+     "7": 36,
+     "8": 71,
+     "9": 98,
+     "10": 2,
+     "11": 0,
+     "12": 0
+    },
+    "shares": {
+     "1": 0.0,
+     "2": 0.0964660936007641,
+     "3": 0.2349570200573066,
+     "4": 0.4259789875835721,
+     "5": 0.038204393505253106,
+     "6": 0.0066857688634192934,
+     "7": 0.034383954154727794,
+     "8": 0.06781279847182425,
+     "9": 0.0936007640878701,
+     "10": 0.0019102196752626551,
+     "11": 0.0,
+     "12": 0.0
+    }
+   }
+  },
+  {
+   "source_run": "m2-f1-grid",
+   "loops": 360,
+   "loops_by_n": {
+    "200": 120,
+    "2000": 120,
+    "20000": 120
+   },
+   "attempts_tagged": 37239,
+   "parsed": 37238,
+   "parse_failures": 1,
+   "reply_failures_left_out": 61,
+   "all_attempts": {
+    "counts": {
+     "1": 50,
+     "2": 5111,
+     "3": 9918,
+     "4": 12205,
+     "5": 1880,
+     "6": 136,
+     "7": 1892,
+     "8": 2654,
+     "9": 3181,
+     "10": 92,
+     "11": 61,
+     "12": 58
+    },
+    "shares": {
+     "1": 0.0013427144314947096,
+     "2": 0.13725226918738923,
+     "3": 0.2663408346312906,
+     "4": 0.3277565927278586,
+     "5": 0.050486062624201085,
+     "6": 0.0036521832536656105,
+     "7": 0.050808314087759814,
+     "8": 0.0712712820237392,
+     "9": 0.08542349213169344,
+     "10": 0.002470594553950266,
+     "11": 0.0016381116064235457,
+     "12": 0.0015575487405338634
+    }
+   },
+   "accepted_source": "this machine's raw loop records",
+   "accepted": {
+    "edits": 12028,
+    "parsed": 12028,
+    "parse_failures": 0,
+    "cross_checked_with_loops_jsonl": true,
+    "counts": {
+     "1": 16,
+     "2": 1683,
+     "3": 2313,
+     "4": 5002,
+     "5": 414,
+     "6": 25,
+     "7": 439,
+     "8": 811,
+     "9": 1281,
+     "10": 26,
+     "11": 18,
+     "12": 0
+    },
+    "shares": {
+     "1": 0.0013302294645826404,
+     "2": 0.1399235118057865,
+     "3": 0.19230129697372797,
+     "4": 0.415862986365148,
+     "5": 0.03441968739607582,
+     "6": 0.0020784835384103756,
+     "7": 0.0364981709344862,
+     "8": 0.06742600598603259,
+     "9": 0.10650149650814765,
+     "10": 0.002161622879946791,
+     "11": 0.0014965081476554707,
+     "12": 0.0
+    }
+   }
+  }
+ ],
+ "does_not_show": [
+  "whether a tag is right for any one attempt: the tagger is Claude Haiku 5.5, and the researcher's spot-read of 500 attempts is its only check",
+  "which strategies truly improve the model: the shares carry no true gain or label",
+  "a test or interval: the shares are descriptive"
+ ]
+}

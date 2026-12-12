@@ -1,0 +1,590 @@
+[
+ {
+  "id": "C80.e1_n200",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E1 difference (SU); optimism/summary.md line 129 (F1/D1/K100/luna-flex, n = 200, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e1_n2000",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E1 difference (SU); optimism/summary.md line 135 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e1_n20000",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E1 difference (SU); optimism/summary.md line 141 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e1_n20000_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 141 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e1_n20000_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 141 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C80.e1_n2000_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 135 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e1_n2000_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 135 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C80.e1_n200_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 129 (F1/D1/K100/luna-flex, n = 200, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e1_n200_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "O_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 129 (F1/D1/K100/luna-flex, n = 200, K = 100, E1 (O), two-step − one-step); sibling summary.json optimism[].quantities.O_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C80.e2_n200",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E2 difference (SU); optimism/summary.md line 130 (F1/D1/K100/luna-flex, n = 200, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e2_n2000",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E2 difference (SU); optimism/summary.md line 136 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e2_n20000",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C80 E2 difference (SU); optimism/summary.md line 142 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C80.e2_n20000_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 142 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e2_n20000_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 142 (F1/D1/K100/luna-flex, n = 20,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C80.e2_n2000_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 136 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e2_n2000_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 136 (F1/D1/K100/luna-flex, n = 2,000, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C80.e2_n200_hi",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C80 95% upper; optimism/summary.md line 130 (F1/D1/K100/luna-flex, n = 200, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C80.e2_n200_lo",
+  "file": "results/m4-climb/m4-climb-20261129/optimism/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "optimism",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "tgain_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C80 95% lower; optimism/summary.md line 130 (F1/D1/K100/luna-flex, n = 200, K = 100, E2 (T gain), two-step − one-step); sibling summary.json optimism[].quantities.tgain_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C92.a",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "A_K_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C92 A_K difference (SU); CR line 122 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, A_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.A_K_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C92.a_hi",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "A_K_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C92 95% upper; CR line 122 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, A_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.A_K_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C92.a_lo",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "A_K_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C92 95% lower; CR line 122 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, A_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.A_K_SU.two_step_minus_one_step.ci95[0]"
+ },
+ {
+  "id": "C92.loops_one",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "S_K_SU",
+    "one_step",
+    "loops"
+   ]
+  },
+  "note": "C92 'one-step 50 loops'; CR line 121's loops column, replay/summary.json decomposition[].quantities.S_K_SU.one_step.loops"
+ },
+ {
+  "id": "C92.loops_two",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "S_K_SU",
+    "two_step",
+    "loops"
+   ]
+  },
+  "note": "C92 'two-step 70 loops'; CR line 121's loops column, replay/summary.json decomposition[].quantities.S_K_SU.two_step.loops"
+ },
+ {
+  "id": "C92.s",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "S_K_SU",
+    "two_step_minus_one_step",
+    "point"
+   ]
+  },
+  "note": "C92 S_K difference (SU); CR line 121 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, S_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.S_K_SU.two_step_minus_one_step.point"
+ },
+ {
+  "id": "C92.s_hi",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "S_K_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C92 95% upper; CR line 121 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, S_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.S_K_SU.two_step_minus_one_step.ci95[1]"
+ },
+ {
+  "id": "C92.s_lo",
+  "file": "results/m4-climb/m4-climb-20261129/replay/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "decomposition",
+    {
+     "where": {
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "quantities",
+    "S_K_SU",
+    "two_step_minus_one_step",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C92 95% lower; CR line 121 (F1/m2-f1-grid/K100/luna-flex, n = 200, K = 100, S_K, two-step − one-step); sibling replay/summary.json decomposition[].quantities.S_K_SU.two_step_minus_one_step.ci95[0]"
+ }
+]

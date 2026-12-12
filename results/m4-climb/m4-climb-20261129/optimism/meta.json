@@ -1,0 +1,115 @@
+{
+ "experiment": "m4-climb",
+ "run_id": "m4-climb-20261129",
+ "subcommand": "loops",
+ "generated_by": "analysis/m4_climb.py",
+ "role": "exploratory",
+ "label": "exploratory (PREREG.md:764, :1159)",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "module_sha256": "6ab1398bcf24fa308a96efa5a79a8b5d227135e936e70832ea4160de0afe4eaf",
+ "inputs": [
+  {
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "what": "admission record"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+   "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307",
+   "what": "loops.jsonl",
+   "lines": 1824,
+   "sensitivity_lines": 0
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+   "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df",
+   "what": "loops.jsonl",
+   "lines": 360,
+   "sensitivity_lines": 0
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+   "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+   "what": "loops.jsonl",
+   "lines": 24,
+   "sensitivity_lines": 0
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+   "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881",
+   "what": "loops.jsonl",
+   "lines": 40,
+   "sensitivity_lines": 0
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+   "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+   "what": "loops.jsonl",
+   "lines": 60,
+   "sensitivity_lines": 0
+  }
+ ],
+ "strata": {
+  "two_step": [
+   "pool-000",
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-008",
+   "pool-009",
+   "pool-010"
+  ],
+  "one_step": [
+   "pool-003",
+   "pool-007",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ]
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261016,
+  "seed_parts_rule": [
+   "inference",
+   "mean",
+   "m4-climb",
+   "<stratum>",
+   "<arm>",
+   "n<n>",
+   "K<K>"
+  ]
+ },
+ "replays": [],
+ "raw_logs": [],
+ "started_utc": "2026-11-29T06:53:13.445105+00:00",
+ "finished_utc": "2026-11-29T06:56:00.550130+00:00",
+ "exit_reason": "done",
+ "command": "uv run python -m analysis.m4_climb loops --run-id m4-climb-20261129 --admission results/admission/admission-20261002/meta.json --loops results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl --out results/m4-climb/m4-climb-20261129/optimism",
+ "cpu_seconds": 159.766,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378"
+}

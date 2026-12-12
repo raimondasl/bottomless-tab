@@ -1,0 +1,49 @@
+== inv.py pool-000 20000 class start 07:58:27
+== inv.py pool-000 20000 class exit 0 end 07:58:39
+== inv.py pool-000 20000 pit start 07:58:39
+== inv.py pool-000 20000 pit exit 0 end 07:58:53
+== inv.py pool-002 20000 class start 07:58:53
+== inv.py pool-002 20000 class exit 0 end 07:59:14
+== inv.py pool-002 20000 pit start 07:59:14
+== inv.py pool-002 20000 pit exit 0 end 07:59:33
+== inv.py pool-003 20000 class start 07:59:33
+== inv.py pool-003 20000 class exit 0 end 08:00:08
+== inv.py pool-003 20000 pit start 08:00:08
+== inv.py pool-003 20000 pit exit 0 end 08:00:39
+== inv.py pool-004 20000 class start 08:00:39
+== inv.py pool-004 20000 class exit 0 end 08:00:52
+== inv.py pool-004 20000 pit start 08:00:52
+== inv.py pool-004 20000 pit exit 0 end 08:01:05
+== inv.py pool-006 20000 class start 08:01:05
+== inv.py pool-006 20000 class exit 0 end 08:01:37
+== inv.py pool-006 20000 pit start 08:01:37
+== inv.py pool-006 20000 pit exit 0 end 08:02:05
+== inv.py pool-007 20000 class start 08:02:05
+== inv.py pool-007 20000 class exit 0 end 08:03:06
+== inv.py pool-007 20000 pit start 08:03:06
+== inv.py pool-007 20000 pit exit 0 end 08:04:11
+== inv.py pool-008 20000 class start 08:04:11
+== inv.py pool-008 20000 class exit 0 end 08:04:20
+== inv.py pool-008 20000 pit start 08:04:20
+== inv.py pool-008 20000 pit exit 0 end 08:04:30
+== inv.py pool-009 20000 class start 08:04:30
+== inv.py pool-009 20000 class exit 0 end 08:04:49
+== inv.py pool-009 20000 pit start 08:04:49
+== inv.py pool-009 20000 pit exit 0 end 08:05:08
+== inv.py pool-010 20000 class start 08:05:08
+== inv.py pool-010 20000 class exit 0 end 08:05:26
+== inv.py pool-010 20000 pit start 08:05:26
+== inv.py pool-010 20000 pit exit 0 end 08:05:42
+== inv.py pool-013 20000 class start 08:05:42
+== inv.py pool-013 20000 class exit 0 end 08:06:05
+== inv.py pool-013 20000 pit start 08:06:05
+== inv.py pool-013 20000 pit exit 0 end 08:06:26
+== inv.py pool-029 20000 class start 08:06:26
+== inv.py pool-029 20000 class exit 0 end 08:06:54
+== inv.py pool-029 20000 pit start 08:06:55
+== inv.py pool-029 20000 pit exit 0 end 08:07:25
+== inv.py pool-035 20000 class start 08:07:25
+== inv.py pool-035 20000 class exit 0 end 08:07:56
+== inv.py pool-035 20000 pit start 08:07:57
+== inv.py pool-035 20000 pit exit 0 end 08:08:34
+DONE

@@ -1,0 +1,497 @@
+{
+ "experiment": "g1-budget",
+ "run_id": "g1-budget-20261014-listed8",
+ "git_commit": "faa76fe48a2247fbc5dc2b56c71f1cdde212430f",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_version": null,
+ "inputs": {
+  "results/loops/sens-listed8-pilot-luna-20261010/loops.jsonl": "ac08f28cf9a1b9cf19fe718e21cf833c273e1a817cba3614c6d05d9e8e61c602",
+  "results/diag/diag-20261007/proposers.csv": "3f1fd0f934e584427c15f4a406764db156d1284c3b978344ec9fccef1bbbd77d",
+  "results/costs.csv": "7e0d0e5604723b1a0273ebebd8ca95050a0522198cb6b4d4126920ce9a0e1221"
+ },
+ "raw_root": "C:/Users/USER/bottomless/results/raw/loops",
+ "spend": {
+  "costs_csv_usd": 9.2039773755,
+  "costs_csv_M1_usd": 9.1963573635,
+  "unbatched_usd": 0.0,
+  "unbatched_M1_usd": 0.0
+ },
+ "measured": {
+  "pooled": {
+   "loops": 24,
+   "list_mean": 0.12949519791666667,
+   "list_min": 0.040049217500000005,
+   "list_max": 0.22969717750000002,
+   "list_ci95": [
+    0.11450973833333333,
+    0.144008753125
+   ],
+   "billed_mean": 0.12949519791666667,
+   "attempts_mean": 125.20833333333333
+  },
+  "by_n": {
+   "200": {
+    "loops": 4,
+    "list_mean": 0.117144594375,
+    "list_min": 0.040049217500000005,
+    "list_max": 0.1697710375,
+    "list_ci95": [
+     0.068909083125,
+     0.16262985875
+    ],
+    "billed_mean": 0.117144594375,
+    "attempts_mean": 129.0
+   },
+   "2000": {
+    "loops": 15,
+    "list_mean": 0.13107167066666667,
+    "list_min": 0.07769759000000001,
+    "list_max": 0.22969717750000002,
+    "list_ci95": [
+     0.11434997766666667,
+     0.14995553316666668
+    ],
+    "billed_mean": 0.13107167066666667,
+    "attempts_mean": 125.86666666666666
+   },
+   "20000": {
+    "loops": 5,
+    "list_mean": 0.1346462625,
+    "list_min": 0.10738083999999999,
+    "list_max": 0.174890275,
+    "list_ci95": [
+     0.11494013300000001,
+     0.15883598950000002
+    ],
+    "billed_mean": 0.1346462625,
+    "attempts_mean": 120.2
+   }
+  }
+ },
+ "pilot_loops_not_done": [],
+ "phases": {
+  "plan_compute": {
+   "M0": {
+    "items": [
+     [
+      "API smoke calls; local CPU",
+      0.0,
+      10.0,
+      0.0,
+      10.0
+     ]
+    ],
+    "list": [
+     0.0,
+     10.0
+    ],
+    "billed": [
+     0.0,
+     10.0
+    ],
+    "cap": 15.0
+   },
+   "M1": {
+    "items": [
+     [
+      "recorded M1 spend (costs.csv and unbatched ledgers)",
+      9.1963573635,
+      9.1963573635,
+      9.1963573635,
+      9.1963573635
+     ],
+     [
+      "pilot loops not finished yet: 0 of 32, v8s (measured)",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      "second-proposer smoke test, 6 GLM-5.3 loops (PLAN \u00a712), v7s (diagnostic)",
+      17.52686142857143,
+      17.52686142857143,
+      10.954288392798855,
+      10.954288392798855
+     ],
+     [
+      "frontier pilot, 2 gpt-6.1-sol loops (PLAN \u00a76.5), v4s (diagnostic)",
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003
+     ]
+    ],
+    "list": [
+     30.49306004207143,
+     30.49306004207143
+    ],
+    "billed": [
+     23.920487006298856,
+     23.920487006298856
+    ],
+    "cap": 50.0
+   },
+   "M2": {
+    "items": [
+     [
+      "main grid: 712 loop-equivalents (PLAN \u00a713), v8s (measured)",
+      92.20058091666667,
+      92.20058091666667,
+      92.20058091666667,
+      92.20058091666667
+     ],
+     [
+      "Occam, LLM judge and tagger on accepted edits",
+      25.0,
+      55.0,
+      25.0,
+      55.0
+     ],
+     [
+      "compute",
+      0.0,
+      60.0,
+      0.0,
+      60.0
+     ]
+    ],
+    "list": [
+     117.20058091666667,
+     207.20058091666667
+    ],
+    "billed": [
+     117.20058091666667,
+     207.20058091666667
+    ],
+    "cap": 320.0
+   },
+   "M3": {
+    "items": [
+     [
+      "online confirmation and Bottomless-real: 480 loops (PLAN \u00a713), v8s (measured)",
+      62.157695,
+      62.157695,
+      62.157695,
+      62.157695
+     ],
+     [
+      "second-proposer subset: 60 loops (PLAN \u00a713), v7s (diagnostic)",
+      175.26861428571428,
+      175.26861428571428,
+      109.54288392798856,
+      109.54288392798856
+     ],
+     [
+      "strategy-level Occam",
+      5.0,
+      15.0,
+      5.0,
+      15.0
+     ],
+     [
+      "compute",
+      0.0,
+      40.0,
+      0.0,
+      40.0
+     ]
+    ],
+    "list": [
+     242.42630928571427,
+     292.4263092857143
+    ],
+    "billed": [
+     176.70057892798854,
+     226.70057892798854
+    ],
+    "cap": 250.0
+   },
+   "M4": {
+    "items": [
+     [
+      "best-of-N demo",
+      10.0,
+      30.0,
+      10.0,
+      30.0
+     ]
+    ],
+    "list": [
+     10.0,
+     30.0
+    ],
+    "billed": [
+     10.0,
+     30.0
+    ],
+    "cap": 40.0
+   },
+   "MVP": {
+    "list": [
+     400.11995024445235,
+     570.1199502444524
+    ],
+    "billed": [
+     327.82164685095404,
+     497.82164685095404
+    ],
+    "cap": 500.0
+   }
+  },
+  "compute_zero": {
+   "M0": {
+    "items": [
+     [
+      "API smoke calls; local CPU",
+      0.0,
+      10.0,
+      0.0,
+      10.0
+     ]
+    ],
+    "list": [
+     0.0,
+     10.0
+    ],
+    "billed": [
+     0.0,
+     10.0
+    ],
+    "cap": 15.0
+   },
+   "M1": {
+    "items": [
+     [
+      "recorded M1 spend (costs.csv and unbatched ledgers)",
+      9.1963573635,
+      9.1963573635,
+      9.1963573635,
+      9.1963573635
+     ],
+     [
+      "pilot loops not finished yet: 0 of 32, v8s (measured)",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      "second-proposer smoke test, 6 GLM-5.3 loops (PLAN \u00a712), v7s (diagnostic)",
+      17.52686142857143,
+      17.52686142857143,
+      10.954288392798855,
+      10.954288392798855
+     ],
+     [
+      "frontier pilot, 2 gpt-6.1-sol loops (PLAN \u00a76.5), v4s (diagnostic)",
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003
+     ]
+    ],
+    "list": [
+     30.49306004207143,
+     30.49306004207143
+    ],
+    "billed": [
+     23.920487006298856,
+     23.920487006298856
+    ],
+    "cap": 50.0
+   },
+   "M2": {
+    "items": [
+     [
+      "main grid: 712 loop-equivalents (PLAN \u00a713), v8s (measured)",
+      92.20058091666667,
+      92.20058091666667,
+      92.20058091666667,
+      92.20058091666667
+     ],
+     [
+      "Occam, LLM judge and tagger on accepted edits",
+      25.0,
+      55.0,
+      25.0,
+      55.0
+     ],
+     [
+      "compute",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "list": [
+     117.20058091666667,
+     147.20058091666667
+    ],
+    "billed": [
+     117.20058091666667,
+     147.20058091666667
+    ],
+    "cap": 320.0
+   },
+   "M3": {
+    "items": [
+     [
+      "online confirmation and Bottomless-real: 480 loops (PLAN \u00a713), v8s (measured)",
+      62.157695,
+      62.157695,
+      62.157695,
+      62.157695
+     ],
+     [
+      "second-proposer subset: 60 loops (PLAN \u00a713), v7s (diagnostic)",
+      175.26861428571428,
+      175.26861428571428,
+      109.54288392798856,
+      109.54288392798856
+     ],
+     [
+      "strategy-level Occam",
+      5.0,
+      15.0,
+      5.0,
+      15.0
+     ],
+     [
+      "compute",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "list": [
+     242.42630928571427,
+     252.42630928571427
+    ],
+    "billed": [
+     176.70057892798854,
+     186.70057892798854
+    ],
+    "cap": 250.0
+   },
+   "M4": {
+    "items": [
+     [
+      "best-of-N demo",
+      10.0,
+      30.0,
+      10.0,
+      30.0
+     ]
+    ],
+    "list": [
+     10.0,
+     30.0
+    ],
+    "billed": [
+     10.0,
+     30.0
+    ],
+    "cap": 40.0
+   },
+   "MVP": {
+    "list": [
+     400.11995024445235,
+     470.11995024445235
+    ],
+    "billed": [
+     327.82164685095404,
+     397.82164685095404
+    ],
+    "cap": 500.0
+   }
+  }
+ },
+ "started_utc": "2026-10-14T19:39:50.739300+00:00",
+ "finished_utc": "2026-10-14T19:39:52.345528+00:00",
+ "exit_reason": "completed",
+ "inputs_sensitivity": [
+  {
+   "what": "a sensitivity reading with loops left out (decisions.md, 2026-10-12 (evening), item 2; not pre-registered)",
+   "left_out": [
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    },
+    {
+     "run_id": "pilot-luna-20261010",
+     "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+     "done": true,
+     "model_requested": "gpt-6-luna",
+     "tier": "flex",
+     "why": "listed 2026-10-12 evening"
+    }
+   ]
+  }
+ ],
+ "pilot_loops_left_out_done": [
+  "pilot-luna-20261010/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+  "pilot-luna-20261010/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex"
+ ]
+}

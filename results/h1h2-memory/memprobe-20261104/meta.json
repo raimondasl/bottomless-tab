@@ -1,0 +1,209 @@
+{
+ "experiment": "h1h2-memory",
+ "run_id": "memprobe-20261104",
+ "what": "The H1/H2 run's memory estimate of 2026-11-04 (results/decisions.md, 2026-11-04): the measuring agent's runs of the runner's dry run, its check and real-shaped load probes, under a Windows job object; committed under approval page section 19, item 13 (a), 2026-11-06, with nothing re-measured.",
+ "machine": "N100",
+ "measured_date_utc": "2026-11-04",
+ "data": "synthetic only: the runner's --synthetic dry run and loop trees generated from the two committed configs and the harness's record schema; no real record was read",
+ "git_commit_measured_at": "a2c9e9c",
+ "git_dirty_measured": "not recorded by the measurement",
+ "prereg_version": "not applicable (an operations measurement, not a hypothesis test)",
+ "instance_id": "not applicable",
+ "instance_card_hash": "not applicable",
+ "n_val": "not applicable",
+ "draw": "not applicable",
+ "arm": "not applicable",
+ "model_requested": "not applicable (no model call)",
+ "model_returned": "not applicable (no model call)",
+ "reasoning_effort": "not applicable",
+ "docker_image_digest": "not applicable (no container ran)",
+ "package_versions": "not recorded by the measurement (its commands are uv run in a checkout at a2c9e9c)",
+ "K": "not applicable",
+ "history_window": "not applicable",
+ "precision": "not applicable",
+ "runs": {
+  "dry-b200": {
+   "started_utc": "2026-11-04T14:57:45.822128+00:00",
+   "finished_utc": "2026-11-04T14:59:08.550367+00:00",
+   "exit_code": 0,
+   "wall_s": 82.722,
+   "cpu_s": 36.984
+  },
+  "dry-b2000": {
+   "started_utc": "2026-11-04T14:59:39.238453+00:00",
+   "finished_utc": "2026-11-04T15:00:41.595955+00:00",
+   "exit_code": 0,
+   "wall_s": 62.342,
+   "cpu_s": 39.578
+  },
+  "dry-b20000": {
+   "started_utc": "2026-11-04T15:00:58.579061+00:00",
+   "finished_utc": "2026-11-04T15:02:31.367294+00:00",
+   "exit_code": 0,
+   "wall_s": 92.752,
+   "cpu_s": 59.156
+  },
+  "check-b20000": {
+   "started_utc": "2026-11-04T15:02:47.736072+00:00",
+   "finished_utc": "2026-11-04T15:02:50.801021+00:00",
+   "exit_code": 0,
+   "wall_s": 3.055,
+   "cpu_s": 2.656
+  },
+  "check-inflated": {
+   "started_utc": "2026-11-04T15:32:18.707113+00:00",
+   "finished_utc": "2026-11-04T15:32:24.290410+00:00",
+   "exit_code": 0,
+   "wall_s": 5.575,
+   "cpu_s": 5.078
+  },
+  "probe-inflated-chain2": {
+   "started_utc": "2026-11-04T15:30:17.655017+00:00",
+   "finished_utc": "2026-11-04T15:31:41.822181+00:00",
+   "exit_code": 0,
+   "wall_s": 84.166,
+   "cpu_s": 80.812
+  }
+ },
+ "exit_reason": "each job's exit_code is under runs (the job ran to its end)",
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "cpu_core_hours": 0.0623,
+ "cpu_note": "user plus kernel seconds of the six jobs above (their job_accounting); the probes behind the ten phase files are not in these inputs",
+ "raw_log": "not committed: each job's stdout.txt, stderr.txt and samples.csv stay in the N100's scratchpad",
+ "scripts": [
+  "analysis/h1h2_memory/record_probe.py",
+  "analysis/h1h2_memory/spec_probe.py",
+  "analysis/h1h2_memory/compute_probe.py",
+  "analysis/h1h2_memory/check_probe.py",
+  "analysis/h1h2_memory/synth_scale_probe.py",
+  "analysis/h1h2_memory/linearity_probe.py",
+  "analysis/h1h2_memory/jobrun.py",
+  "analysis/h1h2_memory/loadprobe.py",
+  "analysis/h1h2_memory/realshape.py",
+  "analysis/h1h2_memory/inflate.py",
+  "analysis/h1h2_memory/summarize.py",
+  "analysis/h1h2_memory/toy.py"
+ ],
+ "scripts_note": "copied from the N100's scratchpad (12 files: 6 tracing, 6 measuring) with LF line endings; unchanged except as approved (approval page section 19, item 13 (a)): three docstrings name the checkout's root, the invented model_returned string is labelled synthetic in record_probe.py and realshape.py, and summarize.py takes its counts from the configs and named caps, computes the B difference from two runs' B values, drops an unused ratio, reads this folder and writes summary.md",
+ "packaged_by": "analysis/h1h2_memory/sanitize.py",
+ "summary_by": "analysis/h1h2_memory/summarize.py",
+ "configs": [
+  "harness/configs/m2-f1-grid.json",
+  "harness/configs/m2-controls.json"
+ ],
+ "inputs": [
+  {
+   "path": "dry-b200/result.json",
+   "source": "memprobe/meas/dry-b200/result.json",
+   "source_sha256": "19c70ca62bbafd1122be6666dadc11fe01812156415bd00a5369b718994ccdce",
+   "committed_sha256": "19c70ca62bbafd1122be6666dadc11fe01812156415bd00a5369b718994ccdce",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "dry-b2000/result.json",
+   "source": "memprobe/meas/dry-b2000/result.json",
+   "source_sha256": "8eb519b3047f786b66963136b87acb2239446c367a17c3e2c7c15a61f805d5a3",
+   "committed_sha256": "8eb519b3047f786b66963136b87acb2239446c367a17c3e2c7c15a61f805d5a3",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "dry-b20000/result.json",
+   "source": "memprobe/meas/dry-b20000/result.json",
+   "source_sha256": "25962072f1e0241645bce7ab5df9eb5de5301d3fad5af8ab833d23a617ce583c",
+   "committed_sha256": "25962072f1e0241645bce7ab5df9eb5de5301d3fad5af8ab833d23a617ce583c",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "check-b20000/result.json",
+   "source": "memprobe/meas/check-b20000/result.json",
+   "source_sha256": "a6a5e9383cb1b6cb018124ec90189e522978189c9dac7dcafe9c55b4e0812828",
+   "committed_sha256": "60f216b22fd611fe74624e01b345ec8d6e4491bd86a60a855ce37538e7afd7d7",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "check-inflated/result.json",
+   "source": "memprobe/meas/check-inflated/result.json",
+   "source_sha256": "cb61084c57ff55d52e5627a7fce7d9a7d42860f7a35e50025271301292dc6c35",
+   "committed_sha256": "188efeed19d6f4922955e0b53fe62f157d9e96fcd75310b077870a07375071f0",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "probe-inflated-chain2/result.json",
+   "source": "memprobe/meas/probe-inflated-chain2/result.json",
+   "source_sha256": "a8172502c734e84f54ba67aa8a7475e6d138717ba7897e839ac5f8fe297a9ed5",
+   "committed_sha256": "2f0fee367315b9bfe7c26947e8afe4e51d5278923eb37823f80139e2d59d7ce3",
+   "written_by": "jobrun.py"
+  },
+  {
+   "path": "probe-syn-chain.json",
+   "source": "memprobe/meas/probe-syn-chain.json",
+   "source_sha256": "f6ff6ebe05fc7e3959acbb7827d84e2f2079f02ee0b82788be64f80696b7c3ea",
+   "committed_sha256": "bf53857075c06581888e4d9600234ef3e1d8a4879104df2453c85307703be7f0",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "probe-inflated-chain2.json",
+   "source": "memprobe/meas/probe-inflated-chain2.json",
+   "source_sha256": "16ee119c7c47c851d09b91727495f6af3e0bfb8963450641904eb48488dfd191",
+   "committed_sha256": "39ef5fae8bd0f50bbe80c1511ba35696f70e4a50741a22a0dd5d5913e9047dbf",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-test-worst-e40.json",
+   "source": "memprobe/meas/load-test-worst-e40.json",
+   "source_sha256": "8cb041ba740755812ca40f2b565dfc57f3074b3afd7609f029cf8e3891cb23fb",
+   "committed_sha256": "dc839dfa262a82d2c53b762ac08175ebf340a647508a14992add135c038f3b37",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-worst-e8.json",
+   "source": "memprobe/meas/load-worst-e8.json",
+   "source_sha256": "70a1f160c803ed9287c9f84e0caf57638410fdd85d8e10dc8a584d763dfbd816",
+   "committed_sha256": "6366aca0258c977f7192b257708b28f131cbe01b9267f984b0f0a297bd0367d5",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-worst-e4.json",
+   "source": "memprobe/meas/load-worst-e4.json",
+   "source_sha256": "601e6da7490baa0ad33e8c1ded21bd403dc26ebde2e9b217f5b5a7631b1134e5",
+   "committed_sha256": "9f0e4d0504e7a8f1040155368bc4602b39ef2bf678341e065a87bab0f65c89f9",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-typical-e40.json",
+   "source": "memprobe/meas/load-typical-e40.json",
+   "source_sha256": "80e677f75c8bb92daaf9a922819294b727240534810a35a1c3021bfd8819e226",
+   "committed_sha256": "1f076859b947afdba5a53b2135403f6ee7dc341912ad397ab50fee9a58990ebb",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-typical-e8.json",
+   "source": "memprobe/meas/load-typical-e8.json",
+   "source_sha256": "a19a826874b3e064328f2bc39f7d4fc1628b759bfdb32f1e6ae563f8254f2c12",
+   "committed_sha256": "497cf41f58585509f4fc1e51aae062a77487d55b9ec476f68bce2cc75ab1241a",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "load-typical-e4.json",
+   "source": "memprobe/meas/load-typical-e4.json",
+   "source_sha256": "ce7e2350061d48f87bff261bdc8cec0c45e981142e5e538fdf050f2d0d14c33d",
+   "committed_sha256": "4afe73fa7273c956218e8c6848bc00e7f6abcb1d4d29fbe93fb574f378ec0595",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "ledger-worst-e4.json",
+   "source": "memprobe/meas/ledger-worst-e4.json",
+   "source_sha256": "5c61d2d03e3fc34bcdb4e2a491b6001ce64edce22209f9f784124ad27adf77b6",
+   "committed_sha256": "a673793efb353e6e168a567a797d8b46eb5dc6cc5f2ab323e93b45700e10e743",
+   "written_by": "loadprobe.py (--out)"
+  },
+  {
+   "path": "ledger-typical-e4.json",
+   "source": "memprobe/meas/ledger-typical-e4.json",
+   "source_sha256": "3d18553f04dd3441013f5aa951401366a75464c08ef97a25b97c1d58454794ae",
+   "committed_sha256": "6a67c5eaac60b7a8e8899a987b43cb6ba1bcd5bb64b0ea8b2b385b4e7d983559",
+   "written_by": "loadprobe.py (--out)"
+  }
+ ]
+}

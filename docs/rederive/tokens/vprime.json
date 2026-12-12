@@ -1,0 +1,429 @@
+[
+ {
+  "id": "C07.e_200",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C07 (R44), SCM V′ placebo, luna F1, n = 200, mean (SU); VP summary.md line 28"
+ },
+ {
+  "id": "C07.e_2000",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C07, n = 2,000, mean (SU); VP line 38"
+ },
+ {
+  "id": "C07.e_20000",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "20000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C07, n = 20,000, mean (SU); VP line 46"
+ },
+ {
+  "id": "C07.e_20000_hi",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "20000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C07, n = 20,000, 95% interval upper end; VP line 46"
+ },
+ {
+  "id": "C07.e_20000_lo",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "20000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C07, n = 20,000, 95% interval lower end; VP line 46"
+ },
+ {
+  "id": "C07.e_20000_se",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "20000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C07, n = 20,000, SE; VP line 46"
+ },
+ {
+  "id": "C07.e_2000_hi",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C07, n = 2,000, 95% interval upper end; VP line 38"
+ },
+ {
+  "id": "C07.e_2000_lo",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C07, n = 2,000, 95% interval lower end; VP line 38"
+ },
+ {
+  "id": "C07.e_2000_se",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C07, n = 2,000, SE; VP line 38"
+ },
+ {
+  "id": "C07.e_200_hi",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C07, n = 200, 95% interval upper end; VP line 28"
+ },
+ {
+  "id": "C07.e_200_lo",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C07, n = 200, 95% interval lower end; VP line 28"
+ },
+ {
+  "id": "C07.e_200_se",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C07, n = 200, two-stage bootstrap SE; VP line 28"
+ },
+ {
+  "id": "C07.mdd_200",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mdd_here"
+   ]
+  },
+  "note": "C07, n = 200, MDD here (2.80 SE); VP line 28"
+ },
+ {
+  "id": "C07.mdd_2000",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mdd_here"
+   ]
+  },
+  "note": "C07, n = 2,000, MDD here; VP line 38"
+ },
+ {
+  "id": "C07.mdd_20000",
+  "file": "results/vprime-placebo/vprime-placebo-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "20000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mdd_here"
+   ]
+  },
+  "note": "C07, n = 20,000, MDD here; VP line 46"
+ },
+ {
+  "id": "C08.datasets",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "pooled",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "instances"
+   ]
+  },
+  "note": "C08 wording limit, '6 datasets'; VR's datasets column (lines 35-36, 72)"
+ },
+ {
+  "id": "C08.e_200",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C08 (R35), real V′ placebo, luna F1, n = 200, mean (SU); VR summary.md line 35"
+ },
+ {
+  "id": "C08.e_2000",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C08, n = 2,000, mean (SU); VR line 36"
+ },
+ {
+  "id": "C08.e_2000_hi",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C08, n = 2,000, 95% interval upper end; VR line 36"
+ },
+ {
+  "id": "C08.e_2000_lo",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C08, n = 2,000, 95% interval lower end; VR line 36"
+ },
+ {
+  "id": "C08.e_2000_se",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C08, n = 2,000, SE; VR line 36"
+ },
+ {
+  "id": "C08.e_200_hi",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C08, n = 200, 95% interval upper end; VR line 35"
+ },
+ {
+  "id": "C08.e_200_lo",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C08, n = 200, 95% interval lower end; VR line 35"
+ },
+ {
+  "id": "C08.e_200_se",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C08, n = 200, two-stage bootstrap SE; VR line 35"
+ },
+ {
+  "id": "C08.mdd_200",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mdd_here"
+   ]
+  },
+  "note": "C08, n = 200, MDD here (2.80 SE); VR line 35"
+ },
+ {
+  "id": "C08.mdd_2000",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "by_n",
+    "2000",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mdd_here"
+   ]
+  },
+  "note": "C08, n = 2,000, MDD here; VR line 36"
+ },
+ {
+  "id": "C08.pool",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "pooled",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "mean"
+   ]
+  },
+  "note": "C08, pooled over n, mean (SU); VR summary.md 'Pooled over n' table (line 72)"
+ },
+ {
+  "id": "C08.pool_se",
+  "file": "results/vprime-real/vprime-real-20261128/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "pooled",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "se"
+   ]
+  },
+  "note": "C08, pooled over n, SE; VR line 72"
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "unit": "occam-projection",
+ "values": {
+  "C55.d_n200": 0.0003442888848571116,
+  "C55.d_n200_lo": -0.00011465745828970374,
+  "C55.d_n200_hi": 0.001019916985864769,
+  "C55.edits_n200": 154,
+  "C55.d_n2000": 0.0006866369621052707,
+  "C55.d_n2000_lo": 0.00014575101594274474,
+  "C55.d_n2000_hi": 0.0015531180347257523,
+  "C55.edits_n2000": 143,
+  "C55.d_n20000": 0.0005227963594094095,
+  "C55.d_n20000_lo": -1.3540544553977897e-05,
+  "C55.d_n20000_hi": 0.0013904303503884184,
+  "C55.edits_n20000": 153
+ },
+ "notes": {
+  "C55.d_n200": "plain mean of T(child) - T(projection) (nats) over the scored B = 32 subsample edits at n = 200; loop-list sha256 matched",
+  "C55.d_n200_lo": "seed string 20261016/inference/occam-projection/n200/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.d_n200_hi": "seed string 20261016/inference/occam-projection/n200/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.edits_n200": "pending and no-projection counts for n = 200 are in detail.json; loop-list sha256 matched",
+  "C55.d_n2000": "plain mean of T(child) - T(projection) (nats) over the scored B = 32 subsample edits at n = 2000; loop-list sha256 matched",
+  "C55.d_n2000_lo": "seed string 20261016/inference/occam-projection/n2000/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.d_n2000_hi": "seed string 20261016/inference/occam-projection/n2000/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.edits_n2000": "pending and no-projection counts for n = 2000 are in detail.json; loop-list sha256 matched",
+  "C55.d_n20000": "plain mean of T(child) - T(projection) (nats) over the scored B = 32 subsample edits at n = 20000; loop-list sha256 matched",
+  "C55.d_n20000_lo": "seed string 20261016/inference/occam-projection/n20000/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.d_n20000_hi": "seed string 20261016/inference/occam-projection/n20000/B32; 2000 replicates; 0 dropped (no scored edit drawn); seed scheme reproduced as written; loop-list sha256 matched",
+  "C55.edits_n20000": "pending and no-projection counts for n = 20000 are in detail.json; loop-list sha256 matched"
+ },
+ "not_computed": {},
+ "seed_scheme": "reproduced",
+ "se": {}
+}

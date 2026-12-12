@@ -1,0 +1,22 @@
+K1 t_acc                                   max over 12 cards: 1.11e-16
+K1 C1-acc SU                               max over 12 cards: 3.02e-14
+K1 C1-ll SU                                max over 12 cards: 0.00e+00
+G0 calib z                                 max over 12 cards: 4.00e-15
+G0 Bayes sampled log-loss (per-row max)    max over 12 cards: 3.67e-12
+G0 Bayes sampled log-loss (mean)           max over 12 cards: 2.22e-16
+G0 sampled minus exact                     max over 12 cards: 1.88e-16
+G0 model minus Bayes                       max over 12 cards: 1.80e-16
+G0 model minus Bayes z                     max over 12 cards: 1.39e-12
+G0 exact excess                            max over 12 cards: 1.39e-17
+G0 PIT KS stat                             max over 12 cards: 1.67e-16
+G0 PIT KS p                                max over 12 cards: 2.60e-14
+ADM R_bayes                                max over 12 cards: 5.55e-17
+ADM headroom                               max over 12 cards: 1.11e-16
+ADM R_ref                                  max over 12 cards: 0.00e+00
+ADM se2000_paired                          max over 12 cards: 8.67e-19
+ADM h_over_se_paired                       max over 12 cards: 1.42e-14
+ADM h_over_se_unpaired                     max over 12 cards: 1.78e-13
+ADM mc_se_headroom                         max over 12 cards: 1.08e-19
+ADM closure                                max over 12 cards: 4.44e-16
+ADM bayes_gap                              max over 12 cards: 5.55e-17
+ADM Bayes 0/1 risk                         max over 12 cards: 1.39e-17

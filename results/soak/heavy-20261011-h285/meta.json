@@ -1,0 +1,363 @@
+{
+ "experiment": "soak",
+ "run_id": "heavy-20261011-h285",
+ "step": "summarise",
+ "script": "analysis/soak.py",
+ "exploratory": true,
+ "prereg_version": null,
+ "git_commit": "730c0f30f90ed6385137b6c81d436d31456ad4aa",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "untracked_code": [],
+ "raw_dir": "results/raw/soak/heavy-20261011-h285",
+ "calib_dir": "results/machine-calibration/calib-20261010-h285",
+ "inputs": [
+  {
+   "path": "results/machine-calibration/calib-20261010-h285/machine.json",
+   "sha256": "0b47adcf12418626a3ac5672c414352451cf3f1a27c9fb098ba99332fccb07ad",
+   "bytes": 13092
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/conditions-20261011T225025-22644-end.json",
+   "sha256": "5abe326c407621eafe0491963df472fbeb3f8ce9449576d411b7750ae37071bc",
+   "bytes": 3271
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/conditions-20261011T225025-22644-start.json",
+   "sha256": "5247657dfb99e2f0638dbfe10254c194037d85fdd14a6db8b605fb669cf9a499",
+   "bytes": 3271
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/memory.csv",
+   "sha256": "603731559a9ffe9df280ca0c34fdfe3fd79a25afd3f44dae3e5551767c957eb3",
+   "bytes": 2400
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/sessions.jsonl",
+   "sha256": "a31deb341006cfcc2bcd6c24114f2ae7ae24ae7c79a02e9956117f5065f021c2",
+   "bytes": 1608
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/typeperf.csv",
+   "sha256": "89e7b4cab89785ecf18329645a71328f992087addcaab63735f909606f4bf973",
+   "bytes": 203865
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-0.jsonl",
+   "sha256": "adef151dd02f6036b49f5364fb41986b6b11962f4bbd2a77a2a0983b0dca5bdd",
+   "bytes": 57779
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-1.jsonl",
+   "sha256": "9d2ab4582cf41793e765f1ccc63784f57fccf8c46d826edccc3640590dcfd64c",
+   "bytes": 57757
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-2.jsonl",
+   "sha256": "43cae4091ea22690aa09ce3b92393883946b81176531d48f9f12909bb119c412",
+   "bytes": 57154
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-3.jsonl",
+   "sha256": "8a94c6667d85081aa995ad6d466974911bcaa8c8a3a71fcc1ddb5f5804980506",
+   "bytes": 57781
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-4.jsonl",
+   "sha256": "8cca5ae8abc3b1f36b9f3f4421e539448c50c6055aed60efd09f7351e74c2658",
+   "bytes": 57767
+  },
+  {
+   "path": "results/raw/soak/heavy-20261011-h285/worker-5.jsonl",
+   "sha256": "ab36ba6a07a7224b8e1575ee9b53348eff917e9012b387610e2c1586c7660de5",
+   "bytes": 57784
+  }
+ ],
+ "absent": [],
+ "outputs": {
+  "summary.md": {
+   "sha256": "c187e4812d6dd499d9b29fcb3c9e4d1611cc7196e142e3786158ddf310fb2953"
+  },
+  "bins.csv": {
+   "sha256": "5d60dc26dea531f91c40e88347a7b360007a1b30a8cd38652072b64e1761e6ec"
+  }
+ },
+ "notes": [],
+ "params": {
+  "bin_minutes": 10.0,
+  "first_window_minutes": 10.0,
+  "last_window_minutes": 60.0,
+  "n_boot": 2000,
+  "boot_seed": 20261011
+ },
+ "conditions": {
+  "conditions-20261011T225025-22644-end.json": {
+   "utc": "2026-10-12T00:51:48.781322+00:00",
+   "image_name": "bottomless-sandbox:dev",
+   "wslconfig": {
+    "path": "~\\.wslconfig",
+    "text": "[wsl2]\nmemory=20GB"
+   },
+   "power_plan": {
+    "cmd": "powercfg /getactivescheme",
+    "rc": 0,
+    "out": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "err": ""
+   },
+   "power_overlay_ac": {
+    "cmd": "reg query HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\User\\PowerSchemes /v ActiveOverlayAcPowerScheme",
+    "rc": 0,
+    "out": "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control\\Power\\User\\PowerSchemes\n    ActiveOverlayAcPowerScheme    REG_SZ    ded574b5-45a0-4f42-8737-46345c09c238",
+    "err": ""
+   },
+   "wsl_version": {
+    "cmd": "wsl --version",
+    "rc": 0,
+    "out": "WSL version: 3.0.1.0\nKernel version: 6.18.40.1-1\nWSLg version: 1.0.79\nMSRDC version: 1.2.7214\nDirect3D version: 1.611.1-81528511\nDXCore version: 10.0.26100.1-240331-1435.ge-release\nWindows version: 10.0.26300.9550",
+    "err": ""
+   },
+   "battery": {
+    "cmd": "powershell -NoProfile -NonInteractive -Command Get-CimInstance Win32_Battery | Select-Object BatteryStatus,EstimatedChargeRemaining | ConvertTo-Json -Compress",
+    "rc": 0,
+    "out": "{\"BatteryStatus\":2,\"EstimatedChargeRemaining\":100}",
+    "err": ""
+   },
+   "docker": {
+    "NCPU": {
+     "cmd": "docker info --format {{.NCPU}}",
+     "rc": 0,
+     "out": "16",
+     "err": ""
+    },
+    "MemTotal": {
+     "cmd": "docker info --format {{.MemTotal}}",
+     "rc": 0,
+     "out": "20974219264",
+     "err": ""
+    },
+    "ServerVersion": {
+     "cmd": "docker info --format {{.ServerVersion}}",
+     "rc": 0,
+     "out": "29.8.2",
+     "err": ""
+    }
+   },
+   "image": {
+    "cmd": "docker image inspect --format {{.Id}} bottomless-sandbox:dev",
+    "rc": 0,
+    "out": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "err": ""
+   },
+   "vmmem": {
+    "cmd": "powershell -NoProfile -NonInteractive -Command Get-Process -Name vmmemWSL -ErrorAction Stop | Select-Object Id,PrivateMemorySize64 | ConvertTo-Json -Compress",
+    "rc": 0,
+    "out": "{\"Id\":3052,\"PrivateMemorySize64\":4246560768}",
+    "err": ""
+   },
+   "commit": {
+    "cmd": "typeperf \\Memory\\Committed Bytes \\Memory\\Commit Limit \\Memory\\% Committed Bytes In Use -sc 1",
+    "rc": 0,
+    "out": "\"(PDH-CSV 4.0)\",\"\\\\<host>\\Memory\\Committed Bytes\",\"\\\\<host>\\Memory\\Commit Limit\",\"\\\\<host>\\Memory\\% Committed Bytes In Use\"\n\"10/11/2026 20:51:48.778\",\"23266545664.000000\",\"39046471680.000000\",\"59.586807\"\nExiting, please wait...                         \nThe command completed successfully.",
+    "err": ""
+   },
+   "parsed": {
+    "power_plan_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "power_plan_name": "Balanced",
+    "power_overlay_ac": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "battery": [
+     {
+      "status": 2,
+      "charge_pct": 100
+     }
+    ],
+    "docker_ncpu": 16,
+    "docker_memtotal_bytes": 20974219264,
+    "docker_server": "29.8.2",
+    "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "wsl_version": "WSL version: 3.0.1.0",
+    "wslconfig_memory": "memory=20GB",
+    "vmmem_processes": 1,
+    "vmmem_private_bytes": 4246560768,
+    "vmmem_private_gib": 3.9549179077148438,
+    "committed_bytes": 23266545664.0,
+    "commit_limit_bytes": 39046471680.0,
+    "commit_pct": 59.586807
+   }
+  },
+  "conditions-20261011T225025-22644-start.json": {
+   "utc": "2026-10-11T22:50:28.679717+00:00",
+   "image_name": "bottomless-sandbox:dev",
+   "wslconfig": {
+    "path": "~\\.wslconfig",
+    "text": "[wsl2]\nmemory=20GB"
+   },
+   "power_plan": {
+    "cmd": "powercfg /getactivescheme",
+    "rc": 0,
+    "out": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+    "err": ""
+   },
+   "power_overlay_ac": {
+    "cmd": "reg query HKLM\\SYSTEM\\CurrentControlSet\\Control\\Power\\User\\PowerSchemes /v ActiveOverlayAcPowerScheme",
+    "rc": 0,
+    "out": "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Control\\Power\\User\\PowerSchemes\n    ActiveOverlayAcPowerScheme    REG_SZ    ded574b5-45a0-4f42-8737-46345c09c238",
+    "err": ""
+   },
+   "wsl_version": {
+    "cmd": "wsl --version",
+    "rc": 0,
+    "out": "WSL version: 3.0.1.0\nKernel version: 6.18.40.1-1\nWSLg version: 1.0.79\nMSRDC version: 1.2.7214\nDirect3D version: 1.611.1-81528511\nDXCore version: 10.0.26100.1-240331-1435.ge-release\nWindows version: 10.0.26300.9550",
+    "err": ""
+   },
+   "battery": {
+    "cmd": "powershell -NoProfile -NonInteractive -Command Get-CimInstance Win32_Battery | Select-Object BatteryStatus,EstimatedChargeRemaining | ConvertTo-Json -Compress",
+    "rc": 0,
+    "out": "{\"BatteryStatus\":2,\"EstimatedChargeRemaining\":100}",
+    "err": ""
+   },
+   "docker": {
+    "NCPU": {
+     "cmd": "docker info --format {{.NCPU}}",
+     "rc": 0,
+     "out": "16",
+     "err": ""
+    },
+    "MemTotal": {
+     "cmd": "docker info --format {{.MemTotal}}",
+     "rc": 0,
+     "out": "20974219264",
+     "err": ""
+    },
+    "ServerVersion": {
+     "cmd": "docker info --format {{.ServerVersion}}",
+     "rc": 0,
+     "out": "29.8.2",
+     "err": ""
+    }
+   },
+   "image": {
+    "cmd": "docker image inspect --format {{.Id}} bottomless-sandbox:dev",
+    "rc": 0,
+    "out": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "err": ""
+   },
+   "vmmem": {
+    "cmd": "powershell -NoProfile -NonInteractive -Command Get-Process -Name vmmemWSL -ErrorAction Stop | Select-Object Id,PrivateMemorySize64 | ConvertTo-Json -Compress",
+    "rc": 0,
+    "out": "{\"Id\":3052,\"PrivateMemorySize64\":2469924864}",
+    "err": ""
+   },
+   "commit": {
+    "cmd": "typeperf \\Memory\\Committed Bytes \\Memory\\Commit Limit \\Memory\\% Committed Bytes In Use -sc 1",
+    "rc": 0,
+    "out": "\"(PDH-CSV 4.0)\",\"\\\\<host>\\Memory\\Committed Bytes\",\"\\\\<host>\\Memory\\Commit Limit\",\"\\\\<host>\\Memory\\% Committed Bytes In Use\"\n\"10/11/2026 18:50:28.679\",\"21388087296.000000\",\"39046471680.000000\",\"54.775979\"\nExiting, please wait...                         \nThe command completed successfully.",
+    "err": ""
+   },
+   "parsed": {
+    "power_plan_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+    "power_plan_name": "Balanced",
+    "power_overlay_ac": "ded574b5-45a0-4f42-8737-46345c09c238",
+    "battery": [
+     {
+      "status": 2,
+      "charge_pct": 100
+     }
+    ],
+    "docker_ncpu": 16,
+    "docker_memtotal_bytes": 20974219264,
+    "docker_server": "29.8.2",
+    "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "wsl_version": "WSL version: 3.0.1.0",
+    "wslconfig_memory": "memory=20GB",
+    "vmmem_processes": 1,
+    "vmmem_private_bytes": 2469924864,
+    "vmmem_private_gib": 2.3002967834472656,
+    "committed_bytes": 21388087296.0,
+    "commit_limit_bytes": 39046471680.0,
+    "commit_pct": 54.775979
+   }
+  }
+ },
+ "sessions": [
+  {
+   "event": "start",
+   "session": "20261011T225025-22644",
+   "utc": "2026-10-11T22:50:30.181133+00:00",
+   "pid": 22644,
+   "restart": false,
+   "git_commit": "3ce4ac628903f6ee652a4435fd914fa53766526d",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "dirty_reasons": [],
+   "untracked_code": [],
+   "workers": 6,
+   "minutes": 120,
+   "seed": 0,
+   "deadline": "2026-10-12T00:50:30.181133+00:00",
+   "card": {
+    "instance": "pool-000",
+    "climb": "two_step",
+    "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65"
+   },
+   "image": "bottomless-sandbox:dev",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "model": "LGBMClassifier(n_estimators=1000, num_leaves=31, random_state=seed, n_jobs=1, verbose=-1)",
+   "train_py_sha256": "21d3c6bfc95eb158aa71ae0ebf2e8e8ae30e4a2ea3c4c34460a4de87cac3eba0",
+   "n_train": 3000,
+   "n_predict": 1000000,
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "train_seconds": 900.0,
+    "predict_timeout_s": 1800.0
+   },
+   "python": "3.12.15",
+   "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+   },
+   "typeperf": {
+    "csv": "typeperf.csv",
+    "interval_s": 60,
+    "counters": 80,
+    "processors_from": "machine.json cpu_sets"
+   },
+   "memory": {
+    "csv": "memory.csv",
+    "interval_s": 300,
+    "vmmem": "typeperf"
+   }
+  },
+  {
+   "event": "end",
+   "session": "20261011T225025-22644",
+   "utc": "2026-10-12T00:51:48.782174+00:00",
+   "exit_reason": "deadline",
+   "worker_exit_codes": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "samplers": {
+    "typeperf": {
+     "rc": 0,
+     "stopped": "ctrl-break"
+    },
+    "memory": {
+     "rc": 0,
+     "stopped": "ctrl-break"
+    }
+   },
+   "containers_at_end": []
+  }
+ ],
+ "first_start_utc": "2026-10-11T22:50:30.181133+00:00",
+ "deadline_utc": "2026-10-12T00:50:30.181133+00:00",
+ "last_end_utc": "2026-10-12T00:51:48.782174+00:00",
+ "created_utc": "2026-10-12T01:13:52.076914+00:00"
+}

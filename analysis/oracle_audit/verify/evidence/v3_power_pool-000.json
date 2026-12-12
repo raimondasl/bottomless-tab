@@ -1,0 +1,80 @@
+{
+ "card": "instances/pool-000.json",
+ "n_test": 200000,
+ "n_pit": 50000,
+ "T_bayes": 0.2634002528820585,
+ "children": [
+  12,
+  14
+ ],
+ "true": {
+  "max_dP": 0.0,
+  "mean_dP": 0.0,
+  "T_err_bayes": 0.0,
+  "KL": 0.0,
+  "pit_ks_p": 0.6349596152594259,
+  "calib_z_max": 0.3226730689837505,
+  "entropy_gap_over_se": 0.5902223636743515,
+  "passes_pit": true,
+  "passes_calib": true,
+  "passes_entropy": true,
+  "passes_all": true
+ },
+ "child_sd_x1.10": {
+  "max_dP": 0.06366052092494279,
+  "mean_dP": 0.005039560015615125,
+  "T_err_bayes": 0.0019120914885971674,
+  "KL": 0.00024141528637294796,
+  "pit_ks_p": 0.31103854158271615,
+  "calib_z_max": 0.3550826490923341,
+  "entropy_gap_over_se": -0.9095490644151469,
+  "passes_pit": true,
+  "passes_calib": true,
+  "passes_entropy": true,
+  "passes_all": true
+ },
+ "target_sd_x1.03": {
+  "max_dP": 0.032527336863907685,
+  "mean_dP": 0.0034898069485692082,
+  "T_err_bayes": 0.005603566054500686,
+  "KL": 0.00012580646713045152,
+  "pit_ks_p": 0.00032403706708730284,
+  "calib_z_max": 0.2872240443779682,
+  "entropy_gap_over_se": -5.095713414495506,
+  "passes_pit": false,
+  "passes_calib": true,
+  "passes_entropy": false,
+  "passes_all": false
+ },
+ "child_mech_scale_x1.05": {
+  "max_dP": 0.023849621388341125,
+  "mean_dP": 0.0017687666949305358,
+  "T_err_bayes": -0.00014899727572514898,
+  "KL": 2.9892312359725004e-05,
+  "pit_ks_p": 0.9620071891226107,
+  "calib_z_max": 0.3018387500244504,
+  "entropy_gap_over_se": 0.8104477850085089,
+  "passes_pit": true,
+  "passes_calib": true,
+  "passes_entropy": true,
+  "passes_all": true
+ },
+ "drop_last_child": {
+  "max_dP": 0.41138977183549674,
+  "mean_dP": 0.027948658735942204,
+  "T_err_bayes": 0.014622845185568778,
+  "KL": 0.007232735491436548,
+  "pit_ks_p": 0.47278647069509194,
+  "calib_z_max": 0.2573395899667369,
+  "entropy_gap_over_se": 0.9733932126556384,
+  "passes_pit": true,
+  "passes_calib": true,
+  "passes_entropy": true,
+  "passes_all": true
+ }
+}
+
+real	4m59.138s
+user	0m0.046s
+sys	0m0.031s
+exit=0

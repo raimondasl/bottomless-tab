@@ -1,0 +1,262 @@
+{
+ "experiment": "c3replay",
+ "run_id": "c3replay-20261006",
+ "kind": "c3-tpe",
+ "settings": {
+  "sampler_seed": 637558384
+ },
+ "K": 5,
+ "n_extra": 0,
+ "instance_id": "c3replay-0",
+ "namespace": "pilot",
+ "draw": 0,
+ "n_val": 200,
+ "n_private": 5000,
+ "oracle_max_err": 2.7127820169795117e-14,
+ "fit_seed_policy": "per_draw",
+ "arm": "F1",
+ "git_commit": "089db8d31a181cfd3f0255deae60657f4f126da8",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "clean_tree": true,
+ "tolerance": 1e-06,
+ "max_abs_diff": 1.1102230246251565e-16,
+ "n_disagree": 0,
+ "within_time_rule": true,
+ "host_within_time_rule": true,
+ "proposals": [
+  {
+   "a": 1,
+   "parent": 0,
+   "factory": "c3-lightgbm",
+   "params": {
+    "num_leaves": 108,
+    "learning_rate": 0.29823955156456405,
+    "n_estimators": 286,
+    "min_child_samples": 25,
+    "subsample": 0.7334515018013759,
+    "colsample_bytree": 0.906301382967702,
+    "reg_lambda": 0.24982764961028497
+   },
+   "seed": 1181084804,
+   "summary": "c3-tpe trial 1: leaves 108 lr 0.298 trees 286 mcs 25 sub 0.73 col 0.91 l2 0.25",
+   "proposal_sha256": "973aac315abe20dd637d2211008f33f84148790fc03cf265f1c9abbbb8204839",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.47670903513530677,
+    "V2_ll": 0.27412831582376873,
+    "T_ll": 0.4310492554366392
+   },
+   "host_error": null,
+   "host_fit_seconds": 2.0555805999902077,
+   "host_predict_seconds": 0.5478276000358164,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.5252853999845684,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.3202406999771483,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.1102230246251565e-16,
+   "sandbox_scores": {
+    "V_ll": 0.47670903513530677,
+    "V2_ll": 0.27412831582376873,
+    "T_ll": 0.4310492554366392
+   },
+   "agree": true
+  },
+  {
+   "a": 2,
+   "parent": 0,
+   "factory": "c3-lightgbm",
+   "params": {
+    "num_leaves": 18,
+    "learning_rate": 0.26071600353474983,
+    "n_estimators": 758,
+    "min_child_samples": 39,
+    "subsample": 0.5122962956437573,
+    "colsample_bytree": 0.7238600957440424,
+    "reg_lambda": 8.376133257676294
+   },
+   "seed": 1181084804,
+   "summary": "c3-tpe trial 2: leaves 18 lr 0.261 trees 758 mcs 39 sub 0.51 col 0.72 l2 8.38",
+   "proposal_sha256": "1eaff8f269c50a0334b193bec0fd45aa6c8efec0c42988fdc947d95057b1a0ed",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.32212609834291883,
+    "V2_ll": 0.2699694457138157,
+    "T_ll": 0.33091663301093127
+   },
+   "host_error": null,
+   "host_fit_seconds": 2.321175899996888,
+   "host_predict_seconds": 1.0997400999767706,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 4.736355600005481,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.9302655999781564,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.1102230246251565e-16,
+   "sandbox_scores": {
+    "V_ll": 0.32212609834291883,
+    "V2_ll": 0.2699694457138157,
+    "T_ll": 0.33091663301093127
+   },
+   "agree": true
+  },
+  {
+   "a": 3,
+   "parent": 0,
+   "factory": "c3-lightgbm",
+   "params": {
+    "num_leaves": 16,
+    "learning_rate": 0.03403059516992291,
+    "n_estimators": 734,
+    "min_child_samples": 7,
+    "subsample": 0.7513399274735553,
+    "colsample_bytree": 0.797755767969965,
+    "reg_lambda": 0.10593677905540992
+   },
+   "seed": 1181084804,
+   "summary": "c3-tpe trial 3: leaves 16 lr 0.034 trees 734 mcs 7 sub 0.75 col 0.80 l2 0.106",
+   "proposal_sha256": "3b42d91b863227b89501649d136eaeb84145461045c1aa3ef75093e45c4747f5",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.27325186559145864,
+    "V2_ll": 0.20328967413830468,
+    "T_ll": 0.27353707015255396
+   },
+   "host_error": null,
+   "host_fit_seconds": 3.484925099997781,
+   "host_predict_seconds": 1.2751147000235505,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 4.957967599970289,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.9286815999657847,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 2.7755575615628914e-17,
+   "sandbox_scores": {
+    "V_ll": 0.27325186559145864,
+    "V2_ll": 0.20328967413830468,
+    "T_ll": 0.27353707015255396
+   },
+   "agree": true
+  },
+  {
+   "a": 4,
+   "parent": 0,
+   "factory": "c3-lightgbm",
+   "params": {
+    "num_leaves": 19,
+    "learning_rate": 0.08372647603445003,
+    "n_estimators": 105,
+    "min_child_samples": 24,
+    "subsample": 0.6335152160074085,
+    "colsample_bytree": 0.8466965794258037,
+    "reg_lambda": 0.0635674671733715
+   },
+   "seed": 1181084804,
+   "summary": "c3-tpe trial 4: leaves 19 lr 0.0837 trees 105 mcs 24 sub 0.63 col 0.85 l2 0.0636",
+   "proposal_sha256": "e8a619d17947061f3855d6b14978bf408abcbf4124b63a074678983e7df292db",
+   "accepted": true,
+   "host": {
+    "V_ll": 0.21213052433254603,
+    "V2_ll": 0.1954444009470003,
+    "T_ll": 0.23469210894764483
+   },
+   "host_error": null,
+   "host_fit_seconds": 0.49685200001113117,
+   "host_predict_seconds": 0.17407920002005994,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 3.7143337999586947,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.695033100026194,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 1.3877787807814457e-17,
+   "sandbox_scores": {
+    "V_ll": 0.21213052433254603,
+    "V2_ll": 0.1954444009470003,
+    "T_ll": 0.23469210894764483
+   },
+   "agree": true
+  },
+  {
+   "a": 5,
+   "parent": 4,
+   "factory": "c3-lightgbm",
+   "params": {
+    "num_leaves": 15,
+    "learning_rate": 0.07229527707401916,
+    "n_estimators": 486,
+    "min_child_samples": 49,
+    "subsample": 0.6500974982819906,
+    "colsample_bytree": 0.6373750787077821,
+    "reg_lambda": 0.11782397028375838
+   },
+   "seed": 1181084804,
+   "summary": "c3-tpe trial 5: leaves 15 lr 0.0723 trees 486 mcs 49 sub 0.65 col 0.64 l2 0.118",
+   "proposal_sha256": "856dc0aa9eff0530686fd0295290430937a9ed2f8e2984f2461a16082333e653",
+   "accepted": false,
+   "host": {
+    "V_ll": 0.2994975028546175,
+    "V2_ll": 0.20896044143346118,
+    "T_ll": 0.2956428836061646
+   },
+   "host_error": null,
+   "host_fit_seconds": 1.8916100999922492,
+   "host_predict_seconds": 0.5138924000202678,
+   "sandbox_train": "ok",
+   "sandbox_train_seconds": 4.353093099955004,
+   "train_limit_s": 300.0,
+   "sandbox_predict": "ok",
+   "sandbox_predict_seconds": 3.722908900002949,
+   "predict_limit_s": 60.0,
+   "predict_detail": null,
+   "stderr_tail": "",
+   "within_time_rule": {
+    "sandbox": true,
+    "host": true
+   },
+   "max_abs_diff": 2.7755575615628914e-17,
+   "sandbox_scores": {
+    "V_ll": 0.2994975028546175,
+    "V2_ll": 0.20896044143346118,
+    "T_ll": 0.2956428836061646
+   },
+   "agree": true
+  }
+ ],
+ "started_utc": "2026-10-06T18:01:03.864174+00:00",
+ "image": "bottomless-sandbox:dev",
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "real_engine": true,
+ "comparisons_passed": true,
+ "passed": true,
+ "finished_utc": "2026-10-06T18:02:15.162668+00:00",
+ "exit_reason": "completed"
+}

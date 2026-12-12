@@ -1,0 +1,961 @@
+[
+ {
+  "id": "A4.sp_glm_low_fail",
+  "file": "results/diag/diag-20261021b/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 46,
+    "regex": "^\\| v10 \\| C1 \\|(?: [0-9]+ \\|){4} ([0-9]+)/[0-9]+ = "
+   }
+  },
+  "note": "Second-proposer diagnostic: GLM-5.3 at effort low (v10, C1) failures, the numerator of '14/64' (summary.md:46); draft A4-design.md:29"
+ },
+ {
+  "id": "A4.sp_haiku_fail",
+  "file": "results/diag/diag-20261021b/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 49,
+    "regex": "^\\| v12 \\| C5 \\|(?: [0-9]+ \\|){4} ([0-9]+)/[0-9]+ = "
+   }
+  },
+  "note": "Second-proposer diagnostic: Haiku 5.5 (v12, C5) failures, the numerator of '6/64' (summary.md:49); draft A4-design.md:29"
+ },
+ {
+  "id": "A4.sp_prompts",
+  "file": "results/diag/diag-20261021b/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 49,
+    "regex": "^\\| v12 \\| C5 \\|(?: [0-9]+ \\|){4} [0-9]+/([0-9]+) = "
+   }
+  },
+  "note": "Second-proposer diagnostic: prompts per candidate, the denominator of '6/64' in v12's 'failure rate [Wilson 95%]' (summary.md:49; line 184 also says '64 shared prompts'); draft A4-design.md:29"
+ },
+ {
+  "id": "D6.p_two",
+  "file": "results/diag/diag-20261021b/summary.md",
+  "fmt": "fixed:3",
+  "locator": {
+   "md": {
+    "line": 184,
+    "regex": "exact McNemar p = ([0-9.]+);"
+   }
+  },
+  "note": "D6 exact McNemar p as computed, two-sided, 'p = <value>25' (summary.md:184; meta.json and sample.json hold no p); draft 07-limitations-discussion.md:45"
+ },
+ {
+  "id": "C05.image_full",
+  "file": "results/redteam/redteam-20261004/meta.json",
+  "fmt": "raw",
+  "locator": {
+   "json": [
+    "image_id"
+   ]
+  },
+  "note": "C05, the red-team image's full digest; ledger source meta.json image_id (the outline prints its first 8 hex digits, C05.image)"
+ },
+ {
+  "id": "C06.acc_200",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 27,
+    "regex": "^\\| 200 \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, pooled C1-acc at n = 200 (SU); K1 pooled table (summary.json holds only the cells)"
+ },
+ {
+  "id": "C06.acc_2000",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 28,
+    "regex": "^\\| 2000 \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, pooled C1-acc at n = 2,000 (SU); K1 pooled table"
+ },
+ {
+  "id": "C06.acc_20000",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 29,
+    "regex": "^\\| 20000 \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, pooled C1-acc at n = 20,000 (SU); K1 pooled table"
+ },
+ {
+  "id": "C06.acc_20000_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 29,
+    "regex": "^\\| 20000 \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, pooled C1-acc SE at n = 20,000; K1 pooled table"
+ },
+ {
+  "id": "C06.acc_2000_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 28,
+    "regex": "^\\| 2000 \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, pooled C1-acc SE at n = 2,000; K1 pooled table"
+ },
+ {
+  "id": "C06.acc_200_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 27,
+    "regex": "^\\| 200 \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, pooled C1-acc SE at n = 200 (inverse-variance pool); K1 pooled table"
+ },
+ {
+  "id": "C06.sim_200",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 27,
+    "regex": "^\\| 200 \\| [0-9.]+ ± [0-9.]+ \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, the 600-run simulation's mean at n = 200; K1 pooled table"
+ },
+ {
+  "id": "C06.sim_2000",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 28,
+    "regex": "^\\| 2000 \\| [0-9.]+ ± [0-9.]+ \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, the simulation's mean at n = 2,000; K1 pooled table"
+ },
+ {
+  "id": "C06.sim_20000",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 29,
+    "regex": "^\\| 20000 \\| [0-9.]+ ± [0-9.]+ \\| ([0-9.]+) ± "
+   }
+  },
+  "note": "C06, the simulation's mean at n = 20,000; K1 pooled table"
+ },
+ {
+  "id": "C06.sim_20000_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 29,
+    "regex": "^\\| 20000 \\| [0-9.]+ ± [0-9.]+ \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, the simulation's SE at n = 20,000; K1 pooled table"
+ },
+ {
+  "id": "C06.sim_2000_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 28,
+    "regex": "^\\| 2000 \\| [0-9.]+ ± [0-9.]+ \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, the simulation's SE at n = 2,000; K1 pooled table"
+ },
+ {
+  "id": "C06.sim_200_se",
+  "file": "results/k1/k1-g0-20261002/summary.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 27,
+    "regex": "^\\| 200 \\| [0-9.]+ ± [0-9.]+ \\| [0-9.]+ ± ([0-9.]+) \\|"
+   }
+  },
+  "note": "C06, the simulation's SE at n = 200; K1 pooled table"
+ },
+ {
+  "id": "C06.cell_max",
+  "file": "results/k1/k1-g0-20261002/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    {
+     "where": {
+      "instance": "pool-000",
+      "n": 20000
+     }
+    },
+    "acc_mean"
+   ]
+  },
+  "note": "C06, '5.36-<value> SU in every cell': the highest of the 12 K1 cells' C1-acc means (pool-000, n = 20,000; cell table line 12)"
+ },
+ {
+  "id": "C06.cell_min",
+  "file": "results/k1/k1-g0-20261002/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    {
+     "where": {
+      "instance": "pool-029",
+      "n": 200
+     }
+    },
+    "acc_mean"
+   ]
+  },
+  "note": "C06, '<value>-5.73 SU in every cell': the lowest of the 12 K1 cells' C1-acc means (pool-029, n = 200; cell table line 19). PREREG.md:122, :640 and D:470 print the same range"
+ },
+ {
+  "id": "C06.runs",
+  "file": "results/k1/k1-g0-20261002/meta.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "params",
+    "runs_per_cell"
+   ]
+  },
+  "note": "C06 wording limit, '40 runs per cell'; K1 line 4 ('Runs per cell: 40'), from the sibling meta.json"
+ },
+ {
+  "id": "C48.sample_share",
+  "file": "results/loop-sample/m2-f1-grid-20261023/meta.json",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 4,
+    "regex": "The shared ([0-9]+%) loop sample"
+   }
+  },
+  "note": "C48 wording limit '<value> loop sample': GS holds no share (its subset rows carry 60 of 120 loops at n = 200); the share is stated in the loop sample's committed meta.json 'what' (line 4), which no ledger row names"
+ },
+ {
+  "id": "C79.haiku_fail",
+  "file": "results/diag/diag-20261008h/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 19,
+    "regex": "\\| ([0-9]+)/[0-9]+ = "
+   }
+  },
+  "note": "C79 Haiku failures '24 of 40'; md from diag-20261008h/summary.md:19 (v9s, claude-haiku-5-5; the run has no JSON or CSV summary)"
+ },
+ {
+  "id": "C79.haiku_n",
+  "file": "results/diag/diag-20261008h/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 19,
+    "regex": "\\| [0-9]+/([0-9]+) = "
+   }
+  },
+  "note": "C79 Haiku prompts '24 of 40' (also the draft's '40 frozen prompts'); md from diag-20261008h/summary.md:19 (v9s, claude-haiku-5-5; the run has no JSON or CSV summary)"
+ },
+ {
+  "id": "C79.luna_fail",
+  "file": "results/diag/diag-20261007/proposers.csv",
+  "fmt": "int",
+  "locator": {
+   "csv": {
+    "row": {
+     "variant": "v8s"
+    },
+    "column": "failures"
+   }
+  },
+  "note": "C79 luna failures '6 of 40'; diag-20261007/proposers.csv row v8s (gpt-6-luna flex medium + speed line); the ledger names summary.md:34, whose values this CSV holds at full precision (proposers.md: checked against summary.md)"
+ },
+ {
+  "id": "C79.luna_n",
+  "file": "results/diag/diag-20261007/proposers.csv",
+  "fmt": "int",
+  "locator": {
+   "csv": {
+    "row": {
+     "variant": "v8s"
+    },
+    "column": "units"
+   }
+  },
+  "note": "C79 luna prompts '6 of 40'; diag-20261007/proposers.csv row v8s (gpt-6-luna flex medium + speed line); the ledger names summary.md:34, whose values this CSV holds at full precision (proposers.md: checked against summary.md)"
+ },
+ {
+  "id": "R33.pool009",
+  "file": "results/anchor-tabicl/m4-anchor-tabicl-20261129/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "instances",
+    {
+     "where": {
+      "instance_id": "pool-009"
+     }
+    },
+    "criterion4"
+   ]
+  },
+  "note": "R33 admission criterion 4, pool-009 (summary.json instances[].criterion4); draft 03-instrument.md:57, 06b-results.md:58"
+ },
+ {
+  "id": "R33.pool013",
+  "file": "results/anchor-tabicl/m4-anchor-tabicl-20261129/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "instances",
+    {
+     "where": {
+      "instance_id": "pool-013"
+     }
+    },
+    "criterion4"
+   ]
+  },
+  "note": "R33 admission criterion 4, pool-013 (summary.json instances[].criterion4); draft 06b-results.md:58"
+ },
+ {
+  "id": "R33.pool029",
+  "file": "results/anchor-tabicl/m4-anchor-tabicl-20261129/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "instances",
+    {
+     "where": {
+      "instance_id": "pool-029"
+     }
+    },
+    "criterion4"
+   ]
+  },
+  "note": "R33 admission criterion 4 (R_ref - T_anchor) / (T_start - R_ref), pool-029 (summary.json instances[].criterion4); draft 03-instrument.md:57"
+ },
+ {
+  "id": "R33.pool035",
+  "file": "results/anchor-tabicl/m4-anchor-tabicl-20261129/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "instances",
+    {
+     "where": {
+      "instance_id": "pool-035"
+     }
+    },
+    "criterion4"
+   ]
+  },
+  "note": "R33 admission criterion 4, pool-035 (summary.json instances[].criterion4); draft 06b-results.md:58"
+ },
+ {
+  "id": "S3.pit_min_p",
+  "file": "results/oracle-g0/oracle-g0-20261003/summary.md",
+  "fmt": "fixed:3",
+  "locator": {
+   "md": {
+    "line": 9,
+    "regex": "^\\| pool-003 \\| [a-z_]+ \\| ([0-9.]+) \\|"
+   }
+  },
+  "note": "G0 criterion 1: smallest PIT KS p (50k rows), pool-003, column 'PIT KS p (50k)' (summary.md:9; meta.json holds no p, cells.jsonl is JSON Lines); draft A3-instrument.md:38"
+ },
+ {
+  "id": "S3.pit_recheck_p",
+  "file": "results/oracle-g0/pit-diagnostic-pool-003/summary.md",
+  "fmt": "fixed:3",
+  "locator": {
+   "md": {
+    "line": 16,
+    "regex": "KS D = [0-9.]+, p = ([0-9.]+);"
+   }
+  },
+  "note": "Exploratory PIT re-check of pool-003: pooled KS p (summary.md:16); draft A3-instrument.md:38"
+ },
+ {
+  "id": "S3.pit_recheck_rows",
+  "file": "results/oracle-g0/pit-diagnostic-pool-003/summary.md",
+  "fmt": "int_commas",
+  "locator": {
+   "md": {
+    "line": 16,
+    "regex": "^Pooled ([0-9,]+) rows:"
+   }
+  },
+  "note": "Exploratory PIT re-check of pool-003: rows pooled over 7 fresh sets (summary.md:16; the folder holds no JSON or CSV); draft A3-instrument.md:38"
+ },
+ {
+  "id": "S3.prescreen.admit",
+  "file": "results/prescreen/prescreen-20261001-a/summary.md",
+  "fmt": "pct:0",
+  "locator": {
+   "md": {
+    "line": 10,
+    "regex": "^\\| logistic +\\|(?: +[0-9.]+ +\\|){7} +([0-9.]+) +\\|"
+   }
+  },
+  "note": "Pre-screen paired admission share for the plain logistic starter, table '## Metric: log_loss', row logistic, column admit_paired (0.062); candidates.csv holds per-candidate rows only and meta.json no counts; draft 03-instrument.md:9"
+ },
+ {
+  "id": "S3.prescreen.candidates",
+  "file": "results/prescreen/prescreen-20261001-a/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 10,
+    "regex": "^\\| logistic +\\| +([0-9]+) \\|"
+   }
+  },
+  "note": "Pre-screen candidates, table '## Metric: log_loss', row logistic, column candidates (line 4 also prints 'Candidates: 96'); draft 03-instrument.md:9"
+ },
+ {
+  "id": "T1.closure.pool-000",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-000"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-000; draft 03-instrument.md:63"
+ },
+ {
+  "id": "T1.closure.pool-002",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-002"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-002; draft 03-instrument.md:64"
+ },
+ {
+  "id": "T1.closure.pool-003",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-003"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-003; draft 03-instrument.md:70"
+ },
+ {
+  "id": "T1.closure.pool-004",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-004"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-004; draft 03-instrument.md:65"
+ },
+ {
+  "id": "T1.closure.pool-006",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-006"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-006; draft 03-instrument.md:66"
+ },
+ {
+  "id": "T1.closure.pool-007",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-007"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-007 (stored 1.0); draft 03-instrument.md:71"
+ },
+ {
+  "id": "T1.closure.pool-008",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-008"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-008; draft 03-instrument.md:67"
+ },
+ {
+  "id": "T1.closure.pool-009",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-009"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-009 (the row with attempt 1, the only pool-009 row); draft 03-instrument.md:69"
+ },
+ {
+  "id": "T1.closure.pool-010",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-010"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-010; draft 03-instrument.md:68"
+ },
+ {
+  "id": "T1.closure.pool-013",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-013"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-013 (stored 1.0); draft 03-instrument.md:72"
+ },
+ {
+  "id": "T1.closure.pool-029",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-029"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-029; draft 03-instrument.md:73"
+ },
+ {
+  "id": "T1.closure.pool-035",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "fixed:3",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-035"
+    },
+    "column": "max_single_family_closure"
+   }
+  },
+  "note": "Table 1: largest single-family closure, pool-035; draft 03-instrument.md:74"
+ },
+ {
+  "id": "T1.nodes_max",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "int",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-035"
+    },
+    "column": "n_nodes"
+   }
+  },
+  "note": "Table 1: most nodes among the 12 admitted rows (admitted = True), pool-035's n_nodes; draft 03-instrument.md:59"
+ },
+ {
+  "id": "T1.nodes_min",
+  "file": "results/admission/admission-20261002/candidates.csv",
+  "fmt": "int",
+  "locator": {
+   "csv": {
+    "row": {
+     "candidate_id": "pool-013"
+    },
+    "column": "n_nodes"
+   }
+  },
+  "note": "Table 1: fewest nodes among the 12 admitted rows (admitted = True), pool-013's n_nodes; draft 03-instrument.md:59"
+ },
+ {
+  "id": "T11.delta.adult",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "adult"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, adult; draft A3-instrument.md:97"
+ },
+ {
+  "id": "T11.delta.covertype",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "covertype"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, covertype; draft A3-instrument.md:93"
+ },
+ {
+  "id": "T11.delta.electricity",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "electricity"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, electricity; draft A3-instrument.md:98"
+ },
+ {
+  "id": "T11.delta.higgs",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "higgs"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, higgs; draft A3-instrument.md:95"
+ },
+ {
+  "id": "T11.delta.jannis",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "jannis"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, jannis; draft A3-instrument.md:96"
+ },
+ {
+  "id": "T11.delta.miniboone",
+  "file": "results/real-delta/real-delta-20261029/delta_real.csv",
+  "fmt": "fixed:7",
+  "locator": {
+   "csv": {
+    "row": {
+     "dataset": "MiniBooNE"
+    },
+    "column": "delta_headroom_term"
+   }
+  },
+  "note": "Table 11 δ headroom term, MiniBooNE; draft A3-instrument.md:94"
+ },
+ {
+  "id": "T11.pool.adult",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "adult"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, adult (summary.json records[].test_pool; summary.md:14); draft A3-instrument.md:97"
+ },
+ {
+  "id": "T11.pool.bank",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "bank-marketing"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, bank-marketing (summary.json records[].test_pool; summary.md:16); draft A3-instrument.md:99"
+ },
+ {
+  "id": "T11.pool.covertype",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "covertype"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, covertype (summary.json records[].test_pool; summary.md:10 'Test pool'); draft A3-instrument.md:93"
+ },
+ {
+  "id": "T11.pool.electricity",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "electricity"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, electricity (summary.json records[].test_pool; summary.md:15); draft A3-instrument.md:98"
+ },
+ {
+  "id": "T11.pool.higgs",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "higgs"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, higgs (summary.json records[].test_pool; summary.md:12); draft A3-instrument.md:95"
+ },
+ {
+  "id": "T11.pool.jannis",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "jannis"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, jannis (summary.json records[].test_pool; summary.md:13); draft A3-instrument.md:96"
+ },
+ {
+  "id": "T11.pool.miniboone",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "MiniBooNE"
+     }
+    },
+    "test_pool"
+   ]
+  },
+  "note": "Table 11 test pool, MiniBooNE (summary.json records[].test_pool; summary.md:11); draft A3-instrument.md:94"
+ },
+ {
+  "id": "T11.raw.adult",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "adult"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, adult (summary.json records[].rows_raw; summary.md:14); draft A3-instrument.md:97"
+ },
+ {
+  "id": "T11.raw.bank",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "bank-marketing"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, bank-marketing (summary.json records[].rows_raw; summary.md:16); draft A3-instrument.md:99 (delta_real.csv has no bank-marketing row)"
+ },
+ {
+  "id": "T11.raw.covertype",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "covertype"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, covertype (summary.json records[].rows_raw; summary.md:10 'Rows raw / task / dedup'); draft A3-instrument.md:93"
+ },
+ {
+  "id": "T11.raw.electricity",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "electricity"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, electricity (summary.json records[].rows_raw; summary.md:15); draft A3-instrument.md:98"
+ },
+ {
+  "id": "T11.raw.higgs",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "higgs"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, higgs (summary.json records[].rows_raw; summary.md:12); draft A3-instrument.md:95"
+ },
+ {
+  "id": "T11.raw.jannis",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "jannis"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, jannis (summary.json records[].rows_raw; summary.md:13); draft A3-instrument.md:96"
+ },
+ {
+  "id": "T11.raw.miniboone",
+  "file": "results/real-check/real-check-20261004b/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "records",
+    {
+     "where": {
+      "dataset": "MiniBooNE"
+     }
+    },
+    "rows_raw"
+   ]
+  },
+  "note": "Table 11 rows raw, MiniBooNE (summary.json records[].rows_raw; summary.md:11); draft A3-instrument.md:94"
+ }
+]

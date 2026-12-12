@@ -1,0 +1,5 @@
+.                                                                        [100%]
+============================= slowest 2 durations =============================
+51.45s call     tests/test_risk.py::test_no_model_beats_bayes_on_sampled_labels
+3.19s setup    tests/test_risk.py::test_no_model_beats_bayes_on_sampled_labels
+1 passed, 9 deselected in 54.68s

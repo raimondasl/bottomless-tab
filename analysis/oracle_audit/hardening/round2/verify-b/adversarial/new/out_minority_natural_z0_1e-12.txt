@@ -1,0 +1,38 @@
+SILENT kappa=50.0 W0=3e+10 W1=9.0e+12 z1=0.3137: P1=3.1632646346e-03 truth=3.1632522812e-03 |dP|=1.24e-08 err=6.2e-09 minority share 3.16e-03 W1*z1=2.8e+12
+SILENT kappa=50.0 W0=3e+10 W1=9.0e+12 z1=0.7071: P1=2.5893113109e-03 truth=2.5892932344e-03 |dP|=1.81e-08 err=4.6e-09 minority share 2.59e-03 W1*z1=6.4e+12
+SILENT kappa=50.0 W0=3e+10 W1=9.0e+12 z1=1.2345: P1=1.5532978255e-03 truth=1.5533643345e-03 |dP|=6.65e-08 err=7.9e-09 minority share 1.55e-03 W1*z1=1.1e+13
+SILENT kappa=50.0 W0=3e+10 W1=9.0e+12 z1=1.9: P1=5.4797835125e-04 truth=5.4794778697e-04 |dP|=3.06e-08 err=1.2e-09 minority share 5.48e-04 W1*z1=1.7e+13
+SILENT kappa=50.0 W0=3e+10 W1=3.0e+13 z1=1.2345: P1=4.6626945336e-04 truth=4.6651658025e-04 |dP|=2.47e-07 err=1.8e-14 minority share 4.67e-04 W1*z1=3.7e+13
+SILENT kappa=50.0 W0=1e+11 W1=1.5e+13 z1=1.2345: P1=3.1008892764e-03 truth=3.1019102923e-03 |dP|=1.02e-06 err=2.3e-09 minority share 3.10e-03 W1*z1=1.9e+13
+SILENT kappa=50.0 W0=1e+11 W1=1.5e+13 z1=1.9: P1=1.0949544762e-03 truth=1.0952954222e-03 |dP|=3.41e-07 err=1.6e-10 minority share 1.10e-03 W1*z1=2.8e+13
+SILENT kappa=50.0 W0=1e+11 W1=3.0e+13 z1=1.2345: P1=1.5525424038e-03 truth=1.5533643701e-03 |dP|=8.22e-07 err=1.9e-14 minority share 1.55e-03 W1*z1=3.7e+13
+SILENT kappa=50.0 W0=1e+11 W1=3.0e+13 z1=1.9: P1=5.4792157163e-04 truth=5.4794780975e-04 |dP|=2.62e-08 err=1.9e-14 minority share 5.48e-04 W1*z1=5.7e+13
+SILENT kappa=50.0 W0=1e+11 W1=1.0e+14 z1=0.3137: P1=9.5105919098e-04 truth=9.5108171801e-04 |dP|=2.25e-08 err=1.9e-14 minority share 9.51e-04 W1*z1=3.1e+13
+SILENT kappa=50.0 W0=1e+11 W1=1.0e+14 z1=0.7071: P1=7.7528987852e-04 truth=7.7819852183e-04 |dP|=2.91e-06 err=1.9e-14 minority share 7.78e-04 W1*z1=7.1e+13
+SILENT kappa=50.0 W0=3e+11 W1=4.5e+13 z1=0.7071: P1=5.1609644611e-03 truth=5.1652123822e-03 |dP|=4.25e-06 err=2.3e-14 minority share 5.17e-03 W1*z1=3.2e+13
+SILENT kappa=50.0 W0=3e+11 W1=4.5e+13 z1=1.2345: P1=3.1048358575e-03 truth=3.1019103934e-03 |dP|=2.93e-06 err=1.8e-13 minority share 3.10e-03 W1*z1=5.6e+13
+SILENT kappa=50.0 W0=3e+11 W1=4.5e+13 z1=1.9: P1=1.0959275974e-03 truth=1.0952954870e-03 |dP|=6.32e-07 err=2.1e-14 minority share 1.10e-03 W1*z1=8.6e+13
+SILENT kappa=50.0 W0=3e+11 W1=9.0e+13 z1=0.3137: P1=3.1612265149e-03 truth=3.1632525045e-03 |dP|=2.03e-06 err=1.4e-13 minority share 3.16e-03 W1*z1=2.8e+13
+SILENT kappa=50.0 W0=3e+11 W1=9.0e+13 z1=0.7071: P1=2.5816341945e-03 truth=2.5892934191e-03 |dP|=7.66e-06 err=2.2e-14 minority share 2.59e-03 W1*z1=6.4e+13
+SILENT kappa=60.0 W0=3e+10 W1=4.5e+12 z1=1.2345: P1=3.1020437397e-03 truth=3.1019102418e-03 |dP|=1.33e-07 err=6.2e-09 minority share 3.10e-03 W1*z1=5.6e+12
+SILENT kappa=60.0 W0=3e+10 W1=4.5e+12 z1=1.9: P1=1.0954101633e-03 truth=1.0952953898e-03 |dP|=1.15e-07 err=1.3e-09 minority share 1.10e-03 W1*z1=8.6e+12
+SILENT kappa=60.0 W0=3e+10 W1=9.0e+12 z1=0.3137: P1=3.1632690650e-03 truth=3.1632522564e-03 |dP|=1.68e-08 err=9.1e-09 minority share 3.16e-03 W1*z1=2.8e+12
+SILENT kappa=60.0 W0=3e+10 W1=9.0e+12 z1=0.7071: P1=2.5892530072e-03 truth=2.5892932139e-03 |dP|=4.02e-08 err=1.2e-09 minority share 2.59e-03 W1*z1=6.4e+12
+SILENT kappa=60.0 W0=3e+10 W1=3.0e+13 z1=0.3137: P1=9.5109254777e-04 truth=9.5108163472e-04 |dP|=1.09e-08 err=4.1e-09 minority share 9.51e-04 W1*z1=9.4e+12
+SILENT kappa=60.0 W0=3e+10 W1=3.0e+13 z1=0.7071: P1=7.7793979985e-04 truth=7.7819845296e-04 |dP|=2.59e-07 err=3.9e-11 minority share 7.78e-04 W1*z1=2.1e+13
+SILENT kappa=60.0 W0=3e+10 W1=3.0e+13 z1=1.2345: P1=4.6619524201e-04 truth=4.6651656491e-04 |dP|=3.21e-07 err=2.0e-14 minority share 4.67e-04 W1*z1=3.7e+13
+SILENT kappa=60.0 W0=3e+10 W1=3.0e+13 z1=1.9: P1=1.6447974428e-04 truth=1.6444740918e-04 |dP|=3.23e-08 err=2.0e-14 minority share 1.64e-04 W1*z1=5.7e+13
+SILENT kappa=60.0 W0=1e+11 W1=1.5e+13 z1=1.2345: P1=3.1008666057e-03 truth=3.1019102418e-03 |dP|=1.04e-06 err=2.5e-09 minority share 3.10e-03 W1*z1=1.9e+13
+SILENT kappa=60.0 W0=1e+11 W1=3.0e+13 z1=0.7071: P1=2.5884341590e-03 truth=2.5892932139e-03 |dP|=8.59e-07 err=1.3e-10 minority share 2.59e-03 W1*z1=2.1e+13
+SILENT kappa=60.0 W0=1e+11 W1=3.0e+13 z1=1.2345: P1=1.5522955701e-03 truth=1.5533643193e-03 |dP|=1.07e-06 err=2.1e-14 minority share 1.55e-03 W1*z1=3.7e+13
+SILENT kappa=60.0 W0=1e+11 W1=3.0e+13 z1=1.9: P1=5.4805547822e-04 truth=5.4794777722e-04 |dP|=1.08e-07 err=2.1e-14 minority share 5.48e-04 W1*z1=5.7e+13
+SILENT kappa=60.0 W0=1e+11 W1=1.0e+14 z1=0.3137: P1=9.5101492477e-04 truth=9.5108163472e-04 |dP|=6.67e-08 err=2.1e-14 minority share 9.51e-04 W1*z1=3.1e+13
+SILENT kappa=60.0 W0=1e+11 W1=1.0e+14 z1=0.7071: P1=7.7491989252e-04 truth=7.7819845296e-04 |dP|=3.28e-06 err=2.1e-14 minority share 7.78e-04 W1*z1=7.1e+13
+SILENT kappa=60.0 W0=3e+11 W1=4.5e+13 z1=0.7071: P1=5.1600227691e-03 truth=5.1652121790e-03 |dP|=5.19e-06 err=2.5e-14 minority share 5.17e-03 W1*z1=3.2e+13
+SILENT kappa=60.0 W0=3e+11 W1=4.5e+13 z1=1.2345: P1=3.1048804746e-03 truth=3.1019102418e-03 |dP|=2.97e-06 err=2.4e-14 minority share 3.10e-03 W1*z1=5.6e+13
+SILENT kappa=60.0 W0=3e+11 W1=4.5e+13 z1=1.9: P1=1.0956426660e-03 truth=1.0952953898e-03 |dP|=3.47e-07 err=2.3e-14 minority share 1.10e-03 W1*z1=8.6e+13
+SILENT kappa=60.0 W0=3e+11 W1=9.0e+13 z1=0.3137: P1=3.1608444680e-03 truth=3.1632522564e-03 |dP|=2.41e-06 err=2.4e-14 minority share 3.16e-03 W1*z1=2.8e+13
+SILENT kappa=60.0 W0=3e+11 W1=9.0e+13 z1=0.7071: P1=2.5804742071e-03 truth=2.5892932139e-03 |dP|=8.82e-06 err=2.4e-14 minority share 2.59e-03 W1*z1=6.4e+13
+rows=72 flagged=34 silent(>1e-8, err<=1e-8)=35
+worst: (8.819006846128019e-06, 'kappa=60.0 W0=3e+11 W1=9.0e+13 z1=0.7071: P1=2.5804742071e-03 truth=2.5892932139e-03 |dP|=8.82e-06 err=2.4e-14 minority share 2.59e-03 W1*z1=6.4e+13')
+# exit=0 wall=4s

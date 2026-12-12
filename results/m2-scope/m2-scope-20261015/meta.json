@@ -1,0 +1,156 @@
+{
+ "experiment": "m2-scope",
+ "run_id": "m2-scope-20261015",
+ "script": "analysis/m2_scope.py",
+ "git_commit": "6fa20dc4e5054461f236826eda52d431d04efaa8",
+ "git_dirty": true,
+ "started_utc": "2026-10-15T06:42:06.657975+00:00",
+ "finished_utc": "2026-10-15T06:46:37.179071+00:00",
+ "raw_root": "C:\\Users\\USER\\bottomless\\results\\raw",
+ "planning_arithmetic": true,
+ "no_gate_score_computed": true,
+ "A": 12105.0,
+ "labels": {
+  "200": {
+   "loops": 8,
+   "edits": 345,
+   "positives": 69,
+   "share": 0.2,
+   "deff": 3.4423997783188374
+  },
+  "2000": {
+   "loops": 16,
+   "edits": 430,
+   "positives": 134,
+   "share": 0.3116279069767442,
+   "deff": 1.6140207889936238
+  },
+  "20000": {
+   "loops": 8,
+   "edits": 247,
+   "positives": 52,
+   "share": 0.21052631578947367,
+   "deff": 1.648252179464161
+  },
+  "all": {
+   "loops": 32,
+   "edits": 1022,
+   "positives": 255,
+   "share": 0.24951076320939333,
+   "deff": 2.385374582101712
+  }
+ },
+ "near_delta": {
+  "shares": {
+   "c2": {
+    "near": 221,
+    "valid": 2400,
+    "share": 0.09208333333333334
+   },
+   "c3r": {
+    "near": 7,
+    "valid": 800,
+    "share": 0.00875
+   },
+   "c3t": {
+    "near": 37,
+    "valid": 800,
+    "share": 0.04625
+   },
+   "c5": {
+    "near": 50,
+    "valid": 800,
+    "share": 0.0625
+   },
+   "luna-flex": {
+    "near": 15,
+    "valid": 3189,
+    "share": 0.004703668861712135
+   }
+  },
+  "parts": [
+   [
+    "F3",
+    12000,
+    0.004703668861712135
+   ],
+   [
+    "F0",
+    12000,
+    0.004703668861712135
+   ],
+   [
+    "C2",
+    36400,
+    0.09208333333333334
+   ],
+   [
+    "C3",
+    72700,
+    0.0275
+   ],
+   [
+    "C5",
+    60600,
+    0.0625
+   ],
+   [
+    "D2",
+    4000,
+    0.004703668861712135
+   ],
+   [
+    "K = 300",
+    7200,
+    0.004703668861712135
+   ],
+   [
+    "M1 control pilots",
+    9700,
+    0.06069444444444444
+   ]
+  ],
+  "weighted_share": 0.04609920125059046,
+  "count_high": 9985.086990877893,
+  "plan_share_high": 0.4
+ },
+ "samples": [
+  [
+   1.0,
+   "edits"
+  ],
+  [
+   0.5,
+   "edits"
+  ],
+  [
+   0.5,
+   "loops"
+  ],
+  [
+   0.25,
+   "edits"
+  ],
+  [
+   0.25,
+   "loops"
+  ]
+ ],
+ "shares": [
+  1.0,
+  0.5,
+  0.25
+ ],
+ "steps": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "auc_readings": [
+  0.6,
+  0.75,
+  0.9
+ ],
+ "pair_r": 0.5
+}

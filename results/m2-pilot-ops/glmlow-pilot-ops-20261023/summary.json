@@ -1,0 +1,1166 @@
+{
+ "api": {
+  "api_pause_wait_seconds": 0,
+  "api_pauses": 0,
+  "api_pauses_by_hour": {},
+  "api_pauses_by_loop": {},
+  "api_pauses_by_reason": {},
+  "costs_rows_events": 4,
+  "events_by_name": {
+   "costs_rows": 4,
+   "paid_start": 2,
+   "starter_ref_pair": 2,
+   "stream": 2
+  }
+ },
+ "experiment": "m2-pilot-ops",
+ "fields": {
+  "costs_csv": [
+   "timestamp_utc",
+   "run_id",
+   "milestone",
+   "experiment",
+   "arm",
+   "instance_id",
+   "n_val",
+   "draw",
+   "model_requested",
+   "model_returned",
+   "provider",
+   "service_tier",
+   "reasoning_effort",
+   "n_calls",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd_list",
+   "cost_usd_billed_est",
+   "price_source_date",
+   "cpu_core_hours",
+   "git_commit",
+   "notes"
+  ],
+  "error": [
+   "utc",
+   "where",
+   "kind (exception type name)"
+  ],
+  "event": [
+   "utc",
+   "event",
+   "loop_id",
+   "a",
+   "reason",
+   "wait_s",
+   "rows",
+   "loops"
+  ],
+  "ledger": [
+   "type",
+   "utc",
+   "run_id",
+   "milestone",
+   "call_id",
+   "loop_id",
+   "a",
+   "try",
+   "source",
+   "provider",
+   "model_requested",
+   "model_returned",
+   "tier_requested",
+   "service_tier",
+   "served_tier",
+   "reasoning_effort",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "cost_usd",
+   "cost_usd_list",
+   "finish_reason",
+   "seconds",
+   "problem",
+   "error_kind",
+   "status",
+   "tier_mismatch",
+   "batch_id",
+   "call_ids"
+  ],
+  "loop_json": [
+   "loop_id",
+   "exit_reason",
+   "done",
+   "truncated",
+   "K_reached",
+   "attempts",
+   "valid",
+   "failures",
+   "cpu_seconds",
+   "llm_cost_usd",
+   "tier_mismatches",
+   "updated_utc"
+  ],
+  "meta_final": [
+   "exit_reason",
+   "first_utc",
+   "last_utc",
+   "loops_done",
+   "loops_pending",
+   "loops_truncated",
+   "cost_usd",
+   "ledger_cost_usd",
+   "cpu_core_hours",
+   "models_returned",
+   "tier_mismatches",
+   "sandbox_checks_pending"
+  ],
+  "meta_session": [
+   "started_utc",
+   "ended_utc",
+   "exit_reason",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "meta_start": [
+   "run_id",
+   "experiment",
+   "created_utc",
+   "git_commit",
+   "git_dirty_tracked",
+   "prereg_version"
+  ],
+  "proposer": [
+   "label",
+   "kind",
+   "provider",
+   "model",
+   "tier",
+   "reasoning_effort",
+   "max_tokens"
+  ],
+  "record": [
+   "run_id",
+   "loop_id",
+   "a",
+   "status",
+   "failure_stage",
+   "failure_kind",
+   "finish_reason",
+   "truncated_reply",
+   "tries",
+   "model_returned",
+   "service_tier",
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens",
+   "llm_cost_usd",
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "launch_retries",
+   "oom_killed",
+   "created_utc",
+   "committed_utc"
+  ],
+  "session": [
+   "type",
+   "utc",
+   "run_id",
+   "exit_reason",
+   "loops_done",
+   "loops_pending",
+   "loops_failed",
+   "cpu_core_hours",
+   "cpu_core_hours_session",
+   "spend_usd_before",
+   "spend_usd_after",
+   "calls_added",
+   "worst_cases_added",
+   "pending_committed",
+   "rows_appended",
+   "where",
+   "error",
+   "git_commit",
+   "git_dirty_tracked",
+   "git_untracked_code"
+  ],
+  "spec": [
+   "experiment",
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K",
+   "max_attempts",
+   "machine"
+  ],
+  "status": [
+   "written_utc",
+   "pid",
+   "created"
+  ],
+  "timing": [
+   "api_seconds",
+   "slot_wait_seconds",
+   "train_seconds",
+   "predict_seconds",
+   "cv_seconds_used",
+   "cpu_seconds",
+   "attempt_wall_seconds"
+  ],
+  "tokens": [
+   "input_tokens",
+   "cached_input_tokens",
+   "output_tokens",
+   "reasoning_tokens"
+  ]
+ },
+ "generated_utc": "2026-10-23T04:33:01.936195+00:00",
+ "groups": [
+  {
+   "K_reached": [
+    100,
+    100
+   ],
+   "attempts": 222,
+   "attempts_retried": 5,
+   "cached_input_tokens": 350592,
+   "calls": 226,
+   "cost_per_attempt_usd": 0.009129537837837839,
+   "cost_per_loop_usd": 1.0133787,
+   "cost_usd_billed_est": 2.0267574,
+   "cost_usd_list": 2.0267574,
+   "costs_rows": 2,
+   "cpu_hours": 13.904017459250042,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosures": [
+    "D1"
+   ],
+   "done": 2,
+   "exit_reasons": {
+    "done": 2
+   },
+   "failed": 22,
+   "failed_by_kind": {
+    "no_code": 15,
+    "predict_timeout": 6,
+    "train_error": 1
+   },
+   "failed_by_stage": {
+    "predict": 6,
+    "reply": 15,
+    "train": 1
+   },
+   "group": "F1 n=2,000",
+   "input_tokens": 787534,
+   "loop_span_hours": {
+    "median": 11.01345937625,
+    "n": 2,
+    "p95": 11.128497001625,
+    "sum": 22.0269187525
+   },
+   "loops": 2,
+   "output_tokens": 317180,
+   "reasoning_tokens": 73001,
+   "timing": {
+    "api_seconds": {
+     "median": 16.984434549987782,
+     "n": 222,
+     "p95": 348.2107672350189,
+     "sum": 15082.144130597939
+    },
+    "attempt_wall_seconds": {
+     "median": 356.354987,
+     "n": 222,
+     "p95": 572.9328574999998,
+     "sum": 79283.39389799998
+    },
+    "cpu_seconds": {
+     "median": 252.3051819500397,
+     "n": 222,
+     "p95": 342.0287343249831,
+     "sum": 50054.46285330015
+    },
+    "cv_seconds_used": {
+     "median": null,
+     "n": 0,
+     "p95": null,
+     "sum": 0.0
+    },
+    "predict_seconds": {
+     "median": 218.78442235005787,
+     "n": 206,
+     "p95": 295.058728324977,
+     "sum": 42364.45832109987
+    },
+    "slot_wait_seconds": {
+     "median": 27.81200000003446,
+     "n": 207,
+     "p95": 184.09479999999746,
+     "sum": 10724.830999999773
+    },
+    "train_seconds": {
+     "median": 33.70530859997962,
+     "n": 207,
+     "p95": 54.720921589981295,
+     "sum": 6864.424159200396
+    }
+   },
+   "tries": 227,
+   "truncated": 0,
+   "valid": 200,
+   "worst_case_rows": 2
+  },
+  {
+   "K_reached": [
+    100,
+    100
+   ],
+   "attempts": 235,
+   "attempts_retried": 6,
+   "cached_input_tokens": 382400,
+   "calls": 239,
+   "cost_per_attempt_usd": 0.008589649787234043,
+   "cost_per_loop_usd": 1.00928385,
+   "cost_usd_billed_est": 2.0185677,
+   "cost_usd_list": 2.0185677,
+   "costs_rows": 2,
+   "cpu_hours": 13.536979280472185,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosures": [
+    "D1"
+   ],
+   "done": 2,
+   "exit_reasons": {
+    "done": 2
+   },
+   "failed": 35,
+   "failed_by_kind": {
+    "no_code": 20,
+    "predict_timeout": 10,
+    "train_error": 5
+   },
+   "failed_by_stage": {
+    "predict": 10,
+    "reply": 20,
+    "train": 5
+   },
+   "group": "F1 n=200",
+   "input_tokens": 862418,
+   "loop_span_hours": {
+    "median": 10.926369247638888,
+    "n": 2,
+    "p95": 11.23562406951389,
+    "sum": 21.852738495277777
+   },
+   "loops": 2,
+   "output_tokens": 302314,
+   "reasoning_tokens": 46168,
+   "timing": {
+    "api_seconds": {
+     "median": 16.183115399908274,
+     "n": 235,
+     "p95": 318.2124838400048,
+     "sum": 14268.185001500184
+    },
+    "attempt_wall_seconds": {
+     "median": 327.46952,
+     "n": 235,
+     "p95": 551.9737107,
+     "sum": 78650.239138
+    },
+    "cpu_seconds": {
+     "median": 232.94748970016371,
+     "n": 235,
+     "p95": 327.981666220061,
+     "sum": 48733.12540969986
+    },
+    "cv_seconds_used": {
+     "median": null,
+     "n": 0,
+     "p95": null,
+     "sum": 0.0
+    },
+    "predict_seconds": {
+     "median": 200.59411509998608,
+     "n": 210,
+     "p95": 298.68197029492575,
+     "sum": 41331.042682300555
+    },
+    "slot_wait_seconds": {
+     "median": 31.51500000001397,
+     "n": 215,
+     "p95": 202.65959999999032,
+     "sum": 12165.387000000803
+    },
+    "train_seconds": {
+     "median": 19.007744900067337,
+     "n": 215,
+     "p95": 68.77028890996007,
+     "sum": 6386.67388169968
+    }
+   },
+   "tries": 241,
+   "truncated": 0,
+   "valid": 200,
+   "worst_case_rows": 2
+  }
+ ],
+ "headline": {
+  "api_pauses": 0,
+  "api_pauses_by_reason": {},
+  "attempts": 457,
+  "attempts_retried": 11,
+  "completed_calls": 457,
+  "cost_per_attempt_usd": 0.00885191487964989,
+  "cost_per_loop_usd": 1.0113312749999999,
+  "costs": {
+   "batches": 4,
+   "cached_input_tokens": 732992,
+   "calls": 465,
+   "cost_usd_billed_est": 4.0453250999999995,
+   "cost_usd_list": 4.0453250999999995,
+   "cpu_core_hours": 27.440996739722227,
+   "input_tokens": 1649952,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "output_tokens": 619494,
+   "reasoning_tokens": 119169,
+   "rows": 4,
+   "service_tiers": {
+    "default": 4
+   },
+   "spend_usd": 4.0453250999999995,
+   "worst_case_calls": 8,
+   "worst_case_rows": 4
+  },
+  "cpu_hours": 27.440996739722227,
+  "cut_replies": 0,
+  "cut_replies_code_complete": 0,
+  "cut_replies_failed": 0,
+  "exit_reasons": {
+   "done": 4
+  },
+  "failed": 57,
+  "failed_by_error_kind": {
+   "rate_limited": 3
+  },
+  "failed_by_kind": {
+   "no_code": 35,
+   "predict_timeout": 16,
+   "train_error": 6
+  },
+  "failed_by_stage": {
+   "predict": 16,
+   "reply": 35,
+   "train": 6
+  },
+  "failed_tries": 3,
+  "logging_notes": 0,
+  "logging_problems": 0,
+  "loops": 4,
+  "loops_done": 4,
+  "loops_truncated": 0,
+  "loops_without_loop_json": 0,
+  "meta_final": {
+   "cost_usd": 4.0453250999999995,
+   "cpu_core_hours": 27.440996739722227,
+   "exit_reason": "done",
+   "ledger_cost_usd": 4.0453251,
+   "loops_done": 4,
+   "loops_pending": 0,
+   "loops_truncated": 0,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "sandbox_checks_pending": [],
+   "tier_mismatches": 0,
+   "tokens": {
+    "input_tokens": 1649952,
+    "output_tokens": 619494,
+    "reasoning_tokens": 119169
+   }
+  },
+  "records_llm_cost_usd": 4.0453250999999995,
+  "session_wall_hours": 11.277826493333333,
+  "sessions": 1,
+  "sessions_with_exit_line": 1,
+  "tries": 468,
+  "unknown_cost_calls": 8,
+  "valid": 400
+ },
+ "integrity": {
+  "costs_batches_incomplete": [],
+  "costs_batches_split": [],
+  "costs_batches_unknown_to_ledger": [],
+  "costs_calls_vs_ledger_billed_in_batches": {
+   "costs_csv": 465,
+   "ledger": 465
+  },
+  "costs_rows_events_vs_rows": {
+   "costs_csv": 4,
+   "events": 4
+  },
+  "costs_rows_mapped_via": {
+   "ledger batch": 4
+  },
+  "costs_rows_unmapped_or_other_loop": [],
+  "costs_rows_without_batch_token": 0,
+  "costs_tokens_vs_ledger": {
+   "cached_input_tokens": {
+    "costs_csv": 732992,
+    "ledger": 732992
+   },
+   "input_tokens": {
+    "costs_csv": 1649952,
+    "ledger": 1649952
+   },
+   "output_tokens": {
+    "costs_csv": 619494,
+    "ledger": 619494
+   },
+   "reasoning_tokens": {
+    "costs_csv": 119169,
+    "ledger": 119169
+   }
+  },
+  "damaged_lines": 0,
+  "duplicate_a": {},
+  "errors_jsonl": {
+   "entries": 0,
+   "first": [],
+   "kinds": {}
+  },
+  "exit_lines_without_start": 0,
+  "files": {
+   "costs.csv": {
+    "present": true,
+    "rows_of_run": 4,
+    "torn_last_line": 0
+   },
+   "errors.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 0,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "events.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 10,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "ledger.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 477,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-003-d0-n200-F1-D1-K100-glm-low/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 116,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-003-d0-n2000-F1-D1-K100-glm-low/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 111,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-007-d0-n200-F1-D1-K100-glm-low/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 121,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "loops/pilot-pool-007-d0-n2000-F1-D1-K100-glm-low/proposals.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 113,
+    "present": true,
+    "torn_last_line": 0
+   },
+   "sessions.jsonl": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "lines": 4,
+    "present": true,
+    "torn_last_line": 0
+   }
+  },
+  "ledger_batches_committed_without_rows": [],
+  "ledger_batches_pending": [],
+  "ledger_billed_calls_in_no_batch": 0,
+  "ledger_billed_calls_in_no_batch_usd": 0,
+  "ledger_call_lines_duplicated": 0,
+  "loop_folders_not_in_partition": [],
+  "loop_folders_without_spec": [],
+  "loop_json_counts_differ": {},
+  "loop_json_other_loop_id": [],
+  "loops_without_loop_json": [],
+  "missing_a": {},
+  "notes": [],
+  "partition_loops_without_folder": [],
+  "problems": [],
+  "records_other_loop_id": {},
+  "records_other_run_id": {},
+  "records_tries_vs_ledger_calls": {
+   "ledger": 468,
+   "records": 468
+  },
+  "session_error_lines": 0,
+  "sessions_without_exit_line": 0,
+  "status_json": {
+   "runner_alive_or_unknown": false,
+   "written_utc": "2026-10-23T04:29:53.396291+00:00"
+  },
+  "torn_last_lines": 0
+ },
+ "ledger": {
+  "cached_input_tokens": 732992,
+  "call_lines_duplicated": 0,
+  "call_seconds": {
+   "median": 16.522151799988933,
+   "n": 457,
+   "p95": 338.64343834000175,
+   "sum": 29350.329132098122
+  },
+  "completed_by_hour": {
+   "2026-10-22 17:00Z": 46,
+   "2026-10-22 18:00Z": 35,
+   "2026-10-22 19:00Z": 46,
+   "2026-10-22 20:00Z": 45,
+   "2026-10-22 21:00Z": 50,
+   "2026-10-22 22:00Z": 42,
+   "2026-10-22 23:00Z": 26,
+   "2026-10-23 00:00Z": 33,
+   "2026-10-23 01:00Z": 39,
+   "2026-10-23 02:00Z": 42,
+   "2026-10-23 03:00Z": 38,
+   "2026-10-23 04:00Z": 15
+  },
+  "completed_by_service_tier": {
+   "default": 457
+  },
+  "completed_calls": 457,
+  "cost_usd": 4.0453251,
+  "failed_by_error_kind": {
+   "rate_limited": 3
+  },
+  "failed_by_hour": {
+   "2026-10-22 18:00Z": {
+    "rate_limited": 1
+   },
+   "2026-10-22 23:00Z": {
+    "rate_limited": 1
+   },
+   "2026-10-23 00:00Z": {
+    "rate_limited": 1
+   }
+  },
+  "failed_by_http_status": {
+   "429": 3
+  },
+  "failed_tries": 3,
+  "finish_reasons": {
+   "stop": 457
+  },
+  "header_milestone": "M1",
+  "input_tokens": 1649952,
+  "models_returned": [
+   "zai-org/GLM-5.3"
+  ],
+  "output_tokens": 619494,
+  "per_loop": {
+   "pilot-pool-003-d0-n200-F1-D1-K100-glm-low": {
+    "call": 115,
+    "call_failed": 1,
+    "call_unknown": 1
+   },
+   "pilot-pool-003-d0-n2000-F1-D1-K100-glm-low": {
+    "call": 110,
+    "call_unknown": 2
+   },
+   "pilot-pool-007-d0-n200-F1-D1-K100-glm-low": {
+    "call": 120,
+    "call_failed": 1,
+    "call_unknown": 3
+   },
+   "pilot-pool-007-d0-n2000-F1-D1-K100-glm-low": {
+    "call": 112,
+    "call_failed": 1,
+    "call_unknown": 2
+   }
+  },
+  "problems": {},
+  "reasoning_tokens": 119169,
+  "sources": {
+   "live": 468
+  },
+  "tier_mismatches": 0,
+  "unknown_by_kind": {
+   "transport": 8
+  },
+  "unknown_by_service_tier": {
+   "default": 8
+  },
+  "unknown_cost_calls": 8
+ },
+ "loops": [
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 115,
+   "attempts_retried": 2,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 125312,
+    "calls": 116,
+    "cost_usd_billed_est": 0.6969163,
+    "cost_usd_list": 0.6969163,
+    "cpu_core_hours": 6.602630662110977,
+    "input_tokens": 347887,
+    "models_returned": [
+     "zai-org/GLM-5.3"
+    ],
+    "output_tokens": 99869,
+    "reasoning_tokens": 17404,
+    "rows": 1,
+    "service_tiers": {
+     "default": 1
+    },
+    "spend_usd": 0.6969163,
+    "worst_case_calls": 1,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 6.602630662110977,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 15,
+   "failed_by_kind": {
+    "no_code": 9,
+    "predict_timeout": 5,
+    "train_error": 1
+   },
+   "failed_by_stage": {
+    "predict": 5,
+    "reply": 9,
+    "train": 1
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 5,
+    "reply/no_code": 9,
+    "train/train_error": 1
+   },
+   "first_created_utc": "2026-10-22T17:13:40.850554+00:00",
+   "group": "F1 n=200",
+   "instance_id": "pool-003",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 116,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-23T03:48:38.760558+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-glm-low",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "glm-low",
+    "max_tokens": 16000,
+    "model": "zai-org/GLM-5.3",
+    "provider": "deepinfra",
+    "reasoning_effort": "low",
+    "tier": "default"
+   },
+   "records_llm_cost_usd": 0.6969163,
+   "service_tiers": {
+    "default": 115
+   },
+   "span_hours": 10.582752778888889,
+   "tier_mismatches": 0,
+   "tries": 117,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 110,
+   "attempts_retried": 2,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 129728,
+    "calls": 112,
+    "cost_usd_billed_est": 0.8474256,
+    "cost_usd_list": 0.8474256,
+    "cpu_core_hours": 7.226906596916508,
+    "input_tokens": 332748,
+    "models_returned": [
+     "zai-org/GLM-5.3"
+    ],
+    "output_tokens": 123690,
+    "reasoning_tokens": 35823,
+    "rows": 1,
+    "service_tiers": {
+     "default": 1
+    },
+    "spend_usd": 0.8474256,
+    "worst_case_calls": 2,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 7.226906596916508,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 10,
+   "failed_by_kind": {
+    "no_code": 4,
+    "predict_timeout": 5,
+    "train_error": 1
+   },
+   "failed_by_stage": {
+    "predict": 5,
+    "reply": 4,
+    "train": 1
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 5,
+    "reply/no_code": 4,
+    "train/train_error": 1
+   },
+   "first_created_utc": "2026-10-22T17:13:40.944572+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-003",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 111,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-23T04:22:09.548828+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-glm-low",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "glm-low",
+    "max_tokens": 16000,
+    "model": "zai-org/GLM-5.3",
+    "provider": "deepinfra",
+    "reasoning_effort": "low",
+    "tier": "default"
+   },
+   "records_llm_cost_usd": 0.8474256,
+   "service_tiers": {
+    "default": 110
+   },
+   "span_hours": 11.14127896,
+   "tier_mismatches": 0,
+   "tries": 112,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 120,
+   "attempts_retried": 4,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 257088,
+    "calls": 123,
+    "cost_usd_billed_est": 1.3216514,
+    "cost_usd_list": 1.3216514,
+    "cpu_core_hours": 6.934348618361207,
+    "input_tokens": 514531,
+    "models_returned": [
+     "zai-org/GLM-5.3"
+    ],
+    "output_tokens": 202445,
+    "reasoning_tokens": 28764,
+    "rows": 1,
+    "service_tiers": {
+     "default": 1
+    },
+    "spend_usd": 1.3216514,
+    "worst_case_calls": 3,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 6.934348618361207,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 20,
+   "failed_by_kind": {
+    "no_code": 11,
+    "predict_timeout": 5,
+    "train_error": 4
+   },
+   "failed_by_stage": {
+    "predict": 5,
+    "reply": 11,
+    "train": 4
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 5,
+    "reply/no_code": 11,
+    "train/train_error": 4
+   },
+   "first_created_utc": "2026-10-22T17:13:41.319347+00:00",
+   "group": "F1 n=200",
+   "instance_id": "pool-007",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 121,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-23T04:29:53.267926+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-007-d0-n200-F1-D1-K100-glm-low",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "n_val": 200,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "glm-low",
+    "max_tokens": 16000,
+    "model": "zai-org/GLM-5.3",
+    "provider": "deepinfra",
+    "reasoning_effort": "low",
+    "tier": "default"
+   },
+   "records_llm_cost_usd": 1.3216514,
+   "service_tiers": {
+    "default": 120
+   },
+   "span_hours": 11.26998571638889,
+   "tier_mismatches": 0,
+   "tries": 124,
+   "truncated": false,
+   "valid": 100
+  },
+  {
+   "K": 100,
+   "K_reached": 100,
+   "arm": "F1",
+   "attempts": 112,
+   "attempts_retried": 3,
+   "costs": {
+    "batches": 1,
+    "cached_input_tokens": 220864,
+    "calls": 114,
+    "cost_usd_billed_est": 1.1793318,
+    "cost_usd_list": 1.1793318,
+    "cpu_core_hours": 6.677110862333534,
+    "input_tokens": 454786,
+    "models_returned": [
+     "zai-org/GLM-5.3"
+    ],
+    "output_tokens": 193490,
+    "reasoning_tokens": 37178,
+    "rows": 1,
+    "service_tiers": {
+     "default": 1
+    },
+    "spend_usd": 1.1793318,
+    "worst_case_calls": 2,
+    "worst_case_rows": 1
+   },
+   "cpu_hours": 6.677110862333534,
+   "cut_replies": 0,
+   "cut_replies_code_complete": 0,
+   "cut_replies_failed": 0,
+   "disclosure": "D1",
+   "done": true,
+   "draw": 0,
+   "exit_reason": "done",
+   "failed": 12,
+   "failed_by_kind": {
+    "no_code": 11,
+    "predict_timeout": 1
+   },
+   "failed_by_stage": {
+    "predict": 1,
+    "reply": 11
+   },
+   "failed_by_stage_kind": {
+    "predict/predict_timeout": 1,
+    "reply/no_code": 11
+   },
+   "first_created_utc": "2026-10-22T17:13:40.925631+00:00",
+   "group": "F1 n=2,000",
+   "instance_id": "pool-007",
+   "integrity": {
+    "damaged_at": [],
+    "damaged_lines": 0,
+    "duplicate_a": {},
+    "lines": 113,
+    "loop_json_counts_differ": {},
+    "loop_json_other_loop_id": false,
+    "missing_a": [],
+    "missing_a_count": 0,
+    "present": true,
+    "records_other_loop_id": 0,
+    "records_other_run_id": 0,
+    "torn_last_line": 0
+   },
+   "last_committed_utc": "2026-10-23T04:06:49.228884+00:00",
+   "launch_retries": 0,
+   "loop_id": "pilot-pool-007-d0-n2000-F1-D1-K100-glm-low",
+   "loop_json": true,
+   "max_attempts": 150,
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "n_val": 2000,
+   "namespace": "pilot",
+   "oom_killed": 0,
+   "proposer": {
+    "kind": "llm",
+    "label": "glm-low",
+    "max_tokens": 16000,
+    "model": "zai-org/GLM-5.3",
+    "provider": "deepinfra",
+    "reasoning_effort": "low",
+    "tier": "default"
+   },
+   "records_llm_cost_usd": 1.1793318,
+   "service_tiers": {
+    "default": 112
+   },
+   "span_hours": 10.8856397925,
+   "tier_mismatches": 0,
+   "tries": 115,
+   "truncated": false,
+   "valid": 100
+  }
+ ],
+ "meta_start": {
+  "created_utc": "2026-10-22T17:13:14.183745+00:00",
+  "experiment": "loops",
+  "git_commit": "e4ee6aa4b510ff5e421d4ff643f74091d4602b81",
+  "git_dirty_tracked": false,
+  "machine_profile": "n100",
+  "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+  "run_id": "pilot-glmlow-20261022"
+ },
+ "run": "pilot-glmlow-20261022",
+ "run_id": "glmlow-pilot-ops-20261023",
+ "sessions": {
+  "error_lines": 0,
+  "error_types": {},
+  "exit_without_start": 0,
+  "exits": 1,
+  "meta_final_sessions": [
+   {
+    "ended_utc": "2026-10-23T04:29:53.850539+00:00",
+    "exit_reason": "done",
+    "git_commit": "e4ee6aa4b510ff5e421d4ff643f74091d4602b81",
+    "git_dirty_tracked": false,
+    "git_untracked_code": false,
+    "started_utc": "2026-10-22T17:12:15.470998+00:00",
+    "wall_hours": 11.293994316944445
+   }
+  ],
+  "sessions": [
+   {
+    "cpu_core_hours_session": 27.440996739722227,
+    "errors": 0,
+    "exit_reason": "done",
+    "exit_utc": "2026-10-23T04:29:55.038728+00:00",
+    "loops": 4,
+    "loops_done": 4,
+    "loops_failed": 0,
+    "loops_pending": 0,
+    "start_utc": "2026-10-22T17:13:14.863352+00:00",
+    "wall_hours": 11.277826493333333
+   }
+  ],
+  "starts": 1,
+  "wall_hours": 11.277826493333333,
+  "without_exit_line": 0
+ }
+}

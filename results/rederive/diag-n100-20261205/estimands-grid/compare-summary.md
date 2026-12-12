@@ -1,0 +1,115 @@
+# Re-derivation comparison
+
+Tokens: 129
+
+| Group | not computed | pass |
+|---|---|---|
+| estimands | 105 | 24 |
+
+## Not passed
+
+- `C23.eb_tl_n200` (estimands, E): not computed; printed 1, second None; row has no loops
+- `C23.eb_tl_n2000` (estimands, E): not computed; printed 1, second None; row has no loops
+- `C25.e1` (estimands, E): not computed; printed +0.76, second None; row has no loops
+- `C25.e1_hi` (estimands, B): not computed; printed +1.23, second None; row has no loops
+- `C25.e1_lo` (estimands, B): not computed; printed +0.30, second None; row has no loops
+- `C25.instances` (estimands, E): not computed; printed 4, second None; row has no loops
+- `C25.loops` (estimands, E): not computed; printed 8, second None; row has no loops
+- `C25.trunc_loops` (estimands, E): not computed; printed 1, second None; row has no loops
+- `C31.c2` (estimands, E): not computed; printed +0.03, second None; row has no loops
+- `C31.c2_hi` (estimands, B): not computed; printed +0.05, second None; row has no loops
+- `C31.c2_lo` (estimands, B): not computed; printed +0.01, second None; row has no loops
+- `C31.c3r` (estimands, E): not computed; printed +1.56, second None; row has no loops
+- `C31.c3r_hi` (estimands, B): not computed; printed +1.91, second None; row has no loops
+- `C31.c3r_lo` (estimands, B): not computed; printed +1.25, second None; row has no loops
+- `C31.c3t` (estimands, E): not computed; printed +1.66, second None; row has no loops
+- `C31.c3t_hi` (estimands, B): not computed; printed +2.03, second None; row has no loops
+- `C31.c3t_lo` (estimands, B): not computed; printed +1.32, second None; row has no loops
+- `C31.c5` (estimands, E): not computed; printed +2.34, second None; row has no loops
+- `C31.c5_hi` (estimands, B): not computed; printed +3.06, second None; row has no loops
+- `C31.c5_lo` (estimands, B): not computed; printed +1.68, second None; row has no loops
+- `C32.c2` (estimands, E): not computed; printed 0.671, second None; row has no loops
+- `C32.c2_hi` (estimands, B): not computed; printed 0.732, second None; row has no loops
+- `C32.c2_lo` (estimands, B): not computed; printed 0.612, second None; row has no loops
+- `C32.c3r` (estimands, E): not computed; printed 0.338, second None; row has no loops
+- `C32.c3r_hi` (estimands, B): not computed; printed 0.379, second None; row has no loops
+- `C32.c3r_lo` (estimands, B): not computed; printed 0.300, second None; row has no loops
+- `C32.c3t` (estimands, E): not computed; printed 0.406, second None; row has no loops
+- `C32.c3t_hi` (estimands, B): not computed; printed 0.438, second None; row has no loops
+- `C32.c3t_lo` (estimands, B): not computed; printed 0.374, second None; row has no loops
+- `C32.c5` (estimands, E): not computed; printed 0.562, second None; row has no loops
+- `C32.c5_hi` (estimands, B): not computed; printed 0.599, second None; row has no loops
+- `C32.c5_lo` (estimands, B): not computed; printed 0.526, second None; row has no loops
+- `C59.e1` (estimands, E): not computed; printed +0.03, second None; row has no loops
+- `C59.e1_hi` (estimands, B): not computed; printed +0.20, second None; row has no loops
+- `C59.e1_lo` (estimands, B): not computed; printed −0.15, second None; row has no loops
+- `C59.e2` (estimands, E): not computed; printed +2.79, second None; row has no loops
+- `C59.e2_hi` (estimands, B): not computed; printed +3.41, second None; row has no loops
+- `C59.e2_lo` (estimands, B): not computed; printed +2.19, second None; row has no loops
+- `C59.e4` (estimands, E): not computed; printed 0.715, second None; row has no loops
+- `C59.e4_hi` (estimands, B): not computed; printed 0.748, second None; row has no loops
+- `C59.e4_lo` (estimands, B): not computed; printed 0.679, second None; row has no loops
+- `C60.e1` (estimands, E): not computed; printed +0.32, second None; row has no loops
+- `C60.e1_hi` (estimands, B): not computed; printed +0.49, second None; row has no loops
+- `C60.e1_lo` (estimands, B): not computed; printed +0.17, second None; row has no loops
+- `C60.e2` (estimands, E): not computed; printed +2.84, second None; row has no loops
+- `C60.e2_hi` (estimands, B): not computed; printed +3.46, second None; row has no loops
+- `C60.e2_lo` (estimands, B): not computed; printed +2.26, second None; row has no loops
+- `C60.e4` (estimands, E): not computed; printed 0.552, second None; row has no loops
+- `C60.e4_hi` (estimands, B): not computed; printed 0.608, second None; row has no loops
+- `C60.e4_lo` (estimands, B): not computed; printed 0.493, second None; row has no loops
+- `C63.cv_e1` (estimands, E): not computed; printed +0.17, second None; row has no loops
+- `C63.cv_e1_hi` (estimands, B): not computed; printed +0.42, second None; row has no loops
+- `C63.cv_e1_lo` (estimands, B): not computed; printed −0.05, second None; row has no loops
+- `C63.cv_e4` (estimands, E): not computed; printed 0.365, second None; row has no loops
+- `C63.cv_e4_hi` (estimands, B): not computed; printed 0.442, second None; row has no loops
+- `C63.cv_e4_lo` (estimands, B): not computed; printed 0.263, second None; row has no loops
+- `C63.fs_e1` (estimands, E): not computed; printed +0.32, second None; row has no loops
+- `C63.fs_e1_hi` (estimands, B): not computed; printed +0.55, second None; row has no loops
+- `C63.fs_e1_lo` (estimands, B): not computed; printed +0.08, second None; row has no loops
+- `C63.fs_e4` (estimands, E): not computed; printed 0.631, second None; row has no loops
+- `C63.fs_e4_hi` (estimands, B): not computed; printed 0.694, second None; row has no loops
+- `C63.fs_e4_lo` (estimands, B): not computed; printed 0.565, second None; row has no loops
+- `C63.fs_loops` (estimands, E): not computed; printed 60, second None; row has no loops
+- `C70.e1_n200` (estimands, E): not computed; printed +0.57, second None; call real not run (not requested)
+- `C70.e1_n2000` (estimands, E): not computed; printed +0.42, second None; call real not run (not requested)
+- `C70.e1_n2000_hi` (estimands, B): not computed; printed +0.79, second None; call real not run (not requested)
+- `C70.e1_n2000_lo` (estimands, B): not computed; printed +0.09, second None; call real not run (not requested)
+- `C70.e1_n200_hi` (estimands, B): not computed; printed +1.05, second None; call real not run (not requested)
+- `C70.e1_n200_lo` (estimands, B): not computed; printed +0.22, second None; call real not run (not requested)
+- `C70.e2_n200` (estimands, E): not computed; printed +1.89, second None; call real not run (not requested)
+- `C70.e2_n2000` (estimands, E): not computed; printed +6.24, second None; call real not run (not requested)
+- `C70.e2_n2000_hi` (estimands, B): not computed; printed +8.41, second None; call real not run (not requested)
+- `C70.e2_n2000_lo` (estimands, B): not computed; printed +4.10, second None; call real not run (not requested)
+- `C70.e2_n200_hi` (estimands, B): not computed; printed +2.58, second None; call real not run (not requested)
+- `C70.e2_n200_lo` (estimands, B): not computed; printed +1.24, second None; call real not run (not requested)
+- `C70.e4_n200` (estimands, E): not computed; printed 0.807, second None; call real not run (not requested)
+- `C70.e4_n2000` (estimands, E): not computed; printed 0.770, second None; call real not run (not requested)
+- `C70.e4_n2000_hi` (estimands, B): not computed; printed 0.815, second None; call real not run (not requested)
+- `C70.e4_n2000_lo` (estimands, B): not computed; printed 0.703, second None; call real not run (not requested)
+- `C70.e4_n200_hi` (estimands, B): not computed; printed 0.844, second None; call real not run (not requested)
+- `C70.e4_n200_lo` (estimands, B): not computed; printed 0.750, second None; call real not run (not requested)
+- `C75.fs_e1` (estimands, E): not computed; printed +0.46, second None; call real not run (not requested)
+- `C75.fs_e1_hi` (estimands, B): not computed; printed +0.87, second None; call real not run (not requested)
+- `C75.fs_e1_lo` (estimands, B): not computed; printed +0.12, second None; call real not run (not requested)
+- `C75.fs_e4` (estimands, E): not computed; printed 0.638, second None; call real not run (not requested)
+- `C75.fs_e4_hi` (estimands, B): not computed; printed 0.703, second None; call real not run (not requested)
+- `C75.fs_e4_lo` (estimands, B): not computed; printed 0.569, second None; call real not run (not requested)
+- `C75.tcv_e1` (estimands, E): not computed; printed +0.26, second None; call real not run (not requested)
+- `C75.tcv_e1_hi` (estimands, B): not computed; printed +0.68, second None; call real not run (not requested)
+- `C75.tcv_e1_lo` (estimands, B): not computed; printed −0.06, second None; call real not run (not requested)
+- `C75.tcv_e4` (estimands, E): not computed; printed 0.293, second None; call real not run (not requested)
+- `C75.tcv_e4_hi` (estimands, B): not computed; printed 0.361, second None; call real not run (not requested)
+- `C75.tcv_e4_lo` (estimands, B): not computed; printed 0.215, second None; call real not run (not requested)
+- `C76.e1` (estimands, E): not computed; printed +0.33, second None; row has no loops
+- `C76.e1_hi` (estimands, B): not computed; printed +0.58, second None; row has no loops
+- `C76.e1_lo` (estimands, B): not computed; printed +0.07, second None; row has no loops
+- `C76.instances` (estimands, E): not computed; printed 4, second None; row has no loops
+- `C76.loops` (estimands, E): not computed; printed 40, second None; row has no loops
+- `C77.e1_n200` (estimands, E): not computed; printed +0.48, second None; row has no loops
+- `C77.e1_n2000` (estimands, E): not computed; printed 0.00, second None; row has no loops
+- `C77.e1_n2000_hi` (estimands, B): not computed; printed +0.27, second None; row has no loops
+- `C77.e1_n2000_lo` (estimands, B): not computed; printed −0.25, second None; row has no loops
+- `C77.e1_n200_hi` (estimands, B): not computed; printed +0.83, second None; row has no loops
+- `C77.e1_n200_lo` (estimands, B): not computed; printed +0.13, second None; row has no loops
+- `C77.loops_n200` (estimands, E): not computed; printed 30, second None; row has no loops

@@ -1,0 +1,76 @@
+{
+ "comment": "The second-proposer pilot (results/decisions.md, 2026-10-22: the researcher's approval of D9's pilot for the diagnostic's pick, C1, after #122): zai-org/GLM-5.3 on DeepInfra at reasoning effort low, max_tokens 16,000, tier default, no temperature sent; the loop prompt with the speed line, accept_predict_headroom 0.8; F1, D1, K = 100, max_attempts 150; the second-proposer smoke test's 4 unrun loops (m1-smoke2.json; its pool-000 loops ran as h285-trial-glm-20261015): pool-003 and pool-007 x n in {200, 2,000} on pilot draw 0, all 4 in flight, on the N100 at factor 1 (no machine key), namespace pilot, booked as M1 (decisions 2026-10-20, D2; M1's cap raised from $70 to $110 on 2026-10-22). GLM-5.3 is pinned (harness/providers.py, 2026-10-08) and its efforts are low, high and max, so low runs as sent. The proposer label is glm-low, so these loop ids differ from GLM-5.3-high loops. max_usd 250: set once to the $250 approved in all (decisions 2026-10-20, D1), as the grid's config set the MVP cap (decisions 2026-10-19, Q1), so the 285H's grid rows merging before the pilot launches cannot refuse part of its reservation; max_usd caps total recorded spend, so the limits that bind are M1's $110 cap (harness/budget.py) and the approved pieces on this machine (llm.APPROVED_USD, $150). When it was set, `uv run python -m harness.runner budget --config <this file>` on the N100 printed recorded spend $46.989 (M1 $45.860) and this config's planning reservation $63.92 (4 loops x 150 attempts x $0.0969 worst call x 1.1): M1 then reaches $109.78 of $110. Its readings are operational only (results/decisions.md, 2026-10-22): cost per loop at list, failures with cut replies and API errors, cut replies, time-outs and timing, against D5's bars; no outcome field. Launch with --prereg-version e15508966955, detached; stop it (it resumes) if M2's replays need the N100.",
+ "milestone": "M1",
+ "loops_in_flight": 4,
+ "max_usd": 250.0,
+ "experiment": "m1-second-proposer-pilot",
+ "namespace": "pilot",
+ "instances": [
+  "pool-003",
+  "pool-007"
+ ],
+ "n_val": [
+  200,
+  2000
+ ],
+ "draws": [
+  0
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "glm-low",
+  "kind": "llm",
+  "provider": "deepinfra",
+  "model": "zai-org/GLM-5.3",
+  "reasoning_effort": "low",
+  "max_tokens": 16000,
+  "tier": "default",
+  "temperature": null
+ }
+}

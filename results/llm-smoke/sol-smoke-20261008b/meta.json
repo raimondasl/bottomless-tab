@@ -1,0 +1,55 @@
+{
+ "experiment": "llm-smoke",
+ "suite": "smoke",
+ "parallel": 1,
+ "run_id": "sol-smoke-20261008b",
+ "milestone": "M1",
+ "provider": "openai",
+ "tier": "flex",
+ "expected_returned_model": null,
+ "model_requested": "gpt-6.1-sol",
+ "price_source_date": "2026-10-04",
+ "approved_usd": 50.0,
+ "milestone_cap_usd": 40.0,
+ "spent_before_usd": 4.418949923,
+ "spent_milestone_before_usd": 4.411329911,
+ "worst_case_usd": 0.263205,
+ "git_commit": "2769c0577ee454161de67c49a67a4d96f68c6ea7",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "started_utc": "2026-10-08T13:50:24.965419+00:00",
+ "raw_log": "results/raw/llm-smoke/sol-smoke-20261008b/calls.jsonl",
+ "calls": [
+  {
+   "name": "echo",
+   "tier_requested": "flex",
+   "reasoning_effort": "unset",
+   "max_tokens": 512,
+   "ok": false,
+   "error": "HTTP 429 from openai: {\n  \"error\": {\n    \"message\": \"Flex processing is temporarily unavailable. Please try again later or use standard processing.\",\n    \"type\": \"resource_unavailable\",\n    \"param\": null,\n    \"code\": \"flex_unavailable\"\n  }\n}",
+   "maybe_billed": false
+  },
+  {
+   "name": "echo-low",
+   "tier_requested": "flex",
+   "reasoning_effort": "low",
+   "max_tokens": 512,
+   "ok": false,
+   "error": "HTTP 429 from openai: {\n  \"error\": {\n    \"message\": \"Flex processing is temporarily unavailable. Please try again later or use standard processing.\",\n    \"type\": \"resource_unavailable\",\n    \"param\": null,\n    \"code\": \"flex_unavailable\"\n  }\n}",
+   "maybe_billed": false
+  },
+  {
+   "name": "proposal-high",
+   "tier_requested": "flex",
+   "reasoning_effort": "high",
+   "max_tokens": 12000,
+   "ok": false,
+   "error": "HTTP 429 from openai: {\n  \"error\": {\n    \"message\": \"Flex processing is temporarily unavailable. Please try again later or use standard processing.\",\n    \"type\": \"resource_unavailable\",\n    \"param\": null,\n    \"code\": \"flex_unavailable\"\n  }\n}",
+   "maybe_billed": false
+  }
+ ],
+ "exit_reason": "completed",
+ "finished_utc": "2026-10-08T13:50:28.026342+00:00",
+ "spent_after_usd": 4.418949923,
+ "spent_milestone_after_usd": 4.411329911
+}

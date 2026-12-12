@@ -1,0 +1,69 @@
+{
+ "experiment": "m4-timeout-flags",
+ "reading": "TIMEOUT",
+ "run_id": "m4-timeout-20261129",
+ "script": "analysis/m4_filtered.py",
+ "command": "uv run python -m analysis.m4_filtered timeout-flags --run-id m4-timeout-20261129 --replay-dir fresh_seed=results/raw/gates/m2-fresh-seed --replay-dir train_cv=results/raw/gates/m2-train-cv --out results/m4-timeout/m4-timeout-20261129/flags.json",
+ "git_commit": "80a9a97aa622804a83bad6b48f2d8488c0292f5e",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "path": "results/raw/gates/m2-fresh-seed/results.jsonl",
+   "sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/decisions.jsonl",
+   "sha256": "5ede7c26ee5e957a9bee1575913be63ef03284ca26919549d9d7ea0b7da2b7ff"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/units.jsonl",
+   "sha256": "60a79e1bd30fafbf1d18d5e71497dd18f4fd7f76caef42bb71de0146558f4482"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/results.jsonl",
+   "sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/decisions.jsonl",
+   "sha256": "8e2558161b0ca260dfdd240a18a8375d4b1cff720e8527fe60c9d1da71b2110d"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/units.jsonl",
+   "sha256": "a085ba31d57c8e3a3efe1fc3bd71f5c06ccba02c3677b2a7cc1481cf5c6e5af0"
+  }
+ ],
+ "scripts_sha256": {
+  "analysis/m4_filtered.py": "edf2dea6c7495f8ee8ddd8cf1baf28a71228d7b3f8b764b6bcdcb1b04031d9ff",
+  "analysis/post_freeze.py": "6586f9226d9d304a57bf7d6431f26f97b591a5958fbdceff465384b377094835",
+  "analysis/timeout_sensitivity.py": "6554a853baabf126a83c9fbb6dad3b69ed6fc3accce93eff9d7b10523992e544",
+  "analysis/b1_check.py": "59a65c0d1655bdb622c6a44161b5234f3488f349e9bbeefb94678cfea1e172fc",
+  "gates/common.py": "92e70320a337b9eee37d98c6f826b4883ca8cfa27f416e80a3a36aa2a20c8feb",
+  "gates/evaluate.py": "a29db78f7cb861cb93f86e3df9e348b951e9ffba7001081c59c6035ddd609e46"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378"
+ },
+ "role": "descriptive (no test; not in Holm or BH); exploratory, not part of the pre-registered analysis: defined after the replay failure counts were read, before any gate score, label, decide output or evaluator output (decisions 2026-10-31, the researcher's decision, item 2, approved 2026-11-01); outside Holm and BH",
+ "exploratory": true,
+ "replay_dirs": {
+  "fresh_seed": "results/raw/gates/m2-fresh-seed",
+  "train_cv": "results/raw/gates/m2-train-cv"
+ },
+ "outputs_sha256": {
+  "flags.json": "4c596efe1ab5cdcd9bba48af64feea7e3dfbdb302fedda1dd6f62ba9d47713ce"
+ },
+ "flag_list_sha256": "8b721fa5e2d3daa3dc0ee1be01022201af8a8e3925cea52aa45e0afed039e140",
+ "started_utc": "2026-11-29T14:56:05.228748+00:00",
+ "finished_utc": "2026-11-29T14:56:07.697673+00:00",
+ "exit_reason": "done",
+ "cpu_seconds": 1.125,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "containers": 0
+}

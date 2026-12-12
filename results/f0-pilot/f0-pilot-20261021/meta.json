@@ -1,0 +1,13 @@
+{
+ "command": "uv run python -m analysis.f0_pilot_reports --run m2-pilots --verdicts results/f0-pilot/m2-pilots-verdicts.json --run-id f0-pilot-20261021",
+ "run": "m2-pilots",
+ "generated_utc": "2026-10-21T20:23:29.009155+00:00",
+ "git_commit": "4ef0d3138a84460afe9e1d2361d2fd2bd9cd77f0",
+ "git_dirty_tracked": false,
+ "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "config_sha256": "dfbfd9358c28bc1ac1c60d555a5d92b0b398abd55eeca7b9c62ad9ba5f7c6eac",
+ "verdicts": {
+  "path": "results/f0-pilot/m2-pilots-verdicts.json",
+  "sha256": "c96da7c20fa722300a8b0bd91c72b6f4fd4b681d41b3fa4e2f6431bd7c764a90"
+ }
+}

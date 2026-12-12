@@ -1,0 +1,11 @@
+{
+ "tokens": 78,
+ "verdicts": {
+  "pass": 78
+ },
+ "by_group": {
+  "strategy": {
+   "pass": 78
+  }
+ }
+}

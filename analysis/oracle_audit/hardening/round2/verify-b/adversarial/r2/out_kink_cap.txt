@@ -1,0 +1,72 @@
+W=1000 H=8: rows=18 flagged=2 silent=0 no_truth=0 worst unflagged |dP|=5.0e-16
+W=1000 H=32: rows=18 flagged=2 silent=0 no_truth=0 worst unflagged |dP|=5.6e-16
+W=1000 H=63: rows=18 flagged=2 silent=0 no_truth=0 worst unflagged |dP|=8.3e-16
+W=1000 H=64: rows=18 flagged=2 silent=0 no_truth=0 worst unflagged |dP|=1.1e-15
+W=1000 H=65: rows=18 flagged=14 silent=0 no_truth=0 worst unflagged |dP|=6.1e-16
+W=1000 H=66: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=8.3e-16
+W=1000 H=100: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=6.7e-16
+W=1000 H=130: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=4.4e-16
+W=1e+06 H=8: rows=18 flagged=4 silent=0 no_truth=0 worst unflagged |dP|=2.8e-16
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+W=1e+06 H=32: rows=18 flagged=4 silent=0 no_truth=0 worst unflagged |dP|=4.4e-16
+W=1e+06 H=63: rows=18 flagged=4 silent=0 no_truth=0 worst unflagged |dP|=6.7e-16
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+W=1e+06 H=64: rows=18 flagged=5 silent=0 no_truth=0 worst unflagged |dP|=7.2e-16
+W=1e+06 H=65: rows=18 flagged=14 silent=0 no_truth=0 worst unflagged |dP|=5.0e-16
+W=1e+06 H=66: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=3.3e-16
+W=1e+06 H=100: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=2.2e-16
+W=1e+06 H=130: rows=18 flagged=10 silent=0 no_truth=0 worst unflagged |dP|=3.9e-16
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+bump W=100 gap=0.001 row 0: |dP|=2.2e-16 err=3.3e-14
+bump W=100 gap=0.001 row 1: |dP|=2.2e-16 err=3.3e-14
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+bump W=100 gap=1e-06 row 0: |dP|=4.4e-16 err=3.3e-14
+bump W=100 gap=1e-06 row 1: |dP|=4.4e-16 err=3.3e-14
+bump W=100 gap=1e-09 row 0: flagged (err inf)
+bump W=100 gap=1e-09 row 1: flagged (err inf)
+bump W=100 gap=1e-12 row 0: flagged (err inf)
+bump W=100 gap=1e-12 row 1: flagged (err inf)
+bump W=100 gap=0 row 0: flagged (err inf)
+bump W=100 gap=0 row 1: flagged (err inf)
+bump W=100 gap=-1e-12 row 0: flagged (err inf)
+bump W=100 gap=-1e-12 row 1: flagged (err inf)
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+bump W=100 gap=-1e-06 row 0: |dP|=3.3e-16 err=3.3e-14
+bump W=100 gap=-1e-06 row 1: |dP|=3.3e-16 err=3.3e-14
+bump W=10000 gap=0.001 row 0: |dP|=2.9e-16 err=2.1e-12
+bump W=10000 gap=0.001 row 1: |dP|=2.9e-16 err=2.1e-12
+bump W=10000 gap=1e-06 row 0: |dP|=1.9e-16 err=2.1e-12
+bump W=10000 gap=1e-06 row 1: |dP|=1.9e-16 err=2.1e-12
+bump W=10000 gap=1e-09 row 0: flagged (err inf)
+bump W=10000 gap=1e-09 row 1: flagged (err inf)
+bump W=10000 gap=1e-12 row 0: flagged (err inf)
+bump W=10000 gap=1e-12 row 1: flagged (err inf)
+bump W=10000 gap=0 row 0: flagged (err inf)
+bump W=10000 gap=0 row 1: flagged (err inf)
+bump W=10000 gap=-1e-12 row 0: flagged (err inf)
+bump W=10000 gap=-1e-12 row 1: flagged (err inf)
+bump W=10000 gap=-1e-06 row 0: |dP|=3.3e-16 err=2.1e-12
+bump W=10000 gap=-1e-06 row 1: |dP|=3.3e-16 err=2.1e-12
+bump W=1e+06 gap=0.001 row 0: flagged (err inf)
+bump W=1e+06 gap=0.001 row 1: flagged (err inf)
+bump W=1e+06 gap=1e-06 row 0: flagged (err inf)
+bump W=1e+06 gap=1e-06 row 1: flagged (err inf)
+bump W=1e+06 gap=1e-09 row 0: flagged (err inf)
+bump W=1e+06 gap=1e-09 row 1: flagged (err inf)
+bump W=1e+06 gap=1e-12 row 0: flagged (err inf)
+bump W=1e+06 gap=1e-12 row 1: flagged (err inf)
+bump W=1e+06 gap=0 row 0: flagged (err inf)
+bump W=1e+06 gap=0 row 1: flagged (err inf)
+bump W=1e+06 gap=-1e-12 row 0: flagged (err inf)
+bump W=1e+06 gap=-1e-12 row 1: flagged (err inf)
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\adversarial\r2\sharp_fuzz.py:177: RuntimeWarning: divide by zero encountered in log
+  seg_m.append(logsumexp(R.lp(zz) + np.log(ww)))
+bump W=1e+06 gap=-1e-06 row 0: |dP|=7.7e-14 err=9.3e-14
+bump W=1e+06 gap=-1e-06 row 1: |dP|=7.7e-14 err=9.3e-14
+TOTAL {'rows': 330, 'silent': 0, 'flagged': 141, 'no_truth': 0}
+# exit=0 wall=594s

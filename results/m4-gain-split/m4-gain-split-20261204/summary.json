@@ -1,0 +1,175 @@
+{
+ "format": "bottomless-m4-gain-split-v1",
+ "reading": "comment 94",
+ "experiment": "m4-gain-split",
+ "role": "exploratory, descriptive (not pre-registered; no test; not in Holm or BH)",
+ "exploratory": true,
+ "statistic": "**The gain split** (comment 94 on the draft; exploratory: not pre-registered): at each n ∈ {200, 2,000, 20,000}, over the loops and reads of R23 (`analysis/m4_fpr_slow.py`: the luna F1 grid's loops in `results/loops/m2-f1-grid/loops.jsonl`, up to the read at K = 100), each accepted edit's true gain is its logged full-set ΔT over its parent (`dT_ll`, in nats) divided by its loop's SU (σ0_ll / √n), and its class is its logged label: truly improving when ΔT > δ, a false promotion otherwise. The share is Σ true gain of the truly improving edits / Σ true gain of all accepted edits, pooled over the loops (a ratio of sums in SU, as the true share E6 is pooled), with the class counts and each class's mean true gain per edit beside it. Its 95% interval is the percentile interval of the two-stage cluster bootstrap (instances, then loops within each drawn instance) at B = 2,000, seed 20261016, from the seed string `20261016/gain-split/n<n>`. It is described, never tested.",
+ "statistic_source": "results/decisions.md, 2026-12-04 (evening): the gain split, recorded before first use",
+ "selection": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100,
+  "as": "R23 (analysis/m4_fpr_slow.py select and read_counts)"
+ },
+ "estimator": "share_n = Σ_loops Σ_(accepted, label true) dT_ll / SU_loop ÷ Σ_loops Σ_(accepted) dT_ll / SU_loop, SU_loop = σ0_ll / √n; the class counts and Σ per class beside it",
+ "bootstrap": "two-stage cluster bootstrap per n (inference.stream_weights: instances with replacement, then loops with replacement within each drawn instance), B replicates from the seed string 20261016/gain-split/n<n>; the share on the replicates by inference._ratio; a replicate whose Σ true gain of all accepted edits is ≤ 0 is undefined, dropped and counted",
+ "interval": "the equal-tailed 95% percentile interval of the defined replicates (inference.Boot.interval)",
+ "se": "the SD (ddof = 1) of the defined replicates; none with fewer than 2 defined replicates",
+ "B": 2000,
+ "seed": 20261016,
+ "seed_strings": {
+  "200": "20261016/gain-split/n200",
+  "2000": "20261016/gain-split/n2000",
+  "20000": "20261016/gain-split/n20000"
+ },
+ "tolerances": {
+  "sum_vs_T0_minus_TK_nats": 1e-09,
+  "E2_nats": 1e-12,
+  "E2_SU": 1e-09
+ },
+ "rows": [
+  {
+   "n_val": 200,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4036,
+   "improving": 1202,
+   "false": 2834,
+   "gain_su": {
+    "improving": 332.483760091902,
+    "false": 0.17986195997790858,
+    "all": 332.66362205187994
+   },
+   "gain_nats": {
+    "improving": 13.014079149465267,
+    "false": 0.0022526156159301536
+   },
+   "mean_gain_su_per_loop": 2.7721968504323327,
+   "mean_gain_su_per_edit": {
+    "improving": 0.2766087854341947,
+    "false": 6.346575863722956e-05
+   },
+   "share_improving": {
+    "point": 0.9994593278373256,
+    "ci95": [
+     0.9820320776082571,
+     1.0217530676717332
+    ],
+    "se": 0.010171732450636479,
+    "undefined": 0
+   },
+   "left_out": {}
+  },
+  {
+   "n_val": 2000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 3809,
+   "improving": 1160,
+   "false": 2649,
+   "gain_su": {
+    "improving": 1068.5526101883115,
+    "false": 32.35912563961585,
+    "all": 1100.9117358279273
+   },
+   "gain_nats": {
+    "improving": 13.22842708088053,
+    "false": 0.40034059202827355
+   },
+   "mean_gain_su_per_loop": 9.174264465232728,
+   "mean_gain_su_per_edit": {
+    "improving": 0.9211660432657858,
+    "false": 0.012215600467956151
+   },
+   "share_improving": {
+    "point": 0.9706069754853867,
+    "ci95": [
+     0.9629394827090504,
+     0.9777271777732944
+    ],
+    "se": 0.003789656758974924,
+    "undefined": 0
+   },
+   "left_out": {}
+  },
+  {
+   "n_val": 20000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4183,
+   "improving": 1153,
+   "false": 3030,
+   "gain_su": {
+    "improving": 3320.6270950785306,
+    "false": 141.07694420140473,
+    "all": 3461.7040392799354
+   },
+   "gain_nats": {
+    "improving": 13.006351865926014,
+    "false": 0.5511970692790527
+   },
+   "mean_gain_su_per_loop": 28.847533660666127,
+   "mean_gain_su_per_edit": {
+    "improving": 2.879988807526913,
+    "false": 0.04656004759122268
+   },
+   "share_improving": {
+    "point": 0.9592463877325718,
+    "ci95": [
+     0.9476800788718622,
+     0.968301364190685
+    ],
+    "se": 0.0052290646702111265,
+    "undefined": 0
+   },
+   "left_out": {}
+  }
+ ],
+ "readings": [
+  "Loops and edits (Claude's reading): the loops, the reads and the accepted edits are R23's, taken by its own functions (m4_fpr_slow.select and read_counts), so the counts here equal Table 2's FPR counts; a loop left out there is left out here.",
+  "Units (Claude's reading): the gains are summed in SU, each loop's ΔT divided by its own σ0_ll / √n, because the true share E6 and Table 2's true gain are ratios and means in SU. The nats sums are reported beside them.",
+  "Unit order (Claude's reading): within each n the loops are sorted by (instance, namespace, draw, loop id) before resampling, as R23 sorts them."
+ ],
+ "does_not_show": [
+  "It is exploratory and descriptive: no claim was registered for it, and no test is made.",
+  "It describes how the true gain the loops kept is spread over their accepted edits. It does not say which edits a loop could have told apart without the truth.",
+  "It covers greedy acceptance under full-score feedback (F1) by one proposer (gpt-6-luna, D1, K = 100) on this design's SCM tasks. It says nothing about other arms, proposers or real data.",
+  "Its interval reflects resampling of this design's instances and loops at B = 2,000, not uncertainty about other instance families."
+ ],
+ "cross_check": {
+  "source": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "status": "compared",
+  "rows": [
+   {
+    "n_val": 200,
+    "accepted_here": 4036,
+    "accepted_resolved_there": 4036,
+    "false_here": 2834,
+    "false_there": 2834,
+    "agree": true
+   },
+   {
+    "n_val": 2000,
+    "accepted_here": 3809,
+    "accepted_resolved_there": 3809,
+    "false_here": 2649,
+    "false_there": 2649,
+    "agree": true
+   },
+   {
+    "n_val": 20000,
+    "accepted_here": 4183,
+    "accepted_resolved_there": 4183,
+    "false_here": 3030,
+    "false_there": 3030,
+    "agree": true
+   }
+  ]
+ }
+}

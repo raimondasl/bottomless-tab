@@ -1,0 +1,25 @@
+{
+ "experiment": "prescreen_pool",
+ "run_id": "prescreen-pool-20261002",
+ "milestone": "M0",
+ "git_commit": "4f5f6b273513e0470858066c2117a970395b8351",
+ "git_dirty": false,
+ "seed_key": "PUBLIC_TEST_KEY (pre-screen only)",
+ "n_candidates": 36,
+ "n_train": 3000,
+ "n_test_inputs": 20000,
+ "n_val_for_se": 2000,
+ "statistics": "evaluate_candidate_v3",
+ "admission_rule": "pass_plan: rule 1 >= 5 paired SE (v3 reference) and plan one-shots <= 0.6",
+ "packages": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "started_utc": "2026-10-02T06:07:21.222200+00:00",
+ "threads": 1,
+ "finished_utc": "2026-10-02T06:25:49.198320+00:00",
+ "exit_reason": "completed",
+ "wall_seconds": 1108.0,
+ "cpu_core_hours": 0.304
+}

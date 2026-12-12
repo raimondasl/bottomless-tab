@@ -1,0 +1,1 @@
+{"datasets": ["covertype", "MiniBooNE", "higgs", "jannis", "adult", "electricity"], "targets": {"covertype": "type2_vs_rest", "MiniBooNE": "binary", "higgs": "binary", "jannis": "majority_vs_rest", "adult": "binary", "electricity": "binary"}, "workers": 3, "trials": 200, "replay": true, "missing": "train_mean_mode"}

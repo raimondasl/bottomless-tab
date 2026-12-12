@@ -1,0 +1,122 @@
+{
+ "experiment": "loglink-sim",
+ "run_id": "loglink-sim-20261015b",
+ "generated_by": "analysis/loglink_sim.py",
+ "started_utc": "2026-10-15T16:06:22.003719+00:00",
+ "finished_utc": "2026-10-15T16:15:41.676323+00:00",
+ "git": {
+  "commit": "67918edeaa35f59eb8fc0436d0d7909b554ce50f",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": null,
+ "exploratory": true,
+ "seed": 20261016,
+ "models": [
+  "common",
+  "per_n",
+  "su"
+ ],
+ "design": {
+  "instances": 12,
+  "draws": 5,
+  "ns": [
+   200,
+   2000,
+   20000
+  ],
+  "mu_su": 1.5,
+  "sd_instance": 0.3,
+  "sd_draw": 0.2,
+  "effective_sd_draw": 0.28123650574489084,
+  "noise_su": 1.0,
+  "sigma0": [
+   0.3,
+   0.6
+  ],
+  "b_true": -0.5
+ },
+ "mixed_model_settings": {
+  "nodes": 10,
+  "nodes_max": 40,
+  "qc_tol": 0.01
+ },
+ "summary": {
+  "reps": 40,
+  "models": [
+   "common",
+   "per_n",
+   "su"
+  ],
+  "common": {
+   "mean_b": -0.5931279641841319,
+   "sd_b": 0.04228249412240464,
+   "mean_se": 0.034667124938213646,
+   "mean_diff_per_n_means": -0.08069979688880655,
+   "se_diff_per_n_means": 0.005589373640361243,
+   "corr_per_n_means": 0.5542697165496772,
+   "coverage95": 0.225,
+   "band_met_share": 0.45,
+   "se_missing": 0,
+   "not_converged": 0,
+   "mean_sd_instance": 0.27997835370549906,
+   "mean_sd_draw": 0.6990565998600271,
+   "max_quadrature_check": 0.009628484219348366,
+   "nodes": [
+    10,
+    20
+   ]
+  },
+  "per_n": {
+   "mean_b": -0.5118639079804422,
+   "sd_b": 0.030232750831080984,
+   "mean_se": 0.024566304009141955,
+   "mean_diff_per_n_means": 0.0005642593148832045,
+   "se_diff_per_n_means": 0.0016475072644227026,
+   "corr_per_n_means": 0.9403453662590525,
+   "coverage95": 0.875,
+   "band_met_share": 1.0,
+   "se_missing": 0,
+   "not_converged": 1,
+   "mean_sd_instance": 0.27717770784923446,
+   "mean_sd_draw": 0.2917121190834743,
+   "max_quadrature_check": 0.004575214415439177,
+   "nodes": [
+    10
+   ]
+  },
+  "su": {
+   "mean_b": -0.5122290819779097,
+   "sd_b": 0.02540456646635505,
+   "mean_se": 0.02445939542512492,
+   "mean_diff_per_n_means": 0.00019908531741568008,
+   "se_diff_per_n_means": 0.0020383325706102664,
+   "corr_per_n_means": 0.8791461270499363,
+   "coverage95": 0.95,
+   "band_met_share": 1.0,
+   "se_missing": 0,
+   "not_converged": 0,
+   "mean_sd_instance": 0.28657581793442966,
+   "mean_sd_draw": 0.27949523677430566,
+   "max_quadrature_check": 0.001742070481157043,
+   "nodes": [
+    10
+   ]
+  },
+  "per_n_means": {
+   "mean_b": -0.5124281672953254,
+   "sd_b": 0.026764012100761493,
+   "undefined": 0
+  }
+ },
+ "command": "uv run python analysis/loglink_sim.py --run-id loglink-sim-20261015b --reps 40 --models common,per_n,su",
+ "rendered": {
+  "utc": "2026-10-15T18:33:12.377607+00:00",
+  "git": {
+   "commit": "a5d7e697ac0c32f292d1323156077eee0c5c5f63",
+   "dirty_tracked": false,
+   "untracked_code": false
+  },
+  "command": "uv run python analysis/loglink_sim.py --run-id loglink-sim-20261015b --render-only"
+ }
+}

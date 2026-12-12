@@ -1,0 +1,48 @@
+{
+ "experiment": "llm-smoke",
+ "suite": "smoke",
+ "parallel": 1,
+ "run_id": "glm-check-20261020-01",
+ "milestone": "M1",
+ "provider": "deepinfra",
+ "tier": null,
+ "expected_returned_model": [
+  "zai-org/GLM-5.3"
+ ],
+ "model_requested": "zai-org/GLM-5.3",
+ "price_source_date": "2026-10-07",
+ "approved_usd": 150.0,
+ "milestone_cap_usd": 70.0,
+ "spent_before_usd": 37.278587628,
+ "spent_milestone_before_usd": 37.270967616,
+ "worst_case_usd": 0.0508355,
+ "git_commit": "a8b6d159393850439283e745dcdc8d1e051c0450",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "started_utc": "2026-10-20T21:08:05.482895+00:00",
+ "raw_log": "results/raw/llm-smoke/glm-check-20261020-01/calls.jsonl",
+ "calls": [
+  {
+   "name": "echo-low",
+   "tier_requested": "default",
+   "reasoning_effort": "low",
+   "max_tokens": 512,
+   "ok": false,
+   "error": "HTTP 429 from deepinfra: {\"error\":{\"message\":\"Model busy, retry later\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"engine_overloaded\"}}",
+   "maybe_billed": false
+  },
+  {
+   "name": "proposal-high",
+   "tier_requested": "default",
+   "reasoning_effort": "high",
+   "max_tokens": 12000,
+   "ok": false,
+   "error": "HTTP 429 from deepinfra: {\"error\":{\"message\":\"Model busy, retry later\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"engine_overloaded\"}}",
+   "maybe_billed": false
+  }
+ ],
+ "exit_reason": "completed",
+ "finished_utc": "2026-10-20T21:08:06.316263+00:00",
+ "spent_after_usd": 37.278587628,
+ "spent_milestone_after_usd": 37.270967616
+}

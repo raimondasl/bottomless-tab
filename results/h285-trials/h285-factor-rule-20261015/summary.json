@@ -1,0 +1,996 @@
+{
+ "luna_vs_n100": {
+  "all_loops": {
+   "attempts": 3464,
+   "failed": 412,
+   "failed_ci": [
+    0.10857738419490415,
+    0.13014213878531233
+   ],
+   "failed_rate": 0.11893764434180139,
+   "kinds": {
+    "invalid_proba": 2,
+    "predict_error": 7,
+    "predict_timeout": 270,
+    "syntax_error": 5,
+    "train_error": 66,
+    "train_timeout": 62
+   },
+   "predict_timeout": 270,
+   "predict_timeout_ci": [
+    0.06947728980726968,
+    0.08734690912990946
+   ],
+   "predict_timeout_rate": 0.0779445727482679,
+   "train_timeout": 62,
+   "train_timeout_ci": [
+    0.013987535261791926,
+    0.022877315781360742
+   ],
+   "train_timeout_rate": 0.01789838337182448
+  },
+  "cells": 12,
+  "diff_all_loops": {
+   "failed": [
+    -0.05643764434180139,
+    -0.0728527077669732,
+    -0.038523410805023854
+   ],
+   "predict_timeout": [
+    -0.038882072748267896,
+    -0.05211249742715545,
+    -0.024141158025670247
+   ],
+   "train_timeout": [
+    -0.01789838337182448,
+    -0.022877315781360742,
+    -0.012974182594788813
+   ]
+  },
+  "diff_same_cells": {
+   "failed": [
+    -0.0842065868263473,
+    -0.10751569820323101,
+    -0.061052398814020525
+   ],
+   "predict_timeout": [
+    -0.042524326347305394,
+    -0.06095352727049501,
+    -0.02441281510677646
+   ],
+   "train_timeout": [
+    -0.04416167664670659,
+    -0.05654707731280733,
+    -0.03394228933155898
+   ]
+  },
+  "factor_predict": {
+   "call": "too loose",
+   "concurrency": 7.13093757871633,
+   "expected_ratio": 1.0,
+   "implied_factor": 0.270793858460594,
+   "implied_hi": 0.27796822517745523,
+   "implied_lo": 0.26313650074814476,
+   "observed_ratio": 0.8937091038303433,
+   "slowdown_c": 1.466
+  },
+  "factor_predict_slots_full": {
+   "call": "too tight",
+   "concurrency": 4.163213710293517,
+   "expected_ratio": 0.8053791698491994,
+   "implied_factor": 0.3362315150406707,
+   "implied_hi": 0.34513957597078465,
+   "implied_lo": 0.326723747768911,
+   "observed_ratio": 0.8937091038303433,
+   "slowdown_c": 1.1806858629989263
+  },
+  "factor_predict_slots_run": {
+   "call": "too tight",
+   "concurrency": 3.750023138517712,
+   "expected_ratio": 0.7615986317756375,
+   "implied_factor": 0.35555980166252227,
+   "implied_hi": 0.36497994295155595,
+   "implied_lo": 0.34550547988072444,
+   "observed_ratio": 0.8937091038303433,
+   "slowdown_c": 1.1165035941830845
+  },
+  "factor_train": {
+   "call": "too loose",
+   "concurrency": 7.13093757871633,
+   "expected_ratio": 1.0,
+   "implied_factor": 0.16339775066849674,
+   "implied_hi": 0.17409608703364815,
+   "implied_lo": 0.1529233190372511,
+   "observed_ratio": 0.5392665038564249,
+   "slowdown_c": 1.466
+  },
+  "n100_shares_all_loops": {
+   "predict": {
+    "median": 0.7087433009210231,
+    "n": 3052,
+    "q1": 0.5547054009819967,
+    "q3": 0.7982486120471101
+   },
+   "train": {
+    "median": 0.1559833333333333,
+    "n": 3052,
+    "q1": 0.09519833333333333,
+    "q3": 0.2896825
+   }
+  },
+  "n100_shares_same_cells": {
+   "predict": {
+    "median": 0.7236321042328551,
+    "n": 1140,
+    "q1": 0.5945572991880876,
+    "q3": 0.8144042232277526
+   },
+   "train": {
+    "median": 0.15575,
+    "n": 1140,
+    "q1": 0.10738916666666667,
+    "q3": 0.42066166666666666
+   }
+  },
+  "ratio_predict": {
+   "hi": 0.9173868817737797,
+   "lo": 0.8684372961984976,
+   "ratio": 0.8937091038303433,
+   "reps": 2000
+  },
+  "ratio_train": {
+   "hi": 0.5745745446655055,
+   "lo": 0.5046974225651851,
+   "ratio": 0.5392665038564249,
+   "reps": 2000
+  },
+  "same_cells": {
+   "attempts": 1336,
+   "failed": 196,
+   "failed_ci": [
+    0.12874742065385034,
+    0.16669160775859113
+   ],
+   "failed_rate": 0.1467065868263473,
+   "kinds": {
+    "predict_error": 3,
+    "predict_timeout": 109,
+    "syntax_error": 1,
+    "train_error": 24,
+    "train_timeout": 59
+   },
+   "predict_timeout": 109,
+   "predict_timeout_ci": [
+    0.06808026672022681,
+    0.09749265040383
+   ],
+   "predict_timeout_rate": 0.0815868263473054,
+   "train_timeout": 59,
+   "train_timeout_ci": [
+    0.03439014366849962,
+    0.05654707731280733
+   ],
+   "train_timeout_rate": 0.04416167664670659
+  }
+ },
+ "memlog": {
+  "commit_limit_gib": 36.36486053466797,
+  "errors": [],
+  "failed_samples": 0,
+  "first_utc": "2026-10-15T02:08:26.687375+00:00",
+  "gaps": [],
+  "hours": 12.142870319166667,
+  "interval_s": [
+   300.0
+  ],
+  "last_utc": "2026-10-15T14:17:01.020524+00:00",
+  "measures": {
+   "commit_pct": {
+    "first": 56.341338,
+    "first_hour_median": 62.535611,
+    "first_hour_n": 12,
+    "last": 56.712865,
+    "last_hour_median": 53.956627,
+    "last_hour_n": 12,
+    "last_minus_first_hour": -8.578984000000005,
+    "median": 60.359033,
+    "n": 146,
+    "peak": 80.487631,
+    "peak_utc": "2026-10-15T02:48:38.550851+00:00",
+    "slope_per_hour": -0.2930830684387016
+   },
+   "committed_gib": {
+    "first": 20.488449096679688,
+    "first_hour_median": 22.74098777770996,
+    "first_hour_n": 12,
+    "last": 20.623554229736328,
+    "last_hour_median": 19.621252059936523,
+    "last_hour_n": 12,
+    "last_minus_first_hour": -3.1197357177734375,
+    "median": 21.949478149414062,
+    "n": 146,
+    "peak": 29.269214630126953,
+    "peak_utc": "2026-10-15T02:48:38.550851+00:00",
+    "slope_per_hour": -0.1065792490973445
+   },
+   "vmmem_gib": {
+    "first": 2.5648880004882812,
+    "first_hour_median": 4.982276916503906,
+    "first_hour_n": 12,
+    "last": 2.0311927795410156,
+    "last_hour_median": 1.952880859375,
+    "last_hour_n": 12,
+    "last_minus_first_hour": -3.0293960571289062,
+    "median": 4.0450286865234375,
+    "n": 146,
+    "peak": 10.936779022216797,
+    "peak_utc": "2026-10-15T02:48:38.550851+00:00",
+    "slope_per_hour": -0.10618043673637513
+   }
+  },
+  "samples": 146,
+  "unreadable_rows": 0,
+  "vmmem_peak_share_of_wsl_memory": 0.5468389511108398,
+  "wsl_memory_gib": 20.0
+ },
+ "memlog_path": "results/raw/memlog/trial.csv",
+ "n100": {
+  "attempts": 3756,
+  "matches_rule_constants": true,
+  "path": "results/contention/contention-20261014/attempts.csv",
+  "quiet": 3464,
+  "quiet_counts": {
+   "attempts": 3464,
+   "failed": 412,
+   "predict_timeout": 270
+  },
+  "run_id": "contention-20261014",
+  "sha256": "7d9a2f5eb2ce87eb237d5915fea979c1d3e3f8707366a14c812576b9b9cf0d91"
+ },
+ "projection": {
+  "at_3": 54.587,
+  "at_6": 80.024542,
+  "n100_slot_s_per_attempt": 287.3,
+  "ratio_at_3": 0.19
+ },
+ "rule": {
+  "attempts": 1280,
+  "cells_ok": true,
+  "duplicates": 0,
+  "events": 50,
+  "exit_reasons": {
+   "done": 12
+  },
+  "failed": {
+   "attempts": 1280,
+   "diff": [
+    -0.05643764434180139,
+    -0.0728527077669732,
+    -0.038523410805023854
+   ],
+   "events": 80,
+   "n100": [
+    412,
+    3464
+   ],
+   "n100_rate": 0.11893764434180139,
+   "rate": 0.0625,
+   "wilson": [
+    0.05050360006011198,
+    0.07711453977718141
+   ]
+  },
+  "hi": 0.07594127813891385,
+  "label": "luna",
+  "lo": 0.010449950929118403,
+  "loops": 12,
+  "not_ended": [],
+  "overlapping_runs": [],
+  "per_loop": [
+   {
+    "attempts": 126,
+    "failed": 26,
+    "loop": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+    "n_val": 200,
+    "predict_timeout": 26
+   },
+   {
+    "attempts": 115,
+    "failed": 15,
+    "loop": "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+    "n_val": 2000,
+    "predict_timeout": 12
+   },
+   {
+    "attempts": 105,
+    "failed": 5,
+    "loop": "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+    "n_val": 20000,
+    "predict_timeout": 0
+   },
+   {
+    "attempts": 106,
+    "failed": 6,
+    "loop": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "n_val": 200,
+    "predict_timeout": 2
+   },
+   {
+    "attempts": 105,
+    "failed": 5,
+    "loop": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+    "n_val": 2000,
+    "predict_timeout": 3
+   },
+   {
+    "attempts": 105,
+    "failed": 5,
+    "loop": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "n_val": 20000,
+    "predict_timeout": 2
+   },
+   {
+    "attempts": 100,
+    "failed": 0,
+    "loop": "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+    "n_val": 200,
+    "predict_timeout": 0
+   },
+   {
+    "attempts": 103,
+    "failed": 3,
+    "loop": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+    "n_val": 2000,
+    "predict_timeout": 1
+   },
+   {
+    "attempts": 105,
+    "failed": 5,
+    "loop": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+    "n_val": 20000,
+    "predict_timeout": 1
+   },
+   {
+    "attempts": 103,
+    "failed": 3,
+    "loop": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+    "n_val": 200,
+    "predict_timeout": 1
+   },
+   {
+    "attempts": 106,
+    "failed": 6,
+    "loop": "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+    "n_val": 2000,
+    "predict_timeout": 2
+   },
+   {
+    "attempts": 101,
+    "failed": 1,
+    "loop": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+    "n_val": 20000,
+    "predict_timeout": 0
+   }
+  ],
+  "per_n": {
+   "200": 4,
+   "2000": 4,
+   "20000": 4
+  },
+  "rate": 0.0390625,
+  "reps": 10000,
+  "reps_used": 10000,
+  "row19": {
+   "cells": [
+    {
+     "d_failed": 0.038207613428852344,
+     "d_predict_timeout": 0.19749964882708243,
+     "loop": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 113,
+      "failed": 19,
+      "predict_timeout": 1
+     },
+     "n_val": 200,
+     "trial": {
+      "attempts": 126,
+      "failed": 26,
+      "predict_timeout": 26
+     }
+    },
+    {
+     "d_failed": 0.03952569169960474,
+     "d_predict_timeout": 0.013438735177865604,
+     "loop": "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 110,
+      "failed": 10,
+      "predict_timeout": 10
+     },
+     "n_val": 2000,
+     "trial": {
+      "attempts": 115,
+      "failed": 15,
+      "predict_timeout": 12
+     }
+    },
+    {
+     "d_failed": -0.05952380952380952,
+     "d_predict_timeout": -0.09821428571428571,
+     "loop": "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 112,
+      "failed": 12,
+      "predict_timeout": 11
+     },
+     "n_val": 20000,
+     "trial": {
+      "attempts": 105,
+      "failed": 5,
+      "predict_timeout": 0
+     }
+    },
+    {
+     "d_failed": -0.05797955974842767,
+     "d_predict_timeout": -0.05404874213836479,
+     "loop": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 96,
+      "failed": 11,
+      "predict_timeout": 7
+     },
+     "n_val": 200,
+     "trial": {
+      "attempts": 106,
+      "failed": 6,
+      "predict_timeout": 2
+     }
+    },
+    {
+     "d_failed": -0.03158887317303159,
+     "d_predict_timeout": -0.040735502121640746,
+     "loop": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 101,
+      "failed": 8,
+      "predict_timeout": 7
+     },
+     "n_val": 2000,
+     "trial": {
+      "attempts": 105,
+      "failed": 5,
+      "predict_timeout": 3
+     }
+    },
+    {
+     "d_failed": -0.11309523809523811,
+     "d_predict_timeout": -0.14166666666666666,
+     "loop": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 112,
+      "failed": 18,
+      "predict_timeout": 18
+     },
+     "n_val": 20000,
+     "trial": {
+      "attempts": 105,
+      "failed": 5,
+      "predict_timeout": 2
+     }
+    },
+    {
+     "d_failed": -0.1452991452991453,
+     "d_predict_timeout": -0.1282051282051282,
+     "loop": "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 117,
+      "failed": 17,
+      "predict_timeout": 15
+     },
+     "n_val": 200,
+     "trial": {
+      "attempts": 100,
+      "failed": 0,
+      "predict_timeout": 0
+     }
+    },
+    {
+     "d_failed": -0.37355835016615624,
+     "d_predict_timeout": -0.037271127907734417,
+     "loop": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 149,
+      "failed": 60,
+      "predict_timeout": 7
+     },
+     "n_val": 2000,
+     "trial": {
+      "attempts": 103,
+      "failed": 3,
+      "predict_timeout": 1
+     }
+    },
+    {
+     "d_failed": -0.05815018315018315,
+     "d_predict_timeout": -0.08663003663003663,
+     "loop": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 104,
+      "failed": 11,
+      "predict_timeout": 10
+     },
+     "n_val": 20000,
+     "trial": {
+      "attempts": 105,
+      "failed": 5,
+      "predict_timeout": 1
+     }
+    },
+    {
+     "d_failed": -0.022420178160344306,
+     "d_predict_timeout": -0.03152837553798418,
+     "loop": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 97,
+      "failed": 5,
+      "predict_timeout": 4
+     },
+     "n_val": 200,
+     "trial": {
+      "attempts": 103,
+      "failed": 3,
+      "predict_timeout": 1
+     }
+    },
+    {
+     "d_failed": -0.07383100902378999,
+     "d_predict_timeout": -0.10287120590648073,
+     "loop": "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 115,
+      "failed": 15,
+      "predict_timeout": 14
+     },
+     "n_val": 2000,
+     "trial": {
+      "attempts": 106,
+      "failed": 6,
+      "predict_timeout": 2
+     }
+    },
+    {
+     "d_failed": -0.08100810081008102,
+     "d_predict_timeout": -0.045454545454545456,
+     "loop": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+     "n100": {
+      "attempts": 110,
+      "failed": 10,
+      "predict_timeout": 5
+     },
+     "n_val": 20000,
+     "trial": {
+      "attempts": 101,
+      "failed": 1,
+      "predict_timeout": 0
+     }
+    }
+   ],
+   "failed": {
+    "cells": 12,
+    "excludes_0": true,
+    "hi": -0.029357024511888426,
+    "lo": -0.13960339094069685,
+    "material": true,
+    "mean": -0.07822676183514583,
+    "passes_margin": true,
+    "reps": 10000
+   },
+   "margin": 0.05,
+   "missing": [],
+   "predict_timeout": {
+    "cells": 12,
+    "excludes_0": true,
+    "hi": -6.588883053400658e-05,
+    "lo": -0.08517293110479929,
+    "material": false,
+    "mean": -0.046307269356493284,
+    "passes_margin": false,
+    "reps": 10000
+   },
+   "seed": 2026101519
+  },
+  "run_id": "h285-trial-luna12-20261015",
+  "seed": 2026101567,
+  "threshold": 0.0779445727482679,
+  "threshold_counts": [
+   270,
+   3464
+  ],
+  "torn_lines": 0,
+  "verdict": "fires (below)",
+  "wilson": [
+   0.029754427817739258,
+   0.051128969510837737
+  ]
+ },
+ "runs": {
+  "luna": {
+   "blocked": {
+    "attempts": 1280,
+    "blocked": 182,
+    "share_of_attempts": 0.1421875,
+    "share_of_would_accept": 0.35067437379576105,
+    "would_accept": 519
+   },
+   "concurrency": {
+    "attempt_mean": 7.13093757871633,
+    "attempts": 1200,
+    "busy_hours": 6.215957038468785,
+    "full_window_hours": 4.150699118640688,
+    "max": 12,
+    "mean": 6.550056208534321,
+    "slots_busy_full": 4.163213710293517,
+    "slots_busy_run": 3.750023138517712
+   },
+   "duplicates": 0,
+   "factors": [
+    "0.303"
+   ],
+   "loops": [
+    "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+    "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+    "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "memory": {
+    "commit_peak": {
+     "running": 5,
+     "utc": "2026-10-15T06:14:37.235425+00:00",
+     "value": 77.079503
+    },
+    "full_load_commit_peak": {
+     "running": 6,
+     "utc": "2026-10-15T06:19:38.864995+00:00",
+     "value": 70.686638
+    },
+    "full_load_samples": 25,
+    "full_load_vmmem_peak": {
+     "running": 6,
+     "utc": "2026-10-15T06:19:38.864995+00:00",
+     "value": 7.307525634765625
+    },
+    "max_running": 7,
+    "running_counts": {
+     "0": 8,
+     "1": 5,
+     "2": 6,
+     "3": 10,
+     "4": 13,
+     "5": 10,
+     "6": 17,
+     "7": 8
+    },
+    "samples": 77,
+    "vmmem_peak": {
+     "running": 5,
+     "utc": "2026-10-15T06:14:37.235425+00:00",
+     "value": 10.188419342041016
+    },
+    "window_utc": [
+     "2026-10-15T05:09:20.265927+00:00",
+     "2026-10-15T11:38:06.334729+00:00"
+    ]
+   },
+   "per_loop": [
+    {
+     "attempts": 126,
+     "cost_usd_list": 0.1804705175,
+     "loop": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 70.92097836586652,
+     "slot_seconds": 8936.043274099182,
+     "valid": 100,
+     "wall_hours": 6.4880457797315385
+    },
+    {
+     "attempts": 115,
+     "cost_usd_list": 0.10007057250000001,
+     "loop": "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 73.18232812782415,
+     "slot_seconds": 8415.967734699778,
+     "valid": 100,
+     "wall_hours": 5.973424293862449
+    },
+    {
+     "attempts": 105,
+     "cost_usd_list": 0.077915105,
+     "loop": "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 56.53552859332468,
+     "slot_seconds": 5936.230502299091,
+     "valid": 100,
+     "wall_hours": 4.703430846664641
+    },
+    {
+     "attempts": 106,
+     "cost_usd_list": 0.15308836750000002,
+     "loop": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 71.07144089434999,
+     "slot_seconds": 7533.572734801099,
+     "valid": 100,
+     "wall_hours": 5.82216718726688
+    },
+    {
+     "attempts": 105,
+     "cost_usd_list": 0.11573396000000001,
+     "loop": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 74.06262439714546,
+     "slot_seconds": 7776.575561700272,
+     "valid": 100,
+     "wall_hours": 5.391252062188254
+    },
+    {
+     "attempts": 105,
+     "cost_usd_list": 0.151441835,
+     "loop": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 72.84919372857493,
+     "slot_seconds": 7649.1653415003675,
+     "valid": 100,
+     "wall_hours": 5.632050403886371
+    },
+    {
+     "attempts": 100,
+     "cost_usd_list": 0.0406987725,
+     "loop": "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 58.05950742400833,
+     "slot_seconds": 5805.950742400833,
+     "valid": 100,
+     "wall_hours": 4.1592741344372435
+    },
+    {
+     "attempts": 103,
+     "cost_usd_list": 0.0610396575,
+     "loop": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 62.452849359225,
+     "slot_seconds": 6432.643484000175,
+     "valid": 100,
+     "wall_hours": 4.734637276397811
+    },
+    {
+     "attempts": 105,
+     "cost_usd_list": 0.1365508025,
+     "loop": "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 46.945743858091355,
+     "slot_seconds": 4929.303105099592,
+     "valid": 100,
+     "wall_hours": 5.275445403059323
+    },
+    {
+     "attempts": 103,
+     "cost_usd_list": 0.10756692999999999,
+     "loop": "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 69.45785814465715,
+     "slot_seconds": 7154.159388899687,
+     "valid": 100,
+     "wall_hours": 5.385406881637043
+    },
+    {
+     "attempts": 106,
+     "cost_usd_list": 0.10657290999999999,
+     "loop": "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 76.15308307074746,
+     "slot_seconds": 8072.226805499231,
+     "valid": 100,
+     "wall_hours": 5.791346782512135
+    },
+    {
+     "attempts": 101,
+     "cost_usd_list": 0.09962752,
+     "loop": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 87.44018874851939,
+     "slot_seconds": 8831.459063600458,
+     "valid": 100,
+     "wall_hours": 5.5811011894543965
+    }
+   ],
+   "rates": {
+    "attempts": 1280,
+    "failed": 80,
+    "failed_ci": [
+     0.05050360006011198,
+     0.07711453977718141
+    ],
+    "failed_rate": 0.0625,
+    "kinds": {
+     "invalid_proba": 3,
+     "predict_error": 4,
+     "predict_timeout": 50,
+     "syntax_error": 1,
+     "train_error": 22
+    },
+    "predict_timeout": 50,
+    "predict_timeout_ci": [
+     0.029754427817739258,
+     0.051128969510837737
+    ],
+    "predict_timeout_rate": 0.0390625,
+    "train_timeout": 0,
+    "train_timeout_ci": [
+     0.0,
+     0.002992159814049623
+    ],
+    "train_timeout_rate": 0.0
+   },
+   "run_id": "h285-trial-luna12-20261015",
+   "shares": {
+    "predict": {
+     "median": 0.6467165993768105,
+     "n": 1200,
+     "q1": 0.5146842991861202,
+     "q3": 0.7469537095387272
+    },
+    "train": {
+     "median": 0.08399075797563818,
+     "n": 1200,
+     "q1": 0.03637671177106426,
+     "q3": 0.14525108498332756
+    }
+   },
+   "torn_lines": 0,
+   "window_utc": [
+    "2026-10-15T05:09:20.265927+00:00",
+    "2026-10-15T11:38:06.334729+00:00"
+   ]
+  },
+  "luna4-stopped": {
+   "blocked": {
+    "attempts": 149,
+    "blocked": 10,
+    "share_of_attempts": 0.06711409395973154,
+    "share_of_would_accept": 0.10204081632653061,
+    "would_accept": 98
+   },
+   "concurrency": {
+    "attempt_mean": 2.5822563006507933,
+    "attempts": 148,
+    "busy_hours": 0.9625198244386249,
+    "full_window_hours": 0.9887761539883084,
+    "max": 4,
+    "mean": 2.2938812361055754,
+    "slots_busy_full": 2.091135833360836,
+    "slots_busy_run": 2.087067876151357
+   },
+   "duplicates": 0,
+   "factors": [
+    "0.303"
+   ],
+   "loops": [
+    "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+    "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+    "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "memory": {
+    "commit_peak": {
+     "running": 4,
+     "utc": "2026-10-15T02:48:38.550851+00:00",
+     "value": 80.487631
+    },
+    "full_load_commit_peak": null,
+    "full_load_samples": 0,
+    "full_load_vmmem_peak": null,
+    "max_running": 4,
+    "running_counts": {
+     "1": 2,
+     "2": 5,
+     "3": 3,
+     "4": 2
+    },
+    "samples": 12,
+    "vmmem_peak": {
+     "running": 4,
+     "utc": "2026-10-15T02:48:38.550851+00:00",
+     "value": 10.936779022216797
+    },
+    "window_utc": [
+     "2026-10-15T02:09:46.918990+00:00",
+     "2026-10-15T03:10:32.446539+00:00"
+    ]
+   },
+   "per_loop": [
+    {
+     "attempts": 36,
+     "cost_usd_list": 0.016009535000000002,
+     "loop": "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 50.90242458610899,
+     "slot_seconds": 1832.4872850999236,
+     "valid": 36,
+     "wall_hours": 0.9987206808063719
+    },
+    {
+     "attempts": 54,
+     "cost_usd_list": 0.013859985,
+     "loop": "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 41.22703884259142,
+     "slot_seconds": 2226.260097499937,
+     "valid": 54,
+     "wall_hours": 1.0007193027602301
+    },
+    {
+     "attempts": 32,
+     "cost_usd_list": 0.02697393,
+     "loop": "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 53.32225985937475,
+     "slot_seconds": 1706.312315499992,
+     "valid": 31,
+     "wall_hours": 1.0185718555582894
+    },
+    {
+     "attempts": 27,
+     "cost_usd_list": 0.02030367,
+     "loop": "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex",
+     "slot_s_per_attempt": 68.27421265184077,
+     "slot_seconds": 1843.4037415997009,
+     "valid": 27,
+     "wall_hours": 0.9946962977780236
+    }
+   ],
+   "rates": {
+    "attempts": 149,
+    "failed": 1,
+    "failed_ci": [
+     0.0011857126133513265,
+     0.03703336005034936
+    ],
+    "failed_rate": 0.006711409395973154,
+    "kinds": {
+     "train_error": 1
+    },
+    "predict_timeout": 0,
+    "predict_timeout_ci": [
+     1.734723475976807e-18,
+     0.02513361787000954
+    ],
+    "predict_timeout_rate": 0.0,
+    "train_timeout": 0,
+    "train_timeout_ci": [
+     1.734723475976807e-18,
+     0.02513361787000954
+    ],
+    "train_timeout_rate": 0.0
+   },
+   "run_id": "h285-trial-luna-20261015",
+   "shares": {
+    "predict": {
+     "median": 0.44478144971163347,
+     "n": 148,
+     "q1": 0.37819126718171175,
+     "q3": 0.6211518838156671
+    },
+    "train": {
+     "median": 0.024955798680030887,
+     "n": 148,
+     "q1": 0.02046132205698098,
+     "q3": 0.04307914383929583
+    }
+   },
+   "torn_lines": 0,
+   "window_utc": [
+    "2026-10-15T02:09:46.918990+00:00",
+    "2026-10-15T03:10:32.446539+00:00"
+   ]
+  }
+ }
+}

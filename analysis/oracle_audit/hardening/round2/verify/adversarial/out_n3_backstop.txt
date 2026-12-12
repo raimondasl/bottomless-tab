@@ -1,0 +1,13 @@
+pool-003 kinks=on  cfg=default rows=546 max true|dP| unflagged=2.78e-15 flagged=0 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-003 kinks=on  cfg=1panel  rows=546 max true|dP| unflagged=5.72e-13 flagged=318 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-003 kinks=off cfg=default rows=546 max true|dP| unflagged=4.44e-16 flagged=401 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-003 kinks=off cfg=1panel  rows=546 max true|dP| unflagged=1.43e-13 flagged=456 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-007 kinks=on  cfg=default rows=576 max true|dP| unflagged=1.50e-14 flagged=0 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-007 kinks=on  cfg=1panel  rows=576 max true|dP| unflagged=7.77e-16 flagged=13 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-007 kinks=off cfg=default rows=576 max true|dP| unflagged=3.06e-16 flagged=556 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-007 kinks=off cfg=1panel  rows=576 max true|dP| unflagged=2.22e-16 flagged=556 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-013 kinks=on  cfg=default rows=456 max true|dP| unflagged=6.66e-16 flagged=0 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-013 kinks=on  cfg=1panel  rows=456 max true|dP| unflagged=9.99e-16 flagged=28 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-013 kinks=off cfg=default rows=456 max true|dP| unflagged=6.66e-16 flagged=395 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+pool-013 kinks=off cfg=1panel  rows=456 max true|dP| unflagged=4.44e-16 flagged=397 SILENT(>1e-9, >err)=0 SILENT(>1e-8)=0
+EXIT 0 after 20 s

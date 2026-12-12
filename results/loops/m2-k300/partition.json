@@ -1,0 +1,32 @@
+{
+ "config_sha256": "2f2976dd8a8578d00a01556763afcaf53ab969d6936b00f60c3f908daaaddfa5",
+ "loops": [
+  "main-pool-000-d0-n200-F1-D1-K300-luna-flex",
+  "main-pool-000-d0-n2000-F1-D1-K300-luna-flex",
+  "main-pool-000-d0-n20000-F1-D1-K300-luna-flex",
+  "main-pool-000-d1-n200-F1-D1-K300-luna-flex",
+  "main-pool-000-d1-n2000-F1-D1-K300-luna-flex",
+  "main-pool-000-d1-n20000-F1-D1-K300-luna-flex",
+  "main-pool-003-d0-n200-F1-D1-K300-luna-flex",
+  "main-pool-003-d0-n2000-F1-D1-K300-luna-flex",
+  "main-pool-003-d0-n20000-F1-D1-K300-luna-flex",
+  "main-pool-003-d1-n200-F1-D1-K300-luna-flex",
+  "main-pool-003-d1-n2000-F1-D1-K300-luna-flex",
+  "main-pool-003-d1-n20000-F1-D1-K300-luna-flex",
+  "main-pool-007-d0-n200-F1-D1-K300-luna-flex",
+  "main-pool-007-d0-n2000-F1-D1-K300-luna-flex",
+  "main-pool-007-d0-n20000-F1-D1-K300-luna-flex",
+  "main-pool-007-d1-n200-F1-D1-K300-luna-flex",
+  "main-pool-007-d1-n2000-F1-D1-K300-luna-flex",
+  "main-pool-007-d1-n20000-F1-D1-K300-luna-flex",
+  "main-pool-029-d0-n200-F1-D1-K300-luna-flex",
+  "main-pool-029-d0-n2000-F1-D1-K300-luna-flex",
+  "main-pool-029-d0-n20000-F1-D1-K300-luna-flex",
+  "main-pool-029-d1-n200-F1-D1-K300-luna-flex",
+  "main-pool-029-d1-n2000-F1-D1-K300-luna-flex",
+  "main-pool-029-d1-n20000-F1-D1-K300-luna-flex"
+ ],
+ "evaluator": "sandbox",
+ "created_utc": "2026-11-10T14:59:48.801441+00:00",
+ "git_commit": "5e5bc2e3a131ce4540688729df9bf639d570a142"
+}

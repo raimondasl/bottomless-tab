@@ -1,0 +1,216 @@
+{
+ "unit": "loop-aggregates",
+ "sheet": "docs/rederive/loop-aggregates.md",
+ "sheet_sha256": "0c72782f1248c1b6b7eeda1b9d3958a226abd97ad1434fd6d9f9abffb440cf62",
+ "git": {
+  "commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "dirty_tracked": false,
+  "module_status": "clean",
+  "module_sha256": "8702e4dd4cc7fd9a5642cd2e4f87deb28eeee6a6facc1a5d189fd6c0f6597aab"
+ },
+ "command": [
+  "~\\bottomless\\.venv\\Scripts\\python.exe",
+  "-m",
+  "analysis.rederive.loop_aggregates",
+  "--out",
+  "results/rederive/rederive-h285-w13/loop-aggregates",
+  "--loops-dir",
+  "results/raw/rederive/h285-w12/loops"
+ ],
+ "started_utc": "2026-12-06T13:57:36Z",
+ "ended_utc": "2026-12-06T13:57:36Z",
+ "cpu_seconds": 0.421875,
+ "wall_seconds": 0.574803352355957,
+ "inputs": {
+  "loops.jsonl": {
+   "path": "results/raw/rederive/h285-w12/loops/loops.jsonl",
+   "sha256": "7ea9edfd4839a59cc086db915d898e317ccf6f423fe5b325c8e042eaaa23dc36"
+  },
+  "runs.jsonl": {
+   "path": "results/raw/rederive/h285-w12/loops/runs.jsonl",
+   "sha256": "19eded511fac21e9fbef329e59206b2ab6c469b0b07ee5a005fb6208b2d5613c"
+  },
+  "meta.json": {
+   "path": "results/raw/rederive/h285-w12/loops/meta.json",
+   "sha256": "57454e92c13572c1c74af6f89055dcc4e37e73c789f7e3aed0eff90383bf2bac"
+  }
+ },
+ "loop_reader": {
+  "run_id": "h285-w12",
+  "run_id_source": "the loop reader's meta.json has no run_id: the name of the loops folder's parent",
+  "git_commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "git_dirty_tracked": false,
+  "module_sha256": "7f7b7f23bb0fa3ba74068758c90c948b1beb4615bd1878f68f4eeadbf1ba28d4",
+  "runs_read": [
+   "m2-f1-grid",
+   "m2-controls",
+   "m2-controls-c3r-2k-20k",
+   "m2-c5-mixes",
+   "m2-f0f3",
+   "m2-f0f3-d89",
+   "m2-c5-f0f3",
+   "m2-k300",
+   "m2-d2",
+   "m3-second-proposer",
+   "m3-online-confirmation",
+   "m3-real-greedy",
+   "m3-real-online",
+   "m4-sonnet-pilot-20261130",
+   "m4-sonnet-opt2-20261130",
+   "h285-trial-glm-20261015",
+   "h285-trial-luna-20261015",
+   "h285-trial-luna12-20261015",
+   "h285-trial-luna24-20261016",
+   "h285-trial-sol-20261015"
+  ],
+  "runs_skipped": [
+   "dryrun-20261006",
+   "shakedown-20261006",
+   "pilot-luna-20261009",
+   "pilot-luna-20261010",
+   "pilot-controls-20261010",
+   "pilot-c2-20261014"
+  ],
+  "unverified_runs": [],
+  "pairs_unverified": false,
+  "pin_mismatches": 0
+ },
+ "raw_root": {
+  "given": "results/raw/loops",
+  "loop_reader": "results/raw/loops",
+  "match": true,
+  "note": "not read by this program (sheet section 8)"
+ },
+ "sets": {
+  "grid": {
+   "runs": [
+    "m2-f1-grid"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 360,
+   "done_lines": 360
+  },
+  "f1-controls": {
+   "runs": [
+    "m2-f1-grid",
+    "m2-controls",
+    "m2-controls-c3r-2k-20k",
+    "m2-c5-mixes"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 1824,
+   "done_lines": 1824
+  },
+  "k300": {
+   "runs": [
+    "m2-k300"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 24,
+   "done_lines": 24
+  },
+  "glm": {
+   "runs": [
+    "m3-second-proposer"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 60,
+   "done_lines": 60
+  },
+  "real": {
+   "runs": [
+    "m3-real-greedy",
+    "m3-real-online"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 240,
+   "done_lines": 240
+  },
+  "sens": {
+   "runs": [
+    "m2-f1-grid",
+    "m2-controls",
+    "m2-controls-c3r-2k-20k",
+    "m2-c5-mixes",
+    "m2-f0f3",
+    "m2-f0f3-d89",
+    "m2-c5-f0f3",
+    "m2-k300",
+    "m2-d2",
+    "m3-second-proposer",
+    "m3-online-confirmation",
+    "m3-real-greedy",
+    "m3-real-online"
+   ],
+   "replaced_by_set_option": false,
+   "complete": true,
+   "missing_runs": [],
+   "lines": 2788,
+   "done_lines": 2788
+  }
+ },
+ "trial": false,
+ "partial": false,
+ "seed_scheme": {
+  "scheme": "reproduced",
+  "B": 2000,
+  "base": 20261016,
+  "parts": [
+   "ratio",
+   "<experiment>",
+   "<setting_id>",
+   "<variant_id>",
+   "<n_val:int>",
+   "<read point:int>",
+   "all",
+   "E6"
+  ],
+  "generator": "numpy.random.default_rng(SeedSequence([20261016, zlib.crc32(str(p)), ...]))",
+  "interval": "percentile 2.5%/97.5%, numpy linear quantile, undefined replicates dropped",
+  "groups": {
+   "G(200)": {
+    "seed_string": "20261016/ratio/m2-f1-grid/d9c37ff70ec8/013b33a89bb6/200/100/all/E6",
+    "units": 120,
+    "B": 2000,
+    "clusters": 12,
+    "undefined_replicates": 0
+   },
+   "G(2000)": {
+    "seed_string": "20261016/ratio/m2-f1-grid/d9c37ff70ec8/013b33a89bb6/2000/100/all/E6",
+    "units": 120,
+    "B": 2000,
+    "clusters": 12,
+    "undefined_replicates": 0
+   },
+   "G(20000)": {
+    "seed_string": "20261016/ratio/m2-f1-grid/d9c37ff70ec8/013b33a89bb6/20000/100/all/E6",
+    "units": 120,
+    "B": 2000,
+    "clusters": 12,
+    "undefined_replicates": 0
+   }
+  }
+ },
+ "lines": {
+  "loops.jsonl": 2892,
+  "runs.jsonl": 20
+ },
+ "tokens": {
+  "total": 49,
+  "computed": 49,
+  "not_computed": 0
+ },
+ "outputs": {
+  "values.json": "150a8be96cd642333302fd7c45925a54bd30feba2c15470429df806b6c0c3fac"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "command": "uv run python -m analysis.post_freeze top2 --run-id m2-top2 --eval-out results/gates/m2-eval-scm --replicates-dir results/raw/gates-eval/m2-eval-scm --input-run m2-f1-grid --design-config harness/configs/m2-f1-grid.json --expected-eval-run-id m2-eval-scm --copy-sha256 c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2 --copy-sha256 80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb --copy-sha256 95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66 --copy-sha256 7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+ "cost_usd": 0.0,
+ "evaluation_run_id": "m2-eval-scm",
+ "exit_reason": "done",
+ "experiment": "gates-top2",
+ "export_fingerprint": "980018331071d90bb6af6f6d803b7a67c722480f8d80b846c0fdf222dba7eb58",
+ "finished_utc": "2026-11-07T21:52:10.984107+00:00",
+ "git_commit": "626bd5aacd58592d8b8bffb33eb8f1cadf5d986e",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "inputs": {
+  "copies_sha256": [
+   "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+   "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2"
+  ],
+  "design_sha256": [
+   "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353"
+  ],
+  "evaluation_out": "results\\gates\\m2-eval-scm",
+  "input_runs": [
+   "m2-f1-grid"
+  ],
+  "loop_states": {
+   "done": 360
+  },
+  "replicates_dir": "results\\raw\\gates-eval\\m2-eval-scm",
+  "replicates_json_sha256": "464af49bb6d63fa1b6f78571b3ed2aebfcdcb5360c0d75ee9d06d275244c423b"
+ },
+ "outputs_sha256": {
+  "summary.md": "1dbd63872e9c78d823ed26ea9bada74c1c1b59558c448ed691f8645c2c9c9f0d",
+  "top2.json": "f0cdd102dcbb64e95de06ba09a00b0ae5a6cdff9e33e6637b905af9279bd7c09"
+ },
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "run_id": "m2-top2",
+ "script": "analysis/post_freeze.py",
+ "script_sha256": "e81f78cfdc90497477c968b064c220858758fe9850e68814662d92be7ca3c70a",
+ "started_utc": "2026-11-07T21:51:56.994761+00:00",
+ "tokens": 0
+}

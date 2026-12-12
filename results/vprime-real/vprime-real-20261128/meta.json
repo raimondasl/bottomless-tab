@@ -1,0 +1,99 @@
+{
+ "experiment": "vprime-real",
+ "run_id": "vprime-real-20261128",
+ "generated_by": "analysis/vprime_real.py",
+ "started_utc": "2026-11-28T14:50:23.110386+00:00",
+ "finished_utc": "2026-11-28T14:50:24.494845+00:00",
+ "git": {
+  "commit": "b6dfbfa357ee6670ae7d6eb3d84e10e1a970d6df",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": [
+  "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ ],
+ "loop_runs": [
+  "m3-real-greedy"
+ ],
+ "namespaces": [
+  "real"
+ ],
+ "arm": "F1",
+ "instances": [
+  "adult",
+  "covertype",
+  "electricity",
+  "higgs",
+  "jannis",
+  "miniboone"
+ ],
+ "n_val": [
+  200,
+  2000
+ ],
+ "arms": [
+  "F1/D1/K100/luna-flex"
+ ],
+ "loops_used": 120,
+ "loops_left_out": [],
+ "science_hashes": {
+  "F1/D1/K100/luna-flex": [
+   "ed252fc7bc96fde6f2774e7bc0d388b8dc78d5a698edc558711cb61a997fdb53"
+  ]
+ },
+ "design_cells_missing": {
+  "F1/D1/K100/luna-flex": 0
+ },
+ "exclusion_list": {
+  "path": "results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "loops_not_started": {
+  "m3-real-greedy": 0
+ },
+ "machines": {
+  "h285": 120
+ },
+ "arms_pooling_machines": [],
+ "bootstrap": {
+  "B": 2000,
+  "scheme": "two-stage per n (datasets, then V\u2032 sets; each arm its own sets) and pooled over n (datasets, then (dataset, draw) cells)",
+  "seed": 20261016,
+  "seed_strings": {
+   "200": "20261016/vprime-real/n200",
+   "2000": "20261016/vprime-real/n2000"
+  },
+  "pooled_seed_string": "20261016/vprime-real/pooled"
+ },
+ "flag": "|mean / SE| > 3 (descriptive; never an exclusion)",
+ "mdd": {
+  "multiplier": 2.8015852181129683,
+  "design": {
+   "datasets": 6,
+   "sets_per_dataset": 10
+  }
+ },
+ "min_common_rows": 35000,
+ "n_over_M_max": 0.05220296512841929,
+ "inputs": [
+  {
+   "path": "results/loops/m3-real-greedy/partition.json",
+   "sha256": "49349b10750af44fcca9c2837e0d1416f4ce7d1176a6ccd5f333c1dff1a927cf"
+  },
+  {
+   "path": "results/loops/m3-real-greedy/meta.json",
+   "sha256": "d24a48415547fe6513cb43a4860838547795ea659296310abde5a0726f47dcf7"
+  }
+ ],
+ "raw_logs": [
+  "results/raw/loops/m3-real-greedy/loops/"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "containers": 0,
+ "command": "uv run python -m analysis.vprime_real --run-id vprime-real-20261128 --loops-run m3-real-greedy --raw-root results/raw/loops --committed-root results/loops --exclude-loops results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt --out results/vprime-real/vprime-real-20261128"
+}

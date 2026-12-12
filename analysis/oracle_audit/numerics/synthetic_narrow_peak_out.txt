@@ -1,0 +1,15 @@
+b=   32 centre=0.06 sharpness sd/slope=0.0050: prod P0=1.000000 err=2.0e-13 warn=0 | brute P0=1.000000 (err 1e-23) | ref P0=1.000000 |dP|=2.22e-16
+b=   64 centre=0.06 sharpness sd/slope=0.0025: prod P0=0.999999 err=6.8e-10 warn=0 | brute P0=0.999999 (err 4e-22) | ref P0=0.999999 |dP|=1.33e-14
+b=  128 centre=0.06 sharpness sd/slope=0.0012: prod P0=0.999998 err=2.9e-07 warn=1 | brute P0=0.999998 (err 3e-21) | ref P0=0.999998 |dP|=4.66e-11
+b=   32 centre=0.05 sharpness sd/slope=0.0050: prod P0=1.000000 err=8.5e-14 warn=0 | brute P0=1.000000 (err 6e-23) | ref P0=1.000000 |dP|=4.44e-16
+b=   64 centre=0.05 sharpness sd/slope=0.0025: prod P0=0.999999 err=2.4e-10 warn=0 | brute P0=0.999999 (err 8e-23) | ref P0=0.999999 |dP|=1.11e-15
+b=  128 centre=0.05 sharpness sd/slope=0.0012: prod P0=0.999998 err=4.8e-08 warn=1 | brute P0=0.999998 (err 3e-21) | ref P0=0.999998 |dP|=6.77e-11
+b=   32 centre=0.03 sharpness sd/slope=0.0050: prod P0=1.000000 err=8.5e-12 warn=0 | brute P0=1.000000 (err 1e-22) | ref P0=1.000000 |dP|=2.22e-16
+b=   64 centre=0.03 sharpness sd/slope=0.0025: prod P0=0.999999 err=6.0e-10 warn=0 | brute P0=0.999999 (err 1e-22) | ref P0=0.999999 |dP|=2.55e-15
+b=  128 centre=0.03 sharpness sd/slope=0.0012: prod P0=0.999998 err=1.9e-07 warn=1 | brute P0=0.999998 (err 2e-21) | ref P0=0.999998 |dP|=2.82e-10
+b=   32 centre=0.07 sharpness sd/slope=0.0050: prod P0=1.000000 err=6.7e-11 warn=0 | brute P0=1.000000 (err 1e-23) | ref P0=1.000000 |dP|=4.44e-16
+b=   64 centre=0.07 sharpness sd/slope=0.0025: prod P0=0.999999 err=1.1e-10 warn=0 | brute P0=0.999999 (err 7e-22) | ref P0=0.999999 |dP|=2.22e-16
+b=  128 centre=0.07 sharpness sd/slope=0.0012: prod P0=0.999998 err=2.0e-08 warn=1 | brute P0=0.999998 (err 1e-20) | ref P0=0.999998 |dP|=4.54e-12
+b=   32 centre=0.00 sharpness sd/slope=0.0050: prod P0=1.000000 err=6.7e-12 warn=0 | brute P0=1.000000 (err 2e-21) | ref P0=1.000000 |dP|=2.22e-16
+b=   64 centre=0.00 sharpness sd/slope=0.0025: prod P0=0.999999 err=1.4e-11 warn=0 | brute P0=0.999999 (err 4e-22) | ref P0=0.999999 |dP|=2.22e-16
+b=  128 centre=0.00 sharpness sd/slope=0.0012: prod P0=0.999998 err=2.0e-08 warn=1 | brute P0=0.999998 (err 1e-21) | ref P0=0.999998 |dP|=4.53e-12

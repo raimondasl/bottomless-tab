@@ -1,0 +1,92 @@
+{
+ "comment": "D2, the family disclosed (run last, second of the run-last blocks; PREREG sections 5.7, 9.7; PLAN section 11): the four pilot instances pool-000, pool-003, pool-007 and pool-029 (freeze list row 29) x n = 2,000 x main draws 0-9, 40 loops, F1 greedy, disclosure D2 (the approved ABOUT THE DATA block), K = 100, failures do not count toward K, a 150-attempt cap, carry forward, a time-out is a failure (PREREG sections 5.8, 9.2-9.4). PLAN section 13's step 2, not dropped for compute or time: section 9.7's compute trigger is retired by the dated amendment of 2026-11-08, so no deciding reading of analysis/m2_progress.py is made (the researcher's approval of 2026-11-08, results/decisions.md, 2026-11-08 (later), item 1; #175); once started it runs to its end. Outside the gate evaluation (PREREG section 7.1). Run id 'm2-d2' (the file's name, PR #108 question 2). gpt-6-luna on OpenAI's Flex tier, named exactly 'gpt-6-luna' (open-items item 14), effort medium, max_tokens 16,000, no temperature sent, no fallback to the standard tier (PREREG section 5.5); accept_predict_headroom 0.8 (PREREG section 5.6, freeze list row 26); prefix-scored: full_scoring F1 = accepted_or_near_delta (PREREG section 5.3; D2 and K = 300 are F1 loops), F0, F3 and the controls on the prefix as definition 10 says (near_delta); m_n = max(200,000, 30 x n) private rows. machine h285 at the profile's factor 0.292, the grid's factor (the researcher's decision of 2026-10-17, results/decisions.md, 2026-10-17, item 1; PREREG section 5.4; harness/machines.py), 6 slots: the config's timing settings are N100 seconds, scaled by 0.292 to fit 87.6 s, predict 8.8 s + 78.8 s per 10^6 rows (floor 17.5 s) and F0's CV container 438.0 s (5 x the fit limit), and the prompt states fit 87 s, a predict budget of 1.5 s and a speed figure of 1.7 s per 20,000 rows (PREREG section 5.4's figure rule). 24 loops in flight, as the load trial ran (all 6 slots busy, the load at which 0.292 was set; PREREG section 5.4). max_usd 500: the MVP cap (PLAN section 13), set once, by a reviewed commit before its run's first session, the researcher's approval of 2026-11-08 (results/decisions.md, 2026-11-08 (later), item 3; #175; about $16 expected for the three run-last blocks at M2's measured cost per loop), as the grid's and F0/F3's were set (PR #108 question 1; decisions 2026-10-26, B), so this file never changes after its run's first session: what binds is the approved pieces (llm.APPROVED_USD, $250 from 2026-10-23), which each later piece raises, and M2's cap ($320); max_usd caps total recorded spend, not a run's own. At the planning guard's worst case (budget.plan) the 40 loops reserve $41.46, so the block runs as one session, inside the room the approved pieces leave ($107.34 at the $142.659 recorded on main when this value was set, results/costs.csv's 1,897 rows at 037adb7), and the runner's budget check decides whether each session fits. Launched only after the OSF registration (PREREG section 12) and the researcher's go (given on 2026-11-08, item 3), with the frozen PREREG's sha256 (e15508966955fb8e...) as the runner's --prereg-version, which the runner then pins in every spec (PREREG section 1's before-M2 [CODE] item, built in #106); the config holds no prereg_version key, after the D2 pilot. This file is fixed from its run's first session (the run's partition.json holds its sha256, and the runner refuses another config under the same run id): any later change moves the remaining loops to a new run id (PR #108 question 2).",
+ "milestone": "M2",
+ "loops_in_flight": 24,
+ "max_usd": 500.0,
+ "namespace": "main",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "accepted_or_near_delta",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "luna-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "m2-d2",
+   "disclosure": "D2",
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ ],
+ "machine": "h285"
+}

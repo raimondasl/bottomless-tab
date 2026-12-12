@@ -1,0 +1,101 @@
+{
+ "comment": "No-cost dry run (design §10.1): the scripted fake proposer (every fixture once: max_attempts 18 = 1.5 K) on pool-000 at n = 200 and 20,000, and one loop of each control at n = 200; pilot draw 0, F1, D1, K = 12. Real data and the real sandbox; no paid call.",
+ "milestone": "M1",
+ "loops_in_flight": 6,
+ "namespace": "pilot",
+ "draws": [
+  0
+ ],
+ "instances": [
+  "pool-000"
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 12,
+ "failures_count_toward_K": false,
+ "max_attempts": 18,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "groups": [
+  {
+   "experiment": "m1-dryrun",
+   "n_val": [
+    200,
+    20000
+   ],
+   "proposer": {
+    "label": "fake",
+    "kind": "scripted",
+    "params": {
+     "script": "default"
+    }
+   }
+  },
+  {
+   "experiment": "m1-dryrun",
+   "n_val": [
+    200
+   ],
+   "proposers": [
+    {
+     "label": "c2",
+     "kind": "c2"
+    },
+    {
+     "label": "c3r",
+     "kind": "c3-random"
+    },
+    {
+     "label": "c3t",
+     "kind": "c3-tpe"
+    },
+    {
+     "label": "c5",
+     "kind": "c5",
+     "params": {
+      "mix": "default"
+     }
+    }
+   ]
+  }
+ ]
+}

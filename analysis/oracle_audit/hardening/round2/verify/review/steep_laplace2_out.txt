@@ -1,0 +1,30 @@
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  tot = sum(integrate.quad(f, a, c, epsabs=0, epsrel=1e-13, limit=200)[0] for a, c in zip(pts[:-1], pts[1:]))
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\review\steep_laplace2.py:52: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  below += integrate.quad(f, a, min(c, 0.3), epsabs=0, epsrel=1e-13, limit=200)[0]
+flagged with edges: 21  flagged without edge terms: 0
+row 1: root 1.231763 err(new) inf err(no edge terms) 7.74e-08 P0 0.000000000000 truth 0.000000000000
+row 2: root 0.061302 err(new) inf err(no edge terms) 3.85e-09 P0 1.000000000000 truth 1.000000000000
+row 6: root -0.366107 err(new) inf err(no edge terms) 2.30e-08 P0 1.000000000000 truth 1.000000000000
+row 7: root -1.818899 err(new) inf err(no edge terms) 1.14e-07 P0 1.000000000000 truth 1.000000000000
+row 8: root -1.804969 err(new) inf err(no edge terms) 1.13e-07 P0 1.000000000000 truth 1.000000000000
+row 9: root 1.996704 err(new) inf err(no edge terms) 1.25e-07 P0 0.000000000000 truth 0.000000000000
+row 10: root 0.609476 err(new) inf err(no edge terms) 3.83e-08 P0 0.000000000000 truth 0.000000000000
+row 12: root -0.260210 err(new) inf err(no edge terms) 1.63e-08 P0 1.000000000000 truth 1.000000000000
+row 15: root 1.376924 err(new) inf err(no edge terms) 8.65e-08 P0 0.000000000000 truth 0.000000000000
+row 22: root 1.518605 err(new) inf err(no edge terms) 9.54e-08 P0 0.000000000000 truth 0.000000000000
+row 24: root 0.716726 err(new) inf err(no edge terms) 4.50e-08 P0 0.000000000000 truth 0.000000000000
+row 26: root -1.090726 err(new) inf err(no edge terms) 6.85e-08 P0 1.000000000000 truth 1.000000000000
+row 27: root 1.581793 err(new) inf err(no edge terms) 9.93e-08 P0 0.000000000000 truth 0.000000000000
+row 29: root -1.925931 err(new) inf err(no edge terms) 1.21e-07 P0 1.000000000000 truth 1.000000000000
+row 31: root -1.995201 err(new) inf err(no edge terms) 1.25e-07 P0 1.000000000000 truth 1.000000000000
+row 33: root -0.253332 err(new) inf err(no edge terms) 1.59e-08 P0 1.000000000000 truth 1.000000000000
+row 34: root -1.186989 err(new) inf err(no edge terms) 7.45e-08 P0 1.000000000000 truth 1.000000000000
+row 36: root 1.224861 err(new) inf err(no edge terms) 7.69e-08 P0 0.000000000000 truth 0.000000000000
+row 37: root -0.734192 err(new) inf err(no edge terms) 4.61e-08 P0 1.000000000000 truth 1.000000000000
+row 38: root -1.403846 err(new) inf err(no edge terms) 8.82e-08 P0 1.000000000000 truth 1.000000000000
+row 39: root 0.794048 err(new) inf err(no edge terms) 4.99e-08 P0 0.000000000000 truth 0.000000000000
+worst |P - truth| on flagged rows (values from the no-edge run): 2.220446049250313e-16

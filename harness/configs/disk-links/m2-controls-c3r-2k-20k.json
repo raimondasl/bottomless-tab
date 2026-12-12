@@ -1,0 +1,1477 @@
+{
+ "what": "The control loops of this run that write to the 285H's archive drive through junctions (results/decisions.md, 2026-11-09 (afternoon), item 1(c)), and their split into --only-file parts. Written by analysis/disk_links.py plan from committed files only; design data, no outcome.",
+ "version": 1,
+ "run_id": "m2-controls-c3r-2k-20k",
+ "config": {
+  "path": "harness/configs/m2-controls-c3r-2k-20k.json",
+  "sha256": "8b2bc5c2e863366effe076e6b6c8bec2503efa42083ebd94caca910d928af06e"
+ },
+ "only_file": null,
+ "started_files": [],
+ "n_loops": 240,
+ "max_part_gb": 100.0,
+ "projection": "harness/runner.py projected_bytes of a loop not yet started (Session._remaining with no records: max_attempts + 1 attempts and K valid proposals left), on runner.CardData's stream layout and each instance card's n_classes",
+ "target": "live/<run_id>/loops/<loop_id> below the drive's archive folder (the folder holding VOLUME.json)",
+ "projected_bytes_total": 133725600000,
+ "projected_gb_total": 133.726,
+ "parts": [
+  {
+   "part": 1,
+   "file": "m2-controls-c3r-2k-20k-part1.txt",
+   "sha256": "f4584cd48089bd549de5781212495d14cc2a976d9383e9275d3987c477b00c8e",
+   "n_loops": 120,
+   "projected_bytes": 66862800000,
+   "projected_gb": 66.863
+  },
+  {
+   "part": 2,
+   "file": "m2-controls-c3r-2k-20k-part2.txt",
+   "sha256": "c4931c21cac7ca7b78adbb0271f157ca52258d2e70e1446ec80f7dd11a6aeafb",
+   "n_loops": 120,
+   "projected_bytes": 66862800000,
+   "projected_gb": 66.863
+  }
+ ],
+ "loops": [
+  {
+   "loop_id": "main-pool-000-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-000-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-000-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-000-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-002-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-002-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-002-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-003-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-003-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-003-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-004-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-004-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-004-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-006-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-006-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-006-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d0-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d0-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d1-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d1-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d2-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d2-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d3-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d3-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d4-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d4-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d5-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d5-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d6-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d6-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d7-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d7-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d8-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d8-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-007-d9-n2000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-007-d9-n20000-F1-D1-K100-c3r",
+   "part": 1,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-007-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-008-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-008-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-008-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-009-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-009-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-009-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-010-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-010-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-010-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-013-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-013-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-013-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-029-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-029-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-029-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d0-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d0-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d0-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d0-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d1-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d1-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d1-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d1-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d2-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d2-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d2-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d2-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d3-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d3-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d3-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d3-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d4-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d4-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d4-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d4-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d5-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d5-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d5-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d5-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d6-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d6-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d6-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d6-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d7-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d7-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d7-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d7-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d8-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d8-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d8-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d8-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  },
+  {
+   "loop_id": "main-pool-035-d9-n2000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d9-n2000-F1-D1-K100-c3r",
+   "projected_bytes": 189052000
+  },
+  {
+   "loop_id": "main-pool-035-d9-n20000-F1-D1-K100-c3r",
+   "part": 2,
+   "target": "live/m2-controls-c3r-2k-20k/loops/main-pool-035-d9-n20000-F1-D1-K100-c3r",
+   "projected_bytes": 925328000
+  }
+ ]
+}

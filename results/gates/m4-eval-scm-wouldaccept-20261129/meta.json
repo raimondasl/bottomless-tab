@@ -1,0 +1,487 @@
+{
+ "experiment": "gates",
+ "run_id": "m4-eval-scm-wouldaccept-20261129",
+ "generated_by": "gates/evaluate.py",
+ "started_utc": "2026-11-29T02:13:03.875729+00:00",
+ "finished_utc": "2026-11-29T02:19:46.776428+00:00",
+ "git": {
+  "commit": "626bd5aacd58592d8b8bffb33eb8f1cadf5d986e",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "synthetic": false,
+ "exploratory": false,
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "raw_root": "..\\bottomless\\results\\raw\\loops",
+ "gate_results": [
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-judge\\results.jsonl",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-occam\\results.jsonl",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-fresh-seed\\results.jsonl",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-train-cv\\results.jsonl"
+ ],
+ "gate_results_sha256": {
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-judge\\results.jsonl": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-occam\\results.jsonl": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-fresh-seed\\results.jsonl": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+  "..\\bottomless\\results\\raw\\gates-eval\\m2-eval-scm\\inputs\\m2-train-cv\\results.jsonl": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c"
+ },
+ "code_sha256": {
+  "gates/__init__.py": "7fbf8c99987e45801be417111cf8892fb1b32d5cacca92e765eb073f4f5c9668",
+  "gates/common.py": "f61434a0e6b0750b9c97d29a2127cd7a1948f52b9ba6a770efd4694fcc35f48f",
+  "gates/evaluate.py": "fa248ae44d23abd615bf6f452a8b15cd66e0c19351fb3735b90e549855da912e",
+  "gates/judge.py": "7d165704e60f902bbd93ce8d94357159e390577abaa74459954ffe8930989053",
+  "gates/occam.py": "499b41bf40bbc81d507f25a82cd805b37c6d978ae08db44a5a65ec0a2e139681",
+  "gates/paid.py": "f977c3f520d2b73c78e4169c0e4bf75fdd8f709659c4898d80718b0a6f6612ca",
+  "gates/prereg.py": "ecfe0612f924495e0f377eb33e1a7157156b0113a3a70449ddb67a2950fb4ed7",
+  "gates/prompts.py": "81d4712d8d878dd35b03d9e3999ae8f615e9fde953f9211e4c091b27ad6f4f84",
+  "gates/replay.py": "996a6d3c1bafb5fdc7bda33a0ce5bd2781bd3b7b8c31d7e8ad77d62304deddf0",
+  "gates/scores.py": "cec64d91f1e3446f7c943d98325cfe7c95bc3d5054ce02fc7673c2dff24ab544",
+  "gates/unfrozen.py": "28377cb6bae88c873d0ea6b46092be2659dadfd414415bad19858ea846098e54"
+ },
+ "settings": {
+  "reference_gate": "effect_size_k1",
+  "extra_rates": [],
+  "match_within": "stratum",
+  "ties": "fractional",
+  "edit_flag": "would_accept",
+  "gain_field": "dT_ll",
+  "done_only": true,
+  "bootstrap": 2000,
+  "ci": 0.95,
+  "seed": 20261016,
+  "chunk": 100,
+  "pooled_from": [
+   2000
+  ],
+  "arms": [
+   "F1"
+  ],
+  "proposer_kinds": [
+   "llm"
+  ],
+  "disclosures": [
+   "D1"
+  ],
+  "Ks": [
+   100
+  ],
+  "proposer_models": [
+   "gpt-6-luna"
+  ],
+  "seed_namespace": "scm",
+  "primary_bootstrap": 20000,
+  "pairs": [
+   [
+    "occam_B32",
+    "fresh_seed"
+   ]
+  ]
+ },
+ "gate_settings": {
+  "effect_size_ks": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "split": "parity",
+  "split_score": "min",
+  "split_margin": 0.0,
+  "thresholdout_threshold": 4.0,
+  "thresholdout_noise": 1.0,
+  "thresholdout_unit": "starter",
+  "thresholdout_budget": null,
+  "thresholdout_distribution": "laplace",
+  "thresholdout_queries": "edits",
+  "thresholdout_exhausted": "reject",
+  "reuse_alpha": 0.05,
+  "reuse_rho": 0.5,
+  "reuse_gamma": 0.0,
+  "reuse_lcb_share": 1.0,
+  "reuse_history": "gate",
+  "reuse_candidates_per_round": 1,
+  "reuse_score_range": 13.816513055295863,
+  "bonferroni_alpha": 0.05,
+  "seed": 20261016
+ },
+ "bootstrap_seed": "20261016/bootstrap/scm/joint",
+ "resampling": "joint two-stage cluster bootstrap: instances with replacement, then (instance, draw) cells with replacement within each drawn instance; every stratum takes all its loops of the drawn cells, with multiplicity (docs/prereg-open-items-2.md item 1)",
+ "replicates": null,
+ "loops": {
+  "skipped": {},
+  "namespaces": [
+   "main"
+  ],
+  "science_hashes": [
+   "\"943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55\""
+  ],
+  "spec_prereg_versions": [
+   "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+  ],
+  "headroom": [
+   0.8
+  ],
+  "full_scoring": [
+   "\"accepted_or_near_delta\""
+  ],
+  "loops": 360,
+  "scope": {
+   "arms": [
+    "F1"
+   ],
+   "kinds": [
+    "llm"
+   ],
+   "disclosures": [
+    "D1"
+   ],
+   "Ks": [
+    100
+   ],
+   "models": [
+    "gpt-6-luna"
+   ]
+  }
+ },
+ "unfrozen": [
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "effect_size_ks",
+   "default": [
+    0.5,
+    1.0,
+    2.0
+   ],
+   "source": "PLAN \u00a78.2: k in {0.5, 1, 2}",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 62): SE(dV) as sd/sqrt(n) with ddof = 1 (the record's sd_dV) and a strict '>'; k = 1 is the reference, and k = 0.5 and 2 share its score, so they are reported at their own rules only (row 70)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "split",
+   "default": "parity",
+   "source": "Claude's proposal, approved by name on 2026-10-15 (freeze-list row 63)",
+   "open": "decided: the parity split (rows 0, 2, 4, ... in half A), random in distribution because the validation rows are independent draws (SCM) or a keyed permutation (real data), exactly 50/50 and nested across n; it departs from the design's wording 'halves from a named stream offline' (design \u00a75.9), which the approval names"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "split_score",
+   "default": "min",
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 63)",
+   "open": "decided: the smaller of the two halves' dV (min), above 0 exactly when the rule accepts at margin 0"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "split_margin",
+   "default": 0.0,
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 63)",
+   "open": "decided: 'half B agrees' means dV_B > 0"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_threshold",
+   "default": 4.0,
+   "source": "Dwork et al. \u00a75: T = 0.04 at n = 10,000 (read as 4/sqrt(n) here; \u00a75 states no query range)",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 64): 4 times the unit decided on 2026-10-13 (thresholdout_unit 'starter': the starter's per-row validation log-loss sd / sqrt(n)), so T = 4 s / sqrt(n); the multiple is the code's reading of \u00a75, not a rule the paper states"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_noise",
+   "default": 1.0,
+   "source": "Dwork et al. \u00a75: tau = 0.01 at n = 10,000 (read as sigma = 1/sqrt(n) here)",
+   "open": "decided (row 64): 1 times the decided unit (as above), so sigma = s / sqrt(n)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_unit",
+   "default": "starter",
+   "source": "the researcher's decision of 2026-10-13 (Claude's option c): the starter's per-row validation log-loss sd / sqrt(n), fixed per loop and available on real data",
+   "open": "decided; the alternatives were sigma0 / sqrt(n) (SU of the draw, computed from the true P, absent on real data) and the edit's own paired SE (data-dependent)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_budget",
+   "default": null,
+   "source": "none stated in Dwork et al. \u00a75; unlimited here",
+   "open": "decided (row 64): unlimited (about 34 queries per loop, its accepted edits)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_distribution",
+   "default": "laplace",
+   "source": "Dwork et al. Figure 1 (Laplace); their \u00a75 experiment used Gaussian",
+   "open": "decided (row 64): Laplace"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_queries",
+   "default": "edits",
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 64)",
+   "open": "decided: the greedy-accepted edits (the edits the gate is asked about), in attempt order, not every valid proposal; the choice changes only the noise realisations"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "thresholdout_exhausted",
+   "default": "reject",
+   "source": "Dwork et al. Figure 1 outputs 'bottom'",
+   "open": "decided (row 64): bottom reads as a rejection (never reached while the budget is unlimited)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_alpha",
+   "default": 0.05,
+   "source": "REUSE Table 2: alpha = 0.05",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 65)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_rho",
+   "default": 0.5,
+   "source": "REUSE Table 2: rho = 1/2",
+   "open": "decided (row 65); only the sign-test route uses it"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_gamma",
+   "default": 0.0,
+   "source": "REUSE Table 2: gamma = 0",
+   "open": "decided (row 65): no practical margin (the study's delta is a truth-side threshold and is not used by any gate)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_lcb_share",
+   "default": 1.0,
+   "source": "Claude's reading, approved 2026-10-15 (freeze-list row 65)",
+   "open": "decided: the bounded route with one candidate per round has no screening step, so the whole round budget goes to the bound (1); Algorithm 1 splits rho / (1 - rho) between the screen and the bound"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_history",
+   "default": "gate",
+   "source": "Claude's reading of Eq. 4 offline, approved 2026-10-15 (freeze-list row 65)",
+   "open": "decided: p as the gate's own promotions among the loop's earlier edits ('gate'); offline every edit was accepted by the loop, so its real acceptances ('greedy') would raise p at every edit"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_candidates_per_round",
+   "default": 1,
+   "source": "REUSE \u00a72.2: K = 1 when one candidate is tested per round",
+   "open": "decided (row 65)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "reuse_score_range",
+   "default": 13.816513055295863,
+   "source": "the probability clip (bottomless.risk.CLIP_EPS = 1e-6, decided 2026-10-15, freeze-list row 10)",
+   "open": "decided (row 65): log-loss differences normalised to [-1, 1] by the largest possible loss"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "bonferroni_alpha",
+   "default": 0.05,
+   "source": "REUSE \u00a73.1 / Appendix B.3: 0.05 split over all potential comparisons",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 66): the number of potential comparisons is the loop's own K (100, or 300 for the K = 300 subset if its edits are evaluated); both statistics are computed and bonferroni_mcnemar is the Bonferroni gate (row 70: the log-loss z variant has effect-size's score). McNemar's score when no row flips (n+ = n- = 0) is z = 0 with p = 1 (named in the approval; it was -inf), z_score's convention and the limit at n+ = n-, above an edit that only flips rows the wrong way (common for log-loss edits at small n, so it shapes the AUC; reuse_sign ties every n+ = 0 edit)"
+  },
+  {
+   "where": "gates.scores.GateSettings",
+   "setting": "seed",
+   "default": 20261016,
+   "source": "Claude's choice, approved 2026-10-15 (freeze-list row 64)",
+   "open": "decided: Thresholdout's noise stream (one realisation per loop)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "reference_gate",
+   "default": "effect_size_k1",
+   "source": "PLAN \u00a78.1: the primary matched level is effect-size k = 1's acceptance rate",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 40): effect-size k = 1; a gate without a free threshold is matched through its continuous score (the LCB of the re-running gates, the judge's stated probability)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "extra_rates",
+   "default": [],
+   "source": "none (no source names secondary levels)",
+   "open": "decided (row 40): none, so no extra test joins the Holm family"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "match_within",
+   "default": "stratum",
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 40)",
+   "open": "decided: each stratum (each n, the n >= 2,000 pool and the all-n pool) gets its own target share and threshold, so H3's n = 200 and n >= 2k statements each get their own matched rate"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "ties",
+   "default": "fractional",
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 40)",
+   "open": "decided: fractional acceptance of the tied group at the threshold"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "edit_flag",
+   "default": "accepted",
+   "source": "the researcher's decision of 2026-10-13 (PREREG draft flag 41)",
+   "open": "decided: 'accepted' is primary; 'would_accept' (adding the edits the predict headroom rule kept from acceptance) is a sensitivity analysis (--edit-flag would_accept)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "gain_field",
+   "default": "dT_ll",
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 61)",
+   "open": "decided: true gain from the label's own dT (dT_ll); on the gate edit set it equals the full-set dT under full or prefix F1 scoring alike (dT_full matters only under near_delta F1 scoring)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "done_only",
+   "default": true,
+   "source": "as analysis/loop_summary.py's estimands",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 55): done loops, truncated ones included; loops not done are counted and left out of the gate analysis"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "bootstrap",
+   "default": 2000,
+   "source": "design \u00a72.6: 2,000 draws, fixed seed; docs/prereg-open-items-2.md item 1 (the joint draw)",
+   "open": "decided: the decision rule (2026-10-15, freeze-list item 3 and row 2, and docs/prereg-open-items.md item 2: Holm over the 8 primary tests at 0.05/(8 \u2212 j), (1 \u2212 2\u03b1) intervals for band and directional claims, the bootstrap and the mixed model (row 49) both needed); the resampling (the researcher's decision of 2026-10-15 on docs/prereg-open-items-2.md item 1): one joint draw per evaluation, the instances (datasets on real data) with replacement, then within each drawn instance its (instance, draw) cells with replacement, and every stratum (each n, the n >= 2,000 pool, all n) takes all its loops of the drawn cells with multiplicity, so a draw's loops at different n are one unit and a statistic across strata (H4's \u03c4) is read replicate by replicate; at one n it is the former per-stratum draw in distribution only when every evaluated cell has, at that n, one done F1 loop with at least one resolved edit. Stated readings (Claude's, for PREREG's text and the researcher's approval): the cells are those of every evaluated loop (done and in scope, with or without an edit), keyed by instance, data namespace and draw; a cell whose loop at some n has no resolved edit or is not done (abandoned), and an instance with no edit at that n, are each drawn with no weight in that stratum (the former draw left them out), so the stratum's number of contributing loops varies from replicate to replicate and a replicate with none drawn is undefined: this departs from item 1's approved sentence 'At a single n nothing changes in distribution', which holds only in the case above, and PREREG states the qualified sentence; more than one loop per cell and n is refused outside an exploratory run, and a confirmatory reader refuses an exploratory export or one with more (read_replicates). 2,000 replicates give the descriptive intervals, and a primary contrast's p-value comes from primary_bootstrap's replicates"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "primary_bootstrap",
+   "default": 20000,
+   "source": "freeze-list row 2 (ii): 'with 20,000 replicates for the primary contrasts' (decided 2026-10-15; restated by the researcher's decision on docs/prereg-open-items-2.md item 7: the primary contrasts come from a 20,000-replicate evaluator run)",
+   "open": "decided: a run with --primary resamples 20,000 times and its replicates file says so ('primary': true, set from B against the module's fixed 20,000 (PRIMARY_BOOTSTRAP), never from this setting); a reader of a primary contrast refuses a file with fewer"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "ci",
+   "default": 0.95,
+   "source": "95% percentile interval",
+   "open": "descriptive; the decision rule's intervals and percentile-inversion p-values are computed from the exported replicates (analysis/inference.py)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "seed",
+   "default": 20261016,
+   "source": "analysis/loop_summary.py's SEED",
+   "open": "decided (2026-10-15, freeze-list row 61; the construction by the researcher's decision on docs/prereg-open-items-2.md items 1 and 7): numpy's SeedSequence of the seed 20261016 followed by the CRC-32 of each named part of the seed string, one string per evaluation, '20261016/bootstrap/<seed_namespace>/joint' (bootstrap_seed), in place of the former per-stratum strings ('.../n=200')"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "seed_namespace",
+   "default": "scm",
+   "source": "docs/prereg-open-items.md item 12 (condition 1: 'distinct seed strings for the SCM and real bootstraps') and the A3 review; decided 2026-10-15",
+   "open": "decided: 'scm' for Bottomless and 'real' for Bottomless-real; the evaluation's one seed string is '<seed>/bootstrap/<seed_namespace>/joint' (20261016/bootstrap/scm/joint and 20261016/bootstrap/real/joint), so the two evaluations never share a stream; 'scm' takes only the SCM data namespaces and 'real' refuses them, and since no real-data loop exists yet the real-data run names 'real' itself"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "replicates",
+   "default": {
+    "metrics": [
+     "matched_rate",
+     "matched_fpr",
+     "matched_fpr_ref",
+     "matched_dfpr",
+     "auc",
+     "auc_ref",
+     "dauc",
+     "native_rate",
+     "native_fpr"
+    ],
+    "root": "results/raw/gates-eval",
+    "format": "bottomless-gate-replicates-v2",
+    "seed_string": "20261016/bootstrap/scm/joint"
+   },
+   "source": "docs/prereg-open-items.md item 12, condition 3 ('the evaluator must export its bootstrap replicates'), with items 2, 6 and 7; docs/prereg-open-items-2.md items 1, 5 and 7; all decided 2026-10-15",
+   "open": "decided: per stratum and gate, the replicates of REPLICATE_METRICS beside the point estimates and the edit set's sha256, with the evaluation's one seed string, its (instance, draw) cells and each stratum's loops and cells (--replicates; format bottomless-gate-replicates-v2). The files go to results/raw/gates-eval/<run_id>/ (gitignored) and their sha256 into the run's committed meta.json. Every gate of every stratum shares the one cell draw, so a contrast within a stratum is a paired bootstrap and a statistic across strata (H4's \u03c4, a mean over n = 200 and 2,000) is computed replicate by replicate (Replicates, step 4). An undefined replicate stays NaN in the file; a confirmatory reader counts it against the claim and reports its share (docs/prereg-open-items-2.md item 5; Replicates, step 2)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "pairs",
+   "default": [
+    [
+     "occam_B32",
+     "fresh_seed"
+    ]
+   ],
+   "source": "freeze-list rows 3 and 43 ('the AUC difference is computed on the edits that carry both gates'), decided 2026-10-15; docs/prereg-open-items-2.md item 7 (decided 2026-10-15)",
+   "open": "decided: each pair (Occam B = 32 and fresh-seed replay by default) is also evaluated on the edits that carry both gates and the reference, on the evaluation's joint draw, so H3's Occam statement is read on the edits both gates carry, from the export's paired arrays (Replicates.pair_reps and pair_point), whether or not the two gates scored the same edits (an Occam edit left pending or a stopped run leaves them different)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "best_gate",
+   "default": null,
+   "source": "docs/prereg-open-items.md item 7 (rows 5 and 43), decided 2026-10-15",
+   "open": "decided: at n = 200 the candidates are the two gates H3 names, split-validation and fresh-seed replay; at n >= 2,000 every ranked gate of row 70 but the reference, effect-size k = 1, itself (Claude's choice 27; H3_CANDIDATES in analysis/mixed_model.py); 'lowest' is read on each gate's matched_dfpr (its paired difference against k = 1 on its own edits), re-selected inside every bootstrap replicate from the exported replicates; a candidate whose value is undefined (NaN) in a replicate is skipped there, and a replicate where every candidate is undefined counts against the claim (the researcher's decision of 2026-10-15 on docs/prereg-open-items-2.md item 5). The selection code, \u03c4, the top-2 ranking and the clock-reading count are not built here: item 12 lets them follow the freeze on its four conditions. The mixed-model side picks the best gate once on the full sample and, at n = 200, tests it at alpha_j / 2, a Bonferroni over the two named gates (the researcher's decision of 2026-10-17 on docs/prereg-open-items-3.md item 1; analysis/mixed_model.py h3_best_gate_contrast)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "undefined_replicates",
+   "default": "NaN in the export; against the claim in a confirmatory statistic",
+   "source": "docs/prereg-open-items-2.md item 5, decided 2026-10-15",
+   "open": "decided: a replicate where a quantity has no value is NaN in the export; in every confirmatory statistic it counts against the claim (analysis/inference.py's Boot with undefined='against'), and its share of the replicates is reported; the evaluator's own descriptive intervals leave such replicates out and count them ('undefined')"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "scope",
+   "default": {
+    "arms": [
+     "F1"
+    ],
+    "proposer_kinds": [
+     "llm"
+    ],
+    "disclosures": [
+     "D1"
+    ],
+    "Ks": [
+     100
+    ],
+    "proposer_models": [
+     "gpt-6-luna"
+    ]
+   },
+   "source": "freeze-list row 47 and docs/prereg-open-items.md item 14, decided 2026-10-15",
+   "open": "decided: the luna F1 grid only (arms F1, proposer_kinds llm, disclosures D1, Ks 100, proposer_models exactly gpt-6-luna), the same filter and defaults as the replay, Occam and judge runners (gates.common.in_scope), so every gate scores the same edit set; other loops of the input runs are skipped and counted by reason. The M2 luna F1 grid has its own run config and run id, and the M2 configs name the proposer model exactly 'gpt-6-luna'. Synthetic tests and exploratory runs set other values"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "pooled_from",
+   "default": [
+    2000
+   ],
+   "source": "PLAN \u00a710 primary contrast 3: 'at n = 200 and at n >= 2k'",
+   "open": "decided (the researcher's decision of 2026-10-15, freeze-list row 61): the strata beyond each n and all n are every n >= 2,000 pooled (a stratum 'n>=2000', added when at least two n values qualify), with its own matched target; it is the single test of contrast 3's n >= 2k half, and 2k and 20k apart are secondary"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "subsets",
+   "default": null,
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 43)",
+   "open": "decided: a gate scored on part of the edits (the shared loop sample of Occam and the replays, decided 2026-10-15) is compared with k = 1 on its own edits, with the reference's matched rate and metrics recomputed there; every cross-gate statement uses each gate's paired difference against k = 1 on its own edits (rows 5 and 48), and H3's Occam vs fresh-seed statement the edits that carry both (row 3)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "gain_retained",
+   "default": null,
+   "source": "Claude's reading of PLAN \u00a78.1 'the true gain retained', approved 2026-10-15 (freeze-list row 61)",
+   "open": "decided: the sum of dT over the accepted edits divided by the sum of dT over all edits the gate scored (edits with dT <= 0 count with their sign; undefined when that total is not positive), not a share of the positive gain only"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "auc_ties",
+   "default": null,
+   "source": "Mann-Whitney convention",
+   "open": "decided (row 61): tied scores count one half (a gate with a discrete score, such as a rule that gives no bound, gets ties)"
+  },
+  {
+   "where": "gates.evaluate.EvalSettings",
+   "setting": "no_score",
+   "default": null,
+   "source": "Claude's proposal, approved 2026-10-15 (freeze-list row 61)",
+   "open": "decided: a gate result with no score (fewer than two usable replicates, an unparsable judge reply) ranks below every scored edit (-inf)"
+  }
+ ]
+}

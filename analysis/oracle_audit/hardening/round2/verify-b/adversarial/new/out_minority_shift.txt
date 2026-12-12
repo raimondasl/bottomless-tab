@@ -1,0 +1,7 @@
+kappa=60.0 W0=3e+11 W1=9e+13 z1=0.7071 A: minority at z1: P1=2.5804742071e-03 truth=2.5892932139e-03 |dP|=8.82e-06 err=2.0e-14
+kappa=60.0 W0=3e+11 W1=9e+13 z1=0.7071 B: shifted, minority at 0: P1=2.5892933048e-03 truth=2.5892932139e-03 |dP|=9.08e-11 err=2.4e-03
+kappa=60.0 W0=1e+11 W1=3e+13 z1=0.7071 A: minority at z1: P1=2.5884375092e-03 truth=2.5892932139e-03 |dP|=8.56e-07 err=3.1e-10
+kappa=60.0 W0=1e+11 W1=3e+13 z1=0.7071 B: shifted, minority at 0: P1=2.5892912880e-03 truth=2.5892932139e-03 |dP|=1.93e-09 err=8.0e-04
+kappa=50.0 W0=3e+11 W1=9e+13 z1=1.2345 A: minority at z1: P1=1.4980427315e-03 truth=1.5533644719e-03 |dP|=5.53e-05 err=inf
+kappa=50.0 W0=3e+11 W1=9e+13 z1=1.2345 B: shifted, minority at 0: P1=1.5533707123e-03 truth=1.5533644719e-03 |dP|=6.24e-09 err=3.7e-03
+# exit=0 wall=2s

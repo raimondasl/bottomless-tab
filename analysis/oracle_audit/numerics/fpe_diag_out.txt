@@ -1,0 +1,4 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/numerics/fpe_diag.py
+mu [3158.47230774] lo hi [-0.57899177] [0.26280459] hull width [0.84179636] coarse max m [-26165524.68580305]
+true max over hull (fine grid) -25820993.35228949 excess over coarse max 344531.3335135579 at z 0.02009365244039585

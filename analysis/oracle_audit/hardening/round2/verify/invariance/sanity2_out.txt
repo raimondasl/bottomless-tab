@@ -1,0 +1,5 @@
+# Recovered from the round-2 invariance verifier's session transcript; the script printed to the terminal only.
+# Command: uv run python $V/sanity2.py 2>&1 | tail -3   (sanity2 imports sanity, whose lines come first and are cut here)
+sanity OK
+comb {'width_gt64': 1, 'zone_rows': 1, 'fast_miss': 128} | all: {'fast_miss': 128, 'resolve_rows': 128, 'kink_cells': 0, 'zone_rows': 1, 'zone_edges': 7600, 'pieces_gt1': 0, 'width_gt64': 1, 'dead': 0, 'flag': 0, 'ext_rows': 0, 'scan_G_gt_401': 0, 'err_max': 2.6641617103325033e-13, 'warn': 0}
+sanity2 OK

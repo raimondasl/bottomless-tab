@@ -1,0 +1,103 @@
+{
+ "comment": "F1 pilot and criterion-3 probes (design §10.3-§10.4), restarted with the predict headroom rule (the researcher's decision of 2026-10-09, option A; design §4.6): m1-pilot-luna.json with accept_predict_headroom 0.8, so a valid proposal is accepted only if, besides the greedy rule, its predict used at most 80% of its time limit; one that finishes between 80% and 100% of the limit is valid (scored, counted toward K, in every summary) and is not accepted, and the prompt states the rule in one fixed line. Everything else is m1-pilot-luna.json's: gpt-6-luna on OpenAI, tier flex, effort medium, max_tokens 16,000, no temperature sent, the speed line; F1, D1, K = 100; A13 provisional values (failures do not count, 150-attempt cap, carry forward, a time-out is a failure); 24 pilot loops (4 instances x 3 n x pilot draws 0-1) and 8 probes (n = 2,000, pilot draw 0); max_usd 40 (approved by the researcher 2026-10-08). Its run pilot-luna-20261009 ran stage 1 without the rule and stays the record of it; this config runs under a new run id (pilot-luna-20261010) with the same loop ids. Planning reservation as m1-pilot-luna.json's ($33.17 for all 32 loops, $1.04 per loop): stage 1 $4.15, stage 2 $24.88, the 4 probes left $4.15. Staged: m1-pilot-luna-h80-stage1.txt, m1-pilot-luna-h80-stage2.txt, then everything left.",
+ "milestone": "M1",
+ "loops_in_flight": 6,
+ "max_usd": 40.0,
+ "namespace": "pilot",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "luna-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "m1-pilot",
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n_val": [
+    200,
+    2000,
+    20000
+   ],
+   "draws": [
+    0,
+    1
+   ]
+  },
+  {
+   "experiment": "m1-probe",
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-035"
+   ],
+   "n_val": [
+    2000
+   ],
+   "draws": [
+    0
+   ]
+  }
+ ]
+}

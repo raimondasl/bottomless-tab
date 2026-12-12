@@ -1,0 +1,2 @@
+seed 119: {'cards': 20, 'rows': 320, 'checked': 317, 'silent': 0, 'flagged': 0, 'no_truth': 3, 'under': 0} 282s
+seed 139: {'cards': 40, 'rows': 640, 'checked': 621, 'silent': 0, 'flagged': 16, 'no_truth': 3, 'under': 0} 588s

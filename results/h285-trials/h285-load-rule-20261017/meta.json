@@ -1,0 +1,606 @@
+{
+ "command": "uv run python -m analysis.h285_load_trial --memlog trial --run-id h285-load-rule-20261017",
+ "generated_utc": "2026-10-17T01:02:54.191551+00:00",
+ "git_commit": "43ce9cd3a40e333d13240d9f0f735a21640bbbe9",
+ "git_dirty_tracked": true,
+ "inputs": {
+  "committed:loops/h285-trial-luna24-20261016/sessions.jsonl": {
+   "bytes": 2830,
+   "sha256": "5cc9291d042781c04e65d730fd4c12c21a89f437e30c6512793edb0b89566cbf"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "ad949accc66fd216754aa690185fb05319f0a08d1882fc78fac696e9d2387de2"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 553119,
+   "sha256": "ad0bc8ad9e6bed83f2cbfd514fffddb5a2e6911149ce5b2ab4f483b2b776049a"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2224,
+   "sha256": "53acb1aad9b72dbf2927e4cb21302824b417ec3ea9074906558bc4ffc29efab5"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 541,
+   "sha256": "9d32dd8eb48ea17560ece0f45f7b27f55dae7d75294534832d769fd4948eb165"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 523641,
+   "sha256": "a593e5cbfd91854071b91db5dc473793b037235de92b8d71df21583f93f0c31c"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2225,
+   "sha256": "8c3af111f269c66dc822eff6e054e98694ee47e832d9563551b80584e0b9e479"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "6b11b3550c644a73380e63b8e84ae406f7070fc2f129d41da904384542ac78d5"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 496014,
+   "sha256": "2cf7529794fb3716dcaf0f33175ec136a7ad67abd6efc0ceb321b8ae92b85075"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2226,
+   "sha256": "acf82d2438f42d2f4a27ae50d6dbe5cce1b201a0c5ea45f2f6a46642867af012"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 546,
+   "sha256": "5e8e98ce2540e5363348deafc89c531be2760bde33e49da2fdc56c6abe69fde2"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 490813,
+   "sha256": "59890631ee1021f348a81eda6ead16cb16bbcec5a5ad632b414fa40af125b34a"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2224,
+   "sha256": "5a3859fcbb49c92734e961a80cb446bca98fe458f1ce921fc3f1151f7bd3a194"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 547,
+   "sha256": "f8f9cd7d8c71c036be7ca09bd92c38a64f3a67ca6ffd64680634c1411c27c663"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 486678,
+   "sha256": "2efc3105b3ee8374de80e51a2b3f03201fd9f7a312137943000ea7142b0b439e"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2225,
+   "sha256": "8c2d0df20701d0ec6440db0f29f58fef37785ceec14a8d26f9b43fad1bc471b6"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 549,
+   "sha256": "6f7e0229f010be7acef2a3f178643206514430dd77721dd53c6bc5ccb6486dfa"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 489536,
+   "sha256": "1f8a1156e3eb4fe4bbcbabc17957c648040aeb49b279862d41d9c641db1fbe61"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2226,
+   "sha256": "28f55fde64fa74e2ffb1595b7485f026f0a07a5885c94e65a328ea87d21e77af"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "ef45484838a65dd1fe135f589016c43d70ab62096356fed285c27a0e48f4d65b"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 464920,
+   "sha256": "7b0bd84a840aade82dcc3e5cb9b256911c1b7ac30ecc7a656d9d82203b606e47"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2224,
+   "sha256": "40fccbfed95b8f9ad0928e87a6cf340d8c6b5b93c37b7fd320eb53f83735d72d"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 542,
+   "sha256": "2019b54bc9787e6b6c4c795c07dece3cffa372f5f39645e25e74bec84c0650fe"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 484066,
+   "sha256": "1f9efcd0919e95e74a68f462fd5edb4fd7a5a0a256391b559b4b275dcca37939"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2225,
+   "sha256": "dd9e56f9404e2394261a572263b9181c49436b2df0dbd6dea5d92d9a9a4d98aa"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 542,
+   "sha256": "00e73722ee6d933701d2824101e6d560a97010a82aa7785ef42f2e56a1425748"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 479343,
+   "sha256": "909d497b31774e61b5313632ebfbcd579a067c4f13f6f5949215ac5ccd2f99f3"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2226,
+   "sha256": "5d2316e3764dba9ce13825401ce18eeb5dd1dbd6630eef069d450ac2b8af251e"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 536,
+   "sha256": "5f8d78f60dffad8ad5b1b1aed83cae00a5cb02e075532ca8b3013455c5986248"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 480293,
+   "sha256": "7cbeaee755875e5feaa00ea6da48e0c633488fb901574b880a1f461e9605382a"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2235,
+   "sha256": "38e546ad326b0fca7499191e6dbf75f0ceb7c7ae3ae36349f8ca0c12be88e9ab"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "cb1fe8e3bc2f0c2ae047572910edf37ab22d66b0c22aea03cc683ae498ec4fd9"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 500182,
+   "sha256": "37249d1459b5dbd5eb63159bc9312450e0d13e5cfd2e9fa655406d97a78f1dd1"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2236,
+   "sha256": "69f7c43ad5cea6d3ae91d5dc1ca42db616e98346feabc318f8dad97c7d94d6bd"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "8376cea4bdde227e0b89ebee3067ec0a22145bb295988df80c89479d7c79b2de"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 482752,
+   "sha256": "85caf1a3123e0f820378b6ca0393480a9d9430c2ea53c89cb2200fdf0614f09b"
+  },
+  "raw:loops/h285-trial-luna12-20261015/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2237,
+   "sha256": "0f589bb2a3fc7d749dc53fc0a95fba9c8658db4bcb3cd3c945ed44e08de5940b"
+  },
+  "raw:loops/h285-trial-luna24-20261016/events.jsonl": {
+   "bytes": 6311,
+   "sha256": "d56a5559fda00042bb40e5fbfd6edfe9095d0968140d7695044fd818afc6de2d"
+  },
+  "raw:loops/h285-trial-luna24-20261016/ledger.jsonl": {
+   "bytes": 2512266,
+   "sha256": "0bf432b5d97694edebfd5b4c5e9597218d53da204057ca9589a66d592ea13b5c"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 545,
+   "sha256": "c731da17c649bafa82fec21eead06aa3a212702e92e003d06c1e900e2f8898ee"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 489984,
+   "sha256": "3d4e6c6925f69c14fa636aa351920f5649d60040e6878b1eb3c9b2bbb438fbdf"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "89c30d36a3e91bef1918c99e47ab32c90879054371f3978aa4ffc8216cf46f14"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "6be92548a5a382447c10c89351a2043616ac96c1f7d5b10aa17c9a3055d72795"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 503880,
+   "sha256": "b5ea4276b42ec8773c0177391426a9e0bc7a9a2c1b0dde35f5672cb015a93d93"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "b827b153e5805b5d945a9b2e62effce55b636483205ed7baa0c0bcf5a85ddf32"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "477cd9092409143d6d1770e791be13dbb8dea9d8f2abfe0201395afbbfb9fcd8"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 491101,
+   "sha256": "08c88291b931303c0ed97d9448afb663565c658a0a0231b0b9eb9c0ea50e0fa4"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "788021eb8253a5c30f2b85b40774447f3774f19847613af68c11048b1e6f974d"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "a7d9e433984c19e819be978ee67f89163198536663a0fc86d8b20024dc645b83"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 472603,
+   "sha256": "fd80269a621d3cb80c2982b76f97cb04b34b060d93476f404fffce021e952a05"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "12d45757decea7693f5d06fdfe5aa46a47c585180d5c05b270bbed4420ddb9dd"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 537,
+   "sha256": "8d8767d64996708a6cfa075b83cee693c03dfff1e3ffbe1661234f02b9ae39e6"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 477176,
+   "sha256": "fa92fc914033ae6beb3a2eb51ad6e03bfc7ee41c6f83889d11aae2047ecf5f41"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "5bd7d812f0ae23ff07f9789a96e2cc04482906fced80239e2e6ba649057bd705"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 547,
+   "sha256": "6762a1ffe0667b3df2e7807e020ef451ce3bf67c1ef6622eab763c55752af94f"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 478493,
+   "sha256": "654966322015551ba6d08d3be54afa84f586005cadfbeca2da085f524eba4fe2"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "cb6cd3b843114c31e6f27bc00b7fe482650dbc216528c9474a27223466178aec"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 537,
+   "sha256": "c2ef77170e03d9f0626479f93217b29c81dbf9b317886e3767593d51da813be9"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 507314,
+   "sha256": "63ec1261dff7e7069be6a4ccff89f29e3cf562fdb25cd5cea65b239ac212ef80"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "9714aaf8b8908ac869228732b83bd1a1ffdaba5a3b07aade8e78add9f6f13ad1"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 546,
+   "sha256": "529c8e7be8521f257ef0c99ca24380c51080ac1450ed0b9bad92bccadb5c2aa1"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 471947,
+   "sha256": "6db9e19f85f639f516c41f74d6f06a51a395b5f97394bb21203c0fa123d6a4b4"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "513176aaf03a6795b4eaa813064bd9db4338bb07f24305baeb3c5658a860de64"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "d41e72947f45ad5a9b0725d32c28e2c07b5a2530749d4903bc05c06d385cff56"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 488567,
+   "sha256": "43b32e9448ddc14a6282373175633c1ffdfc7bcdaa205becd93a07f72937c02d"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "d30ee82059a7cb08412b1210a4e7a8310cd336ccb8995495e6369339f99e40ee"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 535,
+   "sha256": "2b9d015b30158a8e3737044ac660c496982efcb690e1498593cb8268ee0a0690"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 472894,
+   "sha256": "9191bfdc4ea825de6cc348af4bdabd7bcbf23c1b7ddd3fff6de0d2395cc38449"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "9905802da6eff6370b0edf04ab86498d7a256a8fefc7f8dc41c65d0eb3a36920"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 537,
+   "sha256": "009f8a028110842fbeeed737740575bb87833a76c278c00180392f9873351347"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 499851,
+   "sha256": "3936199de03afe486726a4b85ab1c5d72285df91d068343aea4f84d69882df84"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "09451819a4f0bc17ece5d1741d8956a7f99d5b21d10f1aae2eeebfe5ab2cf9b9"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "86fda3e4ff73143285818513b784cbd98fb3306766a1e127aba34215ed26712a"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 490149,
+   "sha256": "086ac539f2b8b7b53f761e82ae5670c8849c52a66dd20958f034d54ceef1843f"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "d965345310a5271b9381b6545e42f7b210d8095232a0613f6198f06b6f21a59c"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "c0df6aecaac65cfa232a6c7b26634e3e2825d3b169c9cefc719804f895186429"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 474911,
+   "sha256": "70a72a17edb8110b0b7a0352afb06e23fcaf66a6f5635b599594def95bd0035f"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "d7c7aec96a7100918d0ba4d650ca27473577e1360592fa3ea8ae2851af557cb6"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "348c32babe97e163b85f735bed3492968698487f2da3f4e0dffac496bab2c37e"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 474322,
+   "sha256": "50f36bf08c5bd7b7bf0855dadc854162dbc0343f7b6115015b3f63d646475ee1"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "8a0dd43084557f32c0d2eb10e4b26f69394167078ef54ea6af288fb38da6ffcf"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 543,
+   "sha256": "5dc0044029e6225fa496d99e9059d5e8aa0730ebde04e79899ea1b280033926d"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 488362,
+   "sha256": "cb50d941bd9089c2c420fb147c28f78c74f9d42f605717f72f79fddd88fd2eac"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "92ee5eee0eb5976f4338a2b8b410b9e383e1356a8291034d6a4e4baf738d5e41"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 537,
+   "sha256": "e3b00df48f73e9ec0928595c8067117dc05d78be47660412f10c6694cf9d0041"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 476274,
+   "sha256": "fcf61539011bdd0edd8b94b58fd201640b88283a83580ed55e30bcbb9bf5142b"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2229,
+   "sha256": "437a884577c2603d93da50bae645740ad1f897097f517a8a50ab2776614c4060"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "40f88022602909b91bb2a3218065c7f9d1b2cc6054f8542ff433891b4040836f"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 483064,
+   "sha256": "dae424b17c5b2612f1a87e1016ad607628b7f7bb5b70bc5418e3d7fa94ab0a7e"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2230,
+   "sha256": "bef39c41888806a8bb81e39cacb1814b9f811b4c629a010988f8c42cf4621f4e"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 540,
+   "sha256": "57cb98e26bd72b6cedb221a0ede2a88c19e9276edfb92433a7438c4cead36363"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 483839,
+   "sha256": "69e5cd5729baed069fb635d82450119f1392ced9bf4ec76a3a1cccd7a5a4711d"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2231,
+   "sha256": "6d26aea9cf7c6f7d997115d75085b91b3d986b1d2811bfcfc4d72632c75962af"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 537,
+   "sha256": "46fc29173f3a8a2ee6030b7cead920d11a5b42b927becedc6f7457a03213a4d1"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 485124,
+   "sha256": "309fab9c4eb8c3d5c34d550a640cea088f90a7ac4dee7285374ec8f59951a0f8"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2240,
+   "sha256": "0f549640d010f234a83a22e4538036718df2e0f9cb5f0714ef652a887763da41"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 541,
+   "sha256": "424fbba99510b7f8fc583f8bb827d39b849823f716d8cd9f7a29e5301d26df42"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 514978,
+   "sha256": "99e1781f94f391433b060637bf066361bb4a80e8ad4a1e3e07fd0f1e427f8f6f"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2241,
+   "sha256": "4044b509dc5df730409a4bfcaccff02ff7f5e024b67f99aa36855c32c62054fa"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 548,
+   "sha256": "75b06e166cc3c212d42910dfd50d39c4d13615bff13c52a461bc99b2803afc8b"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 482785,
+   "sha256": "978f5cc1cc086cb8fc0911f0c3511d040433ad32638362b917ccb1852ab8c184"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2242,
+   "sha256": "523700a9b3417b6d0a762da0cb6a1f81779e4193d6cb1ab30e5ee03324db74d8"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 539,
+   "sha256": "55a50d88b83d1505e59c20dc1a91516e407d1fc7f8b0dc57389bd170a9186410"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 487547,
+   "sha256": "2bddbe2e7de7eee14e81b7d057acfcb6f9a71c35742eba41c6576827e71e5e66"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2240,
+   "sha256": "d3a1e8ebf37cef64c735a81250ad2231daefa7f5b88e1f7748928197425f39d9"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 542,
+   "sha256": "7aa7efb8991386e1d29ad0af4c9c188e7e8833de20c6ad10a0070217d31da537"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 486094,
+   "sha256": "2bbc54afeb34ee34bc20eb66acea25f2c8f781106c3167e40b6752743e82d425"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2241,
+   "sha256": "39f39745c41bdd918892782b1a891bf3936d2a646b4c707c850e2e3f281662c8"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "bytes": 549,
+   "sha256": "71e7be1aba62e7c15cb98c6226ebb5275acd3d262fd0c95ef449ac6aa118f837"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "bytes": 479127,
+   "sha256": "72653bcfec7ca3c753eddc82a87306d10c661a0a8c4cad7c7643ecbe82599da4"
+  },
+  "raw:loops/h285-trial-luna24-20261016/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/spec.json": {
+   "bytes": 2242,
+   "sha256": "ed6dc785b5ec30639f62910ca3648f1ce22d793f4e8d29aadd25daa357bf956f"
+  }
+ },
+ "load_run": "h285-trial-luna24-20261016",
+ "memlog": {
+  "bytes": 46043,
+  "path": "C:\\Users\\USER\\bottomless\\results\\raw\\memlog\\trial.csv",
+  "sha256": "0ad2ba3907f0741d13550f74009d1661b01b23a22724ad88477de2a25ff692d5",
+  "unreadable_rows": 0
+ },
+ "rule": {
+  "cells": [
+   [
+    "pool-000",
+    200,
+    0
+   ],
+   [
+    "pool-000",
+    200,
+    1
+   ],
+   [
+    "pool-000",
+    2000,
+    0
+   ],
+   [
+    "pool-000",
+    2000,
+    1
+   ],
+   [
+    "pool-000",
+    20000,
+    0
+   ],
+   [
+    "pool-000",
+    20000,
+    1
+   ],
+   [
+    "pool-003",
+    200,
+    0
+   ],
+   [
+    "pool-003",
+    200,
+    1
+   ],
+   [
+    "pool-003",
+    2000,
+    0
+   ],
+   [
+    "pool-003",
+    2000,
+    1
+   ],
+   [
+    "pool-003",
+    20000,
+    0
+   ],
+   [
+    "pool-003",
+    20000,
+    1
+   ],
+   [
+    "pool-007",
+    200,
+    0
+   ],
+   [
+    "pool-007",
+    200,
+    1
+   ],
+   [
+    "pool-007",
+    2000,
+    0
+   ],
+   [
+    "pool-007",
+    2000,
+    1
+   ],
+   [
+    "pool-007",
+    20000,
+    0
+   ],
+   [
+    "pool-007",
+    20000,
+    1
+   ],
+   [
+    "pool-029",
+    200,
+    0
+   ],
+   [
+    "pool-029",
+    200,
+    1
+   ],
+   [
+    "pool-029",
+    2000,
+    0
+   ],
+   [
+    "pool-029",
+    2000,
+    1
+   ],
+   [
+    "pool-029",
+    20000,
+    0
+   ],
+   [
+    "pool-029",
+    20000,
+    1
+   ]
+  ],
+  "container_seed": 2026101626,
+  "deadline_utc": "2026-10-18T12:00:00+00:00",
+  "factor": 0.303,
+  "flex_max_share": 0.05,
+  "max_sessions": 2,
+  "min_slots_busy": 5.5,
+  "proposed": {
+   "above": 0.318,
+   "below": 0.292
+  },
+  "reps": 10000,
+  "seed": 2026101624,
+  "share_seed": 2026101625,
+  "threshold": 0.0779445727482679
+ },
+ "run_id": "h285-load-rule-20261017",
+ "scripts": {
+  "analysis/h285_load_trial.py": "5ab390a089a304e38239e26dff90fc829317932dd1625b428829a1fca07bf523",
+  "analysis/h285_trials.py": "afe2c6b2fa23538a4e0dd4eae4ad9c5ae762609db0f7e1f9682eee0dcd6e4632"
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "python": "3.12.15"
+ }
+}

@@ -1,0 +1,33 @@
+PIT z=0.5 (err<=1e-8 means strict accepts): oracle cdf=0.999999999999999 err=3.1e-14 truth=0.999991506188773 |d|=8.49e-06
+PIT z=2.0 (err<=1e-8 means strict accepts): oracle cdf=0.999999999999999 err=3.1e-14 truth=0.999999373705621 |d|=6.26e-07
+PIT z=-1.0 (err<=1e-8 means strict accepts): oracle cdf=0.000000000000000 err=3.1e-14 truth=0.000004367662303 |d|=4.37e-06
+C:\Users\USER\bottomless\bottomless\oracle.py:549: RuntimeWarning: 1 of 1 rows have an estimated error above 1e-08 (max 1.29e-08; inf marks rows the oracle could not resolve): rows 0
+  warnings.warn(msg, RuntimeWarning)
+PIT z=0.03 (err<=1e-8 means strict accepts): oracle cdf=0.993443767653356 err=1.3e-08 truth=0.993436925983969 |d|=6.84e-06
+C:\Users\USER\bottomless\bottomless\oracle.py:549: RuntimeWarning: 1 of 1 rows have an estimated error above 1e-08 (max 6.43e-08; inf marks rows the oracle could not resolve): rows 0
+  warnings.warn(msg, RuntimeWarning)
+moments: oracle mean=6.755206e-08 var=1.178580e-04 err=6.4e-08; truth (spikes as points, plateau N(0,1)) mean=4.366543e-18 var=1.452318e-04 (|dvar|=2.7e-05)
+batch of 512: row 17 P1=6.661e-16 err=3.1e-14 (alone 6.661e-16, truth 8.494e-06); rows flagged: 0; max err=3.1e-14; checked_class_probs accepts the batch
+
+(b) round-off in minority spikes, kappa = 60, thresholds between spikes
+W0=1e+10 Wk=1e+13 thr=(0.09,): P0=0.999011109451 truth=0.999011111949 |dP|=2.50e-09 err=1.1e-09 -> ok; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+10 Wk=1e+13 thr=(-0.09,): P0=0.000988892824 truth=0.000988888051 |dP|=4.77e-09 err=2.3e-10 -> ok; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+10 Wk=1e+13 thr=(0.03,): P0=0.998016868221 truth=0.998016869458 |dP|=1.24e-09 err=3.1e-09 -> ok; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+10 Wk=1e+13 thr=(-0.03,): P0=0.001983137999 truth=0.001983130542 |dP|=7.46e-09 err=4.7e-10 -> ok; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+11 Wk=3e+13 thr=(0.09,): P0=0.996733927345 truth=0.996733932672 |dP|=5.33e-09 err=1.8e-08 -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+11 Wk=3e+13 thr=(-0.09,): P0=0.003265994757 truth=0.003266067328 |dP|=7.26e-08 err=3.9e-08 -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+11 Wk=3e+13 thr=(0.03,): P0=0.993450119955 truth=0.993450180876 |dP|=6.09e-08 err=5.0e-10 -> SILENT; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+11 Wk=3e+13 thr=(-0.03,): P0=0.006549811472 truth=0.006549819124 |dP|=7.65e-09 err=1.0e-09 -> ok; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+11 Wk=1e+14 thr=(0.09,): P0=0.999011144367 truth=0.999011111949 |dP|=3.24e-08 err=4.4e-08 -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+11 Wk=1e+14 thr=(-0.09,): P0=0.000988849890 truth=0.000988888051 |dP|=3.82e-08 err=1.7e-08 -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+11 Wk=1e+14 thr=(0.03,): P0=0.998016987445 truth=0.998016869458 |dP|=1.18e-07 err=8.3e-08 -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+11 Wk=1e+14 thr=(-0.03,): P0=0.001983063263 truth=0.001983130542 |dP|=6.73e-08 err=3.1e-08 -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+12 Wk=3e+14 thr=(0.09,): P0=0.996743955183 truth=0.996733932672 |dP|=1.00e-05 err=inf -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+12 Wk=3e+14 thr=(-0.09,): P0=0.003242256143 truth=0.003266067328 |dP|=2.38e-05 err=inf -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+12 Wk=3e+14 thr=(0.03,): P0=0.993452048519 truth=0.993450180876 |dP|=1.87e-06 err=inf -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+12 Wk=3e+14 thr=(-0.03,): P0=0.006528224270 truth=0.006549819124 |dP|=2.16e-05 err=inf -> flagged; outer spike shares [0.00327, 0.00328, 0.9869, 0.00328, 0.00327]
+W0=1e+12 Wk=1e+15 thr=(0.09,): P0=0.999009061261 truth=0.999011111949 |dP|=2.05e-06 err=inf -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+12 Wk=1e+15 thr=(-0.09,): P0=0.000990959929 truth=0.000988888051 |dP|=2.07e-06 err=inf -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+12 Wk=1e+15 thr=(0.03,): P0=0.998031506605 truth=0.998016869458 |dP|=1.46e-05 err=inf -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+W0=1e+12 Wk=1e+15 thr=(-0.03,): P0=0.001971044144 truth=0.001983130542 |dP|=1.21e-05 err=inf -> flagged; outer spike shares [0.00099, 0.00099, 0.99603, 0.00099, 0.00099]
+# exit=0 wall=7s

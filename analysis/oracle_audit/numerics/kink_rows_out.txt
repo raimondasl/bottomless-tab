@@ -1,0 +1,21 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/numerics/kink_rows.py
+rows under-reported with kinks off: 67 of 456
+454 H_threshold_centred true(no kinks) 8.59e-09 est 2.84e-09 | with kinks: true 1.67e-16 est 0.00e+00 P [0.30374441 0.69625559] [0.30374441 0.69625559]
+451 H_threshold_centred true(no kinks) 6.79e-09 est 2.22e-16 | with kinks: true 8.33e-17 est 2.22e-16 P [0.80678005 0.19321995] [0.80678005 0.19321995]
+352 D_push_consistent true(no kinks) 5.78e-09 est 5.60e-09 | with kinks: true 2.22e-16 est 5.55e-17 P [0.31641668 0.68358332] [0.31641667 0.68358333]
+369 D_push_consistent true(no kinks) 5.11e-09 est 3.04e-09 | with kinks: true 6.66e-16 est 2.78e-17 P [0.21108068 0.78891932] [0.21108067 0.78891933]
+90 A_random true(no kinks) 4.64e-09 est 1.18e-09 | with kinks: true 5.55e-17 est 1.11e-16 P [0.56886728 0.43113272] [0.56886729 0.43113271]
+292 C_push_conflict true(no kinks) 2.94e-09 est 6.53e-11 | with kinks: true 1.11e-16 est 0.00e+00 P [0.9102915 0.0897085] [0.91029151 0.08970849]
+237 C_push_conflict true(no kinks) 2.51e-09 est 4.43e-11 | with kinks: true 1.11e-16 est 1.11e-16 P [0.99868931 0.00131069] [0.99868931 0.00131069]
+194 B_largest_prod_err true(no kinks) 2.11e-09 est 5.76e-10 | with kinks: true 2.22e-16 est 5.55e-16 P [0.88306001 0.11693999] [0.88306001 0.11693999]
+335 D_push_consistent true(no kinks) 1.99e-09 est 7.36e-10 | with kinks: true 0.00e+00 est 1.11e-16 P [0.73746097 0.26253903] [0.73746097 0.26253903]
+42 A_random true(no kinks) 1.82e-09 est 0.00e+00 | with kinks: true 2.50e-16 est 2.78e-17 P [0.12102841 0.87897159] [0.12102841 0.87897159]
+128 A_random true(no kinks) 1.68e-09 est 8.86e-10 | with kinks: true 1.11e-16 est 2.22e-16 P [0.85986723 0.14013277] [0.85986723 0.14013277]
+32 A_random true(no kinks) 1.59e-09 est 5.20e-10 | with kinks: true 2.78e-17 est 0.00e+00 P [0.87194725 0.12805275] [0.87194725 0.12805275]
+rows with est < 1e-20 but true > 1e-13: 6
+42 A_random 1.8245969179986332e-09 0.0 [0.12102841 0.87897159] [0.12102841 0.87897159]
+61 A_random 6.4559295409605255e-12 0.0 [0.98121486 0.01878514] [0.98121486 0.01878514]
+122 A_random 9.12453394633951e-13 0.0 [7.67609495e-05 9.99923239e-01] [7.67609504e-05 9.99923239e-01]
+206 B_narrowest_hull 2.4225066397320916e-13 0.0 [0.96733536 0.03266464] [0.96733536 0.03266464]
+217 C_push_conflict 6.973421839973071e-12 0.0 [0.9224318 0.0775682] [0.9224318 0.0775682]

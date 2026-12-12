@@ -1,0 +1,20 @@
+{
+ "config_sha256": "598b2c9b67ed13cad2ae8081a03d646a2e1c651701d8f51a0292e8bfeef74d38",
+ "loops": [
+  "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex",
+  "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+  "pilot-pool-007-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex",
+  "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex"
+ ],
+ "evaluator": "sandbox",
+ "created_utc": "2026-10-15T05:08:40.355042+00:00",
+ "git_commit": "11bb40670cbe9f8f63125c467d10de16bfad135f"
+}

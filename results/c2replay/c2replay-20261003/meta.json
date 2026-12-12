@@ -1,0 +1,44 @@
+{
+ "experiment": "c2replay",
+ "run_id": "c2replay-20261003",
+ "git_commit": "ffc43f86ca48f665798c84b84fd9053ea4e823c0",
+ "git_dirty": false,
+ "image_id": "sha256:ac775793bb2ac3cf1ebf08344a57c8ead4f235bd6f7d2e56eb474e1e3e4754c5",
+ "K": 4,
+ "n_val": 200,
+ "n_private": 5000,
+ "oracle_max_err": 5.53113110868253e-13,
+ "tolerance": 1e-06,
+ "max_abs_diff": Infinity,
+ "passed": false,
+ "diffs": [
+  {
+   "t": 0,
+   "error": "error/error",
+   "stderr": "^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 460, in LoadLibrary\n    return self._dlltype(name)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: libgomp.so.1: cannot open shared object file: No such file or directory\n"
+  },
+  {
+   "t": 1,
+   "error": "error/error",
+   "stderr": "^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 460, in LoadLibrary\n    return self._dlltype(name)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: libgomp.so.1: cannot open shared object file: No such file or directory\n"
+  },
+  {
+   "t": 2,
+   "error": "error/error",
+   "stderr": "^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 460, in LoadLibrary\n    return self._dlltype(name)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: libgomp.so.1: cannot open shared object file: No such file or directory\n"
+  },
+  {
+   "t": 3,
+   "error": "error/error",
+   "stderr": "^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 460, in LoadLibrary\n    return self._dlltype(name)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: libgomp.so.1: cannot open shared object file: No such file or directory\n"
+  },
+  {
+   "t": 4,
+   "error": "error/error",
+   "stderr": "^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 460, in LoadLibrary\n    return self._dlltype(name)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/ctypes/__init__.py\", line 379, in __init__\n    self._handle = _dlopen(self._name, mode)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: libgomp.so.1: cannot open shared object file: No such file or directory\n"
+  }
+ ],
+ "container_seconds_per_proposal_mean": 3.7628499599988574,
+ "finished_utc": "2026-10-04T03:52:39.512935+00:00",
+ "exit_reason": "completed"
+}

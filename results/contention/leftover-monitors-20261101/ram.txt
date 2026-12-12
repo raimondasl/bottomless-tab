@@ -1,0 +1,4 @@
+# Saved by analysis/leftover_monitors.py ram.
+# Command: powershell -NoProfile -Command "[System.Diagnostics.Process]::GetCurrentProcess().PriorityClass = 'Idle'; (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory"
+# Read at 2026-11-01T06:44:18+00:00.
+TotalPhysicalMemory 33677762560

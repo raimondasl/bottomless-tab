@@ -1,0 +1,4366 @@
+{
+ "experiment": "compute-g1",
+ "run_id": "g1-compute-20261011-draft",
+ "milestone": "M1",
+ "git_commit": "31412eab07f0e76eb53c6eea3128e2eae81c6796",
+ "git_dirty": false,
+ "git_dirty_tracked": false,
+ "git_untracked_code": true,
+ "untracked_code": [
+  "analysis/compute_g1.py",
+  "analysis/machine_calibration.py",
+  "tests/test_compute_g1.py"
+ ],
+ "prereg_version": null,
+ "raw_root": "~\\bottomless\\results\\raw",
+ "calib_dir": "results/machine-calibration/calib-20261010-h285",
+ "measured_run": "measured-20261008",
+ "pilot": {
+  "run": "pilot-luna-20261010",
+  "done": 10,
+  "in progress": 6,
+  "not started": 16,
+  "configured": 32,
+  "attempts": 1243,
+  "skipped_lines": 0
+ },
+ "controls": {
+  "run": "pilot-controls-20261010",
+  "done": 24,
+  "in progress": 0,
+  "not started": 96,
+  "configured": 120,
+  "attempts": 2526
+ },
+ "inputs": {
+  "analysis/compute_items.json": {
+   "sha256": "5cdc57c771729077e84f7e563caea38413531b39bc80b9d751a56cc9abb5f579",
+   "bytes": 56474
+  },
+  "analysis/compute_items_m3.json": {
+   "sha256": "d2cb9e8101dc4ef7bd9b14322834ba1997acc0acc81b4db36a864b98e5d1c63e",
+   "bytes": 13870
+  },
+  "analysis/compute_measured.py": {
+   "sha256": "d2f415a141fd4dc0f2985d7154781135f8c54e03803cd2b8ca82d011ad953ff8",
+   "bytes": 137578
+  },
+  "analysis/compute_projection.py": {
+   "sha256": "f935d10ddcd2e3029d75cbec874fee6eff9efd03bfe6a411658658f3191e25fb",
+   "bytes": 31809
+  },
+  "harness/configs/m1-controls.json": {
+   "sha256": "256dfaea087088ac0f66d8866446b419647cdf596067d9bbb985414089a6bf3e",
+   "bytes": 2178
+  },
+  "harness/configs/m1-dryrun.json": {
+   "sha256": "17ce90142c0d90f5e17e892699bbce9127c0f8e6895cc64f17fe9a9d09c830f6",
+   "bytes": 1909
+  },
+  "harness/configs/m1-frontier.json": {
+   "sha256": "72ddc2dd54fdfdb94626b2c5f0e771668a930c7b0ca14a43f83c0bb43691c324",
+   "bytes": 3226
+  },
+  "harness/configs/m1-pilot-luna-h80.json": {
+   "sha256": "83bf783f809f97ffa5705bf7ae4d6b2058a1a6f629758b5ecb25a8dac5ed07dc",
+   "bytes": 3079
+  },
+  "harness/configs/m1-pilot.json": {
+   "sha256": "e02bf8f244f754fdaf5dbfa20a7b31612cccf2e552e0e00c71730246e8025045",
+   "bytes": 2275
+  },
+  "harness/configs/m1-shakedown.json": {
+   "sha256": "9afb353d1b05469a7faf18a33dfc274664d7b17e330e3417c7d8b93a8f22ae5f",
+   "bytes": 1887
+  },
+  "harness/configs/m1-smoke2.json": {
+   "sha256": "6cb7abb3c84697fd8e6dd5075cd11daf5b19c010ebe3692a2750c8155b272157",
+   "bytes": 3451
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/proposals.jsonl": {
+   "sha256": "a95baa225415baa538a9ded594c8476c880f8aba285bb53249337e2bb2cee94a",
+   "bytes": 53722
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/sandbox_check.json": {
+   "sha256": "78b24f36c3e8cf8975c098e47dc1146230e2910abe6d3293279040102945e01a",
+   "bytes": 2707
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/proposals.jsonl": {
+   "sha256": "efd35f9096ca18dd1de9830f5018a75791fb6bdbca74c8020d8e2049d982c23f",
+   "bytes": 54588
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/sandbox_check.json": {
+   "sha256": "a182f2b111144e0a8290a1022a12638d8f0240f0ae29e3a318fc35cde09aab6b",
+   "bytes": 1562
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/proposals.jsonl": {
+   "sha256": "433eec8a106ec39bd968aec52205a163dfa80a6579dbd9d56bda532b189c3e4a",
+   "bytes": 60418
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/sandbox_check.json": {
+   "sha256": "f26b2a083ae88db7abb851bc5958d606a99fc29264dd01cc546409da25c663d3",
+   "bytes": 2672
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/proposals.jsonl": {
+   "sha256": "b20df10c957fdeaca7d94a2dd4ce492b377f2ba42c745a3dc232c1e79ac02a63",
+   "bytes": 53297
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/sandbox_check.json": {
+   "sha256": "5aa5e10ecd9d379fed4bdaba5d8c49986660fb551afe25262c731e52653f1b0e",
+   "bytes": 1601
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "b6d92ff3850260c9d0b347e38f55008a01d84eac64e0834f9a22d92083f56723",
+   "bytes": 67081
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n20000-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "250c21e897b48e8d40cc9b2e9fe2c21d5e11c804864d9540d937fd280acfbdb7",
+   "bytes": 67601
+  },
+  "raw:loops/pilot-controls-20261010/events.jsonl": {
+   "sha256": "db24308ea48650cb237d32346921843a98947093f48f30c1cf4c775329540907",
+   "bytes": 10043
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "7271de61874f3ac554caaa30088b64a6e7ec2238ecf9fd180c19dfc71ff89305",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "55269c5c73f9ddad27269354999ff332d5ad0616f284883fd33f9b4d8fdcbb05",
+   "bytes": 453624
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "f5c57657b74dbba340bdd1b4239c9fb7bab1c9ffb7cf378da0c89676fc122454",
+   "bytes": 3933
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "1fa675e4f0d76e32b3e008b9a6c9dde9dfea95b4742ec1b3abd0dbef996b0ac6",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "3cc34fccbeb33f9d8a04388367eb2f7e41bb7d5a8c3774ed2abc3364a065964a",
+   "bytes": 441447
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "8b96ce8a251548747450c38f07b0718ae74d76e4a79f5d1673c20ab6f52a8c11",
+   "bytes": 3900
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "461a10ba83e4669c8b4a076af75a0235e7dcf2c23ff53109650e51ec1f91fd97",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "a1df7d871964cbaa8991d6e40ab533d6a2e5b347bdf5120330c0feebe4dfd592",
+   "bytes": 423013
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "ebd198290a2ba454ac77a39cdfdbf0788df930957b0ce69157a479e08e964107",
+   "bytes": 4067
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "c09a6d74c211bb6b0b67ba9cbc37d71e5bb696cc550556bf0076ad22c6831521",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "63e8b98290f6ed0aa7478e2c0c8513e2263bc6af003b32e192ab94e0847e27d8",
+   "bytes": 450073
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b86e5285d8cd1163ce0c6798faf85a39554eba2ccfff207b8ac258a51d02e6e3",
+   "bytes": 2746
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "739b9ae302eb2579633fb131cec15026ffcb4fda37ee8af0eac29418d5a81117",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "01eb1a3ef9ae531b24cdb6dddc0ca2963ba155ec4e5c0451606ae17bf8f0dcf7",
+   "bytes": 429726
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "79d46942220c3bf904afffb8c5f84e29c7654f454d35fe02158b0ca88fc8e0ed",
+   "bytes": 2734
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "e8309ff8bd1dee85ded76084a43fb4e4845af5f1a3e8ad5c5d4b46bcae9ea280",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "c615cd2a1ad11ed8c7ffab3978a446b4bf8ec80bd4db1b95c6f7d6043dac57dc",
+   "bytes": 423815
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "933bb4961881ecab74517ac95e62f933999a7943c01709db72f86f38938b94af",
+   "bytes": 4073
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "ba697530ddec1e7a19ebea8e73bb9b1267e158aeaca00a7765ab6d303aeeb336",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "f07074fc7f0230192b3084e16c369b8df84657c3f27b216e201a57d7c24556d6",
+   "bytes": 447008
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "db61dfb6aa868ca65c25496425d3f42ca730b3aac442f04276694a109ce49a4d",
+   "bytes": 2738
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "992036d86c1d33826125e949218f0d8b8aae8137258012a8331bddf3ceb932af",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "fb969788014b9a553441a83ddc40c305fed905632b068ef13822769e86baabde",
+   "bytes": 488197
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "108d43ced31feb0300eb522397c8ead01bc952e1da282de2b8284840d3d8593a",
+   "bytes": 2759
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "edd2989f0f97065630bb8b1b203352d7d97317f499b824540ab547a70a4e5b00",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "82e926e99ad67a24ff41e09544d4bdcd21c6ecd6999a55c18dd03a72bf4d705d",
+   "bytes": 424310
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "2e95c26577134b079c7f220cf5567d01918eedd49ca227b70c288ecdcd1a194e",
+   "bytes": 3981
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "48a5bacf46843f780b7de61a3dd0254c0b5d0726d2537c25aec23c2f3767b4d9",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "fe9ad3d50b75bcb8db961540c1da77a01b0f99b00c53c0ca8fc3abc6a6cffc30",
+   "bytes": 462814
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b85ef6212faf95c238bfaec64210dd1ab885d820e9d0c85b18599e3406c4c7e5",
+   "bytes": 2732
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "16c862c1f1accf87cb25723e049f554b97e25d7aa9058b7f3e69e95629b4efea",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "12bc6ee1662068c18f855d8f86f1fb424757168d52f63d281924baa9defc0fa6",
+   "bytes": 464246
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "7dffe298bd6eb7b217542e2da4bf65f032e4968998440290477425f6065e5f66",
+   "bytes": 3923
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "fc91a851ec46167224f576a8d67792fccf1c7560f3ebfd8b471223894570b591",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "438fcd47a9a905d172ac4d48c685bc25c727b53e489386ac70602c4c40922ea7",
+   "bytes": 422161
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "59514a7a0d730ce4ea2eb40870353264bba4472344bde1477421cc088f97a5ef",
+   "bytes": 4026
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "dc491f2b0d84491d7320da7c2820a0c466b1fe69f16b50500ed976473dc0b3c7",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "2d7a22a7830594953032845b84c8cb0301c2dbfa83228b51b9be608bb060a657",
+   "bytes": 435264
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "757c056a7251b949b935e5dfa33ea5d17504da96a4624041b89c84edf723948c",
+   "bytes": 2704
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "e3216db956ae8695125fb9088f64a6dd974303b65d9da1d9661ae7432930090e",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "be9143ab98ccaeb8a2ba9d995468f7159acf1da7a990402d5ef2af3ef7c50dc1",
+   "bytes": 428798
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "58aa6246b33c8fb378d8fe25cf1741f01623de1844d98b983a4beb0236ab803d",
+   "bytes": 3875
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "418c3a92122d879953c5b4060c2b03320b9e4a8e74e91a7cb3c1e399820e05df",
+   "bytes": 780
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "d4cf96fff6ac68a846b347d3e5bd4ee99fc07e91205c2d5e7151c0403884aa11",
+   "bytes": 423910
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "d495099fd6f56a67a5fd13aec2c54856654eff07924ab3fb8c34402f81084dc7",
+   "bytes": 4085
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "c150e8f792490574436df60d2e6412eb679bad093ce23377a4879a4fd3e34c45",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "f42c46063c1b0dfcac53fac97fe1ee2322edfb7d6a037e673eab06bc775c0281",
+   "bytes": 447415
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "55b2cd29889d5d5b03f3aa805e7fca17a581d27632f5d31e75b4c839e6a772b0",
+   "bytes": 2753
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "f6488b326af922bfa5eaf99a8896785dc19a4aa7c8644c7de807e8d99a0a4cf6",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "cfc56aa909895d0834b296bae91a1a00e2f18748650319a202f6495ee4b1c9ef",
+   "bytes": 428694
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "5da9b63c9d7d6030a851b21899ada5c689bde4508e655e02a08386a286f9eb1a",
+   "bytes": 3854
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "932725dae70f35fcff2b29e6c48b6d5f7568dc99406bcf70b162fcbea2d64fc5",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "26c1212d47f1eeac30322615774d3a5d45a024b092a21bcb2babfab5b0592c45",
+   "bytes": 424544
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "b6d196a968df1795780b151c4a3f380d6941902ab52292c11f571ef1dc84fc37",
+   "bytes": 3947
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "a1c4dad2f481b87cfefaa0dba70cb645c8b8605ba80e77b0c0d05e8f42e4071e",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "61e92df69ed151c3719e517e0f37709f32909be4c297d45f59ac2f69516d23cc",
+   "bytes": 454460
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b1a60fe727cc1868bf76a6076da6f2c805dbb042fb056040516421e8b79e12d1",
+   "bytes": 3941
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "ca28e25ed4e7b27dbac0ad28ff7686fc78515311978871bb6a8efdb99d463c74",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "61b467b0969a5c174196a438d218b78f8feeaccf17011c22ae44571c947e60be",
+   "bytes": 429188
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "e49ceb4e584a326a955b49fbfefe8fae23c92fb0729c42334cdf96110a992d54",
+   "bytes": 3865
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "0c411525af4eb23c563a793a09797d33d1448824a36c4950be1360041227566a",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "4011d92f6708cb94a278609af4355cdee733a99d66a487bb9fda53ccd5bcaf74",
+   "bytes": 424519
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "d2703f19f2cd8a4d7114d5ea52ee7904db72a271b3c8281cee214be77a4f57ca",
+   "bytes": 2752
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "7a4518a028d2bd3ca3b56c5844b310eeac5d476a2da198eb5338d51beb36f677",
+   "bytes": 788
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "86d478020adebcad5473459b3d0257cf0db906065894affb2437e2c554c01a78",
+   "bytes": 477704
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "72ec503cb9d3412c5b1310ed1273f6ea6f19c17ba951f1c0da49de47b7358df4",
+   "bytes": 3927
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "1f3aea480d02a838ed601d60080ba74845abc854263ddbf6b756bc4445a3cf79",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "adc1e7dac60c98712ad88f418922362f70ced95556aaa3beadff1d6f70fe02f8",
+   "bytes": 520201
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "215897c0b1484c58f067a7226538929207ed6e9241dd02263c02160876e9ca69",
+   "bytes": 3839
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "be5b353e4b7c17a542771c2c83e7b014173f2789c99433652d2161098c322787",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "6ec5088d9101d325d8ea25c73ea38e5429a6c1ac309ffdda8e0f801b6dea9ab8",
+   "bytes": 425568
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "4f4d95b816738c40912a210c1db06c2be0475a119f4c5cb5e0f4061e5848181c",
+   "bytes": 3975
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "5f7ea1a0028ed2c078b0fa7d86bcabf5ae6e0530e7c360c2e849eeadb12a2145",
+   "bytes": 444598
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-003-d0-n2000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "b3eaf26f3a915a0a8aea0a98df89449e65273c57a3d46e0285599f77207c996c",
+   "bytes": 539000
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-007-d0-n20000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "12ee20cb0ad178d21595a86fb5cecfe87adbdb939aaa6b2aabfccf99cbe70d27",
+   "bytes": 503435
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-029-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "50bb795e84461726ce825a5a6c9afa204b695dd3ec95879854aaad088fd64554",
+   "bytes": 491008
+  },
+  "raw:loops/pilot-luna-20261010/events.jsonl": {
+   "sha256": "3911b92013ac0b89f38315d42d82531a3406b1df78b91d9bd2626de2edad8e96",
+   "bytes": 12385
+  },
+  "raw:loops/pilot-luna-20261010/ledger.jsonl": {
+   "sha256": "6439f969827098eed6499a1449ebf136b89836e7d5f607101354a959f6e84649",
+   "bytes": 1226696
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "efe81022bbb15d789908075336082bb4c25b6159b4da9aca3ccf760ce22ba12b",
+   "bytes": 541
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a966cab93f01bd63d5d12a85710470bcc22cf5b7d12ccdf16914ee1dd448e132",
+   "bytes": 526957
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "08b100cd97a87440f184df289652923144fe71c4a6f74f8798c65281d3db0e50",
+   "bytes": 548
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "136f135d9cdbd81068cafd1ccd4961229238d878001db280c91bb074751dad07",
+   "bytes": 514631
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "c840f9870442a8354c6aef294284e75711ac7f267b796148c21452e35971e92c",
+   "bytes": 550
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "ed8486fabf7eb4bc8cb1e828b6936a3b13475ded5c8d4cbb466049114bce1c05",
+   "bytes": 519432
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e56c3b5b266632bb8e448a4c90b1f80148e5190f11ca0f000f23a5860e846bbf",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "e85a656b7202c6e3a988f9a1b9ab150e296426f25710034d764c8d35f0ecfce8",
+   "bytes": 142155
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "2fa1b44aeed82ed715be2aacb8b183cf8f154b36e68645e43c18473bd0c831d4",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "07e638ebbf61120d05810ac67fdbd4175b5fc4661413da5833720596aa58335e",
+   "bytes": 135395
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "6e58752d9f03446d6021933b852ed5d0ae7d6a03f53591dc53083235996de92a",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a0bdf7193ccd7997a36fb2091644fadcfcf0272be31fd8df829cb8d75facf5b6",
+   "bytes": 99273
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "12caa18f675a5b2a2accf145521cc6f44db53e2a040e70691ca55437a18a30dd",
+   "bytes": 548
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "fb5b1d4c21334ffdaa98689e1e21200c417f7a3136eceeb149958516fb9f6961",
+   "bytes": 499257
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "d22d719b98c507238447871cd6158587ce3de7e401e9720df00029599c84312b",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "75fe141ced7e7876270c25d9e153b64e5a9da3aaafb0538b06828ea198e1968f",
+   "bytes": 52407
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "d3292bbccf323abc107bb52d0f0dc2d5fce6dff9cd5e8b1d49b4c4b7c90193a9",
+   "bytes": 541
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "1961aacff49d480bf5dcd6003045f58549ba8eb1ee4586a6967ae41398da18d7",
+   "bytes": 495176
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "13ef263d6625982fd1c4ddbabed34315c189e535b0dc43f4e3a5052479379e88",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a7f64b38ea12307f48fb431250ba34d2bee82903358b098f93af82e7b8bd8734",
+   "bytes": 49204
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "719fdcd54eea30fc53d0bc5dd306f1db491507d34c6bbe138d3a4cb2fc02293f",
+   "bytes": 521
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "920e0438f2227a6e7fdbf3858c97b2c9124c8977c16cc7acc31d59053ec338db",
+   "bytes": 48701
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e4fd5f98bbba9ffcb63e79a5f9b9ef09460d3673ed42ccb527a14381e415e0a9",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "55244cbd43793b5bddd3523b561c57a6f7561e2f69d94578cccbfee07c6e3366",
+   "bytes": 4057
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8beb2357d0529cc8efc52fea9ce1dbc42e4a9e3a14607e541e65893a76ca69f9",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "9d94652b96713edd3306f6b35a91d1e7e9853a3f22a7dd20bdc5e0ad41cc5c43",
+   "bytes": 4093
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8cad5a01a7f07e02b92cff7274fc605873e8b09ca9e7300734088a026fe536a3",
+   "bytes": 539
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "8b1dec30d10dbd578577ea756b745591fbcd7580631d699e0f439c3438b1206f",
+   "bytes": 499156
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "6d725c1866aac0a34155d498b847ce8cd3ff16cd220cdbb9ae827c9a990963ca",
+   "bytes": 540
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "9ab1d4c2de77f73985c18b259cda333451f9623058d876c89e8f798b8bd1d8d8",
+   "bytes": 533848
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "45563eba64b44b14b90426cc2360c8f5d1e50b1a3aac698cfe96a3029012aa0f",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "784b75ba9bb613deafe7a40f7f7f9afe791b06b6b30f177d167398205c4dfd8e",
+   "bytes": 4038
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8f07d4c8e427b239eb954015f569a624b581080ae8fa92e8adbff1697132b9c9",
+   "bytes": 525
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a0f8711ab716be9ababaeecfef0a9267e76873d1f3b408a6ed61528ac8700c13",
+   "bytes": 4075
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "32b0c59c3d47135662f42d7d0f4d5b75f083df921ca264460db91d4067cd04fd",
+   "bytes": 545
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "3a451bb10471297dd8a83a1e1b56d595d8e4c8661555c685f409d61ea7a32b15",
+   "bytes": 517200
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e7d5d544806088cb81676471bba58678479c74ecb7264782c85e40ef7af6a648",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "31520744ba2b1ff82348a8815cf1a082a7f92fee4304c08796c8b2edf69b43ae",
+   "bytes": 4047
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "dc176302f8e249fac78341ff6b934d93e65706aa26de0335d16963d2ae3a521c",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "28138a01cc227c29450855aacc076ae9d0427ed1d82e63be5c32ed48d6563061",
+   "bytes": 4078
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "7e6e43c8cdeb0f6e8483501d07848cec7f02497bc4dc9ba113a16d6255209402",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "38e419916b06ed04b96d36a445ed1464502d7ff75e8cd5c5ecdeb511aaa7cd93",
+   "bytes": 4118
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "75fd65de79c7c7f963da61b9c84401545759c7ec115f6870ca7ce0fd32f3f294",
+   "bytes": 550
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "cb6c9c2c2e5bd5f127c9fbe49f707a5a3a4649efeda58e56a680a3b1a55926b8",
+   "bytes": 519591
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "46efc884bf52f8b15c1868628bfdb449103136c57f44a4f5192198a62866ec60",
+   "bytes": 546
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "e94b3787888962f5424eb0c5b570b1bde26c90286b278eb995b6ba5361265204",
+   "bytes": 488015
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "26caebeac723231baef6288bafc11cc6a878196c228694afc97419d48553e262",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "f434c96ce82b6e695425abfcd03bf63dce5a30b249619997056ee2bc1cd7a4ca",
+   "bytes": 4072
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "7a65fa7f8494ae27683472ac74036f63e4657034b8c1dad2b00a59dd16a974c2",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "b16985aa298e8dc1f8845889777c2deb27fb6ff2bcdb008d184c492ba26ca5c7",
+   "bytes": 4099
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "9dbbda00503eabfa273fdd84b2f9ad1b25b3f0db6108a0ff9a7f25b6d5c73f26",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "c790d1a8e335d9b3330ad48f082aa73394ef0dc78bfdc763d2de73ad60c933eb",
+   "bytes": 4039
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "daf13c65e31af401abee90b614bc5d4a25aa1ea963ee693a9389d2b085ce6847",
+   "bytes": 525
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "bdcc73935b9912e65eb8e1ddcc083faa5d8970e45b888d50cf993384a584ea55",
+   "bytes": 4071
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "01669f6f4bc34bea44283bbe63ca504cb4e09ffb0a3e2a5a296c7af666e98d41",
+   "bytes": 526
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "ddfb13bf98825ffea81528763eb5e2e143704aa476db65855ffd2a9206a9b14d",
+   "bytes": 4115
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds-flex/proposals.jsonl": {
+   "sha256": "3a3066ca7da42baf3cda62d044add7e1960c8bd72f5b06a36d918bc2cab7a6e9",
+   "bytes": 34229
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds/proposals.jsonl": {
+   "sha256": "14fb370301fe5d63a0fbd3f8dee46eb90e5fc97cd1b6c19c9920bf4e1fa8e3c0",
+   "bytes": 39257
+  },
+  "results/compute-measured/measured-20261008/summary.md": {
+   "sha256": "500b660e7a53779855eb99d38d250b536bd20760a2a0e9265e4276f7fdac71fc",
+   "bytes": 64968
+  },
+  "results/compute-projection/projection-20261004/meta.json": {
+   "sha256": "21846b4b93cb993795f6591357b34dc8c7451ed2bdf295bb1937b3b43fb28e01",
+   "bytes": 10861
+  },
+  "results/diag/diag-20261007-probe/meta.json": {
+   "sha256": "3273f45ba4c092831245b40f9030d40bf168f59b305eafdd69d4f0cd6ea73be1",
+   "bytes": 9033
+  },
+  "results/diag/diag-20261007-probe/units.jsonl": {
+   "sha256": "5b1800afaf75903e3b625b5dd6cfe3515cb782acf924d2c098c957776a1986a4",
+   "bytes": 13872
+  },
+  "results/diag/diag-20261007-probe2/meta.json": {
+   "sha256": "4ed0007085f50536bb0bda221a1a38ae85006320ff15d1dec13a9e1ffef08b89",
+   "bytes": 9769
+  },
+  "results/diag/diag-20261007-probe2/units.jsonl": {
+   "sha256": "0ceade13eaa79b8e10fc61fb78738d7f181da4b90b6c7cea2f129ba392e365f0",
+   "bytes": 27116
+  },
+  "results/diag/diag-20261007-probe3/meta.json": {
+   "sha256": "feade0449af45740c67793c9691a3ffd2ca05b6c56a0b1c268b6e440c8634318",
+   "bytes": 10125
+  },
+  "results/diag/diag-20261007-probe3/units.jsonl": {
+   "sha256": "e61aed0f8029a77445eaabaadf1dcb936be55f8d64bbd39ca24a1e06534c6582",
+   "bytes": 27171
+  },
+  "results/diag/diag-20261007/meta.json": {
+   "sha256": "8b431accd630d9d1bc57870e890cde846feeac869aeaba2a202bef0fe539a298",
+   "bytes": 15003
+  },
+  "results/diag/diag-20261007/recheck-2-meta.json": {
+   "sha256": "3819cd5d4a74f37c72a5442ac56aa0d8b1eceeb7915d69ccda0bf29b89a68c01",
+   "bytes": 3725
+  },
+  "results/diag/diag-20261007/recheck-2.jsonl": {
+   "sha256": "08ce8dc4e974443f6deed4b1bf54b45d830b9d1aedc48cf5831dfed587523229",
+   "bytes": 83020
+  },
+  "results/diag/diag-20261007/sample.json": {
+   "sha256": "0ed0d14a3d92fab5e8ea3bd7bee64960087938fed578dd4f4e9be06f1a2246b8",
+   "bytes": 48354
+  },
+  "results/diag/diag-20261007/summary.md": {
+   "sha256": "8a7ef667d549288e9a4ca621c7f605b24fa8534afe50f442d013f0b8c7f53ed5",
+   "bytes": 38497
+  },
+  "results/diag/diag-20261007/units.jsonl": {
+   "sha256": "810b5e3edc76009a89988ed870baf4f885996aa4fed6934fbf9fbfeeac08fbdf",
+   "bytes": 767713
+  },
+  "results/loops/dryrun-20261006/sessions.jsonl": {
+   "sha256": "bd40e915ee0f35cbec01be193ad3b2c3ef9ae53130a38348dd4de7fd0bde1a1a",
+   "bytes": 2492
+  },
+  "results/loops/pilot-controls-20261010/meta.json": {
+   "sha256": "e7c432b9c1e6fdb626ca348a0d8e71c6ba43493ba6807c988aba347888df6823",
+   "bytes": 316191
+  },
+  "results/loops/pilot-controls-20261010/sessions.jsonl": {
+   "sha256": "f581fe474f2bbffaa976021fdd333ebfbded500c59779c513c3fb1257c94784e",
+   "bytes": 1968
+  },
+  "results/loops/pilot-f1-20261006/sessions.jsonl": {
+   "sha256": "65dff7a3ba43a7dc834163034c7f478a46be09ea48ffbe45fcec0981549e43a9",
+   "bytes": 3193
+  },
+  "results/loops/pilot-luna-20261010/meta.json": {
+   "sha256": "5c00245417c9faa91e0a7eb99a8f7c356df00c6cdad1540e243327ef5706b5c2",
+   "bytes": 105732
+  },
+  "results/loops/pilot-luna-20261010/sessions.jsonl": {
+   "sha256": "41e45ab9619ca49baa12587a7a684c0946d5453ea5dd2b536ff90d2394bff978",
+   "bytes": 4192
+  },
+  "results/loops/shakedown-20261006/sessions.jsonl": {
+   "sha256": "987adca740c7695c0ea193237310eed4efa6ac2b494bac99535d8676683ee1c6",
+   "bytes": 1477
+  },
+  "results/machine-calibration/calib-20261010-h285/events-10.jsonl": {
+   "sha256": "40244f85f6b5deff63136f04eeac370571d1d0fd33a919b14908463e721389b0",
+   "bytes": 439
+  },
+  "results/machine-calibration/calib-20261010-h285/events-9.5.jsonl": {
+   "sha256": "13102d2b7efff6ad4a4143480ad1994df39ad08ffd210723346fc603e311ca7f",
+   "bytes": 442
+  },
+  "results/machine-calibration/calib-20261010-h285/events-9.jsonl": {
+   "sha256": "26a7dd5e43e5fd7e143f62f73337c556d0bb2e1c857e9bbaaa367b0ec295a0ea",
+   "bytes": 442
+  },
+  "results/machine-calibration/calib-20261010-h285/events-n100-2.jsonl": {
+   "sha256": "50d56c38f383f08ad5c845a9ca301b6be2386c8d08021d85fede629925fbb185",
+   "bytes": 1088
+  },
+  "results/machine-calibration/calib-20261010-h285/machine.json": {
+   "sha256": "0b47adcf12418626a3ac5672c414352451cf3f1a27c9fb098ba99332fccb07ad",
+   "bytes": 13092
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-10-meta.json": {
+   "sha256": "cbc38e6ab2dc85e85033eb9fdbd8752875e4f4389a6ccfbb6de9cf5573892381",
+   "bytes": 3249
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-10.jsonl": {
+   "sha256": "c35e95c69b69d95d882a2ade4455fc64a18b9239d53d6a6b4e028b42db476555",
+   "bytes": 109923
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9-meta.json": {
+   "sha256": "78c03e5b48c36421fae5b16ae275b58288ed50790a53c29c265dbff7593b0fd9",
+   "bytes": 3150
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.5-meta.json": {
+   "sha256": "dcdf1afd1271389a447385fc32f1bc03ed3d3f69cc09d8fd0e4fa1da0308e758",
+   "bytes": 3154
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.5.jsonl": {
+   "sha256": "968e00f55e70a6e502fd5aaf0b2b6fc099c36f2ea192ff2115d1c1941109c427",
+   "bytes": 33048
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.jsonl": {
+   "sha256": "46f7cd4be59f5c0a43a94da6001d4b7a0d43d715c1083273556e7eec4229f03c",
+   "bytes": 32986
+  },
+  "results/machine-calibration/calib-20261010-h285/redteam-20261010-h285/meta.json": {
+   "sha256": "01181f4590f9ebb6aedd29c723324786e83ba46151b2b338d6fd8c6c15edf597",
+   "bytes": 2750
+  },
+  "results/machine-calibration/calib-20261010-h285/redteam-20261010-h285/report.json": {
+   "sha256": "100a0a6c8edf2c887e380a3189c60d673261d0da9085fddfb867a2341f804434",
+   "bytes": 12337
+  },
+  "results/machine-calibration/calib-20261010-h285/summary.md": {
+   "sha256": "0264b2bdb65d34d6738bffcbeea6db1ea7b5b5948d28c55d805215e9ca5a55ab",
+   "bytes": 44036
+  },
+  "results/machine-calibration/calib-20261010-h285/typeperf-r1.json": {
+   "sha256": "c3907e66c0a48e78a001465e37a5ccbe434d06aeb51254d8aed41a5a9797a1a3",
+   "bytes": 11068
+  },
+  "results/machine-calibration/calib-20261010-h285/typeperf-r3.json": {
+   "sha256": "190abe9bbafd45067277c4745cfbc9b2054f6601f1365bcedfd6a998c314855f",
+   "bytes": 10961
+  },
+  "results/real-check/real-check-20261004b/datasets.jsonl": {
+   "sha256": "99dda7e95712c5a6fbcc92cc63b6df552acf77ede16b0864710c0e5632e39770",
+   "bytes": 14955
+  },
+  "results/redteam/redteam-20261006b-loops/meta.json": {
+   "sha256": "6b170cf073626c23de1989e07a0e412c6b426cbc4ddefb922b51992012dbd1e1",
+   "bytes": 2752
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w0.jsonl": {
+   "sha256": "e6bf6be91e5616e09c7562746b9186205ee4eb39bbfd2f218bb3a7120efc7603",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w1.jsonl": {
+   "sha256": "ba3316f474714b8e932fc98a6d2caaaaa00f109eea425251db92360037d8c1df",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w2.jsonl": {
+   "sha256": "09c0d31724f702061418308740dd1882dee2e1e297382912f5f06b4006159e7f",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w0.jsonl": {
+   "sha256": "b66903ddb30c63c6cc19e5f184b2015a14aeb653235e1fc2ead8966860ce1f3b",
+   "bytes": 580
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w1.jsonl": {
+   "sha256": "8244beb7fc9a6cd1710efbfb30ee3d7a6a887278692b01e106fa3f0a9f3affb5",
+   "bytes": 580
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w2.jsonl": {
+   "sha256": "1f324497a92ad4ffe699c37d125eb8f05e21c889833ce864edd7de386ae12759",
+   "bytes": 565
+  },
+  "results/timing/timing-20261003/sessions.jsonl": {
+   "sha256": "22fd9d5286a290b458d434dde32011321952d5b74edb326e42a43f60193206e9",
+   "bytes": 2216
+  },
+  "results/timing/timing-20261003/units-imports.jsonl": {
+   "sha256": "b802ecd4fa629f2df71a902e3d4a3b5c4251a0bb081115e1d79a33ec6e3f7b04",
+   "bytes": 3208
+  },
+  "results/timing/timing-20261003/units-pool-000.jsonl": {
+   "sha256": "dd4ace49085302293339239eafaeeaccfeeb5c0d271cc8e62bf78003e7834a31",
+   "bytes": 3221
+  },
+  "results/timing/timing-20261003/units-pool-003.jsonl": {
+   "sha256": "570721bd055a762b38ff5901c84ddd5293c08733d62335b5c25b537c38d07bdf",
+   "bytes": 3309
+  },
+  "results/timing/timing-20261003/units-pool-007.jsonl": {
+   "sha256": "78e2dce672ebbfd66d548342a90ae96e69b8b426794c9fe954256ab59aa3ed44",
+   "bytes": 3281
+  },
+  "results/timing/timing-20261003/units-pool-029.jsonl": {
+   "sha256": "c1d9872717360b9f43b4d5c1fed666cc76c53dbf13c45a62ce9fe842b349bb61",
+   "bytes": 3364
+  },
+  "results/timing/timing-20261003/units-sandbox.jsonl": {
+   "sha256": "08b58a077d96edc8d436c49c2d7cf2e059a61e9d23ce61ab1ccc06da538ee403",
+   "bytes": 1908
+  },
+  "results/timing/timing-20261004-bytecode3-a/sessions.jsonl": {
+   "sha256": "d731fc3485e6188ef20e34ae7fef787810a401e50a3863d37b02a9034097627f",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-a/units-sandbox.jsonl": {
+   "sha256": "77e87a0505ede87020bb5c59e855ac284a0e4aeabc6f3af6d0552b07155f829f",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261004-bytecode3-b/sessions.jsonl": {
+   "sha256": "9918857bc96bd49762972fe27ac25e5590ba7a64fff4be000c97de153f6a5717",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-b/units-sandbox.jsonl": {
+   "sha256": "d8c0b4411bc78491848df4333c6a3d639166fe517220786271eaaa0cb5f7c40f",
+   "bytes": 1918
+  },
+  "results/timing/timing-20261004-bytecode3-c/sessions.jsonl": {
+   "sha256": "dbb783cf5a1c59948003d35dfc6572e4b044e9ad9d6e1423299ed33d7dad2d84",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-c/units-sandbox.jsonl": {
+   "sha256": "caa107b4ae316fa9004a646a93857d5cabe61a6815ac55d4c88678bf360e6fb1",
+   "bytes": 1913
+  },
+  "results/timing/timing-20261004-sbx3-a/sessions.jsonl": {
+   "sha256": "1598ff28bceda0d2e610e996c9830c4f5a67f97057c9735c47c2f45495570f3d",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "8b17f34359bd637a4e9ba50b99a9022a9e4a92c41d79dab96bebd5739fd3e7dd",
+   "bytes": 1932
+  },
+  "results/timing/timing-20261004-sbx3-b/sessions.jsonl": {
+   "sha256": "8027f1dfe07b380c048aaabc7356437c4d81931acc13783cca790ac481a70b7e",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "ddbe7438bff97cabcaef351c93ea38e5ad680e2f806dbccfc982d6a27301261b",
+   "bytes": 1930
+  },
+  "results/timing/timing-20261004-sbx3-c/sessions.jsonl": {
+   "sha256": "cf9f8cce2672d015ae75ed3199dc3fb0fbf3e79da1f1dc3301ad73fcb7abc83a",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "f20f0f6ac3c80814f5e38627d90d407b849b5744fdc2a2633be135f62732ecb1",
+   "bytes": 1929
+  },
+  "results/timing/timing-20261004-solo/sessions.jsonl": {
+   "sha256": "37de491f1ea6ef7b872180c64d1f0252fb9aee0369786fed0bbf746ccc0de7d0",
+   "bytes": 363
+  },
+  "results/timing/timing-20261004-solo/units-pool-000.jsonl": {
+   "sha256": "aa41b7902a3d2f0802679912c22f6e46f71bd7a26d4599c04f4c46890936d2de",
+   "bytes": 3229
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-16692.jsonl": {
+   "sha256": "70e6546c695bdc5f849f1c891995d0e13b7712725d0dcc05b7316521e32d1a04",
+   "bytes": 920
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-17508.jsonl": {
+   "sha256": "47ccc971e27225f7db1a4605aca214e310775e5c1d040b91c7233ee54da0d092",
+   "bytes": 961
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-19432.jsonl": {
+   "sha256": "ba84a4ff95786a4a322e47757a0f4514a56b24f470cb57b68cf2b352f6f7378c",
+   "bytes": 1247
+  },
+  "results/timing/timing-20261009-n100-sbx3-a/sessions.jsonl": {
+   "sha256": "2da51e0e92842149a74197abedf0aefa87831eab32776ff5a7a62c8d917b0524",
+   "bytes": 500
+  },
+  "results/timing/timing-20261009-n100-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "62bd8767cc0ff3fbe863bbf50a9adabe004f87ce09549afdf25a502144746732",
+   "bytes": 1929
+  },
+  "results/timing/timing-20261009-n100-sbx3-b/sessions.jsonl": {
+   "sha256": "696f869f6df9d196e527fff9ec6517d450191fd4077c353068ef511bdb9ff941",
+   "bytes": 502
+  },
+  "results/timing/timing-20261009-n100-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "ab8fedbc0cfc03c4c6a82bfe7b3a9a270ae48377b29ba718f8e0f0e937b09de5",
+   "bytes": 1936
+  },
+  "results/timing/timing-20261009-n100-sbx3-c/sessions.jsonl": {
+   "sha256": "8b6624fb194425aa116d4aa305ae3af361f3c90450586f65ed64167db4335f34",
+   "bytes": 500
+  },
+  "results/timing/timing-20261009-n100-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "6cac1e84d1a4d974352dbd2030307ae53ae1f716f10e449bace4d299d77fa339",
+   "bytes": 1931
+  },
+  "results/timing/timing-20261010-h285-sbx1/sessions.jsonl": {
+   "sha256": "67e53ae2abb37a3c4780b384c93d74158834ee6b6a7ec680520d6184d4142132",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx1/units-sandbox.jsonl": {
+   "sha256": "11a0ea17f5f7675a9f98f3b6f4b11dc29d733733c88540ca8a39e3d7cd6d4c78",
+   "bytes": 1912
+  },
+  "results/timing/timing-20261010-h285-sbx3-a/sessions.jsonl": {
+   "sha256": "4bb02e189305f7a3245560756b8a45d9f6c478f1f4ce2abb0a86bdfc3ec7a2ab",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "8a877d45eb2ba4cb40379d55f829942f74b3d4c139d3bab3f22effe61bf3bd0d",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx3-b/sessions.jsonl": {
+   "sha256": "7a7153a018e6431a725e012a027b4c38fb360cd19d385af6d9aa71486ce6faff",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "b64d43f7d0cb7f5b7570a8ba32a054cff8aed48126424c825f65ba947a173769",
+   "bytes": 1912
+  },
+  "results/timing/timing-20261010-h285-sbx3-c/sessions.jsonl": {
+   "sha256": "eac8185f8896cea324a5ca62aa198f385675f1eb3055aea734f4865b1a4b7cf2",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "3eed6e60e30a151a740d1a00216bd3ff6df96c630d2eb336d9b44a95afb6c4e5",
+   "bytes": 1920
+  },
+  "results/timing/timing-20261010-h285-sbx8-a/sessions.jsonl": {
+   "sha256": "e612a765e4aedf53b80658cfb59be02ad6361d3c3a42af8593ae81e46babb11c",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-a/units-sandbox.jsonl": {
+   "sha256": "522422e451b9c9320b5b896e08014e1f87091303f9ffe4ca77c7c408edb405d0",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx8-b/sessions.jsonl": {
+   "sha256": "58518be1ca5013af4724b60f7cd2d39d223d3fffef8ef8d9d6603f3ae0b1b476",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-b/units-sandbox.jsonl": {
+   "sha256": "dfd75bd02f5af481017f575c30f1ff8b54457655aa3f60555ab364d2e0287e0a",
+   "bytes": 1910
+  },
+  "results/timing/timing-20261010-h285-sbx8-c/sessions.jsonl": {
+   "sha256": "474cea991c0f42759f10205e0e803f2024fe449900a14fd22bf2a2aa156ec48d",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-c/units-sandbox.jsonl": {
+   "sha256": "a8e96669c2b85fc1d13c9577fb5a525672133efa6566db1f3508c0bc25ebcb00",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-sbx8-d/sessions.jsonl": {
+   "sha256": "e85f8a3dd98f5ab65cdef23043806d92f9a7632bbe39169fba81d4090b3609e7",
+   "bytes": 500
+  },
+  "results/timing/timing-20261010-h285-sbx8-d/units-sandbox.jsonl": {
+   "sha256": "7e84d35964fca0fa9f157a3986f8e820b4bc154aa720c042c2435d99552de937",
+   "bytes": 1910
+  },
+  "results/timing/timing-20261010-h285-sbx8-e/sessions.jsonl": {
+   "sha256": "0267232bc54452b8c4b2c32bf426e2df9d0f5a1481e724df2ed11fb517eca2a7",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-e/units-sandbox.jsonl": {
+   "sha256": "73b5aa11302017d9416176dd76308cb1f8f6a0a5b45c06a782cf2cd65a72e0be",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx8-f/sessions.jsonl": {
+   "sha256": "5d77b29b8a5ad4319897f0e2b6ae00eab4738fd8d3f0fc9323c3e3afc7f3282b",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-f/units-sandbox.jsonl": {
+   "sha256": "d8bb5167fe3d0d9b4f6bd3586e4c86bbc1c1b33db360bcf4c0370f41c8658ece",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-sbx8-g/sessions.jsonl": {
+   "sha256": "b35ce55311884768db123373a30ae1ce16381cbd5ed88259a6562f381175b42c",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-g/units-sandbox.jsonl": {
+   "sha256": "57b04eca1031598b5106515edea7b54a284a4874d1c3077ada56f342de160fc4",
+   "bytes": 1908
+  },
+  "results/timing/timing-20261010-h285-sbx8-h/sessions.jsonl": {
+   "sha256": "2b3af0c1fdee789725d34ba685257bd7e8fa2780b49b9b07a5731cc3482510f4",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-h/units-sandbox.jsonl": {
+   "sha256": "222ec67439825fa1de93be7f6927614f362794a4418e8254104c01f2bae5b3a1",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-solo/sessions.jsonl": {
+   "sha256": "792105aa123d97f7895047fb49f5280ec94030b1ac17b4b7d04a341845f100bb",
+   "bytes": 365
+  },
+  "results/timing/timing-20261010-h285-solo/units-pool-000.jsonl": {
+   "sha256": "14702fed7a0745bc42f3566d7f694c585e41bd991d7802cc39f8d442f44851ca",
+   "bytes": 3218
+  },
+  "results/timing/timing-20261010-h285/sessions.jsonl": {
+   "sha256": "5b05c4a3e06ba3093dac98f471fee2b9c35b2c888c58542e3a6954fd8b7404ba",
+   "bytes": 1105
+  },
+  "results/timing/timing-20261010-h285/units-pool-000.jsonl": {
+   "sha256": "fbf10d3e7af8e491d15bea78fbfbcb5046abd4db14e39c6d781b6a307effa2b2",
+   "bytes": 3215
+  },
+  "results/timing/timing-20261010-h285/units-pool-003.jsonl": {
+   "sha256": "414e5e05561a6c83393172c3dde8591fa24122f5d57341f564705bc8d07f978f",
+   "bytes": 3302
+  },
+  "results/timing/timing-20261010-h285/units-pool-007.jsonl": {
+   "sha256": "45b2972ed2cdfc654bd17762e218de86e2932d39fbdb63ad94ae79e665392b81",
+   "bytes": 3272
+  },
+  "results/timing/timing-20261010-h285/units-pool-029.jsonl": {
+   "sha256": "0456055542bd2ee12f0a53bedefc81385398d995ec15904abd3272a1f1d7f0cf",
+   "bytes": 3360
+  }
+ },
+ "ratios": {
+  "predict": {
+   "n": 40,
+   "median": 0.19944560000887185,
+   "q1": 0.178143194463324,
+   "q3": 0.2262233835026159,
+   "min": 0.15607913612059052,
+   "max": 0.3184834368990996,
+   "values": [
+    0.16576077743368034,
+    0.16307625408773144,
+    0.18775600676945423,
+    0.16413086670684948,
+    0.22399586128942234,
+    0.18509616499985765,
+    0.2329539300278356,
+    0.2463998444783525,
+    0.20446287637631624,
+    0.21759429998627827,
+    0.2961650646019927,
+    0.19700519054308743,
+    0.18810441007072415,
+    0.17810489197302048,
+    0.2353266358819099,
+    0.20671994620743353,
+    0.3184834368990996,
+    0.2329059501421966,
+    0.15607913612059052,
+    0.17577451629701416,
+    0.1907700035965927,
+    0.24086031829666416,
+    0.2406911948360496,
+    0.2153380687018213,
+    0.2379245640526504,
+    0.2018860094746563,
+    0.18864019355283135,
+    0.1707759713546541,
+    0.22089252671151496,
+    0.21364017022819817,
+    0.1736663737406415,
+    0.16400684860303222,
+    0.1810767842757404,
+    0.1781559619600918,
+    0.22193754943615662,
+    0.19360444657837245,
+    0.22332354643645938,
+    0.17233379315647698,
+    0.19171278779848294,
+    0.2389874452001533
+   ]
+  },
+  "train": {
+   "n": 54,
+   "median": 0.17666731060761073,
+   "q1": 0.15343915033342034,
+   "q3": 0.19072716404185866,
+   "min": 0.06557056188152871,
+   "max": 0.23034818619126313,
+   "values": [
+    0.06940598406163061,
+    0.06557056188152871,
+    0.15035374981522207,
+    0.15142279467982303,
+    0.1886256035379138,
+    0.20549261870965807,
+    0.1909697908795625,
+    0.20005716353046074,
+    0.192351844455327,
+    0.16291962728773027,
+    0.16091129180753377,
+    0.14449314200292854,
+    0.2076862201141314,
+    0.13772841251766424,
+    0.16851426516001503,
+    0.18414220022896924,
+    0.1529349421457461,
+    0.18327375666583776,
+    0.1869572163594108,
+    0.1872749314613467,
+    0.20995796382423682,
+    0.23034818619126313,
+    0.2127571541359562,
+    0.17492153373160768,
+    0.16960215558475383,
+    0.1456529083550174,
+    0.15239777295993323,
+    0.1549517748964431,
+    0.19254771759441613,
+    0.18999928352874712,
+    0.20000396878181328,
+    0.18762843068045643,
+    0.18428768968322481,
+    0.16687362993477683,
+    0.14396249573549086,
+    0.1778865816464063,
+    0.17335526760019862,
+    0.17892483088819203,
+    0.18930324916507618,
+    0.15780818111577466,
+    0.16473507912685062,
+    0.22876383456450397,
+    0.1702743593377648,
+    0.1993258605449835,
+    0.14496578523835182,
+    0.18480005091869403,
+    0.15071157555543063,
+    0.1814791827550455,
+    0.14457004600437814,
+    0.17544803956881516,
+    0.17009886443078864,
+    0.19917634591574568,
+    0.13429687357972733,
+    0.20246655817124334
+   ]
+  },
+  "score": {
+   "n": 40,
+   "median": 0.32146944867655347,
+   "q1": 0.29836481584703334,
+   "q3": 0.36632864288205097,
+   "min": 0.2677866783921375,
+   "max": 0.569542207788494,
+   "values": [
+    0.31676961154122457,
+    0.31423782987783677,
+    0.35416763296591275,
+    0.3230952949747658,
+    0.40493269510209334,
+    0.2934805576457332,
+    0.302382812009388,
+    0.3860744122075503,
+    0.3179222920540291,
+    0.36052928146458424,
+    0.4052621157272834,
+    0.2677866783921375,
+    0.38076994495589556,
+    0.2901880308245647,
+    0.3370222653918788,
+    0.27396164325241384,
+    0.2905116514149716,
+    0.2985097149202937,
+    0.30736473445448714,
+    0.4337044023172794,
+    0.28916947968787526,
+    0.3186220859643472,
+    0.34711899459226675,
+    0.34687866026571396,
+    0.34187162896659395,
+    0.3060687195278408,
+    0.2925944470185128,
+    0.3977164050760238,
+    0.569542207788494,
+    0.2979301186272522,
+    0.2912294456340585,
+    0.3198436023783411,
+    0.38625307200592557,
+    0.2713750584463623,
+    0.36463108138732275,
+    0.4010331363343731,
+    0.3365936941218701,
+    0.3142401243490875,
+    0.3589436358404678,
+    0.3714213273662357
+   ]
+  },
+  "host": {
+   "n": 60,
+   "median": 0.29782207498964386,
+   "q1": 0.23442340345945373,
+   "q3": 0.3424474705206275,
+   "min": 0.1201648281977893,
+   "max": 0.4953915504894234,
+   "values": [
+    0.2706495135012401,
+    0.3468508250746573,
+    0.3394136074873962,
+    0.23969655761090716,
+    0.34044887002955004,
+    0.32318340691586706,
+    0.34796560235464885,
+    0.20096769934866854,
+    0.35550836417367265,
+    0.40453676056884025,
+    0.25934729377300936,
+    0.31313739295503634,
+    0.22207278769046226,
+    0.29965933562256086,
+    0.34171197512959633,
+    0.19288258977298603,
+    0.35290529039282376,
+    0.3510194057180127,
+    0.19005258870016717,
+    0.4790846866280184,
+    0.41997042176322286,
+    0.3362355797783548,
+    0.29783612520761815,
+    0.4756277155063485,
+    0.3619288412778412,
+    0.31048028999800215,
+    0.3352878572647001,
+    0.18974246305140957,
+    0.3179486894507905,
+    0.23290841231757317,
+    0.22124924387459252,
+    0.2978080247716696,
+    0.2832705331345689,
+    0.20837518986570622,
+    0.31514013112530903,
+    0.23784681572732502,
+    0.23480041903837195,
+    0.12200403818134915,
+    0.29097384367224566,
+    0.4953915504894234,
+    0.36679946768199817,
+    0.26635715571327784,
+    0.235863932888289,
+    0.3707948230160904,
+    0.34465395669372095,
+    0.200259924052069,
+    0.25904952498428896,
+    0.3091098988732952,
+    0.23161453621473904,
+    0.2332923567226991,
+    0.2750035030124412,
+    0.23627284170779825,
+    0.20086913048867297,
+    0.35920939150043174,
+    0.3083085008119142,
+    0.17595182851212587,
+    0.26144867152948587,
+    0.1201648281977893,
+    0.30715856371585215,
+    0.2562044132845577
+   ]
+  },
+  "startup": {
+   "n": 6,
+   "median": 0.12213844361630755,
+   "q1": 0.11062459677918773,
+   "q3": 0.1389991882040236,
+   "min": 0.1055407532904572,
+   "max": 0.17801240976965718,
+   "values": [
+    0.11724738612430641,
+    0.17801240976965718,
+    0.1055407532904572,
+    0.12702950110830868,
+    0.14298908390259524,
+    0.10841700033081483
+   ]
+  },
+  "slow8": {
+   "n": 6,
+   "median": 1.7616253310483636,
+   "q1": 1.7464788938831475,
+   "q3": 1.8033152190991797,
+   "min": 1.6878155630321767,
+   "max": 1.867334601667339,
+   "values": [
+    1.813513904720311,
+    1.7727191622357859,
+    1.6878155630321767,
+    1.7505314998609414,
+    1.7451280252238828,
+    1.867334601667339
+   ]
+  }
+ },
+ "ratio_readings": {
+  "median": {
+   "train": 0.17666731060761073,
+   "predict": 0.19944560000887185,
+   "score": 0.32146944867655347,
+   "startup": 0.12213844361630755,
+   "host": 0.29782207498964386,
+   "purity": 0.19944560000887185,
+   "slowdown": 1.0
+  },
+  "q1": {
+   "train": 0.15343915033342034,
+   "predict": 0.178143194463324,
+   "score": 0.29836481584703334,
+   "startup": 0.11062459677918773,
+   "host": 0.23442340345945373,
+   "purity": 0.178143194463324,
+   "slowdown": 1.0
+  },
+  "q3": {
+   "train": 0.19072716404185866,
+   "predict": 0.2262233835026159,
+   "score": 0.36632864288205097,
+   "startup": 0.1389991882040236,
+   "host": 0.3424474705206275,
+   "purity": 0.2262233835026159,
+   "slowdown": 1.0
+  }
+ },
+ "needed_n100": {
+  "luna-pilot | full | descope 0": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "M3": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "M3 core": [
+    2572.223359890902,
+    4330.074750653565
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 1": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    6434.560302235063,
+    18818.397770969015
+   ],
+   "M3": [
+    2829.963998129036,
+    7552.7714898071645
+   ],
+   "M3 core": [
+    2572.223359890902,
+    4324.67560524312
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 2": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    6085.035164777201,
+    18431.320119765365
+   ],
+   "M3": [
+    2829.963998129036,
+    7543.772914123088
+   ],
+   "M3 core": [
+    2572.223359890902,
+    4315.677029559043
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 3": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5644.66835288501,
+    17855.77447685128
+   ],
+   "M3": [
+    2829.963998129036,
+    7532.974623302196
+   ],
+   "M3 core": [
+    2572.223359890902,
+    4304.878738738152
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 4": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5644.66835288501,
+    17855.77447685128
+   ],
+   "M3": [
+    2150.219148521005,
+    6205.343824778507
+   ],
+   "M3 core": [
+    1892.4785102828707,
+    2977.2479402144627
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 5": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5644.66835288501,
+    17855.77447685128
+   ],
+   "M3": [
+    2018.610720435698,
+    6073.7353966932005
+   ],
+   "M3 core": [
+    1760.8700821975642,
+    2845.639512129156
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3228.0958845640457
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 0": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "M3": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "M3 core": [
+    2387.514035021239,
+    3467.2907141461046
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 1": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5400.41831293524,
+    17316.09552872135
+   ],
+   "M3": [
+    2645.2546732593732,
+    6665.532082448667
+   ],
+   "M3 core": [
+    2387.514035021239,
+    3461.891568735659
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 2": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    5173.170029732563,
+    17063.522417198405
+   ],
+   "M3": [
+    2645.2546732593732,
+    6656.533506764591
+   ],
+   "M3 core": [
+    2387.514035021239,
+    3452.892993051583
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 3": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    4732.803217840372,
+    16487.97677428432
+   ],
+   "M3": [
+    2645.2546732593732,
+    6645.7352159437
+   ],
+   "M3 core": [
+    2387.514035021239,
+    3442.0947022306914
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 4": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    4732.803217840372,
+    16487.97677428432
+   ],
+   "M3": [
+    1965.5098236513415,
+    5684.934980185567
+   ],
+   "M3 core": [
+    1707.7691854132077,
+    2481.294466472559
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 5": {
+   "M1-remaining": [
+    366.73203292288906,
+    397.2339358707188
+   ],
+   "M2": [
+    4732.803217840372,
+    16487.97677428432
+   ],
+   "M3": [
+    1895.4711705225893,
+    5596.3675224257095
+   ],
+   "M3 core": [
+    1637.7305322844554,
+    2392.7270087127013
+   ],
+   "M3 implied": [
+    257.74063823813395,
+    3203.6405137130087
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "v8s | full | descope 0": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5720.761119549947,
+    16844.36711517195
+   ],
+   "M3": [
+    2266.4916110793915,
+    6558.656422945896
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "v8s | prefix | descope 0": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4249.401929383102,
+    15246.346885564006
+   ],
+   "M3": [
+    2081.782286209728,
+    5722.332711347389
+   ],
+   "M3 core": [
+    1885.540513299777,
+    3109.191399375439
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2613.1413119719496
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  }
+ },
+ "needed_285h_3": {
+  "full | median | descope 0": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1302.7458885478427,
+    3685.594660441998
+   ],
+   "M3": [
+    526.1153065633974,
+    1389.85531871126
+   ],
+   "M3 core": [
+    479.84688328677385,
+    810.2802174772286
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 1": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1221.4018697079775,
+    3542.855458774747
+   ],
+   "M3": [
+    526.1153065633974,
+    1388.808192376875
+   ],
+   "M3 core": [
+    479.84688328677385,
+    809.2330911428437
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 2": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1153.5159133164266,
+    3467.4065693490684
+   ],
+   "M3": [
+    526.1153065633974,
+    1387.062981819567
+   ],
+   "M3 core": [
+    479.84688328677385,
+    807.4878805855358
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 3": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1071.6596533572474,
+    3361.611197743097
+   ],
+   "M3": [
+    526.1153065633974,
+    1384.9687291507973
+   ],
+   "M3 core": [
+    479.84688328677385,
+    805.3936279167661
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 4": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1071.6596533572474,
+    3361.611197743097
+   ],
+   "M3": [
+    397.9856028218646,
+    1133.819128824457
+   ],
+   "M3 core": [
+    351.71717954524104,
+    554.2440275904257
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 5": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1071.6596533572474,
+    3361.611197743097
+   ],
+   "M3": [
+    372.38326214283376,
+    1108.2167881454263
+   ],
+   "M3 core": [
+    326.1148388662102,
+    528.641686911395
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    579.5751012340313
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | q1 | descope 0": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    1149.0156205071746,
+    3222.661730879658
+   ],
+   "M3": [
+    463.8342314196912,
+    1222.9908798564095
+   ],
+   "M3 core": [
+    423.7836357647599,
+    715.6397954475377
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 1": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    1076.8161569444655,
+    3096.0079192204203
+   ],
+   "M3": [
+    463.8342314196912,
+    1222.061404860577
+   ],
+   "M3 core": [
+    423.7836357647599,
+    714.7103204517055
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 2": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    1016.5717961743882,
+    3029.129621524341
+   ],
+   "M3": [
+    463.8342314196912,
+    1220.5122798675234
+   ],
+   "M3 core": [
+    423.7836357647599,
+    713.1611954586517
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 3": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    944.7009999398078,
+    2935.908004113491
+   ],
+   "M3": [
+    463.8342314196912,
+    1218.6533298758588
+   ],
+   "M3 core": [
+    423.7836357647599,
+    711.3022454669873
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 4": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    944.7009999398078,
+    2935.908004113491
+   ],
+   "M3": [
+    350.47437762402365,
+    996.4883543537117
+   ],
+   "M3 core": [
+    310.4237819690923,
+    489.13726994484
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 5": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    944.7009999398078,
+    2935.908004113491
+   ],
+   "M3": [
+    327.73331262507213,
+    973.7472893547601
+   ],
+   "M3 core": [
+    287.6827169701408,
+    466.3962049458885
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    507.3510844088716
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q3 | descope 0": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1448.5276630008314,
+    4096.902555875025
+   ],
+   "M3": [
+    583.5303548135406,
+    1537.6703576935727
+   ],
+   "M3 core": [
+    533.2350261642405,
+    900.6060677672998
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 1": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1357.2620690923395,
+    3936.7425848234875
+   ],
+   "M3": [
+    583.5303548135406,
+    1536.495757535342
+   ],
+   "M3 core": [
+    533.2350261642405,
+    899.431467609069
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 2": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1281.0932583450895,
+    3852.066529578159
+   ],
+   "M3": [
+    583.5303548135406,
+    1534.5380906049575
+   ],
+   "M3 core": [
+    533.2350261642405,
+    897.4738006786845
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 3": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1190.9427735406205,
+    3734.7274050623505
+   ],
+   "M3": [
+    583.5303548135406,
+    1532.188890288496
+   ],
+   "M3 core": [
+    533.2350261642405,
+    895.1246003622231
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 4": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1190.9427735406205,
+    3734.7274050623505
+   ],
+   "M3": [
+    440.6931135181967,
+    1252.2370112925555
+   ],
+   "M3 core": [
+    390.39778486889634,
+    615.1727213662825
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 5": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1190.9427735406205,
+    3734.7274050623505
+   ],
+   "M3": [
+    411.9400942561052,
+    1223.4839920304642
+   ],
+   "M3 core": [
+    361.64476560680487,
+    586.4197021041912
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    637.0642899262726
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | median | descope 0": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1066.2658880514136,
+    3334.6450009644577
+   ],
+   "M3": [
+    488.4344970643339,
+    1208.3634038197836
+   ],
+   "M3 core": [
+    442.16607378771045,
+    633.7838040046282
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 1": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    1009.8045154941425,
+    3235.4504302917467
+   ],
+   "M3": [
+    488.4344970643339,
+    1207.3162774853986
+   ],
+   "M3 core": [
+    442.16607378771045,
+    632.7366776702434
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 2": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    966.8960661969717,
+    3187.4767986698857
+   ],
+   "M3": [
+    488.4344970643339,
+    1205.5710669280907
+   ],
+   "M3 core": [
+    442.16607378771045,
+    630.9914671129354
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 3": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    885.0398062377927,
+    3081.6814270639143
+   ],
+   "M3": [
+    488.4344970643339,
+    1203.4768142593211
+   ],
+   "M3 core": [
+    442.16607378771045,
+    628.8972144441658
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 4": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    885.0398062377927,
+    3081.6814270639143
+   ],
+   "M3": [
+    360.3047933228011,
+    1027.259735216121
+   ],
+   "M3 core": [
+    314.0363700461776,
+    452.6801354009658
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 5": {
+   "M1-remaining": [
+    80.99001447801038,
+    86.08203821634382
+   ],
+   "M2": [
+    885.0398062377927,
+    3081.6814270639143
+   ],
+   "M3": [
+    347.26272247679145,
+    1010.5345181725303
+   ],
+   "M3 core": [
+    300.994299200168,
+    435.9549183573748
+   ],
+   "M3 implied": [
+    46.26842327662352,
+    574.5795998151553
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | q1 | descope 0": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    937.8851200306672,
+    2909.3327691011923
+   ],
+   "M3": [
+    430.18839675482053,
+    1060.948810652413
+   ],
+   "M3 core": [
+    390.1378010998892,
+    558.0580183573842
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 1": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    887.900837633522,
+    2821.5555244816915
+   ],
+   "M3": [
+    430.18839675482053,
+    1060.0193356565806
+   ],
+   "M3 core": [
+    390.1378010998892,
+    557.1285433615519
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 2": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    849.9579374326598,
+    2779.208833411748
+   ],
+   "M3": [
+    430.18839675482053,
+    1058.4702106635268
+   ],
+   "M3 core": [
+    390.1378010998892,
+    555.5794183684982
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 3": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    778.0871411980795,
+    2685.987216000899
+   ],
+   "M3": [
+    430.18839675482053,
+    1056.6112606718623
+   ],
+   "M3 core": [
+    390.1378010998892,
+    553.7204683768338
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 4": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    778.0871411980795,
+    2685.987216000899
+   ],
+   "M3": [
+    316.82854295915297,
+    901.3506668573605
+   ],
+   "M3 core": [
+    276.77794730422164,
+    398.4598745623318
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 5": {
+   "M1-remaining": [
+    72.63753607782107,
+    76.98580561986694
+   ],
+   "M2": [
+    778.0871411980795,
+    2685.987216000899
+   ],
+   "M3": [
+    305.302756181825,
+    886.53393975003
+   ],
+   "M3 core": [
+    265.25216052689365,
+    383.64314745500127
+   ],
+   "M3 implied": [
+    40.05059565493133,
+    502.8907922950286
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q3 | descope 0": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1180.3285567541652,
+    3698.880106337755
+   ],
+   "M3": [
+    540.7943877892707,
+    1331.833850003255
+   ],
+   "M3 core": [
+    490.49905913997054,
+    700.4351798106732
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 1": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1117.2830813842866,
+    3588.10534272879
+   ],
+   "M3": [
+    540.7943877892707,
+    1330.6592498450243
+   ],
+   "M3 core": [
+    490.49905913997054,
+    699.2605796524424
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 2": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    1069.4423693054914,
+    3534.590196018762
+   ],
+   "M3": [
+    540.7943877892707,
+    1328.7015829146396
+   ],
+   "M3 core": [
+    490.49905913997054,
+    697.3029127220578
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 3": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    979.2918845010224,
+    3417.2510715029543
+   ],
+   "M3": [
+    540.7943877892707,
+    1326.3523825981783
+   ],
+   "M3 core": [
+    490.49905913997054,
+    694.9537124055964
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 4": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    979.2918845010224,
+    3417.2510715029543
+   ],
+   "M3": [
+    397.95714649392676,
+    1131.3847996076026
+   ],
+   "M3 core": [
+    347.66181784462634,
+    499.9861294150207
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 5": {
+   "M1-remaining": [
+    89.72654722777754,
+    95.54800789893781
+   ],
+   "M2": [
+    979.2918845010224,
+    3417.2510715029543
+   ],
+   "M3": [
+    383.4494495732587,
+    1112.6992123274767
+   ],
+   "M3 core": [
+    333.15412092395826,
+    481.30054213489484
+   ],
+   "M3 implied": [
+    50.295328649300295,
+    631.3986701925817
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  }
+ },
+ "scenarios": {
+  "N100, 3 slots | full | M2": {
+   "needed": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "capacity": [
+    1008.0,
+    1008.0
+   ],
+   "capacity_iqr": [
+    1008.0,
+    1008.0
+   ],
+   "multiple": [
+    6.799196892048114,
+    19.397818015506473
+   ],
+   "multiple_iqr": [
+    6.799196892048114,
+    19.397818015506473
+   ],
+   "multiple_util": [
+    7.02822295986321,
+    20.051219594372363
+   ],
+   "days": [
+    95.1887564886736,
+    271.5694522170906
+   ],
+   "days_util": [
+    98.39512143808496,
+    280.7170743212131
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | full | M3": {
+   "needed": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "capacity": [
+    648.0,
+    648.0
+   ],
+   "capacity_iqr": [
+    648.0,
+    648.0
+   ],
+   "multiple": [
+    4.367228392174439,
+    11.663843572866682
+   ],
+   "multiple_iqr": [
+    4.367228392174439,
+    11.663843572866682
+   ],
+   "multiple_util": [
+    4.514335346391331,
+    12.056731772975763
+   ],
+   "days": [
+    39.30505552956995,
+    104.97459215580014
+   ],
+   "days_util": [
+    40.62901811752198,
+    108.51058595678187
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | prefix | M2": {
+   "needed": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "capacity": [
+    1008.0,
+    1008.0
+   ],
+   "capacity_iqr": [
+    1008.0,
+    1008.0
+   ],
+   "multiple": [
+    5.652645297498734,
+    17.696358914555997
+   ],
+   "multiple_iqr": [
+    5.652645297498734,
+    17.696358914555997
+   ],
+   "multiple_util": [
+    5.843050597682599,
+    18.292448064670978
+   ],
+   "days": [
+    79.13703416498227,
+    247.74902480378398
+   ],
+   "days_util": [
+    81.8027083675564,
+    256.0942729053937
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | prefix | M3": {
+   "needed": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "capacity": [
+    648.0,
+    648.0
+   ],
+   "capacity_iqr": [
+    648.0,
+    648.0
+   ],
+   "multiple": [
+    4.082183137745947,
+    10.294646956572704
+   ],
+   "multiple_iqr": [
+    4.082183137745947,
+    10.294646956572704
+   ],
+   "multiple_util": [
+    4.219688547132233,
+    10.64141475127592
+   ],
+   "days": [
+    36.73964823971352,
+    92.65182260915434
+   ],
+   "days_util": [
+    37.9771969241901,
+    95.7727327614833
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | full | M2": {
+   "needed": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "capacity": [
+    5302.967563860607,
+    5347.691859783598
+   ],
+   "capacity_iqr": [
+    4769.269767765567,
+    6115.88376628275
+   ],
+   "multiple": [
+    1.2924066354641297,
+    3.656343909168649
+   ],
+   "multiple_iqr": [
+    1.1398964489158478,
+    4.064387456225224
+   ],
+   "multiple_util": [
+    1.3359404254746328,
+    3.779505229746957
+   ],
+   "days": [
+    18.093692896497817,
+    51.18881472836108
+   ],
+   "days_util": [
+    18.70316595664486,
+    52.91307321645739
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.19008224882789349
+     ]
+    ],
+    [
+     [
+      3,
+      0.18849253592573115
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | full | M3": {
+   "needed": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "capacity": [
+    3485.5793927878026,
+    3523.888066394124
+   ],
+   "capacity_iqr": [
+    3142.6242965091114,
+    4004.6860956118053
+   ],
+   "multiple": [
+    0.8119063372891936,
+    2.1448384548013273
+   ],
+   "multiple_iqr": [
+    0.7157935670056963,
+    2.372948082860452
+   ],
+   "multiple_util": [
+    0.8392548195902391,
+    2.217085798892253
+   ],
+   "days": [
+    7.307157035602743,
+    19.303546093211946
+   ],
+   "days_util": [
+    7.553293376312152,
+    19.95377219003028
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1859088337912518
+     ]
+    ],
+    [
+     [
+      3,
+      0.18388779319630222
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | prefix | M2": {
+   "needed": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "capacity": [
+    5386.507676855187,
+    5392.068186856173
+   ],
+   "capacity_iqr": [
+    4861.101930108779,
+    6180.328842105729
+   ],
+   "multiple": [
+    1.057803460368466,
+    3.3081795644488667
+   ],
+   "multiple_iqr": [
+    0.930441587332011,
+    3.669523915017614
+   ],
+   "multiple_util": [
+    1.093434810790562,
+    3.4196132189379855
+   ],
+   "days": [
+    14.809248445158524,
+    46.31451390228414
+   ],
+   "days_util": [
+    15.308087351067865,
+    47.874585065131804
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18713423621972858
+     ]
+    ],
+    [
+     [
+      3,
+      0.18694125613194645
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | prefix | M3": {
+   "needed": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "capacity": [
+    3509.4266243981097,
+    3577.3703688707587
+   ],
+   "capacity_iqr": [
+    3169.6427828685432,
+    4074.431671208051
+   ],
+   "multiple": [
+    0.7537569399140955,
+    1.8647583392280611
+   ],
+   "multiple_iqr": [
+    0.6638709826463279,
+    2.055299151239591
+   ],
+   "multiple_util": [
+    0.7791467014959026,
+    1.927571385627452
+   ],
+   "days": [
+    6.783812459226859,
+    16.782825053052548
+   ],
+   "days_util": [
+    7.012320313463122,
+    17.348142470647065
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1846455473652014
+     ]
+    ],
+    [
+     [
+      3,
+      0.1811386390513849
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | full | M2": {
+   "needed": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "capacity": [
+    8027.386180094265,
+    8095.0877435459
+   ],
+   "capacity_iqr": [
+    7052.595452721036,
+    9338.231016632713
+   ],
+   "multiple": [
+    0.8537761001432247,
+    2.415415518530958
+   ],
+   "multiple_iqr": [
+    0.746551908466454,
+    2.74851440854753
+   ],
+   "multiple_util": [
+    0.8825349353578656,
+    2.496777056832001
+   ],
+   "days": [
+    11.952865402005145,
+    33.815817259433416
+   ],
+   "days_util": [
+    12.355489095010117,
+    34.95487879564802
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3348537045178553
+     ]
+    ],
+    [
+     [
+      8,
+      0.33205322600031173
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | full | M3": {
+   "needed": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "capacity": [
+    5276.308314229329,
+    5334.2982063759155
+   ],
+   "capacity_iqr": [
+    4647.18057530946,
+    6114.681923173586
+   ],
+   "multiple": [
+    0.5363530388277524,
+    1.4169006573692433
+   ],
+   "multiple_iqr": [
+    0.46879438393229284,
+    1.6046900219829277
+   ],
+   "multiple_util": [
+    0.554419706022971,
+    1.4646279391635717
+   ],
+   "days": [
+    4.827177349449772,
+    12.752105916323188
+   ],
+   "days_util": [
+    4.989777354206739,
+    13.181651452472144
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.32750171087232915
+     ]
+    ],
+    [
+     [
+      8,
+      0.32394139456518894
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | prefix | M2": {
+   "needed": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "capacity": [
+    8153.845325932977,
+    8162.262567901491
+   ],
+   "capacity_iqr": [
+    7188.3929903089975,
+    9436.631023715445
+   ],
+   "multiple": [
+    0.6987950141458887,
+    2.1854148451461244
+   ],
+   "multiple_iqr": [
+    0.609373722849934,
+    2.4814906210498755
+   ],
+   "multiple_util": [
+    0.722333422702023,
+    2.2590289758258706
+   ],
+   "days": [
+    9.783130198042443,
+    30.595807832045747
+   ],
+   "days_util": [
+    10.112667917828324,
+    31.626405661562192
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.329660410831062
+     ]
+    ],
+    [
+     [
+      8,
+      0.3293204522200371
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | prefix | M3": {
+   "needed": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "capacity": [
+    5312.407146657924,
+    5415.257233677226
+   ],
+   "capacity_iqr": [
+    4687.134376062318,
+    6221.1751663735995
+   ],
+   "multiple": [
+    0.49793899455231383,
+    1.2318770725004362
+   ],
+   "multiple_iqr": [
+    0.43478874729497885,
+    1.3898820897119928
+   ],
+   "multiple_util": [
+    0.5147117122342351,
+    1.2733719676219923
+   ],
+   "days": [
+    4.4814509509708245,
+    11.086893652503925
+   ],
+   "days_util": [
+    4.632405410108115,
+    11.460347708597931
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3252762735038292
+     ]
+    ],
+    [
+     [
+      8,
+      0.31909841498454594
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | full | M2": {
+   "needed": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "capacity": [
+    6310.967563860607,
+    6355.691859783598
+   ],
+   "capacity_iqr": [
+    5777.269767765567,
+    7123.88376628275
+   ],
+   "multiple": [
+    1.0859809368108928,
+    3.0764550879746824
+   ],
+   "multiple_iqr": [
+    0.9762299118886876,
+    3.3603084891296513
+   ],
+   "multiple_util": [
+    1.122561425305179,
+    3.1800832697725396
+   ],
+   "days": [
+    15.203733115352499,
+    43.07037123164556
+   ],
+   "days_util": [
+    15.715859954272506,
+    44.52116577681556
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.19008224882789349
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.18849253592573115
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | full | M3": {
+   "needed": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "capacity": [
+    4133.579392787802,
+    4171.888066394124
+   ],
+   "capacity_iqr": [
+    3790.6242965091114,
+    4652.686095611805
+   ],
+   "multiple": [
+    0.6846279529713905,
+    1.8116906577865937
+   ],
+   "multiple_iqr": [
+    0.6149951768587886,
+    1.9717963993378398
+   ],
+   "multiple_util": [
+    0.7076891542389573,
+    1.8727161574210396
+   ],
+   "days": [
+    6.161651576742514,
+    16.30521592007934
+   ],
+   "days_util": [
+    6.369202388150614,
+    16.854445416789353
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1859088337912518
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.18388779319630222
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | prefix | M2": {
+   "needed": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "capacity": [
+    6394.507676855187,
+    6400.068186856173
+   ],
+   "capacity_iqr": [
+    5869.101930108779,
+    7188.328842105729
+   ],
+   "multiple": [
+    0.8910563170487785,
+    2.7871468342331447
+   ],
+   "multiple_iqr": [
+    0.7989346571361216,
+    3.0392945970767684
+   ],
+   "multiple_util": [
+    0.9210709096154618,
+    2.8810298751279095
+   ],
+   "days": [
+    12.4747884386829,
+    39.020055679264026
+   ],
+   "days_util": [
+    12.894992734616466,
+    40.33441825179074
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18713423621972858
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.18694125613194645
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | prefix | M3": {
+   "needed": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "capacity": [
+    4157.426624398109,
+    4225.370368870759
+   ],
+   "capacity_iqr": [
+    3817.6427828685432,
+    4722.431671208051
+   ],
+   "multiple": [
+    0.6362721251015079,
+    1.5787802359304033
+   ],
+   "multiple_iqr": [
+    0.571009698215089,
+    1.71325275166753
+   ],
+   "multiple_util": [
+    0.6577044950101923,
+    1.631960315154497
+   ],
+   "days": [
+    5.726449125913569,
+    14.209022123373629
+   ],
+   "days_util": [
+    5.91934045509173,
+    14.687642836390472
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1846455473652014
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.1811386390513849
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | full | M2": {
+   "needed": [
+    6853.590467184499,
+    19553.000559630524
+   ],
+   "capacity": [
+    9035.386180094265,
+    9103.0877435459
+   ],
+   "capacity_iqr": [
+    8060.595452721036,
+    10346.231016632713
+   ],
+   "multiple": [
+    0.7585276744765542,
+    2.147952553076688
+   ],
+   "multiple_iqr": [
+    0.6726904844024966,
+    2.4074045891271227
+   ],
+   "multiple_util": [
+    0.784078134828345,
+    2.220304793333164
+   ],
+   "days": [
+    10.619387442671758,
+    30.071335743073636
+   ],
+   "days_util": [
+    10.977093887596828,
+    31.0842671066643
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3348537045178553
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.33205322600031173
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | full | M3": {
+   "needed": [
+    2829.963998129036,
+    7558.17063521761
+   ],
+   "capacity": [
+    5924.308314229329,
+    5982.2982063759155
+   ],
+   "capacity_iqr": [
+    5295.18057530946,
+    6762.681923173586
+   ],
+   "multiple": [
+    0.4776868197983338,
+    1.263422580165284
+   ],
+   "multiple_iqr": [
+    0.4233503931611444,
+    1.410619588483697
+   ],
+   "multiple_util": [
+    0.49377735750778895,
+    1.3059800630736655
+   ],
+   "days": [
+    4.299181378185004,
+    11.370803221487556
+   ],
+   "days_util": [
+    4.443996217570101,
+    11.75382056766299
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.32750171087232915
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.32394139456518894
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | prefix | M2": {
+   "needed": [
+    5697.866459878724,
+    17837.929785872446
+   ],
+   "capacity": [
+    9161.845325932976,
+    9170.262567901491
+   ],
+   "capacity_iqr": [
+    8196.392990308997,
+    10444.631023715445
+   ],
+   "multiple": [
+    0.6219125358677122,
+    1.945192916101469
+   ],
+   "multiple_iqr": [
+    0.550073945430971,
+    2.176314606554751
+   ],
+   "multiple_util": [
+    0.6428612133183209,
+    2.010715343498376
+   ],
+   "days": [
+    8.70677550214797,
+    27.232700825420565
+   ],
+   "days_util": [
+    9.000056986456492,
+    28.150014808977264
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.329660410831062
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.3293204522200371
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | prefix | M3": {
+   "needed": [
+    2645.2546732593732,
+    6670.931227859112
+   ],
+   "capacity": [
+    5960.407146657924,
+    6063.257233677226
+   ],
+   "capacity_iqr": [
+    5335.134376062318,
+    6869.1751663735995
+   ],
+   "multiple": [
+    0.4438043590264804,
+    1.1002223674111458
+   ],
+   "multiple_iqr": [
+    0.3929374230924984,
+    1.2245547397049836
+   ],
+   "multiple_util": [
+    0.45875359036083235,
+    1.1372825682747343
+   ],
+   "days": [
+    3.994239231238324,
+    9.902001306700312
+   ],
+   "days_util": [
+    4.128782313247491,
+    10.235543114472609
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3252762735038292
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.31909841498454594
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "per_attempt_grid_s": {
+  "N100 | full": 274.0629901267924,
+  "N100 | prefix": 194.4673608811421,
+  "median | full": 53.17518442922862,
+  "median | prefix": 36.88535867503645,
+  "q1 | full": 47.205155797528825,
+  "q1 | prefix": 32.661629109292676,
+  "q3 | full": 59.6588176921809,
+  "q3 | prefix": 41.18406189105751
+ },
+ "loops_in_flight": {
+  "N100 3 | full": 3.80253836862243,
+  "N100 3 | prefix": 4.1310178942088465,
+  "285H 3 | full": 7.136253919135334,
+  "285H 3 | prefix": 8.962963975323841,
+  "285H 8 | full": 14.261269213507203,
+  "285H 8 | prefix": 17.02645811641868
+ },
+ "latency": {
+  "mean": 73.31535499871369,
+  "median": 67.7605677000247,
+  "n": 1243,
+  "api_diff": 0,
+  "tries_diff": 0,
+  "no_call": 0,
+  "failed_rows": 10,
+  "attempts_with_failed": 9,
+  "tries_counts_failed": 9,
+  "uncommitted": 5
+ },
+ "utilisation": 0.9674133747430868,
+ "sessions": [
+  {
+   "run": "pilot-luna-20261010",
+   "session": 1,
+   "start": "2026-10-09T22:59:42.829124+00:00",
+   "end": "2026-10-10T13:46:30.678975+00:00",
+   "end_recorded": true,
+   "wall_h": 14.779958291944444,
+   "eligible_slot_h": 44.33987487583333,
+   "in_flight": 4,
+   "attempts": 445,
+   "attempts_per_h": 30.108339361318727,
+   "slot_h": 36.08926407677875,
+   "util3": 0.8139234532763323,
+   "util_eligible": 0.8139234532763323,
+   "api_mean": 77.55186323685352,
+   "slot_s_mean": 291.9580914076483,
+   "model_busy": 3,
+   "exit": "done",
+   "variants": null,
+   "other_slot_h": 0.0,
+   "util_machine": 0.8139234532763323,
+   "live": false,
+   "recorded_cpu_h": 36.08926407677875,
+   "loops_cfg": 6,
+   "slot_wait_mean": 40.35165393258225
+  },
+  {
+   "run": "pilot-luna-20261010",
+   "session": 2,
+   "start": "2026-10-10T13:54:29.381046+00:00",
+   "end": "2026-10-10T19:02:40.303299+00:00",
+   "end_recorded": true,
+   "wall_h": 5.1363672925,
+   "eligible_slot_h": 15.409101877500001,
+   "in_flight": 6,
+   "attempts": 212,
+   "attempts_per_h": 41.27430690354977,
+   "slot_h": 14.582970906999286,
+   "util3": 0.9463868188380913,
+   "util_eligible": 0.9463868188380913,
+   "api_mean": 65.71269823442859,
+   "slot_s_mean": 247.63535502451617,
+   "model_busy": 3,
+   "exit": "stopped by request",
+   "variants": null,
+   "other_slot_h": 0.003166686444439822,
+   "util_machine": 0.9465923263666685,
+   "live": false,
+   "recorded_cpu_h": 14.582970906999286,
+   "loops_cfg": 6,
+   "slot_wait_mean": 183.9756509434
+  },
+  {
+   "run": "pilot-luna-20261010",
+   "session": 3,
+   "start": "2026-10-11T03:47:45.014196+00:00",
+   "end": "2026-10-11T18:49:50.532038+00:00",
+   "end_recorded": false,
+   "wall_h": 15.034866067222223,
+   "eligible_slot_h": 45.10459820166667,
+   "in_flight": 6,
+   "attempts": 586,
+   "attempts_per_h": 38.9760705136941,
+   "slot_h": 43.9556252183339,
+   "util3": 0.974526477806196,
+   "util_eligible": 0.974526477806196,
+   "api_mean": 72.84866057560141,
+   "slot_s_mean": 270.03455765529355,
+   "model_busy": 3,
+   "exit": "live: no exit record yet",
+   "variants": null,
+   "other_slot_h": 0.0,
+   "util_machine": 0.974526477806196,
+   "live": true,
+   "recorded_cpu_h": null,
+   "loops_cfg": 6,
+   "slot_wait_mean": 201.61316552901113
+  },
+  {
+   "run": "pilot-controls-20261010",
+   "session": 1,
+   "start": "2026-10-10T18:10:28.559453+00:00",
+   "end": "2026-10-11T03:41:50.314487+00:00",
+   "end_recorded": true,
+   "wall_h": 9.522709731666668,
+   "eligible_slot_h": 28.568129195,
+   "in_flight": 3,
+   "attempts": 2526,
+   "attempts_per_h": 265.2606318136612,
+   "slot_h": 19.12316814139107,
+   "util3": 0.6693881846746202,
+   "util_eligible": 0.6693881846746202,
+   "api_mean": NaN,
+   "slot_s_mean": 27.25392134164998,
+   "model_busy": NaN,
+   "exit": "done",
+   "variants": null,
+   "other_slot_h": 2.542827208305502,
+   "util_machine": 0.7583974155888569,
+   "live": false,
+   "recorded_cpu_h": 19.12316814139107,
+   "loops_cfg": 3,
+   "slot_wait_mean": 0.03941567696096163
+  }
+ ],
+ "sensitivities": {
+  "done loops only (1,127 attempts of 10 loops; the base uses every committed attempt, 1,243)": {
+   "full": {
+    "M1-remaining": [
+     366.9999521199786,
+     397.5018550678084
+    ],
+    "M2": [
+     6929.765960921968,
+     19928.018181965752
+    ],
+    "M3": [
+     2846.2096686091513,
+     7672.271369618569
+    ],
+    "M3 core": [
+     2577.3999524959663,
+     4337.862452859448
+    ],
+    "M3 implied": [
+     268.8097161131853,
+     3334.408916759121
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   },
+   "prefix": {
+    "M1-remaining": [
+     366.9999521199786,
+     397.5018550678084
+    ],
+    "M2": [
+     5762.118641184677,
+     18195.237145436236
+    ],
+    "M3": [
+     2661.5003437394885,
+     6777.446172143475
+    ],
+    "M3 core": [
+     2392.6906276263035,
+     3467.737329142378
+    ],
+    "M3 implied": [
+     268.8097161131853,
+     3309.708843001097
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   }
+  },
+  "n-balanced: each n's attempts as its own model (its own cost and failure rate), averaged 1/3 each (the F1 grid's n mix), for every item": {
+   "full": {
+    "M2": [
+     7183.790585947594,
+     20451.55864470272
+    ],
+    "M3": [
+     2986.8838233518404,
+     8015.405631240147
+    ]
+   },
+   "prefix": {
+    "M2": [
+     6072.65477025355,
+     18802.686952310916
+    ],
+    "M3": [
+     2802.174498482178,
+     7156.965307690635
+    ]
+   }
+  },
+  "luna's per-attempt cost at its 95% bounds, loops resampled (257-289 s vs 274 s; failure rate fixed)": {
+   "full": {
+    "M3": [
+     2650.5268885386727,
+     7967.832520672424
+    ],
+    "M3 implied": [
+     241.95072859435118,
+     3401.639451886783
+    ],
+    "M1-remaining": [
+     344.98619120598636,
+     415.8724208988185
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M2": [
+     6420.551974706445,
+     20540.53220957327
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M3 core": [
+     2408.5761599443213,
+     4566.19306878564
+    ]
+   },
+   "prefix": {
+    "M3": [
+     2477.568939653802,
+     7032.212083260261
+    ],
+    "M3 implied": [
+     241.95072859435118,
+     3375.850533379606
+    ],
+    "M1-remaining": [
+     344.98619120598636,
+     415.8724208988185
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M2": [
+     5338.356184528227,
+     18731.938887153392
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M3 core": [
+     2235.6182110594505,
+     3656.361549880654
+    ]
+   }
+  },
+  "luna's failure rate at its Wilson 95% bounds (0.110-0.147 vs 0.127; per-attempt cost fixed)": {
+   "full": {
+    "M3": [
+     2787.6302355922758,
+     7647.833512598685
+    ],
+    "M3 implied": [
+     257.45487968519484,
+     3230.463461941476
+    ],
+    "M1-remaining": [
+     361.28491395391416,
+     403.66916578600615
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M2": [
+     6734.815053731242,
+     19744.36811767138
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M3 core": [
+     2530.175355907081,
+     4417.3700506572095
+    ]
+   },
+   "prefix": {
+    "M3": [
+     2602.9209107226125,
+     6743.113327341463
+    ],
+    "M3 implied": [
+     257.45487968519484,
+     3205.44419502919
+    ],
+    "M1-remaining": [
+     361.28491395391416,
+     403.66916578600615
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M2": [
+     5601.648067001809,
+     17989.75095306212
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M3 core": [
+     2345.466031037418,
+     3537.669132312275
+    ]
+   }
+  },
+  "C3 and C5 at pilot-controls-20261010's measured host cost, C2 at the dry run's (compute_measured's controls = \"measured\" costing; the base keeps compute_projection's)": {
+   "full": {
+    "M1-remaining": [
+     440.8643066503937,
+     440.8643066503937
+    ],
+    "M2": [
+     7027.309273766771,
+     20220.14163762817
+    ],
+    "M3": [
+     2829.963998129036,
+     7558.17063521761
+    ],
+    "M3 core": [
+     2572.223359890902,
+     4330.074750653565
+    ],
+    "M3 implied": [
+     257.74063823813395,
+     3228.0958845640457
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   },
+   "prefix": {
+    "M1-remaining": [
+     440.8643066503937,
+     440.8643066503937
+    ],
+    "M2": [
+     5871.585266460996,
+     18505.070863870093
+    ],
+    "M3": [
+     2645.2546732593732,
+     6670.931227859112
+    ],
+    "M3 core": [
+     2387.514035021239,
+     3467.2907141461046
+    ],
+    "M3 implied": [
+     257.74063823813395,
+     3203.6405137130087
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   }
+  }
+ },
+ "checks": [
+  {
+   "what": "compute_measured.py's `measured-20261008/summary.md`",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "machine_calibration.py's `calib-20261010-h285/summary.md`",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "every ratio 1: the converted projection equals the N100's",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "every ratio 0.37: every M2 and M3 total scales by 0.37 (both rules, both readings)",
+   "identical": true,
+   "diff": "largest relative deviation 4.3e-16"
+  },
+  {
+   "what": "the ratios' statistics against the calibration summary's printed cells (predict, train, host scoring, host steps; every start-up and 8-at-once step value)",
+   "identical": true,
+   "diff": null
+  }
+ ],
+ "memory": {
+  "docker_memtotal_bytes": 20974219264,
+  "wslconfig_memory": "20GB",
+  "container_memory": "3g",
+  "container_gib": 3.0
+ },
+ "started_utc": "2026-10-11T18:51:02.427263+00:00",
+ "finished_utc": "2026-10-11T18:51:37.250239+00:00",
+ "run_seconds": 34.8,
+ "exit_reason": "completed"
+}

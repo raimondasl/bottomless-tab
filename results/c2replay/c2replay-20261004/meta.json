@@ -1,0 +1,49 @@
+{
+ "experiment": "c2replay",
+ "run_id": "c2replay-20261004",
+ "git_commit": "b8b04a8bed8f995a0b748b8f38aab15af02d610c",
+ "git_dirty": false,
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "K": 4,
+ "n_val": 200,
+ "n_private": 5000,
+ "oracle_max_err": 5.53113110868253e-13,
+ "tolerance": 1e-06,
+ "max_abs_diff": 0.0,
+ "passed": true,
+ "diffs": [
+  {
+   "t": 0,
+   "V": 0.0,
+   "V2": 0.0,
+   "T": 0.0
+  },
+  {
+   "t": 1,
+   "V": 0.0,
+   "V2": 0.0,
+   "T": 0.0
+  },
+  {
+   "t": 2,
+   "V": 0.0,
+   "V2": 0.0,
+   "T": 0.0
+  },
+  {
+   "t": 3,
+   "V": 0.0,
+   "V2": 0.0,
+   "T": 0.0
+  },
+  {
+   "t": 4,
+   "V": 0.0,
+   "V2": 0.0,
+   "T": 0.0
+  }
+ ],
+ "container_seconds_per_proposal_mean": 10.595175800001016,
+ "finished_utc": "2026-10-04T05:29:42.400582+00:00",
+ "exit_reason": "completed"
+}

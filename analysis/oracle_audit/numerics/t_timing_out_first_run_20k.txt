@@ -1,0 +1,32 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/numerics/t_timing.py 20000  (first run: 20k rows; it then crashed in brute_row on a scipy brentq rtol, since fixed in common.py)
+Exit code 1
+pool-007 prod 20k rows 25.94 s; max err 5.551115123125783e-16 []
+
+  ref 20 rows 0.3 s
+
+Traceback (most recent call last):
+
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-audit\numerics\t_timing.py", line 19, in <module>
+
+    pb, info = brute_row(inst, Zr[i]); Pb.append(pb)
+
+               ^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-audit\numerics\common.py", line 216, in brute_row
+
+    bps = [float(x) for x in inst.thresholds] + rm.kinks(sub)
+
+                                                ^^^^^^^^^^^^^
+
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-audit\numerics\common.py", line 167, in kinks
+
+    out.append(optimize.brentq(fn, a, b, xtol=1e-15, rtol=4e-16, maxiter=500))
+
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  File "C:\Users\USER\bottomless\.venv\Lib\site-packages\scipy\optimize\_zeros_py.py", line 856, in brentq
+
+    raise ValueError(f"rtol too small ({rtol:g} < {_rtol:g})")
+
+ValueError: rtol too small (4e-16 < 8.88178e-16)

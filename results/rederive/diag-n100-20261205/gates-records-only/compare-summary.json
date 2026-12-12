@@ -1,0 +1,13 @@
+{
+ "tokens": 188,
+ "verdicts": {
+  "pass": 36,
+  "not computed": 152
+ },
+ "by_group": {
+  "gates": {
+   "pass": 36,
+   "not computed": 152
+  }
+ }
+}

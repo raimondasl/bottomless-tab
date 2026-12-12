@@ -1,0 +1,18 @@
+== F2_round_off_at_median: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000.0-1e-06-16]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000000000.0-1.0-16]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[10000000000.0-1.0-64]
+     FAILED tests/test_oracle_hardening.py::test_round_off_floor_covers_rows_at_the_prior_mean[100000000.0-1e-06-16]
+== G_cap_by_width: exit 0 (NOT CAUGHT); -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+== H_no_run_edges: exit 0 (NOT CAUGHT); ....                                                                     [100%]
+== EH_no_prior_walk_no_run_edges: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[gaussian-3000.0-2836.5057-6.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[gaussian-3000.0-2836.5057-4.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+== I_walk_max_not_rss: exit 0 (NOT CAUGHT); ....                                                                     [100%]
+== M_no_cell_pieces: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+     FAILED tests/test_oracle_hardening.py::test_prior_mode_between_kronrod_nodes_is_found[laplace-30000.0-30000.0-5.0]
+== J_nan_floor_not_flagged: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_huge_finite_feature_does_not_abort_the_batch
+     FAILED tests/test_oracle_hardening.py::test_huge_finite_feature_does_not_abort_the_batch
+== K_gaussian_rule_T_over_s: exit 1 (caught); FAILED tests/test_oracle_hardening.py::test_fast_path_bounds_the_children_together
+     FAILED tests/test_oracle_hardening.py::test_fast_path_bounds_the_children_together
+done

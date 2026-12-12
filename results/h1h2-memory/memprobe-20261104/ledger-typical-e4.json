@@ -1,0 +1,28 @@
+[
+ {
+  "phase": "start",
+  "t_s": 0.02,
+  "private_mib": 11.1,
+  "peak_private_mib": 11.1,
+  "ws_mib": 17.6,
+  "peak_ws_mib": 17.6
+ },
+ {
+  "phase": "imports",
+  "t_s": 4.2,
+  "private_mib": 75.2,
+  "peak_private_mib": 84.9,
+  "ws_mib": 97.7,
+  "peak_ws_mib": 104.3
+ },
+ {
+  "phase": "ledger_only",
+  "t_s": 4.52,
+  "private_mib": 134.9,
+  "peak_private_mib": 157.4,
+  "ws_mib": 156.6,
+  "peak_ws_mib": 179.1,
+  "ledger_entries": 13500,
+  "ledger_jsonl_mib": 12.2
+ }
+]

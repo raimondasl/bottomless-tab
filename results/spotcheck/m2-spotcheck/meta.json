@@ -1,0 +1,197 @@
+{
+ "approved_image": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "arm": "F1",
+ "command": "uv run python -m analysis.spotcheck run --prereg-version e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c --workers 3",
+ "config": "harness/configs/m2-f1-grid.json",
+ "config_sha256": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353",
+ "cost_usd": 0.0,
+ "disclosure": "D1",
+ "draw": 0,
+ "draw_cache_hash": "42555c09ce9e6f1dd8add86914c8aeb6ee501c93f3972acea88f7d0a019a6aa7",
+ "evaluator": "sandbox",
+ "exit_reason": "completed",
+ "experiment": "spotcheck",
+ "git_commit": "76784cadf46887d9f8688792a966aa8fc8481743",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "host_packages": {
+  "lightgbm": "4.7.0",
+  "numpy": "2.5.3",
+  "optuna": "5.0.0",
+  "pandas": null,
+  "python": "3.12.15",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1"
+ },
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "instances": [
+  {
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65",
+   "instance_id": "pool-000",
+   "status": "pass"
+  },
+  {
+   "card_hash": "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3",
+   "instance_id": "pool-002",
+   "status": "pass"
+  },
+  {
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39",
+   "instance_id": "pool-003",
+   "status": "pass"
+  },
+  {
+   "card_hash": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb",
+   "instance_id": "pool-004",
+   "status": "pass"
+  },
+  {
+   "card_hash": "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0",
+   "instance_id": "pool-006",
+   "status": "pass"
+  },
+  {
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a",
+   "instance_id": "pool-007",
+   "status": "pass"
+  },
+  {
+   "card_hash": "37cd9353638a968cf335e00c9ba664b9d1076508d216fbbccc273433f64fce5c",
+   "instance_id": "pool-008",
+   "status": "pass"
+  },
+  {
+   "card_hash": "a6ac9be3c7af495d2b9c9df69ca7ef2e261d251c5172be92556949cd1ee39fd0",
+   "instance_id": "pool-009",
+   "status": "pass"
+  },
+  {
+   "card_hash": "cc0719b61bcdba0117e850bb20697089e706dd09cb7e74e692d60683d066eb3f",
+   "instance_id": "pool-010",
+   "status": "pass"
+  },
+  {
+   "card_hash": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de",
+   "instance_id": "pool-013",
+   "status": "pass"
+  },
+  {
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+   "instance_id": "pool-029",
+   "status": "pass"
+  },
+  {
+   "card_hash": "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c",
+   "instance_id": "pool-035",
+   "status": "pass"
+  }
+ ],
+ "key_fingerprint": "840f0ad0f94bf49f",
+ "loop_settings": {
+  "K": 100,
+  "accept_precision": "full",
+  "epilogue": true,
+  "feedback_digits": 4,
+  "fit_seed_policy": "per_draw",
+  "full_scoring": "accepted_or_near_delta",
+  "history_window": {
+   "failed_lines_max": 10,
+   "failure_details_max": 5,
+   "valid": 10
+  },
+  "prefix_rows": 200000,
+  "shadow_R": 30
+ },
+ "loops": [
+  "main-pool-000-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-002-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-004-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-006-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-008-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-009-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-010-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-013-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+  "main-pool-035-d0-n2000-F1-D1-K100-luna-flex"
+ ],
+ "machine": {
+  "profile": "h285",
+  "time_factor": 0.292
+ },
+ "model_calls": 0,
+ "n_val": 2000,
+ "namespace": "main",
+ "outputs_sha256": {
+  "summary.md": "5f0916b974558665dc651843da84264442e0979d03a1b52ef3753f9365eb55ab"
+ },
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "proposer": {
+  "kind": "llm",
+  "label": "luna-flex",
+  "model": "gpt-6-luna",
+  "provider": "openai",
+  "reasoning_effort": "medium",
+  "tier": "flex"
+ },
+ "raw_log": "results/raw/spotcheck/m2-spotcheck",
+ "redteam": {
+  "redteam_git_commit": "15f65fc3ef91c58615f8ab197dcf1364ab8e7266",
+  "redteam_hash": "eae5b62f7931b46a6bf399094c40d391679ec75c81f3bb5bef78937d0d1b03a8",
+  "redteam_machine": "h285",
+  "redteam_run_id": "redteam-20261014-h285"
+ },
+ "rule": {
+  "checks": 24,
+  "false_alarm_probability": 0.0628,
+  "metric": "log_loss",
+  "se_multiple": 3.0
+ },
+ "run_id": "m2-spotcheck",
+ "sandbox_packages": {
+  "cloudpickle": "3.1.2",
+  "joblib": "1.6.0",
+  "lightgbm": "4.7.0",
+  "narwhals": "2.26.0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "python-dateutil": "2.9.0.post0",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "six": "1.17.0",
+  "threadpoolctl": "3.7.0",
+  "xgboost-cpu": "3.4.1"
+ },
+ "script": "analysis/spotcheck.py",
+ "script_sha256": "c56e40b3b40865a361caa5ada69b7cb7cfe9db2eaa3030d24c77eaed4899b992",
+ "script_sha256_basis": "the script's bytes with LF line endings (as git stores it)",
+ "settings": {
+  "K": 100,
+  "arm": "F1",
+  "config": "harness/configs/m2-f1-grid.json",
+  "disclosure": "D1",
+  "draw": 0,
+  "machine": "h285",
+  "n_val": 2000,
+  "namespace": "main",
+  "proposer_kinds": [
+   "llm"
+  ],
+  "proposer_label": "luna-flex",
+  "proposer_models": [
+   "gpt-6-luna"
+  ],
+  "run_ids": [
+   "m2-f1-grid"
+  ],
+  "se_multiple": 3.0
+ },
+ "settings_sha256": "15b63af2b54f343e9f993367b5693da9d73a5c47d6d44b54806977241f6d24e7",
+ "source_runs": [
+  "m2-f1-grid"
+ ],
+ "tokens": 0,
+ "values": "results/raw/spotcheck/m2-spotcheck/values.json (held, gitignored)",
+ "values_sha256": "9aba964ab9805a627c85eafca700cf8076c04ad974d7e9cf074d2e9bbd15af12"
+}

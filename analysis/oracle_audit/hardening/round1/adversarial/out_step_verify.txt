@@ -1,0 +1,9 @@
+laplace a=0.5 r=0.0 b=80 c=0.4200 (child sd/max slope = 0.05):
+   production P=[0.17311358 0.74152953 0.08535689] err=3.6e-12 warnings=0 | GL truth [0.17307769 0.74158313 0.08533919] (GL res 2e-16) | |dP|=5.36e-05
+   ref P=[0.17307769 0.74158313 0.08533919] rel_err=2e-14 |ref-GL|=1.1e-16; checked_class_probs ACCEPTS (err_max 3.6e-12); production panels=512: |dP|=7.5e-12 err=3.5e-08
+laplace a=0.99 r=4.0 b=1e+06 c=0.3000 (child sd/max slope = 2.02e-06):
+   production P=[0.0079245  0.78710766 0.20496783] err=1.1e-16 warnings=0 | GL truth [0.00793705 0.78677063 0.20529232] (GL res 0e+00) | |dP|=3.37e-04
+   ref P=[0.00793709 0.78676958 0.20529333] rel_err=1e-14 |ref-GL|=1.0e-06; checked_class_probs ACCEPTS (err_max 1.1e-16); production panels=512: |dP|=8.2e-06 err=1.6e-04
+gaussian a=0.99 r=1.0 b=1e+06 c=0.4000 (child sd/max slope = 2.02e-06):
+   production P=[0.13239302 0.70150573 0.16610124] err=6.3e-33 warnings=0 | GL truth [0.13240901 0.70146969 0.1661213 ] (GL res 0e+00) | |dP|=3.60e-05
+   ref P=[0.13240922 0.70146923 0.16612156] rel_err=3e-14 |ref-GL|=4.7e-07; checked_class_probs ACCEPTS (err_max 6.3e-33); production panels=512: |dP|=7.3e-06 err=1.2e-05

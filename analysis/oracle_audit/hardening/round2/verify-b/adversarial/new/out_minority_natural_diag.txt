@@ -1,0 +1,4 @@
+kappa=50.0 W0=3e+10 W1=4.5e+12 z1=0.3137: lo,hi=(-9.000,9.000) m=-1.84 flagged(resolve)=False dead=False refined edges=25 zone edges=42 zone flag=False err=3.34e-07 cdf=0.993693454441 truth=0.993693441554
+kappa=60.0 W0=1e+11 W1=3.0e+13 z1=0.7071: lo,hi=(-9.000,9.000) m=-1.86 flagged(resolve)=False dead=False refined edges=25 zone edges=42 zone flag=False err=1.14e-06 cdf=0.997411023704 truth=0.997410705495
+kappa=50.0 W0=3e+11 W1=3.0e+14 z1=1.2345: lo,hi=(-9.000,9.000) m=-1.84 flagged(resolve)=True dead=False refined edges=56 zone edges=42 zone flag=False err=inf cdf=0.999556049952 truth=0.999533483049
+# exit=0 wall=2s

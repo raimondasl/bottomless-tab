@@ -1,0 +1,132 @@
+{
+ "counts_by_status": {
+  "diag-20261021b": {
+   "v10": {
+    "valid": 50,
+    "failed": 14,
+    "api_error": 0
+   },
+   "v11": {
+    "valid": 47,
+    "failed": 17,
+    "api_error": 0
+   },
+   "v11l": {
+    "valid": 6,
+    "failed": 2,
+    "api_error": 0
+   },
+   "v12": {
+    "valid": 58,
+    "failed": 6,
+    "api_error": 0
+   },
+   "v3": {
+    "valid": 45,
+    "failed": 19,
+    "api_error": 0
+   },
+   "v5": {
+    "valid": 28,
+    "failed": 36,
+    "api_error": 0
+   },
+   "v7": {
+    "valid": 37,
+    "failed": 26,
+    "api_error": 1
+   },
+   "v8": {
+    "valid": 57,
+    "failed": 7,
+    "api_error": 0
+   }
+  },
+  "diag-20261008h": {
+   "v9s": {
+    "valid": 16,
+    "failed": 24,
+    "api_error": 0
+   }
+  },
+  "diag-20261007": {
+   "v0": {
+    "valid": 11,
+    "failed": 29,
+    "api_error": 0
+   },
+   "v1": {
+    "valid": 17,
+    "failed": 23,
+    "api_error": 0
+   },
+   "v2": {
+    "valid": 13,
+    "failed": 27,
+    "api_error": 0
+   },
+   "v3": {
+    "valid": 13,
+    "failed": 27,
+    "api_error": 0
+   },
+   "v4": {
+    "valid": 17,
+    "failed": 3,
+    "api_error": 0
+   },
+   "v4s": {
+    "valid": 16,
+    "failed": 4,
+    "api_error": 0
+   },
+   "v5": {
+    "valid": 9,
+    "failed": 31,
+    "api_error": 0
+   },
+   "v5s": {
+    "valid": 26,
+    "failed": 14,
+    "api_error": 0
+   },
+   "v6": {
+    "valid": 6,
+    "failed": 8,
+    "api_error": 0
+   },
+   "v7": {
+    "valid": 14,
+    "failed": 26,
+    "api_error": 0
+   },
+   "v7s": {
+    "valid": 28,
+    "failed": 12,
+    "api_error": 0
+   },
+   "v8": {
+    "valid": 27,
+    "failed": 13,
+    "api_error": 0
+   },
+   "v8s": {
+    "valid": 34,
+    "failed": 6,
+    "api_error": 0
+   }
+  }
+ },
+ "d6": {
+  "run": "diag-20261021b",
+  "variant": "v12",
+  "comparator": "v10",
+  "b": 5,
+  "c": 13,
+  "shared_prompts": 64
+ },
+ "api_error_units": {
+  "diag-20261007/v8s": 0,
+  "diag-20261008h/v9s": 0
+ }
+}

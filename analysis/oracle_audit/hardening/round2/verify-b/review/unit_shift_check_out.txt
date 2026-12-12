@@ -1,0 +1,30 @@
+row 8: P0 0.3896048500834 err 4.91e-12
+   truth(exact offset) 0.3895981692490 / 0.3895981692490 (8 vs 16 panels)  |dP| 6.68e-06
+   oracle-model truth (rounded offset) 0.3896048500834  |dP| 3.89e-16
+   z* -0.002821 transition shift -1.77e-07 xc +0.0707
+   quantile nodes [np.float64(-1.651498662944745), np.float64(2.320740887897426)]  sech^2 there [np.float64(0.0), np.float64(0.0)]  dens 47.7
+row 0: P0 0.9962676252093 err 8.33e-06
+   truth(exact offset) 0.9962680389306 / 0.9962680389306 (8 vs 16 panels)  |dP| 4.14e-07
+   oracle-model truth (rounded offset) 0.9962676252093  |dP| 0.00e+00
+   z* +0.011230 transition shift +5.55e-07 xc -0.9327
+   quantile nodes [np.float64(-2.5706249999999993), np.float64(-0.007084971777591826)]  sech^2 there [np.float64(0.0), np.float64(0.09754387103324824)]  dens 0.815
+row 0: P0 0.9996254438468 err 8.26e-13
+   truth(exact offset) 0.9996254855140 / 0.9996254855140 (8 vs 16 panels)  |dP| 4.17e-08
+   oracle-model truth (rounded offset) 0.9996254438468  |dP| 1.11e-16
+   z* +0.001123 transition shift +5.55e-08 xc -0.9327
+   quantile nodes [np.float64(-2.5706249999999993), np.float64(-0.012070966320085329)]  sech^2 there [np.float64(0.0), np.float64(1.3864021042309105e-11)]  dens 0.818
+row 1: P0 0.9993122216080 err 1.33e-13
+   truth(exact offset) 0.9993121906847 / 0.9993121906847 (8 vs 16 panels)  |dP| 3.09e-08
+   oracle-model truth (rounded offset) 0.9993122216080  |dP| 5.55e-16
+   z* +0.001975 transition shift -4.21e-08 xc -1.1775
+   quantile nodes [np.float64(-2.5757370180861368), np.float64(-0.01181488386709434)]  sech^2 there [np.float64(0.0), np.float64(4.2095216201687435e-12)]  dens 0.797
+row 3: P0 0.9993140217700 err 4.60e-13
+   truth(exact offset) 0.9993139794031 / 0.9993139794031 (8 vs 16 panels)  |dP| 4.24e-08
+   oracle-model truth (rounded offset) 0.9993140217700  |dP| 2.22e-16
+   z* +0.001149 transition shift -4.21e-08 xc -0.7941
+   quantile nodes [np.float64(-2.5695607031939436), np.float64(-0.01151775651213611)]  sech^2 there [np.float64(0.0), np.float64(3.980327178965126e-11)]  dens 1.01
+row 7: P0 0.9996065776374 err 3.87e-14
+   truth(exact offset) 0.9996066136226 / 0.9996066136226 (8 vs 16 panels)  |dP| 3.60e-08
+   oracle-model truth (rounded offset) 0.9996065776374  |dP| 3.33e-16
+   z* +0.001538 transition shift +5.55e-08 xc -1.1670
+   quantile nodes [np.float64(-2.593122179230498), np.float64(-0.012050168067830713)]  sech^2 there [np.float64(0.0), np.float64(6.3016258877723885e-12)]  dens 0.798

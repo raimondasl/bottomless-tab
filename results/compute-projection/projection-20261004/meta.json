@@ -1,0 +1,460 @@
+{
+ "experiment": "compute-projection",
+ "run_id": "projection-20261004",
+ "timing_runs": [
+  "timing-20261003",
+  "timing-20261004-solo",
+  "timing-20261004-sbx3-a",
+  "timing-20261004-sbx3-b",
+  "timing-20261004-sbx3-c",
+  "timing-20261004-bytecode3-a",
+  "timing-20261004-bytecode3-b",
+  "timing-20261004-bytecode3-c",
+  "timing-20261004-tpe"
+ ],
+ "git_commit": "6b1f71ba1735b7103ed2125441ae86a7f4346b3e",
+ "git_dirty": false,
+ "sha256": {
+  "analysis/compute_items.json": "18465d4fe7a832229bddce5581e1ace88d4e55dedc9820f0e05d435eab6a5fce",
+  "analysis/compute_projection.py": "f935d10ddcd2e3029d75cbec874fee6eff9efd03bfe6a411658658f3191e25fb"
+ },
+ "unit_costs": {
+  "cards": [
+   "pool-000",
+   "pool-003",
+   "pool-007",
+   "pool-029"
+  ],
+  "features": {
+   "pool-000": 17,
+   "pool-002": 18,
+   "pool-003": 16,
+   "pool-004": 17,
+   "pool-006": 19,
+   "pool-007": 23,
+   "pool-008": 20,
+   "pool-009": 19,
+   "pool-010": 20,
+   "pool-013": 13,
+   "pool-029": 23,
+   "pool-035": 24
+  },
+  "mixes": {
+   "mixed": {
+    "fit": 5.348940662500354,
+    "predict": {
+     "at_lo": 1.32081137500154,
+     "slope": 1.3997374965277533e-05
+    }
+   },
+   "boosting": {
+    "fit": 0.851982100000896,
+    "predict": {
+     "at_lo": 2.4491789750027237,
+     "slope": 2.3947541666663406e-05
+    }
+   },
+   "starter": {
+    "fit": 0.0321933999985049,
+    "predict": {
+     "at_lo": 0.05834952499935753,
+     "slope": 5.826778055577759e-07
+    }
+   },
+   "heavy": {
+    "fit": 12.40354600000137,
+    "predict": {
+     "at_lo": 5.549477400010801,
+     "slope": 7.215086688887418e-05
+    }
+   }
+  },
+  "score": {
+   "at_lo": 0.06500290000985842,
+   "slope": 4.96408972212521e-07
+  },
+  "oracle_per_row": 0.0010872336375000304,
+  "oracle_per_row_by_card": {
+   "pool-000": 0.00026124683700007155,
+   "pool-003": 0.0005692381279999972,
+   "pool-007": 0.0021455618140001024,
+   "pool-029": 0.0013728877709999507
+  },
+  "container_train": 18.16430271666759,
+  "container_predict": 17.544758955554414,
+  "container": 17.854530836111003,
+  "container_io_per_row": 3.1255189727685322e-06,
+  "container_io_scale": 1.1225490196078431,
+  "sandbox_runs": [
+   "timing-20261004-sbx3-a",
+   "timing-20261004-sbx3-b",
+   "timing-20261004-sbx3-c"
+  ],
+  "sandbox_inner": {
+   "starter_logistic|sandbox_train": 0.08366666666666667,
+   "starter_logistic|sandbox_predict_100000": 0.16933333333333334,
+   "starter_logistic|sandbox_predict_1000000": 1.407333333333333,
+   "lgbm_default|sandbox_train": 0.706,
+   "lgbm_default|sandbox_predict_100000": 2.345,
+   "lgbm_default|sandbox_predict_1000000": 21.16433333333333
+  },
+  "bytecode_saving_per_container": 9.781055262035247,
+  "bytecode_source": "3 concurrent workers, whole containers",
+  "bytecode_runs": [
+   "timing-20261004-bytecode3-a",
+   "timing-20261004-bytecode3-b",
+   "timing-20261004-bytecode3-c"
+  ],
+  "imports": {
+   "bottomless-sandbox:dev|container_start": 0.9314249999879394,
+   "bottomless-sandbox:bytecode-test|container_start": 0.8849617000087164,
+   "bottomless-sandbox:dev|container_numpy": 2.274476799997501,
+   "bottomless-sandbox:bytecode-test|container_numpy": 1.9207530000130646,
+   "bottomless-sandbox:dev|container_sklearn": 8.083920400007628,
+   "bottomless-sandbox:bytecode-test|container_sklearn": 4.2507366000063485,
+   "bottomless-sandbox:dev|container_lightgbm": 7.595983199993498,
+   "bottomless-sandbox:bytecode-test|container_lightgbm": 4.000761100003729
+  },
+  "tpe_trial_by_recipe": {
+   "mlp": 1.9719943416663834,
+   "logistic": 0.027363200000157423,
+   "power_logistic": 0.755668191666094,
+   "extratrees": 3.877846600000339,
+   "transform_spline_pairs": 0.5209939249992507,
+   "poly2_logistic": 0.17214123333299844,
+   "lightgbm": 2.3348016166661787,
+   "spline_logistic": 0.2688210083336647,
+   "transform_poly2": 0.43834587499926175,
+   "stack": 6.142228500000783
+  },
+  "tpe_trial": 1.1519973324071477,
+  "host_main_card0": {
+   "starter_logistic|fit_3000": 0.022231899987673387,
+   "starter_logistic|predict_100000": 0.04875770000217017,
+   "starter_logistic|predict_1000000": 0.45707089999632444,
+   "lgbm_default|fit_3000": 0.556919900001958,
+   "lgbm_default|predict_100000": 2.10888729999715,
+   "lgbm_default|predict_1000000": 21.410218800010625,
+   "mlp_default|fit_3000": 14.77238569999463,
+   "mlp_default|predict_100000": 0.1977409999963129,
+   "mlp_default|predict_1000000": 2.461160699996981,
+   "ref|fit_3000": 0.31189440000161994,
+   "ref|predict_100000": 1.5271620999992592,
+   "ref|predict_1000000": 15.579803900007391
+  },
+  "host_solo_card0": {
+   "oracle|oracle_100000": 18.088690000004135,
+   "starter_logistic|fit_3000": 0.014136900004814379,
+   "starter_logistic|predict_100000": 0.031740399994305335,
+   "starter_logistic|predict_1000000": 0.30410850000043865,
+   "scorer|score_100000": 0.03907220000110101,
+   "scorer|score_1000000": 0.31865279999328777,
+   "lgbm_default|fit_3000": 0.39146630000323057,
+   "lgbm_default|predict_100000": 1.3864761000004364,
+   "lgbm_default|predict_1000000": 13.886644800004433,
+   "mlp_default|fit_3000": 11.967429500000435,
+   "mlp_default|predict_100000": 0.14290449999680277,
+   "mlp_default|predict_1000000": 1.3940659999934724,
+   "ref|fit_3000": 0.39751399999659043,
+   "ref|predict_100000": 1.080417100005434,
+   "ref|predict_1000000": 9.347687900008168
+  }
+ },
+ "totals": {
+  "Oct 5-18": [
+   98.12048882589207,
+   1062.3176682852215
+  ],
+  "Oct 19-Nov 1": [
+   1535.77387323031,
+   11096.576639330791
+  ],
+  "pre-M2": [
+   43.14624741581361,
+   382.0042200661338
+  ],
+  "all": [
+   1633.8943620562025,
+   12158.894307616016
+  ],
+  "M1": [
+   50.764027674032114,
+   398.1895785337722
+  ],
+  "M1 incl. its share of spanning items": [
+   54.97424141007846,
+   680.3134482190876
+  ],
+  "M1+M2": [
+   96.83650099237103,
+   3149.010545393292
+  ],
+  "M2": [
+   1443.1475859739853,
+   8229.689963622815
+  ]
+ },
+ "sensitivities": {
+  "heavy model (stack recipe) for every LLM-written model": {
+   "Oct 5-18": [
+    142.7513062852136,
+    1417.090363615164
+   ],
+   "Oct 19-Nov 1": [
+    2475.3456016382656,
+    14193.056613117491
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    2618.096907923479,
+    15610.146976732656
+   ],
+   "M1": [
+    95.39230381534765,
+    680.848121500929
+   ],
+   "M1 incl. its share of spanning items": [
+    99.60505886940001,
+    1035.0861435490303
+   ],
+   "M1+M2": [
+    99.3877047618534,
+    3551.6089721605917
+   ],
+   "M2": [
+    2380.1706519304644,
+    10995.685663005002
+   ]
+  },
+  "boosting model (LightGBM default) for every LLM-written model": {
+   "Oct 5-18": [
+    101.23875141340783,
+    1092.9690903058997
+   ],
+   "Oct 19-Nov 1": [
+    1437.979340636048,
+    10786.04956632768
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    1539.218092049456,
+    11879.018656633581
+   ],
+   "M1": [
+    53.83682386790949,
+    423.8400922334646
+   ],
+   "M1 incl. its share of spanning items": [
+    58.09250399759421,
+    710.9648702397654
+   ],
+   "M1+M2": [
+    98.79628980695455,
+    3180.107425194581
+   ],
+   "M2": [
+    1343.438730958778,
+    7893.066919139398
+   ]
+  },
+  "F1-labelled proposals scored on the prefix (85%)": {
+   "Oct 5-18": [
+    89.13464434166018,
+    997.0059193854356
+   ],
+   "Oct 19-Nov 1": [
+    1400.986205966832,
+    10846.902180033836
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    1490.1208503084924,
+    11843.908099419272
+   ],
+   "M1": [
+    41.77818318980023,
+    344.29519571114747
+   ],
+   "M1 incl. its share of spanning items": [
+    45.98839692584658,
+    615.0016993193018
+   ],
+   "M1+M2": [
+    96.83650099237103,
+    3116.527216796376
+   ],
+   "M2": [
+    1308.3599187105074,
+    8001.081466845614
+   ]
+  },
+  "bytecode-compiled sandbox image": {
+   "Oct 5-18": [
+    81.41729381220105,
+    883.9069519618607
+   ],
+   "Oct 19-Nov 1": [
+    1005.8247574880313,
+    7247.263454451387
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    1087.2420513002326,
+    8131.170406413248
+   ],
+   "M1": [
+    33.91887694497141,
+    252.6637779934578
+   ],
+   "M1 incl. its share of spanning items": [
+    38.271046396387426,
+    501.9027318957268
+   ],
+   "M1+M2": [
+    101.03148691586614,
+    2872.3050354222732
+   ],
+   "M2": [
+    909.1454400235813,
+    4624.197372931382
+   ]
+  },
+  "bytecode image, heavy model": {
+   "Oct 5-18": [
+    126.04811127152259,
+    1238.6796472918031
+   ],
+   "Oct 19-Nov 1": [
+    1945.396485895987,
+    10343.743428238087
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    2071.444597167509,
+    11582.423075529892
+   ],
+   "M1": [
+    78.54715308628695,
+    535.3223209606145
+   ],
+   "M1 incl. its share of spanning items": [
+    82.90186385570898,
+    856.6754272256694
+   ],
+   "M1+M2": [
+    103.58269068534854,
+    3274.9034621895735
+   ],
+   "M2": [
+    1846.1685059800604,
+    7390.193072313568
+   ]
+  },
+  "bytecode image, boosting model": {
+   "Oct 5-18": [
+    84.53555639971678,
+    914.5583739825387
+   ],
+   "Oct 19-Nov 1": [
+    908.0302248937688,
+    6936.736381448276
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    992.5657812934855,
+    7851.294755430816
+   ],
+   "M1": [
+    36.99167313884878,
+    278.31429169315015
+   ],
+   "M1 incl. its share of spanning items": [
+    41.38930898390317,
+    532.5541539164046
+   ],
+   "M1+M2": [
+    102.99127573044966,
+    2903.4019152235637
+   ],
+   "M2": [
+    809.4365850083736,
+    4287.574328447967
+   ]
+  },
+  "bytecode image, F1-labelled proposals on the prefix": {
+   "Oct 5-18": [
+    72.43144932796918,
+    818.5952030620747
+   ],
+   "Oct 19-Nov 1": [
+    871.0370902245531,
+    6997.58899515443
+   ],
+   "pre-M2": [
+    43.14624741581361,
+    382.0042200661338
+   ],
+   "all": [
+    943.4685395525223,
+    7816.184198216506
+   ],
+   "M1": [
+    24.933032460739533,
+    198.769395170833
+   ],
+   "M1 incl. its share of spanning items": [
+    29.285201912155543,
+    436.59098299594086
+   ],
+   "M1+M2": [
+    101.03148691586614,
+    2839.8217068253575
+   ],
+   "M2": [
+    774.3577727601031,
+    4395.588876154182
+   ]
+  }
+ },
+ "left_out": {
+  "3-class tasks added rather than swapped in (+3/12 of the per-instance M2 grid items and the M2 part of the spanning items)": [
+   383.8946235233057,
+   2765.6325337674643
+  ],
+  "near-delta rescoring also re-predicts the parent on the full set (up to 2x; caching parent predictions avoids it)": [
+   0.0,
+   885.4338264511916
+  ],
+  "the oracle recomputed in every runner session (no P cache), at most 2,500 sessions": [
+   0.0,
+   755.0233593750211
+  ]
+ },
+ "capacity": {
+  "before M1 (Oct 5-9)": 360,
+  "M1 (Oct 10-16)": 504,
+  "PREREG (Oct 17-18)": 144,
+  "M2 (Oct 19-Nov 1)": 1008
+ },
+ "workers": 3,
+ "finished_utc": "2026-10-04T05:05:34.599812+00:00",
+ "exit_reason": "completed"
+}

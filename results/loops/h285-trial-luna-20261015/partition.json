@@ -1,0 +1,12 @@
+{
+ "config_sha256": "fa29d931f20fa362784e9fbf9a322c491bdaf9d1a4245a23d376971d1b4e7ca6",
+ "loops": [
+  "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex",
+  "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex",
+  "pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex"
+ ],
+ "evaluator": "sandbox",
+ "created_utc": "2026-10-15T02:08:48.032741+00:00",
+ "git_commit": "ad14e1c2475e85d9f560910ea44f4d3f1d6d7342"
+}

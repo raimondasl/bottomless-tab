@@ -1,0 +1,34 @@
+{
+ "card": "instances/pool-009.json",
+ "n_train": 200000,
+ "n_test": 200000,
+ "hgb_iters": 734,
+ "fit_s": 86.3,
+ "log_loss": {
+  "model_sampled": 0.24218668578836755,
+  "bayes_sampled": 0.2259455942816018,
+  "diff": 0.01624109150676576,
+  "se": 0.0003851600681823838,
+  "z": 42.16712179798234,
+  "beats_bayes_at_3se": false,
+  "exact_excess_risk": 0.01616411590428373
+ },
+ "error": {
+  "model_sampled": 0.106655,
+  "bayes_sampled": 0.09769,
+  "diff": 0.008965,
+  "se": 0.000449359715034367,
+  "z": 19.950609055630096,
+  "beats_bayes_at_3se": false,
+  "exact_excess_risk": 0.008328710975177595
+ },
+ "brier": {
+  "model_sampled": 0.15093498719123766,
+  "bayes_sampled": 0.1403905071117506,
+  "diff": 0.010544480079487058,
+  "se": 0.000282800647359652,
+  "z": 37.28591210074956,
+  "beats_bayes_at_3se": false,
+  "exact_excess_risk": 0.010487704155235453
+ }
+}

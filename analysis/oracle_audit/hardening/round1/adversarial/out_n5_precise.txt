@@ -1,0 +1,8 @@
+z16=10000 mu-thr=1500 lik sd=2.1e-04: P0=0.0476933310762 err=1.2e-11 warn=0 | precise P0=0.0476933310730 (res 5e-16) naive=0.0476933310865 (|naive-precise|=1.4e-11) | |dP| vs precise=3.2e-12 (within err)
+z16=100000 mu-thr=1500 lik sd=2.1e-05: P0=0.4337729195910 err=3.5e-11 warn=0 | precise P0=0.4337729195774 (res 2e-15) naive=0.4337729192653 (|naive-precise|=3.1e-10) | |dP| vs precise=1.4e-11 (within err)
+z16=100000 mu-thr=5000 lik sd=2.1e-05: P0=0.2891963640898 err=1.4e-10 warn=0 | precise P0=0.2891963639616 (res 2e-15) naive=0.2891963629884 (|naive-precise|=9.7e-10) | |dP| vs precise=1.3e-10 (within err)
+z16=1e+06 mu-thr=1500 lik sd=2.1e-06: P0=0.4933468360753 err=4.2e-11 warn=0 | precise P0=0.4933468361004 (res 1e-14) naive=0.4933468360405 (|naive-precise|=6.0e-11) | |dP| vs precise=2.5e-11 (within err)
+z16=1e+06 mu-thr=20000 lik sd=2.1e-06: P0=0.4120514403882 err=8.6e-09 warn=0 | precise P0=0.4120514410803 (res 2e-14) naive=0.4120514532523 (|naive-precise|=1.2e-08) | |dP| vs precise=6.9e-10 (within err)
+z16=1e+06 mu-thr=-20000 lik sd=2.1e-06: P0=0.5879422829045 err=2.6e-09 warn=0 | precise P0=0.5879422872872 (res 6e-15) naive=0.5879422799948 (|naive-precise|=7.3e-09) | |dP| vs precise=4.4e-09 (ABOVE err)
+z16=1e+06 mu-thr=100000 lik sd=2.1e-06: RAISED RuntimeError: posterior mass beyond the window not certified after 12 doub | precise P0=0.1332146596087 (res 1e-14) naive=0.1332147426187 (|naive-precise|=8.3e-08) | 
+z16=1e+07 mu-thr=100000 lik sd=2.1e-07: RAISED RuntimeError: posterior mass beyond the window not certified after 12 doub | precise P0=0.4557556831822 (res 2e-14) naive=0.4557562649114 (|naive-precise|=5.8e-07) | 

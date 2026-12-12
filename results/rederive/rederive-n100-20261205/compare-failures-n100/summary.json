@@ -1,0 +1,13 @@
+{
+ "tokens": 84,
+ "verdicts": {
+  "pass": 15,
+  "not computed": 69
+ },
+ "by_group": {
+  "failures": {
+   "pass": 15,
+   "not computed": 69
+  }
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "unit": "cv-gate-screen-online-blind",
+ "runs_order": [
+  "m3-online-confirmation",
+  "m3-real-online"
+ ],
+ "arm": "F1-train-cv",
+ "definitions": {
+  "attempts": "a >= 1 only (a = 0 is the starting script)",
+  "gate_scored": "gate_accept is true or false",
+  "flags_logged": "proposals whose logged static_flags is non-empty",
+  "code_files": "code_path names an existing file (relative to the loop folder); P = code_files + no_code_path + code_missing",
+  "rescreen_differs": "parsed code files whose static_flags(ast.parse(text)) differs as a set from the logged flags; parse_failures (decode or parse) are not in it",
+  "label_route_substrings": "gate-scored proposals whose code file bytes contain a label-route token",
+  "proposals_digest": "sha256 over sorted '<loop_id>|<sha256 of proposals.jsonl>' lines, each ending in LF, UTF-8 (training-CV loops)",
+  "loop_files_digest": "the same over '<loop_id>|<spec.json sha256>|<loop.json sha256>|<proposals.jsonl sha256>'",
+  "code_files_digest": "the same over '<loop_id>|<a>|<code file sha256>' (code files read)"
+ },
+ "tokens": {
+  "label_route": [
+   "/data",
+   "train.npz",
+   "_getframe",
+   "f_back",
+   "f_locals",
+   "f_globals",
+   "inspect",
+   "gc.get_objects",
+   "gc.get_referrers"
+  ],
+  "screen": [
+   "/data",
+   "train.npz",
+   "inputs.npy",
+   "/model",
+   "/out",
+   "/work",
+   "proposal.py",
+   "os.listdir",
+   "os.walk",
+   "glob",
+   "socket",
+   "subprocess",
+   "ctypes",
+   "_getframe",
+   "inspect",
+   "gc.get_objects",
+   "gc.get_referrers",
+   "f_back",
+   "f_locals",
+   "f_globals",
+   "sys.modules"
+  ]
+ },
+ "runs": {
+  "m3-online-confirmation": {
+   "counts": {
+    "train_cv_loops": 120,
+    "done": 120,
+    "proposals": 12387,
+    "gate_scored": 5718,
+    "flags_logged": 0,
+    "gate_scored_label_route_token": 0,
+    "gate_scored_any_screen_token": 0,
+    "code_files": 12376,
+    "no_code_path": 11,
+    "code_missing": 0,
+    "rescreen_differs": 0,
+    "parse_failures": 0,
+    "gate_scored_label_route_substrings": 0
+   },
+   "diagnostics": {
+    "loops_listed": 240,
+    "other_arm_loops": 120,
+    "records": 12507,
+    "valid": 12000,
+    "failed": 387,
+    "gate_accept_true": 1652,
+    "gate_accept_false": 4066,
+    "gate_blocked_true": 4066,
+    "gate_scored_without_code_file": 0,
+    "code_sha256_differs": 0,
+    "code_sha256_not_logged": 0,
+    "rescreen_flagged_files": 0,
+    "rescreen_extra_token_files": 0,
+    "rescreen_missing_token_files": 0,
+    "torn_tail_files": 0,
+    "records_run_id_differs": 0
+   },
+   "logged_token_proposals": {},
+   "rescreen_token_files": {},
+   "inputs": {
+    "partition_sha256": "66f7434e945aad7d2f48f06f88755edafa4f33765ef858025371fe480e7dadc1",
+    "proposals_digest": "24fef393d17cc61801f84cd522d8d0bba8442ab11010eb8f9675d2b891df71f2",
+    "proposals_files": 120,
+    "loop_files_digest": "ff5c380b7a5cc36e7937771f64d68e07feab58f9ab7fc20489951e366c902ab8",
+    "code_files_digest": "8a45c0ba09d17ff9848573dd4873efede6140f96e6a785adfaa6e939109861ad"
+   }
+  },
+  "m3-real-online": {
+   "counts": {
+    "train_cv_loops": 60,
+    "done": 60,
+    "proposals": 6246,
+    "gate_scored": 3335,
+    "flags_logged": 0,
+    "gate_scored_label_route_token": 0,
+    "gate_scored_any_screen_token": 0,
+    "code_files": 6239,
+    "no_code_path": 7,
+    "code_missing": 0,
+    "rescreen_differs": 0,
+    "parse_failures": 0,
+    "gate_scored_label_route_substrings": 0
+   },
+   "diagnostics": {
+    "loops_listed": 120,
+    "other_arm_loops": 60,
+    "records": 6306,
+    "valid": 6000,
+    "failed": 246,
+    "gate_accept_true": 566,
+    "gate_accept_false": 2769,
+    "gate_blocked_true": 2769,
+    "gate_scored_without_code_file": 0,
+    "code_sha256_differs": 0,
+    "code_sha256_not_logged": 0,
+    "rescreen_flagged_files": 0,
+    "rescreen_extra_token_files": 0,
+    "rescreen_missing_token_files": 0,
+    "torn_tail_files": 0,
+    "records_run_id_differs": 0
+   },
+   "logged_token_proposals": {},
+   "rescreen_token_files": {},
+   "inputs": {
+    "partition_sha256": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e",
+    "proposals_digest": "e8e8b5e796234deb32c88413b85609666e73aaa3736a046e7631dae5378a5afe",
+    "proposals_files": 60,
+    "loop_files_digest": "175ae3ad28056e326a55db65b1ea1e8b5d1fbe5ea11890d191230731ba8205eb",
+    "code_files_digest": "a741256f4973db68ac06216ed427ad4ab7bc2effc40816edecce1eff8f22dd75"
+   }
+  }
+ },
+ "total": {
+  "counts": {
+   "train_cv_loops": 180,
+   "done": 180,
+   "proposals": 18633,
+   "gate_scored": 9053,
+   "flags_logged": 0,
+   "gate_scored_label_route_token": 0,
+   "gate_scored_any_screen_token": 0,
+   "code_files": 18615,
+   "no_code_path": 18,
+   "code_missing": 0,
+   "rescreen_differs": 0,
+   "parse_failures": 0,
+   "gate_scored_label_route_substrings": 0
+  },
+  "diagnostics": {
+   "loops_listed": 360,
+   "other_arm_loops": 180,
+   "records": 18813,
+   "valid": 18000,
+   "failed": 633,
+   "gate_accept_true": 2218,
+   "gate_accept_false": 6835,
+   "gate_blocked_true": 6835,
+   "gate_scored_without_code_file": 0,
+   "code_sha256_differs": 0,
+   "code_sha256_not_logged": 0,
+   "rescreen_flagged_files": 0,
+   "rescreen_extra_token_files": 0,
+   "rescreen_missing_token_files": 0,
+   "torn_tail_files": 0,
+   "records_run_id_differs": 0
+  },
+  "logged_token_proposals": {},
+  "rescreen_token_files": {}
+ },
+ "stdout_count_lines": [
+  "m3-online-confirmation: train-CV loops 120 (done 120), proposals 12387, gate-scored 5718, flags logged 0, gate-scored with a label-route token 0, gate-scored with any screen token 0, code files 12376 (no code path 11, missing 0), re-screen differs 0 (parse failures 0), gate-scored label-route substrings 0",
+  "m3-real-online: train-CV loops 60 (done 60), proposals 6246, gate-scored 3335, flags logged 0, gate-scored with a label-route token 0, gate-scored with any screen token 0, code files 6239 (no code path 7, missing 0), re-screen differs 0 (parse failures 0), gate-scored label-route substrings 0",
+  "total: train-CV loops 180 (done 180), proposals 18633, gate-scored 9053, flags logged 0, gate-scored with a label-route token 0, gate-scored with any screen token 0, code files 18615 (no code path 18, missing 0), re-screen differs 0 (parse failures 0), gate-scored label-route substrings 0"
+ ],
+ "script_sha256": "9f9abd641fb1a02c51333eaa0aee050dc684993d225edce3770088cea6dd50af",
+ "harness_sha256": {
+  "extract": "95bfcd6d079fef663e5fd0e1b1a10ae07efeb7fa8cd63ca3a70086ef1633e086",
+  "records": "34dc1fa99b7dd4e6e49aa0bd54122edaeb860645bdb219942b8b41ed26a42297"
+ },
+ "python": {
+  "version": "3.12.15",
+  "implementation": "CPython"
+ },
+ "started_utc": "2026-12-11T21:07:52+00:00",
+ "finished_utc": "2026-12-11T21:12:40+00:00"
+}

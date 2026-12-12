@@ -1,0 +1,2 @@
+# Frontier pilot, loop 1 of 2 (one at a time, design §7.3)
+pilot-pool-000-d0-n200-F1-D1-K100-sol-flex

@@ -1,0 +1,46 @@
+id,milestone,count_low,count_high,explicit_in_plan,excluded,hours_low,hours_high
+pre-m2-oracle-main-private,pre-M2,12,12,True,,3.62,3.62
+m1-oracle-pilot-private,M1,0,4,False,,0.0,1.21
+pre-m2-oracle-spotcheck-sets,pre-M2,12,12,True,,3.62,3.62
+pre-m2-draw-setup,pre-M2,120,128,True,,0.04,0.04
+m1-ref-hpo-pilot,M1,7208,14408,False,,2.33,14.9
+pre-m2-ref-hpo-main,pre-M2,108120,216120,True,,34.99,223.51
+pre-m2-ref-final-scoring,pre-M2,128,1280,False,,0.7,7.03
+pre-m2-family-fit-anchor,pre-M2,12,128,False,unmeasured: CPU transformer inference; decision 7 open; needs a weights download,0.0,0.0
+pre-m2-3class-candidates,pre-M2,3,48,False,,0.17,2.69
+pre-m2-replacement-candidates,pre-M2,0,24,False,,0.0,1.35
+pre-m2-added-instance-setup,pre-M2,0,7,False,,0.0,140.13
+m1-pilot-f1-llm,M1,2400,2424,True,,39.08,39.94
+m1-second-proposer-smoke,M1,600,606,True,,7.13,9.99
+m1-pilot-c2,M1,303,2424,False,,0.28,4.57
+m1-pilot-c3,M1,300,4848,False,,0.19,5.79
+m1-pilot-c5,M1,300,2424,False,,0.56,30.45
+m1-criterion3-extra-pilot,M1,0,2400,False,,0.0,39.55
+m1-harness-smoke-and-reruns,M1,100,10000,False,,1.19,164.77
+m1m2-new-arm-pilots,M1+M2,0,2400,False,,0.0,62.36
+m2-f1-grid,M2,36000,36360,True,,586.21,599.12
+m2-f0,M2,12000,12120,True,,291.39,841.22
+m2-f3,M2,12000,12120,True,,142.54,149.9
+m2-k300,M2,4800,7224,True,,57.02,119.03
+m2-d2,M2,4000,4040,True,,47.59,65.86
+m2-c1,M2,0,1440,False,,0.0,9.62
+m2-c2,M2,12120,36360,False,,11.37,68.56
+m2-c3,M2,12000,72720,False,,7.6,86.92
+m2-c5,M2,3600,60600,False,,6.74,761.26
+m1m2-shadow-n20k-extra,M1+M2,0,58900,False,,0.0,117.53
+m1m2-near-delta-rescore,M1+M2,1000,86700,False,,6.3,885.43
+m2-gate-train-cv,M2,3720,36120,True,,46.14,2060.25
+m2-gate-fresh-seed,M2,3600,10920,True,,123.18,785.54
+m2-gate-occam-reproductions,M2,10800,129600,True,,123.18,1628.03
+m2-gates-score-only-and-judge,M2,3600,10800,True,LLM calls only; about zero CPU,0.0,0.0
+m2-strategy-tagging,M2,3600,71864,True,LLM calls only; about zero CPU,0.0,0.0
+m2-spotcheck-scoring,M2,12,1500,False,,0.2,24.42
+m2-power-topup-draws,M2,0,18000,False,,0.0,296.59
+m1m2-analysis,M1+M2,970,2500,False,,16.17,208.33
+m1m2-timeouts,M1+M2,1000,10500,False,,71.45,1576.99
+m1m2-failed-proposal-replacement,M1+M2,0,17400,False,,0.0,286.71
+m1m2-container-launches,M1+M2,210000,1430000,False,inside the sandboxed items; the purity-check reading is its own row,0.0,0.0
+m1m2-oracle-recompute-hazard,M1+M2,0,2500,False,avoided by caching each private set's P once (a harness requirement); its size is listed under readings left out,0.0,0.0
+m1m2-test-suite-runs,M1+M2,10,40,False,,2.92,11.67
+purity-check-per-proposal (M1),M1,0,17854,False,,0.0,87.02
+purity-check-per-proposal (M2),M2,0,150464,False,,0.0,733.36

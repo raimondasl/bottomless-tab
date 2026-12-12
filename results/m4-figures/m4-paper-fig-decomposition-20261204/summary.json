@@ -1,0 +1,406 @@
+{
+ "format": "bottomless-figures-v1",
+ "figure": "fig2",
+ "run_id": "m4-paper-fig-decomposition-20261204",
+ "title": "Figure 2. The decomposition of optimism for luna (F1 greedy), and selection quality",
+ "role": "exploratory",
+ "exploratory": true,
+ "labels": [
+  "exploratory"
+ ],
+ "inputs": [
+  {
+   "role": "decomposition",
+   "path": "results/m4-decomp/m4-decomp-boot-20261129/summary.json",
+   "sha256": "feadb76c967d4ae8fc44700b3ca11d61b988b07c6ce27402a727dc5a3d46e33b",
+   "format": "bottomless-m4-decomposition-v1"
+  },
+  {
+   "role": "selection",
+   "path": "results/m4-selection/m4-selection-20261129/summary.json",
+   "sha256": "593c693a4dd964d31a0f4bcf06dab1aa8d1ec870c18aecc175e9438b94824142",
+   "format": "bottomless-m4-selection-v1"
+  }
+ ],
+ "files": [
+  "fig2.pdf",
+  "fig2.png"
+ ],
+ "statistics": {
+  "drawn": "no new statistic: the decomposition rows' points and 95% intervals (subset 'all'; luna's grid at K = 10, 30, 100 and the K = 300 subset at K = 300) and, when given, the selection rows' SQ",
+  "decomposition": {
+   "rows": "Per arm label (<arm>/<disclosure or experiment>/K<loop K>/<proposer label>), n (and pooled over n, n_val 'all') and read K in {10, 30, 100, 300}: the mean over loops of each quantity in SU, a loop with a null value left out of that quantity; two-stage bootstrap from inference.stream_weights, seed 20261016, parts ('m4-decomp', arm label, 'n<n>' or 'nall', 'K<K>', quantity): instances with replacement, then loops (per n) or (namespace, instance, draw) cells (pooled over n) within each drawn instance; the replicate is inference._wmean; SE the SD of the defined replicates (vprime_placebo.boot_se), the 95% interval percentile; both null on fewer than 2 units or replicates that do not vary.",
+   "S_minus_A": "H5 (i), descriptive: per loop S_K_SU − A_K_SU at K = 10 and K = 30, the mean over loops with the same bootstrap, quantity part 'S_minus_A'; a positive value means selection on noise is the larger part of O_K_common = S_K + A_K at that K.",
+   "adaptive_share": "H5 (ii), descriptive: per K, sum of A_K_SU / sum of O_K_common_SU over the loops (mean(A_K) / mean(O_K_common)), numerator and denominator on the same replicates (inference._ratio), quantity part 'adaptive_share'; undefined where the denominator is <= 0: such replicates are dropped and counted ('undefined'), and the point is null when the full sample's is."
+  },
+  "selection_statistic": "Per done loop at read K, the proposals P are valid ones with a ≥ 1, label not None and label_status ≠ 'unresolved'; unresolved ones are counted. Each p ∈ P has dT_SU = dT_ll/(σ0/√n), with σ0 = loop.json sigma0_ll. Proposal quality: mean dT_SU and the share with label true. Selection (per-edit, offline, each proposal against its logged parent): r = |accepted ∩ P|/|P|; G_rule = Σ_{accepted} dT_SU; G_oracle = Σ_{label true} dT_SU (accept iff ΔT > δ); G_random = r·Σ_P dT_SU (the expected gain of a random selector at the same rate); FPR_rule = accepted ∧ ¬label over accepted; FPR_random = 1 − P(label). Per arm (inference.arm_of, analysis/inference.py:644) × n, each is a ratio of sums over loops with a two-stage bootstrap: weights from inference.weights (:702), parts ('m4-selection', arm, f'n{n}', stat), as inference._ratio (:771). The index SQ = (ΣG_rule − ΣG_random)/(ΣG_oracle − ΣG_random) is undefined where the denominator ≤ 0 (dropped, counted). Reported with and without truncated loops. Gated arms are allowed and labelled (their accepted flags come from the online gate).",
+  "selection_statistic_status": "Claude's proposal: the researcher approves it in the run-id entry before anything is read; otherwise the reading is exploratory (decisions :9448, as for R26's unfixed statistics)",
+  "selection_readings": [
+   "Ratios of sums per (namespace, arm, n, subset), summed over the loops of the group: mean_dT_SU = Σ Σ_P dT_SU / Σ |P|; p_improve = Σ #(label true) / Σ |P|; accept_rate = Σ |accepted ∩ P| / Σ |P| (reported beside the statistic: the rate r pooled); G_rule, G_oracle and G_random are means per loop (Σ over loops / number of loops, in SU); SQ = Σ (G_rule − G_random) / Σ (G_oracle − G_random); fpr_rule = Σ #(accepted ∧ ¬label) / Σ #accepted; fpr_random = Σ (|P| − #(label true)) / Σ |P|, which is 1 − p_improve.",
+   "'At the same acceptance rate' is per loop (the spec's guess): each loop's G_random is its own r times its own Σ_P dT_SU. A loop with no proposal in P has r undefined and contributes 0 to every sum, and counts as a loop.",
+   "The attempts made by the read at K are loop_summary.upto(records, K), as loop_summary's n_accepted at that read; the read is loop_summary.read. Left out and counted: loops not done, loops with no read at K, a read the loop's truncated_K_rule excludes (no incumbent), and loops whose loop.json has no sigma0_ll.",
+   "'Accepted' is the record's accepted flag (--edit-flag accepted, the primary edit set). Under --edit-flag would_accept a proposal is selected when it is accepted or when the predict headroom rule blocked it (accept_blocked set) and would_accept is true: on every loop that is not gated this is exactly the record's would_accept flag, and it differs from accepted only where accept_blocked is set. On a gated loop would_accept stays greedy's (harness/gated.py), so a proposal the gate stopped stays unselected; a headroom-blocked proposal there had no gate verdict and is counted as selected and as 'gated_unjudged'.",
+   "Truncated loops are those whose loop.json says truncated, as loop_summary's no_truncated_loops subset.",
+   "A label is read as logged (1[ΔT > δ] with the proposal's own δ, on its label rows); a label that is not a bool is refused. A valid labelled proposal without a dT is left out of P and counted (no_dT).",
+   "--dT-rows common (the sensitivity): dT is loop_summary.dT_common(record, loop_summary.common_rows(spec, index 0)); a proposal without one is left out of P and counted (no_dT); labels and acceptance stay as logged.",
+   "The bootstrap's unit is the loop within its instance (inference.units by 'loop', PREREG §8's unit for a statistic of one arm at one n); each statistic draws its own stream with the spec's parts, shared by both subsets and by the sensitivity runs; the parts carry no namespace. Intervals are percentile intervals over the defined replicates; a replicate whose denominator is ≤ 0 is undefined, dropped and counted.",
+   "Groups are (namespace, inference.arm_of, n); loops of one arm on more than one machine or time factor pool in one row, which lists them (machines) and is flagged (machine_mix)."
+  ]
+ },
+ "encoding": {
+  "palette": [
+   "#2a78d6",
+   "#eb6834",
+   "#1baf7a",
+   "#eda100",
+   "#e87ba4",
+   "#008300",
+   "#6250d6",
+   "#e34948"
+  ],
+  "chrome": {
+   "ink": "#0b0b0b",
+   "ink2": "#52514e",
+   "muted": "#898781",
+   "grid": "#e1e0d9",
+   "axis": "#c3c2b7",
+   "surface": "#ffffff"
+  },
+  "fig2": "S_K slot 1, circles; A_K slot 2, squares; the grid's points joined across K (curves, PREREG.md:199); the K = 300 subset's point hollow; SQ dots in the secondary ink"
+ },
+ "missing": [],
+ "drawn": {
+  "panels": [
+   {
+    "n_val": 200,
+    "points": [
+     {
+      "quantity": "S_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.062649713111473,
+      "ci95_lo": 0.022898709259015916,
+      "ci95_hi": 0.10469417147661461
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.04667209946540304,
+      "ci95_lo": -0.10073094397970332,
+      "ci95_hi": 0.19769154655489263
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.11356991284797473,
+      "ci95_lo": 0.06835444491650088,
+      "ci95_hi": 0.15850399206458946
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.08079302918203232,
+      "ci95_lo": -0.08479995461100968,
+      "ci95_hi": 0.24402181024534458
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.1850431049184752,
+      "ci95_lo": 0.13342717620302635,
+      "ci95_hi": 0.23362675643793118
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.1892281248227346,
+      "ci95_lo": 0.014085994378518376,
+      "ci95_hi": 0.3694589139536174
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.30121393536001095,
+      "ci95_lo": 0.16899872361259555,
+      "ci95_hi": 0.43342889448044264
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.4564012678517687,
+      "ci95_lo": -0.03689138136130736,
+      "ci95_hi": 0.864546785108751
+     }
+    ]
+   },
+   {
+    "n_val": 2000,
+    "points": [
+     {
+      "quantity": "S_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.02508547175180407,
+      "ci95_lo": -0.0009322355492328035,
+      "ci95_hi": 0.05140172872562147
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": -0.010737056676569346,
+      "ci95_lo": -0.18580574140291378,
+      "ci95_hi": 0.1746761966207792
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.050821049589801305,
+      "ci95_lo": 0.020313013762819628,
+      "ci95_hi": 0.07917672897794456
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.021243013814438515,
+      "ci95_lo": -0.17488951165021213,
+      "ci95_hi": 0.2235403860986094
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.08461035371779727,
+      "ci95_lo": 0.05131965899120848,
+      "ci95_hi": 0.11584022245530345
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.07091217243439418,
+      "ci95_lo": -0.1439936552539783,
+      "ci95_hi": 0.29303491667130493
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.1646246437003327,
+      "ci95_lo": 0.04926170091213779,
+      "ci95_hi": 0.2978933518270653
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.09149081547055726,
+      "ci95_lo": -0.4312275591560186,
+      "ci95_hi": 0.8078801743512537
+     }
+    ]
+   },
+   {
+    "n_val": 20000,
+    "points": [
+     {
+      "quantity": "S_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": -0.0011196317884790603,
+      "ci95_lo": -0.02616231440990325,
+      "ci95_hi": 0.02197138767361037
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 10,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.06842206311440542,
+      "ci95_lo": -0.1266853333842252,
+      "ci95_hi": 0.26773234461727397
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.007231326069406278,
+      "ci95_lo": -0.022462110919217418,
+      "ci95_hi": 0.0357983407993722
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 30,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.06221749270919664,
+      "ci95_lo": -0.13827656018860493,
+      "ci95_hi": 0.2758002524009003
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.015523240142355798,
+      "ci95_lo": -0.019399549065810637,
+      "ci95_hi": 0.04885012414915129
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 100,
+      "loop_set": "grid",
+      "arm": "F1/m2-f1-grid/K100/luna-flex",
+      "loops": 120,
+      "point": 0.08153508256963711,
+      "ci95_lo": -0.14499177337413588,
+      "ci95_hi": 0.30073450974179167
+     },
+     {
+      "quantity": "S_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.006514928394867343,
+      "ci95_lo": -0.07674017868811923,
+      "ci95_hi": 0.0857433034999634
+     },
+     {
+      "quantity": "A_K_SU",
+      "K": 300,
+      "loop_set": "k300",
+      "arm": "F1/m2-k300/K300/luna-flex",
+      "loops": 8,
+      "point": 0.26689030427892013,
+      "ci95_lo": -0.07417178368227155,
+      "ci95_hi": 0.6079823806716175
+     }
+    ]
+   }
+  ]
+ },
+ "not_shown": [
+  "Whether H5 holds: the decomposition is descriptive with intervals, outside the Holm family, and no test is made (PREREG.md:108, :199).",
+  "A_K is loop adaptivity, not the proposer's own tailoring (the tailoring reading, against C5, is separate, PREREG.md:636).",
+  "The K = 300 point is another set of loops (m2-k300's), not the grid's loops read further.",
+  "SQ is offline and per edit, against each proposal's logged parent: a different selector would have changed later incumbents and proposals (PREREG section 6.3)."
+ ],
+ "label": "exploratory: H5 stays exploratory, outside the Holm family (PREREG.md:108, :199); descriptive readings with cluster-bootstrap intervals, no test",
+ "candidates": "valid",
+ "B": 2000,
+ "seed": 20261016,
+ "k300_present": [
+  200,
+  2000,
+  20000
+ ],
+ "settings_pooled": [],
+ "arm_labels": {
+  "grid": "F1/m2-f1-grid/K100/luna-flex",
+  "k300": "F1/m2-k300/K300/luna-flex"
+ },
+ "selection": {
+  "run_id": "m4-selection-20261129",
+  "K": 100,
+  "B": 2000,
+  "exploratory": true,
+  "role": "exploratory",
+  "undefined": []
+ },
+ "paper": {
+  "part": "decomposition",
+  "page_in": [
+   6.5,
+   3.36
+  ],
+  "png_dpi": 300,
+  "png_px": [
+   1950,
+   1008
+  ],
+  "min_text_pt": 9.0,
+  "layout": {
+   "overlaps": 0,
+   "clipped": 0
+  },
+  "labels": {
+   "S_K_SU": "selection on noise",
+   "A_K_SU": "loop adaptivity",
+   "k300": "K = 300 subset"
+  },
+  "texts": [
+   "0.00",
+   "0.25",
+   "0.50",
+   "0.75",
+   "10",
+   "100",
+   "30",
+   "300",
+   "K",
+   "K = 300 subset",
+   "loop adaptivity",
+   "n = 2,000",
+   "n = 20,000",
+   "n = 200",
+   "optimism (SU)",
+   "selection on noise",
+   "−0.25",
+   "−0.50"
+  ],
+  "caption_notes": [
+   "Figure 2. The decomposition of optimism for luna (F1 greedy), and selection quality",
+   "Exploratory: H5 stays exploratory, outside the Holm family (PREREG.md:108, :199); descriptive readings with cluster-bootstrap intervals, no test.",
+   "S_K: selection on noise; A_K: adaptivity; their sum is O_K on the common rows (O_K_common = S_K + A_K), all in SU, from the frozen replay (analysis/loop_replay.py). Points: means over loops; bars: 95% percentile intervals of the two-stage cluster bootstrap (instances, then loops; B = 2,000, seed 20261016; analysis/m4_decomposition.py). Candidate set 'valid'; all loops (subset 'all'). Points are offset sideways within each K. Hollow: the K = 300 subset's loops (m2-k300) read at K = 300, a different set of loops from the grid's."
+  ]
+ }
+}

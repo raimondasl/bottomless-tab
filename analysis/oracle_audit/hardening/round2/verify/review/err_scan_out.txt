@@ -1,0 +1,12 @@
+pool-009: rows 200000 max err 1.451e-13 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 97.1s
+pool-035: rows 200000 max err 5.151e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 164.6s
+pool-029: rows 200000 max err 5.166e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 153.2s
+pool-007: rows 200000 max err 7.331e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 200.4s
+pool-000: rows 200000 max err 1.590e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 39.0s
+pool-002: rows 200000 max err 2.665e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 44.3s
+pool-003: rows 200000 max err 3.771e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 66.6s
+pool-004: rows 200000 max err 1.582e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 22.7s
+pool-006: rows 200000 max err 4.017e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 69.1s
+pool-008: rows 200000 max err 1.325e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 29.2s
+pool-010: rows 200000 max err 2.422e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 58.2s
+pool-013: rows 200000 max err 3.078e-14 rows>1e-12 0 rows>1e-10 0 over budget 0 cpu 57.2s

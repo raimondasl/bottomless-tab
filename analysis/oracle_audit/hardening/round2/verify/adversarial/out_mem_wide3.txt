@@ -1,0 +1,5 @@
+# Recovered from the round-2 adversarial verifier's session transcript; the script printed to the terminal only. Run on r2.
+# Command: uv run python $A/new/mem_wide3.py 1000
+H=1000 linear child slope 1000: P=[0.15306869 0.84693131] err=1.5e-14 |dP| vs brute=4.4e-15; CPU 1.5s; tracemalloc peak 31 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 1000}; G x H x 8 B = 196 MiB
+H=1000 linear child slope 3000: P=[0.26622589 0.73377411] err=1.3e-14 |dP| vs brute=7.8e-14; CPU 1.7s; tracemalloc peak 31 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 1000}; G x H x 8 B = 196 MiB
+peak MiB 31.339153289794922 largest _mlp_hidden array (floats) 0 x8B MiB 0.0 calls 1

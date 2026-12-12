@@ -1,0 +1,14 @@
+# Recovered from the round-2 invariance verifier's session transcript; the script printed to the terminal only.
+# Command: the inline command now in err_quantiles.py: uv run python $V/err_quantiles.py   (reads arrays/*_100000_class.npz)
+pool-000_100000_class.npz err r2 q50/q99/q999/max 1.4e-15 6.0e-15 8.8e-15 1.3e-14 | rows >1e-13: 0 | floor==err False | err r1 max 5.6e-16
+pool-002_100000_class.npz err r2 q50/q99/q999/max 3.5e-15 1.0e-14 1.4e-14 3.0e-14 | rows >1e-13: 0 | floor==err True | err r1 max 5.6e-16
+pool-003_100000_class.npz err r2 q50/q99/q999/max 4.5e-15 1.3e-14 1.8e-14 3.7e-14 | rows >1e-13: 0 | floor==err True | err r1 max 5.6e-16
+pool-004_100000_class.npz err r2 q50/q99/q999/max 6.4e-16 4.7e-15 7.3e-15 1.3e-14 | rows >1e-13: 0 | floor==err False | err r1 max 5.6e-16
+pool-006_100000_class.npz err r2 q50/q99/q999/max 8.7e-15 1.7e-14 2.1e-14 3.7e-14 | rows >1e-13: 0 | floor==err True | err r1 max 6.7e-16
+pool-007_100000_class.npz err r2 q50/q99/q999/max 2.6e-14 4.7e-14 5.5e-14 6.8e-14 | rows >1e-13: 0 | floor==err True | err r1 max 6.7e-16
+pool-008_100000_class.npz err r2 q50/q99/q999/max 7.3e-16 4.8e-15 7.5e-15 1.2e-14 | rows >1e-13: 0 | floor==err False | err r1 max 6.7e-16
+pool-009_100000_class.npz err r2 q50/q99/q999/max 5.5e-15 1.5e-14 2.8e-14 2.8e-13 | rows >1e-13: 4 | floor==err True | err r1 max 1.6e-15
+pool-010_100000_class.npz err r2 q50/q99/q999/max 4.5e-15 1.1e-14 1.5e-14 2.4e-14 | rows >1e-13: 0 | floor==err True | err r1 max 5.6e-16
+pool-013_100000_class.npz err r2 q50/q99/q999/max 1.4e-14 2.0e-14 2.4e-14 3.3e-14 | rows >1e-13: 0 | floor==err True | err r1 max 5.6e-16
+pool-029_100000_class.npz err r2 q50/q99/q999/max 8.7e-15 2.6e-14 3.5e-14 5.0e-14 | rows >1e-13: 0 | floor==err True | err r1 max 4.4e-16
+pool-035_100000_class.npz err r2 q50/q99/q999/max 8.9e-15 2.6e-14 3.5e-14 4.8e-14 | rows >1e-13: 0 | floor==err True | err r1 max 5.6e-16

@@ -1,0 +1,2 @@
+closed form vs oracle: max|dmean|/sd = 2.5426555949498345e-15  max|dvar/var| = 6.661338147750939e-16
+n=4000000 mean z=-0.010  var=1.00121 (z=+1.71)  KS p=0.833

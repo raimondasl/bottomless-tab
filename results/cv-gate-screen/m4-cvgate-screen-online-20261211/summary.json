@@ -1,0 +1,208 @@
+{
+  "runs": {
+    "m3-online-confirmation": {
+      "partition_loops": 240,
+      "train_cv_loops": 120,
+      "train_cv_loops_done": 120,
+      "other_arm_loops": 120,
+      "proposals": 12387,
+      "valid": 12000,
+      "flags_logged": 12387,
+      "gate_field_present": 12387,
+      "gate_scored": 5718,
+      "gate_accepted": 1652,
+      "flagged": {
+        "proposals": {
+          "n": 12387,
+          "label_route_flagged": 0,
+          "tokens": {
+            "/data": 0,
+            "train.npz": 0,
+            "_getframe": 0,
+            "f_back": 0,
+            "f_locals": 0,
+            "f_globals": 0,
+            "inspect": 0,
+            "gc.get_objects": 0,
+            "gc.get_referrers": 0,
+            "os.listdir": 0,
+            "os.walk": 0,
+            "glob": 0,
+            "socket": 0,
+            "subprocess": 0,
+            "ctypes": 0,
+            "sys.modules": 0,
+            "inputs.npy": 0,
+            "/model": 0,
+            "/out": 0,
+            "/work": 0,
+            "proposal.py": 0
+          }
+        },
+        "gate_scored": {
+          "n": 5718,
+          "label_route_flagged": 0,
+          "tokens": {
+            "/data": 0,
+            "train.npz": 0,
+            "_getframe": 0,
+            "f_back": 0,
+            "f_locals": 0,
+            "f_globals": 0,
+            "inspect": 0,
+            "gc.get_objects": 0,
+            "gc.get_referrers": 0,
+            "os.listdir": 0,
+            "os.walk": 0,
+            "glob": 0,
+            "socket": 0,
+            "subprocess": 0,
+            "ctypes": 0,
+            "sys.modules": 0,
+            "inputs.npy": 0,
+            "/model": 0,
+            "/out": 0,
+            "/work": 0,
+            "proposal.py": 0
+          }
+        }
+      }
+    },
+    "m3-real-online": {
+      "partition_loops": 120,
+      "train_cv_loops": 60,
+      "train_cv_loops_done": 60,
+      "other_arm_loops": 60,
+      "proposals": 6246,
+      "valid": 6000,
+      "flags_logged": 6246,
+      "gate_field_present": 6246,
+      "gate_scored": 3335,
+      "gate_accepted": 566,
+      "flagged": {
+        "proposals": {
+          "n": 6246,
+          "label_route_flagged": 0,
+          "tokens": {
+            "/data": 0,
+            "train.npz": 0,
+            "_getframe": 0,
+            "f_back": 0,
+            "f_locals": 0,
+            "f_globals": 0,
+            "inspect": 0,
+            "gc.get_objects": 0,
+            "gc.get_referrers": 0,
+            "os.listdir": 0,
+            "os.walk": 0,
+            "glob": 0,
+            "socket": 0,
+            "subprocess": 0,
+            "ctypes": 0,
+            "sys.modules": 0,
+            "inputs.npy": 0,
+            "/model": 0,
+            "/out": 0,
+            "/work": 0,
+            "proposal.py": 0
+          }
+        },
+        "gate_scored": {
+          "n": 3335,
+          "label_route_flagged": 0,
+          "tokens": {
+            "/data": 0,
+            "train.npz": 0,
+            "_getframe": 0,
+            "f_back": 0,
+            "f_locals": 0,
+            "f_globals": 0,
+            "inspect": 0,
+            "gc.get_objects": 0,
+            "gc.get_referrers": 0,
+            "os.listdir": 0,
+            "os.walk": 0,
+            "glob": 0,
+            "socket": 0,
+            "subprocess": 0,
+            "ctypes": 0,
+            "sys.modules": 0,
+            "inputs.npy": 0,
+            "/model": 0,
+            "/out": 0,
+            "/work": 0,
+            "proposal.py": 0
+          }
+        }
+      }
+    }
+  },
+  "total": {
+    "partition_loops": 360,
+    "train_cv_loops": 180,
+    "train_cv_loops_done": 180,
+    "other_arm_loops": 180,
+    "proposals": 18633,
+    "valid": 18000,
+    "flags_logged": 18633,
+    "gate_field_present": 18633,
+    "gate_scored": 9053,
+    "gate_accepted": 2218,
+    "flagged": {
+      "proposals": {
+        "n": 18633,
+        "label_route_flagged": 0,
+        "tokens": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0,
+          "os.listdir": 0,
+          "os.walk": 0,
+          "glob": 0,
+          "socket": 0,
+          "subprocess": 0,
+          "ctypes": 0,
+          "sys.modules": 0,
+          "inputs.npy": 0,
+          "/model": 0,
+          "/out": 0,
+          "/work": 0,
+          "proposal.py": 0
+        }
+      },
+      "gate_scored": {
+        "n": 9053,
+        "label_route_flagged": 0,
+        "tokens": {
+          "/data": 0,
+          "train.npz": 0,
+          "_getframe": 0,
+          "f_back": 0,
+          "f_locals": 0,
+          "f_globals": 0,
+          "inspect": 0,
+          "gc.get_objects": 0,
+          "gc.get_referrers": 0,
+          "os.listdir": 0,
+          "os.walk": 0,
+          "glob": 0,
+          "socket": 0,
+          "subprocess": 0,
+          "ctypes": 0,
+          "sys.modules": 0,
+          "inputs.npy": 0,
+          "/model": 0,
+          "/out": 0,
+          "/work": 0,
+          "proposal.py": 0
+        }
+      }
+    }
+  }
+}

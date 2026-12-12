@@ -1,0 +1,4 @@
+z16=10000 off=200: likelihood sd=2.15e-04; prod P0=0.411748071412 err=1.2e-11; brute P0=0.411748071413; |dP|=9.3e-13
+z16=1000 off=1500: likelihood sd=2.15e-03; prod P0=1.20026483121e-62 err=1.7e-66; brute P0=1.20026485644e-62; |dP|=2.5e-70
+z16=1000 off=50: likelihood sd=2.15e-03; prod P0=0.286634518503 err=1.2e-14; brute P0=0.286634518517; |dP|=1.4e-11
+z16=300 off=50: likelihood sd=7.14e-03; prod P0=0.030495768407 err=3.8e-15; brute P0=0.0304957684167; |dP|=9.7e-12

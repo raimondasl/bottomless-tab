@@ -1,0 +1,10 @@
+z16=10000 mu-thr=1500 lik sd=2.1e-04: P0=0.0476933310745 err=5.6e-12 warn=0 | brute P0=0.047693331073 (res 5e-14) |dP|=1.4e-12 | batch: normal rows max|dP| vs alone=1.4e-17, bad-row P0 same=True
+z16=10000 mu-thr=-1500 lik sd=2.1e-04: P0=0.952146432009 err=8.7e-13 warn=0 | brute P0=0.952146432011 (res 2e-15) |dP|=1.9e-12 | batch: normal rows max|dP| vs alone=1.4e-17, bad-row P0 same=True
+z16=10000 mu-thr=200 lik sd=2.1e-04: P0=0.411748071411 err=1.6e-12 warn=0 | brute P0=0.411748071412 (res 2e-15) |dP|=3.1e-13 | batch: normal rows max|dP| vs alone=6.9e-18, bad-row P0 same=True
+z16=1000 mu-thr=1500 lik sd=2.1e-03: P0=1.20026483211e-62 err=1.3e-66 warn=0 | brute P0=1.20026483166e-62 (res 2e-76) |dP|=4.5e-72 | batch: normal rows max|dP| vs alone=0.0e+00, bad-row P0 same=True
+z16=1000 mu-thr=50 lik sd=2.1e-03: P0=0.286634518503 err=6.9e-14 warn=0 | brute P0=0.286634518503 (res 4e-16) |dP|=1.6e-14 | batch: normal rows max|dP| vs alone=6.9e-18, bad-row P0 same=True
+z16=300 mu-thr=50 lik sd=7.1e-03: P0=0.030495768407 err=7.1e-16 warn=0 | brute P0=0.030495768407 (res 1e-16) |dP|=4.1e-16 | batch: normal rows max|dP| vs alone=0.0e+00, bad-row P0 same=True
+z16=100000 mu-thr=1500 lik sd=2.1e-05: P0=0.43377291959 err=1.0e-11 warn=0 | brute P0=0.433772919577 (res 3e-14) |dP|=1.2e-11 | batch: normal rows max|dP| vs alone=6.9e-18, bad-row P0 same=True
+z16=100000 mu-thr=5000 lik sd=2.1e-05: P0=0.28919636409 err=1.4e-10 warn=0 | brute P0=0.289196363962 (res 1e-13) |dP|=1.3e-10 | batch: normal rows max|dP| vs alone=1.4e-17, bad-row P0 same=True
+z16=1e+06 mu-thr=1500 lik sd=2.1e-06: P0=0.493346836075 err=4.2e-11 warn=0 | brute P0=0.4933468361 (res 1e-14) |dP|=2.5e-11 | batch: normal rows max|dP| vs alone=6.9e-18, bad-row P0 same=True
+z16=1e+06 mu-thr=20000 lik sd=2.1e-06: P0=0.41205143312 err=5.5e-09 warn=0 | brute P0=0.412051440012 (res 4e-12) |dP|=6.9e-09 | batch: normal rows max|dP| vs alone=6.9e-18, bad-row P0 same=True

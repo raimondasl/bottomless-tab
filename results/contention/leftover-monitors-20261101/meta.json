@@ -1,0 +1,1752 @@
+{
+ "experiment": "contention",
+ "run_id": "leftover-monitors-20261101",
+ "script": "analysis/leftover_monitors.py",
+ "exploratory": true,
+ "extract": {
+  "git_commit": "72bf7cee210872e8125867ce12c379a46ba7f896",
+  "git_dirty": false,
+  "utc": "2026-11-01T06:44:17+00:00",
+  "transcript": "~\\.claude\\projects\\~-bottomless\\b28861e9-ee47-4c78-844e-193f37a57842.jsonl",
+  "transcript_sha256": "81ea7944273027b30f93f31c6c981313a9b43589da3f80e742adc97d7aba185f",
+  "listings": {
+   "ps-list-0331Z.txt": {
+    "tool_use_id": "toolu_01UkNi31euHjgG1LRNYTfYD9",
+    "sent_utc": "2026-11-01T03:31:43.588Z",
+    "result_utc": "2026-11-01T03:31:46.019Z"
+   },
+   "ps-cpu-0332Z.txt": {
+    "tool_use_id": "toolu_01DBGnMziFTpBuMfwGByQ7J2",
+    "sent_utc": "2026-11-01T03:32:07.458Z",
+    "result_utc": "2026-11-01T03:32:09.506Z"
+   },
+   "ps-mem-0424Z.txt": {
+    "tool_use_id": "toolu_01GjBxUr6zQ61S3kv2qiRJyC",
+    "sent_utc": "2026-11-01T04:24:15.831Z",
+    "result_utc": "2026-11-01T04:24:21.736Z"
+   }
+  }
+ },
+ "ram": {
+  "git_commit": "72bf7cee210872e8125867ce12c379a46ba7f896",
+  "git_dirty": false,
+  "utc": "2026-11-01T06:44:18+00:00",
+  "total_physical_memory_bytes": 33677762560
+ },
+ "cpu_memory": {
+  "git_commit": "72bf7cee210872e8125867ce12c379a46ba7f896",
+  "git_dirty": false,
+  "utc": "2026-11-01T06:44:18+00:00",
+  "scale": 27,
+  "inputs": {
+   "ps-list-0331Z.txt": "9a8d4b3a994e130335366dd98395e188b69d31026f601ae83b3fa1ce3200c62e",
+   "ps-cpu-0332Z.txt": "1dc391e35f98b804d736b13a37016191aee556c9cd88260f2d69425c4eb6d0c1",
+   "ps-mem-0424Z.txt": "f2abfa12dca9e51a1b5f919b66cbdacdef99c5c48741f4068ef32399b1725a61",
+   "ram.txt": "af8c3031b0aede5ec08527c40196d76b737b11982765286a37c7fdda283ba678"
+  }
+ },
+ "count": {
+  "git_commit": "ebd42f1851332209998b6922a5bfee7c28fd0322",
+  "git_dirty": false,
+  "utc": "2026-11-02T15:57:35+00:00",
+  "transcripts_upto_utc": "2026-11-01T15:53:39+00:00",
+  "transcripts": [
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842.jsonl",
+    "source": "main",
+    "bytes": 98270221,
+    "sha256": "b0132f05650d7f96b79245a1ddf15b1e8fabe78f69f55a90126709285580f199",
+    "lines": 41828
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-a2ddce849e505b6e8.jsonl",
+    "source": "subagents folder",
+    "bytes": 2017658,
+    "sha256": "6d7d4b88cd2dc903a0f04fbc57da837083ed8be35b509a1734a5662bf1abc92f",
+    "lines": 603
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-a32887342d4dfd427.jsonl",
+    "source": "subagents folder",
+    "bytes": 1315894,
+    "sha256": "f937b17f8c2779aa19f530e877a98abbca22261dfbc5e832c7cc144cc97e4534",
+    "lines": 329
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-a3699f4f8b22f0a49.jsonl",
+    "source": "subagents folder",
+    "bytes": 2583356,
+    "sha256": "666cd698bc138e2532abecf58baa5aa6c666b63773a201b744c86aa370611fa6",
+    "lines": 802
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-a42f9e766653340e5.jsonl",
+    "source": "subagents folder",
+    "bytes": 929969,
+    "sha256": "621366d3ffb0d06f0d7b2150c520cff13dca575f44ebb4c7247a44a0e82c70d7",
+    "lines": 75
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-ace4d4c8aeba8e1fa.jsonl",
+    "source": "subagents folder",
+    "bytes": 914825,
+    "sha256": "15aa532cc4c7718c23936d0ceb1dd07c89cb00ccc8374cb079bbafa67116ede5",
+    "lines": 207
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\agent-af7c68f5ddb6d5efc.jsonl",
+    "source": "subagents folder",
+    "bytes": 1590202,
+    "sha256": "b784c568e6c8a8b4d562b9cf5644eaf7f341d4badae14cfa052736079af3dd9f",
+    "lines": 301
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\agent-a3afa86f5d5cd4c09.jsonl",
+    "source": "subagents folder",
+    "bytes": 957638,
+    "sha256": "e21a5c4e94b74e79c14236531163ba875fd0f0ed1bd1a382e71e3ab70e6ced39",
+    "lines": 147
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\agent-a7a8426a64d322066.jsonl",
+    "source": "subagents folder",
+    "bytes": 1113867,
+    "sha256": "9223853fa1cabc6e3566ab0003c8ffa909b8ee16cabb01247c275eebdfcb5981",
+    "lines": 209
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\agent-a8f00cf257f0e7af2.jsonl",
+    "source": "subagents folder",
+    "bytes": 1232397,
+    "sha256": "0482966c534c24a9bfd342accfad2f7d2274f79a151d5551f2f99a8b026ba533",
+    "lines": 218
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\agent-aaa3851d8e262adad.jsonl",
+    "source": "subagents folder",
+    "bytes": 1073139,
+    "sha256": "5e8c10892b0cb531852c0a6f6ae2508a5215103fc664d458e3ec77155c89935a",
+    "lines": 169
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\agent-ac408591c621d8c53.jsonl",
+    "source": "subagents folder",
+    "bytes": 1522428,
+    "sha256": "cc087f56af25b16e532e3407adeb7a172f7c86bf361ea6f300ee10c4734d14c3",
+    "lines": 259
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_0232e15b-9f9\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 56638,
+    "sha256": "05e97d6cd533d91c3c183e6cc1ec8f1db776699c129599b78177451d7f5c2a25",
+    "lines": 11
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_02747c9c-b02\\agent-a668bf7db1e4678ba.jsonl",
+    "source": "subagents folder",
+    "bytes": 637444,
+    "sha256": "c39184c7fd14dbaf809923f7e65df436a65ee6a671c764596edcad75081866fb",
+    "lines": 86
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_02747c9c-b02\\agent-ab29cc434bb0d6260.jsonl",
+    "source": "subagents folder",
+    "bytes": 548977,
+    "sha256": "624b9c60216d5b174971d673547af554499841bcfccaf46606050cab6a436f29",
+    "lines": 31
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_02747c9c-b02\\agent-adc0a9afbca29ff5c.jsonl",
+    "source": "subagents folder",
+    "bytes": 1258164,
+    "sha256": "65c50e9a171f16f65621396d493bcdc3a3bb5d5ef7551078d6c98c3b78cb1b8c",
+    "lines": 149
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_02747c9c-b02\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 20266,
+    "sha256": "a7586e309599865da39c1c1c62b7e83eeb81687e6963c4a30491bef84608ebcd",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_034a9081-da6\\agent-a1dc32cabc5775761.jsonl",
+    "source": "subagents folder",
+    "bytes": 1185206,
+    "sha256": "be73ab3b75337b3133888b8e591a5c5409117ddfcfe5868dbc7b735516032c43",
+    "lines": 120
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_034a9081-da6\\agent-ab5dfdf79a43a120d.jsonl",
+    "source": "subagents folder",
+    "bytes": 633148,
+    "sha256": "25f89f27a7b01b72a7424659f311a9beb02d8aeab37261257a55a16120c9160b",
+    "lines": 68
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_034a9081-da6\\agent-ac78f52ada340b345.jsonl",
+    "source": "subagents folder",
+    "bytes": 1069655,
+    "sha256": "fb47d6cf17a41216d5f8246e4a384b89e07fa2c1f72da690b7307f004755d4bb",
+    "lines": 96
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_034a9081-da6\\agent-ad9c538ef813fdc4d.jsonl",
+    "source": "subagents folder",
+    "bytes": 874340,
+    "sha256": "e9a92b239838e30a790b531f6363b1a00568d2f06039ab0da33611e2645b8080",
+    "lines": 131
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_034a9081-da6\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 21865,
+    "sha256": "1fcf8e831ceabb370a30cfc48604ea52f5a199a111a7fe63d11d3c49e5d16218",
+    "lines": 9
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\agent-a4cc48586f0e3c72e.jsonl",
+    "source": "subagents folder",
+    "bytes": 671503,
+    "sha256": "d920614bb14c86ff2f48b92ab5f82254d7ad3db9dc842fb286b45d4e610cb6d4",
+    "lines": 95
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\agent-a5f4a963b0864b102.jsonl",
+    "source": "subagents folder",
+    "bytes": 563276,
+    "sha256": "f8d7b84d7591ceecbec426316fa3f4a2e154cea3e1e31e3029c090f2232ebec1",
+    "lines": 60
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\agent-a6bebb64d9e44182f.jsonl",
+    "source": "subagents folder",
+    "bytes": 891054,
+    "sha256": "bd4345dcf879fd2cd6a394533053f4ec04b70459f57e2a3e31f2d4387b38ec64",
+    "lines": 159
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\agent-a805ce47443e55577.jsonl",
+    "source": "subagents folder",
+    "bytes": 824112,
+    "sha256": "d72e4550adc7f7ce477a52494d5049ae4895a262140055c8eed14ca3d5005a0e",
+    "lines": 112
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\agent-abb1b2af92588620d.jsonl",
+    "source": "subagents folder",
+    "bytes": 515396,
+    "sha256": "c1f0af898bde8b17c498313eba4e73c432fe9fc2e2b73e0029a1ef2686e0fcb4",
+    "lines": 41
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_07477848-aa2\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 19241,
+    "sha256": "c3dbec9ba90b078c124d86c9f8cda21212aa69b13d3cf5fbc14dedeaa9216c86",
+    "lines": 11
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_15a21d11-990\\agent-a24278c09290b9491.jsonl",
+    "source": "subagents folder",
+    "bytes": 561608,
+    "sha256": "29957c02e1b655715d3b77747cbdf6c0a0c6446081e2c4b3d8c9526c560c8689",
+    "lines": 69
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_15a21d11-990\\agent-a630e57e2dac7e6b0.jsonl",
+    "source": "subagents folder",
+    "bytes": 619101,
+    "sha256": "faab2f5a1577104db9eadaf13e1613ed690b4e728041ce99a6a420b90765751f",
+    "lines": 93
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_15a21d11-990\\agent-ad595bd65c9f0ad40.jsonl",
+    "source": "subagents folder",
+    "bytes": 628369,
+    "sha256": "4c6ca5af074a2798859b1461c484050e8500da7073596f31e2ffbad374aa45bc",
+    "lines": 96
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_15a21d11-990\\agent-af5452b765a32c83d.jsonl",
+    "source": "subagents folder",
+    "bytes": 544285,
+    "sha256": "83f0c6495c39919f8022db389f914fa207e61c888c5a91628a51ad6e2379de8e",
+    "lines": 118
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_15a21d11-990\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 34232,
+    "sha256": "d71220892b7995714ae53ccd8abfc198c4ae1b05508cc07b5d26ae8018c1caa6",
+    "lines": 9
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-a0e274798cf3128be.jsonl",
+    "source": "subagents folder",
+    "bytes": 1349621,
+    "sha256": "802001c602c7b2f194e88bb59912076ca52e81c80620a9d2bdaebdf35ece9fb3",
+    "lines": 121
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-a14b65503caedfab6.jsonl",
+    "source": "subagents folder",
+    "bytes": 1426211,
+    "sha256": "7a7be116bba00b45d9add238372cda453ce74caf2e79f5605db4f0352778a2b4",
+    "lines": 190
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-a25619c6f63525e7d.jsonl",
+    "source": "subagents folder",
+    "bytes": 1006313,
+    "sha256": "ca79cdcb27026d05bd08e77d3d510a8e84fbc8fc45f9b726f72aaf2417c6740e",
+    "lines": 135
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-a8c2f2f4aab37171c.jsonl",
+    "source": "subagents folder",
+    "bytes": 1034362,
+    "sha256": "bcd63a7d40bd40f90e7d69ba52c8a0478229237190723cb9624e2a9a015f5f89",
+    "lines": 84
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-a9ae7bd44bbca6441.jsonl",
+    "source": "subagents folder",
+    "bytes": 747942,
+    "sha256": "db3adbcbcf633712ad00f4cfeb472a77f01251f88b5750a5e7ca7ac77b7453dc",
+    "lines": 90
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-aa76ad64d0135dc8d.jsonl",
+    "source": "subagents folder",
+    "bytes": 1119655,
+    "sha256": "28aecc524efe88d23434c417d9d163dca114c3bcb19aec8aeb3051e5a36849fa",
+    "lines": 172
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\agent-ae540bfdc4253315d.jsonl",
+    "source": "subagents folder",
+    "bytes": 782866,
+    "sha256": "534eb00ed325be8f08ef2f082ccf7d235cc56f98dfa7d5ed6467d15326f06c4d",
+    "lines": 90
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_162ceda9-663\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 73128,
+    "sha256": "88d5756e0cea7ef1f492ac453868f77b5d0df7eb3fd2902b4a3abcbea813f127",
+    "lines": 15
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1b496cd0-6c8\\agent-a55b43bf5ec3eba87.jsonl",
+    "source": "subagents folder",
+    "bytes": 775629,
+    "sha256": "3dc36dc217429ea87f584e0c78156636524644e37854770449685e30823acfe2",
+    "lines": 95
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1b496cd0-6c8\\agent-ace02ac826730333a.jsonl",
+    "source": "subagents folder",
+    "bytes": 856543,
+    "sha256": "7dd49efdbeb343f9375d5e8f96f022617efc9c7bc3840a64f8b2437e66cf4377",
+    "lines": 123
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1b496cd0-6c8\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 17322,
+    "sha256": "79b0c34f1b5e481eb52e512def5b7545f527b188c150cfa2b8a8adcd339b165b",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1e23173f-466\\agent-a5e2a9e330454f854.jsonl",
+    "source": "subagents folder",
+    "bytes": 597089,
+    "sha256": "50b732ce9de05fb59d4587e614bb9605d988576cb1d064855a8bf55c3551395b",
+    "lines": 152
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1e23173f-466\\agent-ab5e7d560fb92ffa1.jsonl",
+    "source": "subagents folder",
+    "bytes": 655306,
+    "sha256": "0cfde6f8c51b4a4d6157f0aef482f07f8eccda8bea424df904b37c28b62d5815",
+    "lines": 120
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_1e23173f-466\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 14217,
+    "sha256": "32f77ab7c5161e1ae3e8da016aea03dbbbbadfbe443cd9cbb9e38db1b879923b",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_229768ae-bdc\\agent-a6dd66fd4f7d00e46.jsonl",
+    "source": "subagents folder",
+    "bytes": 701364,
+    "sha256": "f41d5afc4bbdc172f5249d2b7a9be6f45c805b655bbcba8529f471c92fe8b2da",
+    "lines": 190
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_229768ae-bdc\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 5714,
+    "sha256": "b780486725662b59c0c422b1428033b887ae178ce45755fd348899ed3d53468d",
+    "lines": 3
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a24397a0964b0eabc.jsonl",
+    "source": "subagents folder",
+    "bytes": 650502,
+    "sha256": "8df9431af4f19b2b78aee0a70e73885c399064713806a22f2ffb1d3a3548936f",
+    "lines": 90
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a3ec553ac3307fab2.jsonl",
+    "source": "subagents folder",
+    "bytes": 1063440,
+    "sha256": "234e9259a9aa4aef3717cf2a603da8c417f0e51e76891e3b25a918d7bfdc7d13",
+    "lines": 145
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a634127ffe9b3f0b7.jsonl",
+    "source": "subagents folder",
+    "bytes": 1151864,
+    "sha256": "b6b56e0c8670077028b75f443f8194825cb35db7a04c53a25f9fe28cc2d5242b",
+    "lines": 191
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a6df98e6aee2c0b84.jsonl",
+    "source": "subagents folder",
+    "bytes": 623894,
+    "sha256": "3d91149eedd298b7e308a4ba153f3a78d5f5cd036e9baed1ea7702287d23fb38",
+    "lines": 79
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a7af5568f81c5f481.jsonl",
+    "source": "subagents folder",
+    "bytes": 932104,
+    "sha256": "603df1ef8e8ecaec7815dacd189b1cd0c7cfcc457cbde036e88ece2398ed50f8",
+    "lines": 196
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a7b9455aeb22b9aee.jsonl",
+    "source": "subagents folder",
+    "bytes": 875899,
+    "sha256": "aa18cc353754f5035467ddb3cf4e57ae6642fa1e783744ad35fa8343570640f2",
+    "lines": 103
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-a8fa2e5ac470d0f71.jsonl",
+    "source": "subagents folder",
+    "bytes": 1124929,
+    "sha256": "f7cb0c5178f918e776218b2ade014982fe771440f7b5b1f63ff61f52af63d92d",
+    "lines": 149
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-accc8da00231f6eaa.jsonl",
+    "source": "subagents folder",
+    "bytes": 1612262,
+    "sha256": "6b857d43e286f9c5ef4fb9cc6fa34fb76e8ab7e67f9433f013909b90882d2013",
+    "lines": 400
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\agent-afa46d160fb9e55dc.jsonl",
+    "source": "subagents folder",
+    "bytes": 882363,
+    "sha256": "b045e08218a719b3314a68133fef0b1b1f3ea71a0a9b2f551a0a96dd448a86aa",
+    "lines": 123
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_24b6a6f3-657\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 134529,
+    "sha256": "ba44162feb877dbf42e25752f6a0a5bc295ca8a2f317125338c4ac426e63d84e",
+    "lines": 19
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2af7facb-8f2\\agent-a1f3d931f102aaa77.jsonl",
+    "source": "subagents folder",
+    "bytes": 1264680,
+    "sha256": "db8f6c57b50f42aebe52167b3edaa1d537b2df4539a8a617eab9e9f2952db212",
+    "lines": 174
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2af7facb-8f2\\agent-a48a9ce45d694e2e7.jsonl",
+    "source": "subagents folder",
+    "bytes": 1051940,
+    "sha256": "08992f929dcbe606e8a5a78380bd8456ae37773a61bf91db1da1a594d5019d2a",
+    "lines": 132
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2af7facb-8f2\\agent-a5dd768bff163613a.jsonl",
+    "source": "subagents folder",
+    "bytes": 1269208,
+    "sha256": "610e65cfed09f8e4e74bfb55a1fb3c2ce693128f382f0d819e68c590bd6e4ba1",
+    "lines": 182
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2af7facb-8f2\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 36301,
+    "sha256": "2d2da1526ff83fe4829ef8bb499f3ced4e91b50f27e7dacab9e8ce8f42d77de4",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a15648f39591ba593.jsonl",
+    "source": "subagents folder",
+    "bytes": 1016702,
+    "sha256": "47f3728b080ef7723b86cc7fe4ef182fed6ba0f6a4cf7be60af393268f83867e",
+    "lines": 265
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a1dca09172b68851a.jsonl",
+    "source": "subagents folder",
+    "bytes": 483592,
+    "sha256": "1c11963aeaa1ccb7dfc23a01dbe51cc63fdd7c113856b4d9a6900e4bb76fcc2a",
+    "lines": 48
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a3d0631d6d6710b08.jsonl",
+    "source": "subagents folder",
+    "bytes": 472248,
+    "sha256": "4b1babbc9c615bc92d9addbbb3ac26867871ebe5f7f78546566ec5b759ca305c",
+    "lines": 89
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a4605c06713ca237d.jsonl",
+    "source": "subagents folder",
+    "bytes": 476157,
+    "sha256": "fbba2b126b583e1d3399b7da1423f2e1cc4b1f323143d7ab698036b50a875b65",
+    "lines": 47
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a498e3befc4dce007.jsonl",
+    "source": "subagents folder",
+    "bytes": 489688,
+    "sha256": "ece72f777738469222bc37b5d11254894be3db59da199ca708ca0f4b9481eed7",
+    "lines": 77
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a5b26a7809276e5d8.jsonl",
+    "source": "subagents folder",
+    "bytes": 485378,
+    "sha256": "308725f01efd06044a42e5f873d8abffb79f392ebd34ae34bb96c7a3e11abdbc",
+    "lines": 56
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a7e04ad83a4e27b33.jsonl",
+    "source": "subagents folder",
+    "bytes": 887768,
+    "sha256": "5e3ba29619a4675f3804ec84d58dbaa84ec2c4f15b4aa6ed6c064276102b7811",
+    "lines": 179
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-a9ea7b41f9b9af732.jsonl",
+    "source": "subagents folder",
+    "bytes": 735793,
+    "sha256": "259e207fe68b9b2efccec1304f85b5e71e7e0b982fb70bba9f5c106639006c46",
+    "lines": 105
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-ae4516a5891f4ea6a.jsonl",
+    "source": "subagents folder",
+    "bytes": 443318,
+    "sha256": "0ea6fd35014fb4687461b7221bc0a9ec1afa937af9bac1c1808381bb54aded84",
+    "lines": 61
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\agent-aeb5919df8de413dc.jsonl",
+    "source": "subagents folder",
+    "bytes": 550424,
+    "sha256": "1291e21c983b3963116e71051db85139b8e4d99ce576610a96e29680cf8f8bbf",
+    "lines": 89
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_2e9f6366-8b1\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 62068,
+    "sha256": "e389f5af6205cef25f4cbb194ad28f4efc7f9c248c17d58e75129eb077453f54",
+    "lines": 21
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-a20cad66a40ba8a6e.jsonl",
+    "source": "subagents folder",
+    "bytes": 732729,
+    "sha256": "d630053db1f6928f284341e81a5ca3ce8ff838a4f3e19aefbf2235cd54e59c5b",
+    "lines": 111
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-a2cdf8845da199fff.jsonl",
+    "source": "subagents folder",
+    "bytes": 916064,
+    "sha256": "f9d665aef7f08a1f40cfbcc62372e7a30634bd4d0b010e59965086234cea8ee2",
+    "lines": 148
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-a3e81f4722b613660.jsonl",
+    "source": "subagents folder",
+    "bytes": 828143,
+    "sha256": "4dfb0a67292948fea915f3485200e9236fc77030d8c15459a2333b8b8a9b8d58",
+    "lines": 117
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-a429a74bfe3321aff.jsonl",
+    "source": "subagents folder",
+    "bytes": 1123521,
+    "sha256": "5fc9e7658f92c2b1a45af7387d796ffc05a7f325c07fd33d08407b07a4469578",
+    "lines": 297
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-a4b9aa75c084b53fc.jsonl",
+    "source": "subagents folder",
+    "bytes": 536209,
+    "sha256": "87c64dc24cd3324567eda67ab4ff2bfb5a6e6494fc9a0f266c00db35ab5f9b65",
+    "lines": 81
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-ab2e16dd30f7fd77e.jsonl",
+    "source": "subagents folder",
+    "bytes": 945001,
+    "sha256": "cecb0e89668cbc77ab0e32adef8581f0e075dec16ace5f078ecbbe15a805adfd",
+    "lines": 180
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\agent-adbcc68856f54e6f3.jsonl",
+    "source": "subagents folder",
+    "bytes": 1541602,
+    "sha256": "5c08535d9af8890c916db6c7bacd17399e16e2ad63335951c608d445816c2ab1",
+    "lines": 288
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_323a21f6-1f7\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 43949,
+    "sha256": "8bd58ff3ac31c8a37712bd7f4b6f3c6f3ef4984d5ac7323946cabbadf9195c33",
+    "lines": 15
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_32f46f4f-5c3\\agent-aad4eec908a8e3097.jsonl",
+    "source": "subagents folder",
+    "bytes": 797402,
+    "sha256": "90af78ce45ea9398a0b657fdb3bef495c7d6a8964a750c78776228f22dd8a613",
+    "lines": 99
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_32f46f4f-5c3\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 5740,
+    "sha256": "8aa78de0a6fc4f51592d02acc1b987b82e5a447303f4d43f4a2a3371c7f58c52",
+    "lines": 3
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-a1660b085b5728193.jsonl",
+    "source": "subagents folder",
+    "bytes": 1114147,
+    "sha256": "d804eca950e696366c93af2553b0fdc7654a0072bba660a895a57f6305a179fa",
+    "lines": 261
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-a189e79384df37316.jsonl",
+    "source": "subagents folder",
+    "bytes": 871642,
+    "sha256": "7b0dabbdd6fecbcc9daf3f40045228d77fc8f51f02326d2c6c035ada4e2578f6",
+    "lines": 214
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-a91a8ddc32235fa84.jsonl",
+    "source": "subagents folder",
+    "bytes": 733114,
+    "sha256": "57836740735d59bae65491a55d91a4138c643376ab6081a1e83b3031742339d2",
+    "lines": 122
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-a95691b916e9e1a3e.jsonl",
+    "source": "subagents folder",
+    "bytes": 692796,
+    "sha256": "121fc3e3ad0686e333b0db72c3e267e01baf3836e93a109493f45d278852b4ab",
+    "lines": 128
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-ab3f94409aeca0485.jsonl",
+    "source": "subagents folder",
+    "bytes": 563637,
+    "sha256": "d402e2fbd5f179c20ab1497142ff92a3da7420d76f2fecbc6a806fd54a35e1ee",
+    "lines": 108
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\agent-ad9c82ffc6f8d0437.jsonl",
+    "source": "subagents folder",
+    "bytes": 964815,
+    "sha256": "adfcc492ecefdde336552cfe9174b2f8d47bfe63842103a491cab673413838a7",
+    "lines": 194
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_34b50de6-e48\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 63371,
+    "sha256": "34594bff29189b0a020e531d3babc20936778ac09db60b7410079b76e3afa450",
+    "lines": 13
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_38285c21-3cc\\agent-a4e2429f9f78a1a2b.jsonl",
+    "source": "subagents folder",
+    "bytes": 1095981,
+    "sha256": "369b91630b32540949d9bbcbf60d71d9dcc7998c1e08c8d2fbfadab82ac5cdac",
+    "lines": 258
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_38285c21-3cc\\agent-aa589c16045388d05.jsonl",
+    "source": "subagents folder",
+    "bytes": 682251,
+    "sha256": "db4d1724b41c20325b222475ecffbb73ac86dc39866fe8c1745dc513dbf0904b",
+    "lines": 118
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_38285c21-3cc\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 15419,
+    "sha256": "2ee5ca8a082c82473c7595c1adb6b943de463664b460468e7fdbe1d61b830401",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3c42b551-80b\\agent-a5ff91d5af52289b7.jsonl",
+    "source": "subagents folder",
+    "bytes": 695384,
+    "sha256": "1836e3e6b6d65cef529f4a2edabb241fd8083a91d3ce5a09653f82942cf5d199",
+    "lines": 157
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3c42b551-80b\\agent-ac428272318e0d471.jsonl",
+    "source": "subagents folder",
+    "bytes": 1007946,
+    "sha256": "a861b3794bbf9660e4e49e7ee505939cff299a4ac9ac783fbbc93391c4bd3e3d",
+    "lines": 270
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3c42b551-80b\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 16049,
+    "sha256": "76b05c3b5951d904ecf0ebac837c763fab710ee84ec1135f29d69446ec3a4841",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3e0fca21-ba1\\agent-ab5af3c714c9862ec.jsonl",
+    "source": "subagents folder",
+    "bytes": 552805,
+    "sha256": "11e57aef55112f30c94c206cf4228a024b3ec9dd33fb7729cc0189eef78659e2",
+    "lines": 64
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3e0fca21-ba1\\agent-ac2f5fccd95aeac5f.jsonl",
+    "source": "subagents folder",
+    "bytes": 535796,
+    "sha256": "29292886edd252aae99bd31a56b456c786ca34ec1aac00ce00ea2083aa251824",
+    "lines": 84
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_3e0fca21-ba1\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 19706,
+    "sha256": "8b22226db6f72b86fbb65db760fdfbed1116d1a25086241b0f9886aac4ceb49b",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4008fb87-466\\agent-a3f608cc993e436ad.jsonl",
+    "source": "subagents folder",
+    "bytes": 938805,
+    "sha256": "c51721a0a62cceac6735edefb5e0c4ffdb5131c862bada0bd6b088a0024a6ba0",
+    "lines": 193
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4008fb87-466\\agent-a94c477722a85a434.jsonl",
+    "source": "subagents folder",
+    "bytes": 1075925,
+    "sha256": "c2cbf7f813e10f7f15ee5a27f59ea97781defc9bc50106010884110e8a236c7a",
+    "lines": 308
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4008fb87-466\\agent-aedfdedfd83d6a5f6.jsonl",
+    "source": "subagents folder",
+    "bytes": 682172,
+    "sha256": "52d12c0302f65b31e0218ab9994b5cb79d38b3ac6563026e319d15ea389bce79",
+    "lines": 101
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4008fb87-466\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 23067,
+    "sha256": "403952043c058704e23e3e60b949ddbf2256f7b32a155b367d440552ba7e0e90",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_47742611-b9c\\agent-a37f3d01764e58fdf.jsonl",
+    "source": "subagents folder",
+    "bytes": 508230,
+    "sha256": "7eed1332d5f33825fcf8777d1075896c92f3a2ce0cdccf349b6cd56ac7d0b40a",
+    "lines": 31
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_47742611-b9c\\agent-a8f0ebe93df601d08.jsonl",
+    "source": "subagents folder",
+    "bytes": 518868,
+    "sha256": "11fb4a71c00986b5c92a09d39706b8fe82227c66d1cb62f43f57cc958c5d91a9",
+    "lines": 49
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_47742611-b9c\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 6117,
+    "sha256": "e1993dc82232fdbdb37cf5773b6518d7e78ba25ffcbaad52a9508ffc81595357",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a0011ffa8c10dcb3e.jsonl",
+    "source": "subagents folder",
+    "bytes": 415210,
+    "sha256": "e5084033cbdba0f3878dc90d93899b326a4606d8ca6d1c0205f0d7bdac6371db",
+    "lines": 45
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a10c76a46794e0fe8.jsonl",
+    "source": "subagents folder",
+    "bytes": 1017079,
+    "sha256": "9df65287e1fbb16437bd201dfe65c0b691694c07fe1880c03a5f3808fecb8657",
+    "lines": 218
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a2479bf3e40f08175.jsonl",
+    "source": "subagents folder",
+    "bytes": 518110,
+    "sha256": "58b6e39997fe63e0d9f7cc4c342d000dc08f9a7d1838d808e345feba7ef72ca9",
+    "lines": 87
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a3585108672c4edd4.jsonl",
+    "source": "subagents folder",
+    "bytes": 859672,
+    "sha256": "14c5072f0762d1cb0c9b7e00c2c89ddd6bed951fbfbaea2712698720f06be4e3",
+    "lines": 192
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a5fb9a0ad2bbd9cb0.jsonl",
+    "source": "subagents folder",
+    "bytes": 474954,
+    "sha256": "651e668650e10994659703ae8bad49de57a7953dfaa0ea9939351fb08c750684",
+    "lines": 82
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a85e5a07ac193f4ec.jsonl",
+    "source": "subagents folder",
+    "bytes": 470506,
+    "sha256": "04cb3eb30d947cb22ba73be8dd977f6b627fd64c8391782bc07badf6769cb922",
+    "lines": 91
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-a86516be824724817.jsonl",
+    "source": "subagents folder",
+    "bytes": 460580,
+    "sha256": "3c4192bcd4ba8d686154f80854cb52df279df85c75485d0339a030cb452099d9",
+    "lines": 71
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-ac0fe96e2e37bfa6e.jsonl",
+    "source": "subagents folder",
+    "bytes": 1159283,
+    "sha256": "6203fbb9a9ac0fc94879d4309c40c3cb0269e4fe7fda719a99403416b7bb606a",
+    "lines": 330
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\agent-ace17fb1866459e37.jsonl",
+    "source": "subagents folder",
+    "bytes": 518762,
+    "sha256": "6e289274e351162641ec4bd2dd280a18d39ec6ad6c999e302d71846a3dcbb2a9",
+    "lines": 69
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_4d45d0ef-920\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 66037,
+    "sha256": "554c7b746ecf5d0d0cf86b0b6efd9fdae672ab92e500db2662d3fc17033b0ef4",
+    "lines": 19
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\agent-a192dee357b1a66ea.jsonl",
+    "source": "subagents folder",
+    "bytes": 893588,
+    "sha256": "1ff82c17dffcd0397d72beac25e8946f987a42c58af847aea60c367a3f32b8d6",
+    "lines": 108
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\agent-a3eef4644748f3b2d.jsonl",
+    "source": "subagents folder",
+    "bytes": 1544058,
+    "sha256": "de2e01479a62d9b954617a42f353af73d630d54844a183f9edde50035feb57c1",
+    "lines": 249
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\agent-a988eca97b30ea302.jsonl",
+    "source": "subagents folder",
+    "bytes": 1447980,
+    "sha256": "73451156ecbc820dba6954147aa4603c6d7de0c382dda954826c535fc27e6f6d",
+    "lines": 162
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\agent-ad9f3f2dba9de8c82.jsonl",
+    "source": "subagents folder",
+    "bytes": 1122927,
+    "sha256": "bb23ab4ee98331ca3db1141a04a108c557229d9cb77b9f58e1dce719399e1485",
+    "lines": 141
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\agent-ae7e453d80a217aa7.jsonl",
+    "source": "subagents folder",
+    "bytes": 2047019,
+    "sha256": "06132f5c1c7a658d7a1433e26648dddd5f3113a3d6c33c3296f7b314421db807",
+    "lines": 401
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_72c5b390-8a8\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 97896,
+    "sha256": "4facce4761d39256ea00340e3ca24cf67661e7fc25562a8f49708e8940d183aa",
+    "lines": 11
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_734b336d-e80\\agent-a680483d8765f3e7a.jsonl",
+    "source": "subagents folder",
+    "bytes": 818133,
+    "sha256": "dbf81ce6a22f1058208c3e083655cbd40f65930035b82d70341f1543e1d251ee",
+    "lines": 95
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_734b336d-e80\\agent-a7e70adada8039056.jsonl",
+    "source": "subagents folder",
+    "bytes": 852024,
+    "sha256": "6556b0e93b01eb3282fc2efc774b858913ebe7a5ccfa3bbf16e0205370fa6a93",
+    "lines": 92
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_734b336d-e80\\agent-a9f76186acc9ea1c2.jsonl",
+    "source": "subagents folder",
+    "bytes": 786033,
+    "sha256": "a2ce2c5dfb3150e288d85908ebf582f1a88b826fd02b7d4ef9cfbf105bb588a6",
+    "lines": 85
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_734b336d-e80\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 28278,
+    "sha256": "d9823e76fb916c5026d43a9787be80729c634b8b6fe2e71c816e1de283a1a5bc",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_73d55ca2-692\\agent-a47de90d192dfcefa.jsonl",
+    "source": "subagents folder",
+    "bytes": 954612,
+    "sha256": "4e0dfa125a27772cb406417507f2f07bcfec8e27926eb42fa8249f4e4530d055",
+    "lines": 90
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_73d55ca2-692\\agent-a650587a47f7b8b0a.jsonl",
+    "source": "subagents folder",
+    "bytes": 1007407,
+    "sha256": "d54d64b33e41e47db314a61f2b157b164041c43e67e0157bce9a1a4984c54412",
+    "lines": 126
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_73d55ca2-692\\agent-aed9ba5ae49c222d7.jsonl",
+    "source": "subagents folder",
+    "bytes": 985032,
+    "sha256": "fd2606fa0d772d02481578d4f7343d91237cfd3200a54bb91c251e111b92c1f5",
+    "lines": 145
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_73d55ca2-692\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 40039,
+    "sha256": "ce113b8714ec37ae037646fdc1ec0e6e04bc926468e1e4ef26bc1f11bdbdb615",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_79f140e9-f85\\agent-a4eb95c7b98d0d9fc.jsonl",
+    "source": "subagents folder",
+    "bytes": 1078518,
+    "sha256": "11faee74a1e5598e253e4dc39f3b342cfc5dfe0a54aab9040d1dcbe323fd6d5e",
+    "lines": 257
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_79f140e9-f85\\agent-a4ed5ae751d3d9a2c.jsonl",
+    "source": "subagents folder",
+    "bytes": 717912,
+    "sha256": "6854a20a169ad22bacca4506fddfb61a354acb10ca5e868e620acd5b27501c59",
+    "lines": 163
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_79f140e9-f85\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 12570,
+    "sha256": "e456d1a8f8d92aa6ca35c71ce19121b30c775be6bb198686608b4d68377635bc",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-a28bd631c1f69882a.jsonl",
+    "source": "subagents folder",
+    "bytes": 603070,
+    "sha256": "3607f5de8c5f1bb958f0173ed8b1c3d6aae1a33a2f757aefeac0a8fb2631cdd2",
+    "lines": 128
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-a65687dd8348e67de.jsonl",
+    "source": "subagents folder",
+    "bytes": 1074761,
+    "sha256": "e5ef09ebb06e553686521c758f0afafb144147f8ac0f0a5a530983afdf637851",
+    "lines": 314
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-a6a9b42fdc5863290.jsonl",
+    "source": "subagents folder",
+    "bytes": 461761,
+    "sha256": "c57e6b059c82dde51a0a8cf9579a7a29b8e95c18c93df0e4f4630a6fef3ae115",
+    "lines": 76
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-a8935b609d1d679f6.jsonl",
+    "source": "subagents folder",
+    "bytes": 351411,
+    "sha256": "9e6d089b5aa2393d37730f8ff9bd812053070dbc410b66c77cea9d27f898f04d",
+    "lines": 35
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-a935e715471ecbd07.jsonl",
+    "source": "subagents folder",
+    "bytes": 919307,
+    "sha256": "2adfe0de80f925bc7e9038f14a587a423a5a8b6ea24ee49e000a77cd03bcddfc",
+    "lines": 177
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-ac5bbe5d1f4453746.jsonl",
+    "source": "subagents folder",
+    "bytes": 548797,
+    "sha256": "966e26430e8f7c057f7ee103109a450d1013302627d412964f8a8fe4c599f70b",
+    "lines": 120
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-adca60ebc9ddb0d01.jsonl",
+    "source": "subagents folder",
+    "bytes": 927735,
+    "sha256": "f8b06646dd0ec47d3ddbd56d04d04e842e393392997bad9925d61eecc738cae9",
+    "lines": 196
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-af04c1adf27feccd6.jsonl",
+    "source": "subagents folder",
+    "bytes": 549761,
+    "sha256": "1573022226476382c1f0a144dc2696fcbe552269864d04c96676b518eaf3e7c2",
+    "lines": 108
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\agent-afc489247001e0f51.jsonl",
+    "source": "subagents folder",
+    "bytes": 469162,
+    "sha256": "9fcf42ca90085f1769cd63ad88e1c10e8a7091755d6c56959e5d438c490ab197",
+    "lines": 82
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7cbe3d7b-b12\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 58457,
+    "sha256": "5ae31eb7d3025948965c487862a15a87ec41eab7a5b85eb6645fbdfc9f3dd4e6",
+    "lines": 19
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7fd9306f-609\\agent-a7ee142d5d5cfbab5.jsonl",
+    "source": "subagents folder",
+    "bytes": 1217470,
+    "sha256": "974b8cdb19dab493bde96087d26f8d2dc71fdfe4ea22ba5d74e0b36d655894f0",
+    "lines": 166
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_7fd9306f-609\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 10535,
+    "sha256": "71550207b849b4c3fefab7a59baa5c3bb1b588ee4ad4f857a57587a775396208",
+    "lines": 3
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_81af92c5-002\\agent-a0c3699e05d64c08e.jsonl",
+    "source": "subagents folder",
+    "bytes": 749418,
+    "sha256": "8e8239e43ed8305c6965d1656220cde54218095d0788f055a06e008c38a8213a",
+    "lines": 171
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_81af92c5-002\\agent-aa65dbb547eb4480e.jsonl",
+    "source": "subagents folder",
+    "bytes": 1182744,
+    "sha256": "0e9f54fc4fb9beac977fbce0fd28eb616eed6867cb1e41af590240e832ec8772",
+    "lines": 203
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_81af92c5-002\\agent-ae460b03781e322a4.jsonl",
+    "source": "subagents folder",
+    "bytes": 1043836,
+    "sha256": "cd430d02d6dd35b0e46e42a3adcb42aacd8bfd1461aea811bc549c892693cb4b",
+    "lines": 245
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_81af92c5-002\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 25788,
+    "sha256": "5796a6adf133c9ae38f647f4f95c4a96f0f01dfdba12f240c162fc2f21ade1ad",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a01e70ad990c78ef4.jsonl",
+    "source": "subagents folder",
+    "bytes": 714894,
+    "sha256": "d63026df350b262ff61ad58f3f25f69ac9700af9b8ec26427d7b3ea41c1c11c2",
+    "lines": 78
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a08a6ca582202b555.jsonl",
+    "source": "subagents folder",
+    "bytes": 592056,
+    "sha256": "4926568d0f61634cf66e5e2ddb3d3edb0a25331dd4dd29d5d4f671091a429350",
+    "lines": 70
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a0b9c4f6f03235da8.jsonl",
+    "source": "subagents folder",
+    "bytes": 601385,
+    "sha256": "0f1e483ad9195fa68477377ef8385ffdfe3c411c040fb75fe1a22f29e026624a",
+    "lines": 58
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a113707026a3a8b76.jsonl",
+    "source": "subagents folder",
+    "bytes": 643221,
+    "sha256": "51dbde3f328df8a70a484a43cfa45938d0553fde6d9cb961b1e3d6c736b4b02f",
+    "lines": 75
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a15cfd9b5557b846f.jsonl",
+    "source": "subagents folder",
+    "bytes": 1040858,
+    "sha256": "82b5f29566615d20da0488cb39e1e205cd12b0458cacedb087abba05e66bd6be",
+    "lines": 136
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a43eac296aa940edb.jsonl",
+    "source": "subagents folder",
+    "bytes": 676250,
+    "sha256": "9c9eccafdca2256d49ac07ba88dd8030fbc5c9779268e221886209431bc04ccb",
+    "lines": 79
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a4b2973132daf5b41.jsonl",
+    "source": "subagents folder",
+    "bytes": 641430,
+    "sha256": "2b7eacb5e23662130f44bf0ea0df24f7cab356731f84c61994467a998bb5e816",
+    "lines": 75
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a4f58b3811c30b21e.jsonl",
+    "source": "subagents folder",
+    "bytes": 1045869,
+    "sha256": "fa22a7764c16ab45a1db49f26bd4bcfdf3c267e899824020cbe22bfe9eab72c3",
+    "lines": 100
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a4fecdb9bf0a67b8c.jsonl",
+    "source": "subagents folder",
+    "bytes": 684362,
+    "sha256": "32444ebbf82811d0f6ef100e9852366dbcddcc18bd1b9b31eb31b34b4375f6a5",
+    "lines": 79
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a69c6139d414c8c9a.jsonl",
+    "source": "subagents folder",
+    "bytes": 654853,
+    "sha256": "bd5481699c8abb32cb71bed40c683f0249a2e04fdd953f5d683bfad989ac42ac",
+    "lines": 73
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a781e99e32d67fa2b.jsonl",
+    "source": "subagents folder",
+    "bytes": 579676,
+    "sha256": "eeeba64e1909568fcae063f7a95189ce350580d83b07982469ef520e5993729b",
+    "lines": 58
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a91caf004d057e552.jsonl",
+    "source": "subagents folder",
+    "bytes": 705418,
+    "sha256": "74fcf6d2c6478e74e64f287eda4a95cb33085a0f0f278dccfdcd25f91e8cfa81",
+    "lines": 91
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a93de693b8a114d40.jsonl",
+    "source": "subagents folder",
+    "bytes": 1148359,
+    "sha256": "f371973149994f81ab398434bf4e705e34cceffd89e2c55b895648309d044ab4",
+    "lines": 115
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a9481ffd48c2bf161.jsonl",
+    "source": "subagents folder",
+    "bytes": 664404,
+    "sha256": "b27dc8d5eac9066872362459bc0c0753c415443b380d58552f530a047dc7f4e4",
+    "lines": 78
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a97f267a0d68566b5.jsonl",
+    "source": "subagents folder",
+    "bytes": 931617,
+    "sha256": "d4408052f9b7a1d883a44bd77f9013ec76e4df30d21acc225543dfde83ba79da",
+    "lines": 99
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-a9c713388b3c8f9c2.jsonl",
+    "source": "subagents folder",
+    "bytes": 923214,
+    "sha256": "52817a08b28c3c361639c2f02a5bec451e2d73d761b9819b3d1bbfc245804714",
+    "lines": 80
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-aaeb5d6632df8d788.jsonl",
+    "source": "subagents folder",
+    "bytes": 591663,
+    "sha256": "3866bee35b3492b8e2afb163bfbbc6cc1e00455e8bab7ab12f70395d1b6eda78",
+    "lines": 52
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-aaf206f35a80b1582.jsonl",
+    "source": "subagents folder",
+    "bytes": 520953,
+    "sha256": "11e468d4342e9cc6ccd8ade5e62e1d5aef3941f05834fd6a80f086654c24d776",
+    "lines": 41
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-ab184e54c294887c5.jsonl",
+    "source": "subagents folder",
+    "bytes": 665296,
+    "sha256": "9755dc0b7b6b6b3df5a124384433a99923edd268a41050a6a20bd2819b9610de",
+    "lines": 77
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-ad489ff8de6a78249.jsonl",
+    "source": "subagents folder",
+    "bytes": 715531,
+    "sha256": "0560d702f4b5404f262c3b9515d9db2a39eb8180cd71e1b6c7fececacb877902",
+    "lines": 97
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-ad85a1626f8edb985.jsonl",
+    "source": "subagents folder",
+    "bytes": 732567,
+    "sha256": "4a43c1f065199659b58a05e96fdb051b5d2302af9537571a59c433a6496ecafa",
+    "lines": 84
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-ad904192b45d7d5e5.jsonl",
+    "source": "subagents folder",
+    "bytes": 612475,
+    "sha256": "e0fe58a5af8028565b9e18a35a160ce7965d4e0b2548930c490f2e2ae3b986e1",
+    "lines": 68
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-ae6638b3ffdabf7c4.jsonl",
+    "source": "subagents folder",
+    "bytes": 615415,
+    "sha256": "a8a39e35c1f08a0e307270fe9bedd93410d0fc1c56e61afacf8c9245b3d96e9b",
+    "lines": 55
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-af40cb689e44e3cc7.jsonl",
+    "source": "subagents folder",
+    "bytes": 503967,
+    "sha256": "8ec25035b83869f6a90021e9ade4d0b96acb1cfaab83a521f1cc2cde11d5d6b7",
+    "lines": 33
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\agent-affa8fb6eaf987b95.jsonl",
+    "source": "subagents folder",
+    "bytes": 570858,
+    "sha256": "77a43299de6f45942d2c9d16d051f49ecea182445fd224157a5ab0be9a82dea7",
+    "lines": 46
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8648e58c-ab6\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 113728,
+    "sha256": "2f29bbf420f6baeef6e492bc04f1a284f23a86cfd79fe3c7bbff825058648e02",
+    "lines": 51
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_87fe410c-b24\\agent-a4d43c59318a7a819.jsonl",
+    "source": "subagents folder",
+    "bytes": 758506,
+    "sha256": "73487415254271603921ea9418dcb037193953647ed6deb67db4fa3437f5d863",
+    "lines": 152
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_87fe410c-b24\\agent-ae6262e1d4bff866e.jsonl",
+    "source": "subagents folder",
+    "bytes": 586367,
+    "sha256": "51853d050678761c73b30cd3a3abd0e16909558a19e58cb4d85e5462f659d06a",
+    "lines": 84
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_87fe410c-b24\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 11829,
+    "sha256": "7395e97c512cf03fb15b98d1d93819055d1d8af0cc12d95b1401c865bd1d645a",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8a1bdbc1-3db\\agent-a12b2b9a2c21e6a8c.jsonl",
+    "source": "subagents folder",
+    "bytes": 611723,
+    "sha256": "dbd44731a7f56ddb4dd456db4c34792c51c18ba18ea4faf7d4090116320b8357",
+    "lines": 118
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8a1bdbc1-3db\\agent-a4df12c906e937b23.jsonl",
+    "source": "subagents folder",
+    "bytes": 971043,
+    "sha256": "ca8af40823bcb3dd478702d24b4cb8f3a4c32bbfc6f30821c9bfd2b70c40c545",
+    "lines": 243
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8a1bdbc1-3db\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 15144,
+    "sha256": "6880d7666256db6ccdf0455c6ed8e96da9c7a754040da7ea2a1252ddee7c4e24",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8d287ac5-019\\agent-a428d8d270ec1676c.jsonl",
+    "source": "subagents folder",
+    "bytes": 622473,
+    "sha256": "22f431fed14f1e0e60d47d486030747cc86f1b7bdababc9c399bc303b58f0515",
+    "lines": 102
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8d287ac5-019\\agent-a63265b79c955dba7.jsonl",
+    "source": "subagents folder",
+    "bytes": 494226,
+    "sha256": "58eba3b8c7c06489805bfba0e77646a17eea82ebe27d28ba81dd7c032d25ca33",
+    "lines": 83
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8d287ac5-019\\agent-a7291c81f3276f784.jsonl",
+    "source": "subagents folder",
+    "bytes": 471519,
+    "sha256": "52299cd7602b15f9502bb002d11592f48870081e54f766262174d5f6ede6d7d4",
+    "lines": 53
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_8d287ac5-019\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 24400,
+    "sha256": "2aac633fb86d13cd6afb4a832afc1965675302bb700d672ce40e117a8d46723e",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_a7eb03b1-642\\agent-a4279fc12a51d40d3.jsonl",
+    "source": "subagents folder",
+    "bytes": 723741,
+    "sha256": "1558b35ecce31655321b5f449e0330b55f66d71bd04da0ba6970b219c3b6cb85",
+    "lines": 125
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_a7eb03b1-642\\agent-a62573ee7b6d44c6f.jsonl",
+    "source": "subagents folder",
+    "bytes": 512275,
+    "sha256": "83dd124408c6f95eace974f773724f58982fea8dbcef57a4291171e111661ec9",
+    "lines": 39
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_a7eb03b1-642\\agent-aa39fe6e2417bacae.jsonl",
+    "source": "subagents folder",
+    "bytes": 865413,
+    "sha256": "820b256c64e168fb6d58e79cfd247d8056937214bccdfa283412cf1c81c5b517",
+    "lines": 122
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_a7eb03b1-642\\agent-abeba1b83b785a992.jsonl",
+    "source": "subagents folder",
+    "bytes": 509641,
+    "sha256": "0be2db9c8ba4b6c1898a2f514ac4ca6d0626e4f9a2f85e48e6b2b6b85076d8e6",
+    "lines": 45
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_a7eb03b1-642\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 16027,
+    "sha256": "9d8aaad451af23665e667dcb36ac101c293fec71fc3fa6c2d7b8d47137a4ac5d",
+    "lines": 9
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_ae3e3b7f-8d8\\agent-a0a4e1a9f7620efd5.jsonl",
+    "source": "subagents folder",
+    "bytes": 846954,
+    "sha256": "fdb78c3d9cb94d41f82ab183440b14daab11697830ff0c124fe3ba8f80a038f8",
+    "lines": 105
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_ae3e3b7f-8d8\\agent-a5bfd6e1c99ea4e06.jsonl",
+    "source": "subagents folder",
+    "bytes": 1052658,
+    "sha256": "b479e31bf6bc42f34c0ab11d9e0355e724778a3987e59fe35c68697166951ee1",
+    "lines": 134
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_ae3e3b7f-8d8\\agent-a7848ebfa13b9764e.jsonl",
+    "source": "subagents folder",
+    "bytes": 693630,
+    "sha256": "f7ea8488ee3d26152d4e522ba0b2b3d55513996f782cbef84f34f3ecfcb3468d",
+    "lines": 76
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_ae3e3b7f-8d8\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 31449,
+    "sha256": "3892757b9857ee704c3e8b9f834084848562709442dc9212721eaadc96489b84",
+    "lines": 7
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_b44cc73e-362\\agent-acc0baba8a092d080.jsonl",
+    "source": "subagents folder",
+    "bytes": 775611,
+    "sha256": "495d603eaad3c5c57d6f1db6262387884d668d9fa5a9c4242c99b9bad427a9f1",
+    "lines": 129
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_b44cc73e-362\\agent-af07b5a5fc0381ba3.jsonl",
+    "source": "subagents folder",
+    "bytes": 394745,
+    "sha256": "c93aac1be95f276642501b6428f8fae27996699bb3f0f5329ff8cde8a17752b3",
+    "lines": 49
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_b44cc73e-362\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 14830,
+    "sha256": "86ddbe3d64488742d04b2e9c3e51c938c1a4d92d7bb78b007b1a3e819b202c38",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_c91fe613-f3a\\agent-a121fda3bdc3646fd.jsonl",
+    "source": "subagents folder",
+    "bytes": 899221,
+    "sha256": "fc42ab4257863cd49f7e69dac320d637933afbe4d16597e03f22a5112a567088",
+    "lines": 145
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_c91fe613-f3a\\agent-afbbf2a848e316ea4.jsonl",
+    "source": "subagents folder",
+    "bytes": 530075,
+    "sha256": "bda7bda43f9060458b13a34f79bbdea8c3eb3f387d9f0fd417fc295e18016a67",
+    "lines": 31
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_c91fe613-f3a\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 14218,
+    "sha256": "048bbb1b700c071d2591545f1ef8e06a36ea31a885958444dbb6fdf0470e2482",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_cdf26309-550\\agent-a632dc1ad6cf11983.jsonl",
+    "source": "subagents folder",
+    "bytes": 794133,
+    "sha256": "723014f3213bd16904904ac406dd0194759aa684f2afa55bd2ac3dd4441c69b2",
+    "lines": 91
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_cdf26309-550\\agent-a79ed088359565e2d.jsonl",
+    "source": "subagents folder",
+    "bytes": 818302,
+    "sha256": "b93c7835846a1b90ebb8561056a38e0e04d0b148974c558197a63e12ca874a43",
+    "lines": 132
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_cdf26309-550\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 20780,
+    "sha256": "adb34b938083723a8cbfdfbf19686115a11fceefee13e0e831dabf304085fc70",
+    "lines": 5
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-a31c6d929259e53c9.jsonl",
+    "source": "subagents folder",
+    "bytes": 983056,
+    "sha256": "77aaa7205d8e5914a925e7b331e4d866b15fb780818c30a05f5c0ec61e1102a7",
+    "lines": 248
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-a4570004fe2d03a4b.jsonl",
+    "source": "subagents folder",
+    "bytes": 635361,
+    "sha256": "a84e365bed711ce978898be3ddb8e057f66a83a09a0e9f959acf91ffd0f97065",
+    "lines": 112
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-a560becd53469deac.jsonl",
+    "source": "subagents folder",
+    "bytes": 806356,
+    "sha256": "370c00a108fc137c45178214fd26f68e15824fec50d3bcc721a76ff02fa7542f",
+    "lines": 194
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-a6942ee0fd939cd0f.jsonl",
+    "source": "subagents folder",
+    "bytes": 908889,
+    "sha256": "61d95525e830eee9b7984bd54956d1230200b31895224109e1fb6809c1f4cc44",
+    "lines": 230
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-a8476297ad1ebfa29.jsonl",
+    "source": "subagents folder",
+    "bytes": 711602,
+    "sha256": "c3442e3232062f1e883013736e9ba74f50973e89be59adf88dca5874a7c6f43e",
+    "lines": 136
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-ac3ac5fc08075d5f4.jsonl",
+    "source": "subagents folder",
+    "bytes": 808779,
+    "sha256": "2b81ab4647f6f0cb076bc4642ff0588c8ff0b7577c8191d76b5f2d33aaad5dbb",
+    "lines": 217
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-aef99963b20a27a4f.jsonl",
+    "source": "subagents folder",
+    "bytes": 838271,
+    "sha256": "2ea286c7cc828ae5c870791c5335ad778275b233fd19240aa2bd35e74f3ab506",
+    "lines": 250
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\agent-af3d53f4e347c8407.jsonl",
+    "source": "subagents folder",
+    "bytes": 924072,
+    "sha256": "092fd892f850c60b808abd01e06bd1315fa02bf52a371e4a59375a2962015991",
+    "lines": 234
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d1d7520c-192\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 123332,
+    "sha256": "7a176171e9bbf274945fa57f2a85a53c85aa5c97028ea6acc8d9335fdfaa6ef0",
+    "lines": 17
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a251208abf3a19ad8.jsonl",
+    "source": "subagents folder",
+    "bytes": 681432,
+    "sha256": "28bf04269111eede9c5def3b4ebb6160caeb601045d790bae9e162ebfc1a8d4c",
+    "lines": 115
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a31176f96e1352a18.jsonl",
+    "source": "subagents folder",
+    "bytes": 870244,
+    "sha256": "3072ba4c73dfac91b9dd83c20a9c2c33f0838fa7d7b817e7136808df9449cfd8",
+    "lines": 144
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a7e6831f0e8cb2973.jsonl",
+    "source": "subagents folder",
+    "bytes": 854155,
+    "sha256": "b721770481e49af2a157124cbe529cca97854f7013c1b623ba1ba2db86d8a2bf",
+    "lines": 250
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a97665d04504818f5.jsonl",
+    "source": "subagents folder",
+    "bytes": 470145,
+    "sha256": "d1a805e0e92b6345a52362491fe761cea0e02de32887975e9303597b8e26f550",
+    "lines": 52
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a9886e8f0f51f26c9.jsonl",
+    "source": "subagents folder",
+    "bytes": 958226,
+    "sha256": "ef7c5160f6565537f921ba669e1d8afd542cb5d8439f81ee98efd15247b91c45",
+    "lines": 202
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-a9c5ee218f88856b8.jsonl",
+    "source": "subagents folder",
+    "bytes": 1028057,
+    "sha256": "bb522b841a9a593660eec04d5d33409163914d322d74ee121f08f5056bffe3f1",
+    "lines": 219
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-aa16baa4816f45e0a.jsonl",
+    "source": "subagents folder",
+    "bytes": 857462,
+    "sha256": "ca820059a7b906d4a6750d07a129befdf3392f5baf89be11d992b97a0d9706ed",
+    "lines": 148
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-ab5a7aea83d7a7a1d.jsonl",
+    "source": "subagents folder",
+    "bytes": 687911,
+    "sha256": "f3b8a78ea3203d0638001414ed3fd89d1c92d98fc1604c08489eaa3908923cc0",
+    "lines": 154
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-ad87515705742c6ce.jsonl",
+    "source": "subagents folder",
+    "bytes": 1031418,
+    "sha256": "307e359e0de6c92cc6922e9f7a7bde97b57b86efb32461261a9b828bb9f1c609",
+    "lines": 159
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\agent-ae206528fd0c1c6bb.jsonl",
+    "source": "subagents folder",
+    "bytes": 784620,
+    "sha256": "2816f40a97b92554010aa91c431cc2ed89a0e4d398bc9daf19a9b140da4964f5",
+    "lines": 166
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d3f1986a-1f5\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 118453,
+    "sha256": "94b2d84bb3a60b4b84678f06b01d956d524544efa8c5a95e02a027054c110097",
+    "lines": 21
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-a2110b4c993d50e98.jsonl",
+    "source": "subagents folder",
+    "bytes": 1424646,
+    "sha256": "a10b421c6d35fbf80d27ed73b2b292c120fcead6e7dab671e59371e99cbbeb1e",
+    "lines": 266
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-a254bee11c5f3a710.jsonl",
+    "source": "subagents folder",
+    "bytes": 1141407,
+    "sha256": "bd01c43b828fd1dc1a55d3ef7e1ac0bbe2e609b92e8edde0e659ee2c29baa7c1",
+    "lines": 291
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-a55b4f32f19a4001a.jsonl",
+    "source": "subagents folder",
+    "bytes": 922249,
+    "sha256": "28011452578f54396182be2ccf701e78b64f209f9a2026b61fa410fd1e8b6c94",
+    "lines": 245
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-a61ed242a661e1cac.jsonl",
+    "source": "subagents folder",
+    "bytes": 1085579,
+    "sha256": "19d3b5ae79d5e9a6c49fcf44e5c503c9fe25be2012c0d102d7d8996fbc9ab294",
+    "lines": 237
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-a9e758fc1231acb51.jsonl",
+    "source": "subagents folder",
+    "bytes": 653535,
+    "sha256": "151210c5d251814d5d11069ac05c0e2fc80db9ea089eaafe5f5c84170cc07d09",
+    "lines": 115
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-abfd544c1eb657bf0.jsonl",
+    "source": "subagents folder",
+    "bytes": 526894,
+    "sha256": "9a0b58ee3a1454a712856a01b8ba6b5e3b2c9b20e5fee93ac151cba957eb94fa",
+    "lines": 126
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\agent-acd9309c11dea1b02.jsonl",
+    "source": "subagents folder",
+    "bytes": 1088502,
+    "sha256": "db449eb8f473e7d0c14154a32f2cbc17ae0afb008c56081864b04432f5366e4a",
+    "lines": 193
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_d94e8ffe-1d3\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 47359,
+    "sha256": "20fff9e697a993dad39a0245736b7d2aa77042bd533fd4ca7682906753c0d062",
+    "lines": 15
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_e9fecc9c-0ba\\agent-a3077435cd9f7bffb.jsonl",
+    "source": "subagents folder",
+    "bytes": 765349,
+    "sha256": "9821b25c8324da6c1bc5a7f2e1af40b4c83d787a9e979dd43adf84417947aa55",
+    "lines": 93
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_e9fecc9c-0ba\\agent-a7ce7b7c2d4b48459.jsonl",
+    "source": "subagents folder",
+    "bytes": 1275662,
+    "sha256": "5cee8ab2a54e642e86bf77455b9cd00c6b3828acd43dd94bb787e83334b8e452",
+    "lines": 95
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_e9fecc9c-0ba\\agent-acf6d3ade5f04da41.jsonl",
+    "source": "subagents folder",
+    "bytes": 1026514,
+    "sha256": "42d366de18296082e097ed8324ee6178364f48cbfa9cf43b62179fe71d1b7b0e",
+    "lines": 147
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_e9fecc9c-0ba\\agent-adf9c05aef119c410.jsonl",
+    "source": "subagents folder",
+    "bytes": 1261940,
+    "sha256": "a2e7a7bebf504b8e62e16a0e4afc8e0622f42071a08d3a8b99d8143e94601928",
+    "lines": 121
+   },
+   {
+    "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842\\subagents\\workflows\\wf_e9fecc9c-0ba\\journal.jsonl",
+    "source": "subagents folder",
+    "bytes": 35619,
+    "sha256": "bea4a902985d43111eb745a42bcf85a8076b82211fd2cee205cadc0198571a53",
+    "lines": 9
+   }
+  ],
+  "sessions_on_machine": {
+   "this_session": {
+    "session": "b28861e9-ee47-4c78-844e-193f37a57842",
+    "first": "2026-10-10 18:40:52 UTC",
+    "last": "2026-11-01 15:53:35 UTC",
+    "set_aside_copies": 0
+   },
+   "other_records": [],
+   "session_env_and_file_history": [
+    "`session-env` holds only this session",
+    "`file-history` holds only this session"
+   ],
+   "history_jsonl": null,
+   "retention_settings": [],
+   "shortest_sweep_days": 30,
+   "period_counted_from": "2026-10-11"
+  },
+  "inputs": "local until B6",
+  "report": "local until B6",
+  "public_windows": [
+   "Occam session 14",
+   "Run B's soak (2026-10-11 to 12)",
+   "The calibration's rechecks (2026-10-11)",
+   "Run A's timing suite (2026-10-11)",
+   "The agents' tail pipes, 2026-10-11 to their kill on 2026-10-13",
+   "The soak driver's first smoke run (2026-10-11)",
+   "The soak driver's second smoke run (2026-10-11)",
+   "Red-team run redteam-20261012-h285",
+   "Red-team run redteam-20261012b-h285",
+   "Red-team run redteam-20261013-h285",
+   "From the kill on 2026-10-13 to Occam session 9's end (2026-10-29)",
+   "From Occam session 9's end to the 285H's restart on 2026-10-30 (Occam sessions 10-14)",
+   "From Claude's restart on 2026-10-31 to F0/F3 session 4's exit"
+  ],
+  "public_points": [
+   "At the CPU reading, just before the kill"
+  ]
+ }
+}

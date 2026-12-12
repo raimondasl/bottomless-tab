@@ -1,0 +1,1966 @@
+{
+ "args": {
+  "source_run": "pilot-f1-20261006",
+  "per_loop": 10,
+  "variants": [
+   "v9s"
+  ],
+  "frontier_prompts": 20,
+  "sample_from": "diag-20261007"
+ },
+ "prompts": [
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0008",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 8,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 2,
+   "prompt_sha256": "19ea2e9faacb4320d23e5eebb582d2379c93f1c39ee81f9a04fd4f4171c49858",
+   "prompt_bytes": 9733,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 1,
+    "V_ll": 0.30937389801454684,
+    "T_ll": 0.36589135174840337,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 0
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0008",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 8,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 5,
+   "prompt_sha256": "c893ef0c282e7af936c4f07e95ca0361e5994fbd0b1d0102af2f7aa8a1d207f9",
+   "prompt_bytes": 10736,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 5,
+    "V_ll": 0.2973636572094644,
+    "T_ll": 0.30419213708022375,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 1
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0009",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 9,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 7,
+   "prompt_sha256": "4b53ccf6d832725fa6064a4b7fbea28dfbd97d33d1a5b720cda3474c343db087",
+   "prompt_bytes": 7988,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 7,
+    "V_ll": 0.21965276356620114,
+    "T_ll": 0.21672565245103656,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "train_error_other",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 2
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0010",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 10,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 3,
+   "prompt_sha256": "e98706181815a09090964c2a32b1cb4e89a0ded1d10d49ee7c98c662f78eae6b",
+   "prompt_bytes": 9867,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 3,
+    "V_ll": 0.35000456660613466,
+    "T_ll": 0.37049777719107047,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": true,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 3
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0018",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 18,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 6,
+   "prompt_sha256": "94384b583059c5cc08ebf3980ac7bd0ed63124070ae3e294f1094ff892a816a4",
+   "prompt_bytes": 14054,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 17,
+    "V_ll": 0.2658516527689844,
+    "T_ll": 0.3372106711839341,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": true,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 4
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0018",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 18,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 8,
+   "prompt_sha256": "7c2c3ffa4b1f18f7a5fa862e13e2fac95e7947864dcf7273e85357cd94c2d2bc",
+   "prompt_bytes": 18330,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 5
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0021",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 21,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 11,
+   "prompt_sha256": "f7a2ee1532e94f4ffcacb5545bfbad6182952e981d049d5c8f6dab7b63d5dc61",
+   "prompt_bytes": 11227,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 15,
+    "V_ll": 0.2190921574486947,
+    "T_ll": 0.21614467397716658,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.21907413148183386,
+    "T_ll": 0.2161545038083486,
+    "accepted": true
+   },
+   "b_refused": null,
+   "rank": 6
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0024",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 24,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 4,
+   "prompt_sha256": "f64ca363e0b5cea60c06b51b1c52de10162f58211d3b54b640d7197094175fe5",
+   "prompt_bytes": 11827,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 3,
+    "V_ll": 0.35000456660613466,
+    "T_ll": 0.37049777719107047,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 7
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0028",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 28,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 9,
+   "prompt_sha256": "4bab353493478513a14fce8ef11b2f949096cfa5b215539ec1dafc420beb351e",
+   "prompt_bytes": 14594,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 8
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0028",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 28,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 11,
+   "prompt_sha256": "fe96fe3a478a8854aaf99a0def2a817d854d35d5b781eeab32a1f7e7a687d374",
+   "prompt_bytes": 11711,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.29404053886884657,
+    "T_ll": 0.30345632410721013,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 9
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0032",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 32,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 16,
+   "prompt_sha256": "eb2036c3cb3e2fa67fb1ce3bae40eeb577d33a379d5224b0d04909dcf3e95f60",
+   "prompt_bytes": 11590,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 21,
+    "V_ll": 0.21907413148183386,
+    "T_ll": 0.2161545038083486,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 10
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0037",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 37,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 8,
+   "prompt_sha256": "0da8561324d015a9a00e3cd1f46b40b06e9bdd6bbba2d8d3e95f5ee0db201556",
+   "prompt_bytes": 12459,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 29,
+    "V_ll": 0.3479098648635489,
+    "T_ll": 0.37540050002347536,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.3627516181934844,
+    "T_ll": 0.3734177546087331,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 11
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0038",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 38,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 11,
+   "prompt_sha256": "447799040d048b125af348fdf8c1d04bc9a574bb05efc4ebf77b402f91da1fc2",
+   "prompt_bytes": 12395,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_timeout",
+    "cause": "train_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 12
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0038",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 38,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 14,
+   "prompt_sha256": "7c32ae572b870fba3c4b4708d062fd191bd1b4fd71ed4cde3092e780f9ff1b9c",
+   "prompt_bytes": 11800,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 13
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0044",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 44,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 20,
+   "prompt_sha256": "9946858422edae54bad15a6ff4cfe5168da0361fc365969ba969ad91738622a3",
+   "prompt_bytes": 12346,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 35,
+    "V_ll": 0.2190211232128565,
+    "T_ll": 0.21624076370806172,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.22079044330663464,
+    "T_ll": 0.21783008783973837,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 14
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0050",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 50,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 11,
+   "prompt_sha256": "33e243bc7390af1b321914c3b74809d58dcd0ac2330952e84265e6ebcb852026",
+   "prompt_bytes": 13928,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 44,
+    "V_ll": 0.33837869191311876,
+    "T_ll": 0.36551011261437966,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 15
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0048",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 48,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 13,
+   "prompt_sha256": "3228aecd8670f3d2a0186c1452d75e7e27edf5ffb0451bbd491cbd343f2d8ceb",
+   "prompt_bytes": 13857,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_timeout",
+    "cause": "train_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 16
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0048",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 48,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 17,
+   "prompt_sha256": "6e2ba22f8d05748ed6f28e9eddacd7e36b0d9723ab6cdbd892d1aac438cc59a5",
+   "prompt_bytes": 13180,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 17
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0056",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 56,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 25,
+   "prompt_sha256": "c3faad8151ae441752f96b699a06240c0dac8b7385bde586b27cead7b1720084",
+   "prompt_bytes": 12394,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 35,
+    "V_ll": 0.2190211232128565,
+    "T_ll": 0.21624076370806172,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.21988757892345326,
+    "T_ll": 0.21716249193962903,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 18
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0063",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 63,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 15,
+   "prompt_sha256": "ecb52eaad6c27d42a87f75bdf2dcf5f90f4a7264a3f6f679e51591c164d23056",
+   "prompt_bytes": 19669,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 60,
+    "V_ll": 0.3352211556927353,
+    "T_ll": 0.36615436561538334,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 19
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0003",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 3,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 2,
+   "prompt_sha256": "377edbb38c8cc6a978800f175b7ff9437b36c937bf9d8e069d85634b4e2d31d5",
+   "prompt_bytes": 7011,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 1,
+    "V_ll": 0.30937389801454684,
+    "T_ll": 0.36589135174840337,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": true,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 20
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0003",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 3,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 2,
+   "prompt_sha256": "1b115cb79cb5f43e0526406905023d10ff0bb1db1217be486a58bd1f9dc11153",
+   "prompt_bytes": 6972,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 1,
+    "V_ll": 0.29830447707092084,
+    "T_ll": 0.31045956385614853,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.30895921542543714,
+    "T_ll": 0.3170133314772573,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 21
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0003",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 3,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 2,
+   "prompt_sha256": "e4ed949702376cff17618597a508112dce335d1dca9f4e3af12377bbb5329492",
+   "prompt_bytes": 6792,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 1,
+    "V_ll": 0.22155327712121506,
+    "T_ll": 0.21872906639216672,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.22428012069773132,
+    "T_ll": 0.22098974573621355,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 22
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0004",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 4,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 3,
+   "prompt_sha256": "3cef8d962c6f732b6098715573ae11a5579394d64268c7996a9f55efa6680f26",
+   "prompt_bytes": 6658,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 3,
+    "V_ll": 0.35000456660613466,
+    "T_ll": 0.37049777719107047,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 23
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0013",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 13,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 3,
+   "prompt_sha256": "232d5f701b49978a3c0cc94f7b6b07447f84ebf5ee943b3354562a2b21be6f5c",
+   "prompt_bytes": 10272,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 1,
+    "V_ll": 0.30937389801454684,
+    "T_ll": 0.36589135174840337,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.29926396868493005,
+    "T_ll": 0.3564423335443719,
+    "accepted": true
+   },
+   "b_refused": null,
+   "rank": 24
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0013",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 13,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 6,
+   "prompt_sha256": "ac7cdb55798bf3d9314c4cdb86e1dc6cba78d39c1dda926c628b0207b941fb01",
+   "prompt_bytes": 15527,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 9,
+    "V_ll": 0.2958029936975884,
+    "T_ll": 0.3056677181156456,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_timeout",
+    "cause": "train_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 25
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0015",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 15,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 8,
+   "prompt_sha256": "cd4dce25655ecdce8dbc2735b4a99da448deabe26875aa71d3e3350937af3d10",
+   "prompt_bytes": 9631,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 7,
+    "V_ll": 0.21965276356620114,
+    "T_ll": 0.21672565245103656,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.2190921574486947,
+    "T_ll": 0.21614467397716658,
+    "accepted": true
+   },
+   "b_refused": null,
+   "rank": 26
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0017",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 17,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 3,
+   "prompt_sha256": "d4a609a94c6524479ac8e5176899d9ac49aa999026bc8a54644e9504acafae6b",
+   "prompt_bytes": 12710,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 3,
+    "V_ll": 0.35000456660613466,
+    "T_ll": 0.37049777719107047,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 27
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0023",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 23,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 7,
+   "prompt_sha256": "777337ef8df8bd047e46a2a373eef8cef5140a1a877bb20d049d13ec169d6b6e",
+   "prompt_bytes": 15425,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.2608197351628389,
+    "T_ll": 0.3218436772342555,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 28
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0023",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 23,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 10,
+   "prompt_sha256": "8b6b84b7b57fe1590994e496e7cf7901ac4947176f60e7f8de3f203255e18b3b",
+   "prompt_bytes": 15842,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 29
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0027",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 27,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 14,
+   "prompt_sha256": "2f4766b788296f4028ae0db18577aed0a5ff69112ecd8a4e99b95074afd21348",
+   "prompt_bytes": 10936,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 21,
+    "V_ll": 0.21907413148183386,
+    "T_ll": 0.2161545038083486,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 30
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0030",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 30,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 6,
+   "prompt_sha256": "28532f528b6dc4a6f8bfc37b26c5e717af591b13b2c259808d0545be230b8483",
+   "prompt_bytes": 12942,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 29,
+    "V_ll": 0.3479098648635489,
+    "T_ll": 0.37540050002347536,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 31
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0033",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 33,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 11,
+   "prompt_sha256": "dd061bca1c082b74b3c7d166f9b33b40e343f7b67d778c28b5881f325e0ca78b",
+   "prompt_bytes": 13760,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_timeout",
+    "cause": "train_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 32
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0033",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 33,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 12,
+   "prompt_sha256": "9f2cec0359d99c909c96e5913050650a83b3104cb8f3c336ef7b92f012ed59ba",
+   "prompt_bytes": 11776,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 33
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0038",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 38,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 19,
+   "prompt_sha256": "b965fff998526b406b3f51f41ce067f34d82349eaf14d406db771b2efdc734c1",
+   "prompt_bytes": 11966,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 35,
+    "V_ll": 0.2190211232128565,
+    "T_ll": 0.21624076370806172,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 34
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0043",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 43,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 9,
+   "prompt_sha256": "6fd90c8172256fc8cc1ee587de8cbf75131fd879c35e3df40bdc5c3fd6ddb20f",
+   "prompt_bytes": 13829,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 29,
+    "V_ll": 0.3479098648635489,
+    "T_ll": 0.37540050002347536,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 35
+  },
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0043",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 43,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 12,
+   "prompt_sha256": "26f7bf443506f440fdf5185b4e80746a1898394e166e43dd1582454ec50ddb47",
+   "prompt_bytes": 13900,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_timeout",
+    "cause": "train_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 36
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0043",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 43,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 14,
+   "prompt_sha256": "3c6e4e7d138e86532b8c39daeb82c1ecc8eeb3d0754689aca275121ddc871fef",
+   "prompt_bytes": 11794,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "train",
+    "failure_kind": "train_error",
+    "cause": "library_api",
+    "lib_error": true,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 37
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0050",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 50,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 23,
+   "prompt_sha256": "7465959ada736ffafd6aa00c43299845ac036b85b9f2b313a59c3675f7b2cc72",
+   "prompt_bytes": 11738,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 35,
+    "V_ll": 0.2190211232128565,
+    "T_ll": 0.21624076370806172,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 38
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0057",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 57,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 12,
+   "prompt_sha256": "ca2257770fd9d43511fc22c447593642fc7c5dfdae0308dc97dafba68bad2668",
+   "prompt_bytes": 15530,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 44,
+    "V_ll": 0.33837869191311876,
+    "T_ll": 0.36551011261437966,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.3428230697140527,
+    "T_ll": 0.3708002304053557,
+    "accepted": false
+   },
+   "b_refused": null,
+   "rank": 39
+  }
+ ],
+ "specs": {
+  "pilot-pool-000-d0-n200-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65",
+   "delta_headroom": 0.00156053,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-003-d0-n2000-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39",
+   "delta_headroom": 0.00105678,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-007-d0-n20000-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a",
+   "delta_headroom": 0.00043164,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-029-d0-n200-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+   "delta_headroom": 0.0006366900000000001,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  }
+ },
+ "source_root": "results/raw/loops",
+ "sample_from": {
+  "run_id": "diag-20261007",
+  "sample_sha256": "0ed0d14a3d92fab5e8ea3bd7bee64960087938fed578dd4f4e9be06f1a2246b8",
+  "prompts": 40,
+  "prompts_used": null
+ }
+}

@@ -1,0 +1,4 @@
+w=10000: new flagged 0/40 over budget 0; round1 flagged 0/40; max|P-P1| on rows both finite 5.55e-16
+w=1e+06: new flagged 0/40 over budget 0; round1 flagged 0/40; max|P-P1| on rows both finite 7.77e-16
+w=1e+08: new flagged 21/40 over budget 38; round1 flagged 0/40; max|P-P1| on rows both finite 1.11e-16
+w=1e+10: new flagged 25/40 over budget 40; round1 flagged 0/40; max|P-P1| on rows both finite 3.33e-16

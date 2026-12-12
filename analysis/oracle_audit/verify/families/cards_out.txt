@@ -1,0 +1,77 @@
+# Recovered from the verify:families session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/verify/families/cards.py
+== pool-000 fam=skew_interact d=18 t=11 tnoise=gaussian sd=0.355 tmech=product npar=11 hash_ok=True
+   child 12: mech=linear parents=[0, 3, 11] jt=2 noise=gaussian sd=0.705 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 14: mech=linear parents=[3, 11, 13] jt=1 noise=gaussian sd=0.662 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: []
+   curved warps: [(2, 'exp', 1.139), (4, 'exp', 1.158), (5, 'exp', 1.153), (7, 'exp', 1.268), (8, 'exp', 1.388)]
+== pool-002 fam=warp_interact d=19 t=15 tnoise=gaussian sd=0.350 tmech=product npar=13 hash_ok=True
+   child 16: mech=linear parents=[15, 4] jt=0 noise=gaussian sd=0.641 nu=None warp=exp a=0.596 pairs_on_t=[]
+   child 17: mech=linear parents=[15, 8, 9] jt=0 noise=gaussian sd=0.663 nu=None warp=exp a=0.419 pairs_on_t=[]
+   child 18: mech=linear parents=[15, 14] jt=0 noise=gaussian sd=0.706 nu=None warp=exp a=0.507 pairs_on_t=[]
+   student_t nodes: [(6, 9.66, 'exp')]
+   curved warps: [(0, 'exp', 0.475), (1, 'exp', 0.468), (2, 'exp', 1.252), (3, 'exp', 1.455), (4, 'exp', 1.523), (5, 'exp', 0.61), (6, 'exp', 0.369), (7, 'exp', 1.436), (8, 'exp', 1.589), (9, 'exp', 1.467), (10, 'exp', 1.095), (11, 'exp', 0.316), (12, 'exp', 1.11), (13, 'exp', 0.623), (14, 'exp', 0.639), (16, 'exp', 0.596), (17, 'exp', 0.419), (18, 'exp', 0.507)]
+== pool-003 fam=interactions d=17 t=10 tnoise=gaussian sd=0.319 tmech=product npar=8 hash_ok=True
+   child 11: mech=linear parents=[10, 4] jt=0 noise=laplace sd=0.656 nu=None warp=exp a=0.472 pairs_on_t=[]
+   child 12: mech=linear parents=[10, 9] jt=0 noise=gaussian sd=0.601 nu=None warp=sinh a=1.396 pairs_on_t=[]
+   child 13: mech=linear parents=[10, 3] jt=0 noise=student_t sd=0.545 nu=9.59827532318331 warp=identity a=1.000 pairs_on_t=[]
+   child 14: mech=linear parents=[10, 7, 9] jt=0 noise=gaussian sd=0.636 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 15: mech=linear parents=[10, 6, 8] jt=0 noise=gaussian sd=0.614 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: [(13, 9.6, 'identity')]
+   curved warps: [(0, 'exp', 0.581), (11, 'exp', 0.472), (12, 'sinh', 1.396)]
+== pool-004 fam=skew_interact d=18 t=14 tnoise=gaussian sd=0.371 tmech=product npar=14 hash_ok=True
+   child 15: mech=linear parents=[12, 14] jt=1 noise=gaussian sd=0.611 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: []
+   curved warps: [(1, 'exp', 1.291), (3, 'exp', 1.391), (6, 'exp', 1.022), (8, 'exp', 1.26), (10, 'exp', 1.151), (11, 'exp', 1.097), (16, 'exp', 1.227), (17, 'exp', 1.383)]
+== pool-006 fam=warp_interact d=20 t=13 tnoise=gaussian sd=0.330 tmech=product npar=10 hash_ok=True
+   child 14: mech=linear parents=[13, 3, 12] jt=0 noise=gaussian sd=0.711 nu=None warp=exp a=0.358 pairs_on_t=[]
+   child 15: mech=linear parents=[13, 5, 7] jt=0 noise=gaussian sd=0.670 nu=None warp=exp a=0.359 pairs_on_t=[]
+   child 16: mech=linear parents=[13, 8] jt=0 noise=student_t sd=0.561 nu=8.444956506319368 warp=exp a=0.595 pairs_on_t=[]
+   child 17: mech=linear parents=[13, 2, 6] jt=0 noise=student_t sd=0.762 nu=7.905457353753444 warp=exp a=0.511 pairs_on_t=[]
+   child 18: mech=linear parents=[13, 12] jt=0 noise=student_t sd=0.632 nu=10.990998212812327 warp=exp a=0.415 pairs_on_t=[]
+   student_t nodes: [(10, 8.34, 'exp'), (16, 8.44, 'exp'), (17, 7.91, 'exp'), (18, 10.99, 'exp')]
+   curved warps: [(0, 'exp', 0.547), (1, 'exp', 1.042), (2, 'exp', 0.318), (3, 'exp', 1.403), (4, 'exp', 1.448), (5, 'exp', 1.507), (6, 'exp', 1.139), (7, 'exp', 0.526), (8, 'exp', 0.494), (9, 'exp', 0.514), (10, 'exp', 1.417), (11, 'exp', 0.568), (12, 'exp', 0.483), (14, 'exp', 0.358), (15, 'exp', 0.359), (16, 'exp', 0.595), (17, 'exp', 0.511), (18, 'exp', 0.415), (19, 'exp', 0.316)]
+== pool-007 fam=additive d=24 t=14 tnoise=gaussian sd=0.499 tmech=mlp npar=7 hash_ok=True
+   child 15: mech=mlp parents=[1, 7, 14] jt=2 noise=student_t sd=0.613 nu=6.171609195676469 warp=identity a=1.000 pairs_on_t=[]
+   child 16: mech=product parents=[6, 14, 15] jt=1 noise=laplace sd=0.581 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 17: mech=product parents=[13, 14] jt=1 noise=laplace sd=0.530 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 18: mech=mlp parents=[5, 6, 14, 15] jt=2 noise=gaussian sd=0.566 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 19: mech=mlp parents=[8, 9, 14] jt=2 noise=gaussian sd=0.557 nu=None warp=exp a=0.410 pairs_on_t=[]
+   student_t nodes: [(15, 6.17, 'identity')]
+   curved warps: [(4, 'exp', 0.591), (19, 'exp', 0.41), (20, 'exp', 0.516)]
+== pool-008 fam=skew_interact d=21 t=15 tnoise=gaussian sd=0.317 tmech=product npar=15 hash_ok=True
+   child 16: mech=linear parents=[7, 8, 15] jt=2 noise=gaussian sd=0.588 nu=None warp=affine a=-0.873 pairs_on_t=[]
+   student_t nodes: []
+   curved warps: [(1, 'exp', 1.121), (2, 'exp', 1.284), (4, 'exp', 1.125), (6, 'exp', 1.237), (10, 'exp', 1.284), (12, 'exp', 1.155), (13, 'exp', 1.247), (19, 'exp', 1.157)]
+== pool-009 fam=interactions d=20 t=15 tnoise=laplace sd=0.329 tmech=product npar=11 hash_ok=True
+   child 16: mech=linear parents=[15, 4] jt=0 noise=gaussian sd=0.546 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 17: mech=linear parents=[15, 11, 12] jt=0 noise=student_t sd=0.664 nu=8.994303443700392 warp=identity a=1.000 pairs_on_t=[]
+   child 18: mech=linear parents=[15, 2, 12] jt=0 noise=student_t sd=0.596 nu=8.435095179342646 warp=sinh a=0.505 pairs_on_t=[]
+   child 19: mech=linear parents=[15, 14] jt=0 noise=gaussian sd=0.565 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: [(0, 7.65, 'identity'), (1, 5.06, 'identity'), (4, 5.81, 'sinh'), (9, 8.88, 'sinh'), (14, 7.16, 'identity'), (17, 8.99, 'identity'), (18, 8.44, 'sinh')]
+   curved warps: [(4, 'sinh', 0.689), (9, 'sinh', 1.356), (13, 'exp', 0.372), (18, 'sinh', 0.505)]
+== pool-010 fam=warp_interact d=21 t=15 tnoise=gaussian sd=0.442 tmech=product npar=12 hash_ok=True
+   child 16: mech=linear parents=[15, 4, 10] jt=0 noise=gaussian sd=0.759 nu=None warp=exp a=0.623 pairs_on_t=[]
+   child 17: mech=linear parents=[15, 9] jt=0 noise=gaussian sd=0.728 nu=None warp=exp a=0.476 pairs_on_t=[]
+   child 18: mech=linear parents=[15, 9, 10] jt=0 noise=gaussian sd=0.633 nu=None warp=exp a=0.573 pairs_on_t=[]
+   child 19: mech=linear parents=[15, 5, 13] jt=0 noise=gaussian sd=0.760 nu=None warp=exp a=0.589 pairs_on_t=[]
+   student_t nodes: [(3, 8.52, 'exp'), (5, 10.44, 'exp'), (6, 8.19, 'exp'), (10, 9.53, 'exp'), (11, 11.97, 'exp')]
+   curved warps: [(0, 'exp', 0.425), (1, 'exp', 0.59), (2, 'exp', 0.495), (3, 'exp', 0.587), (4, 'exp', 0.613), (5, 'exp', 0.307), (6, 'exp', 1.395), (7, 'exp', 1.148), (8, 'exp', 1.399), (9, 'exp', 0.594), (10, 'exp', 0.351), (11, 'exp', 1.01), (12, 'exp', 1.141), (13, 'exp', 1.591), (14, 'exp', 0.477), (16, 'exp', 0.623), (17, 'exp', 0.476), (18, 'exp', 0.573), (19, 'exp', 0.589), (20, 'exp', 0.6)]
+== pool-013 fam=additive d=14 t=7 tnoise=gaussian sd=0.478 tmech=mlp npar=7 hash_ok=True
+   child 8: mech=mlp parents=[7] jt=0 noise=laplace sd=0.654 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 9: mech=mlp parents=[7] jt=0 noise=student_t sd=0.529 nu=9.41163655105399 warp=identity a=1.000 pairs_on_t=[]
+   child 10: mech=product parents=[5, 7, 8] jt=1 noise=gaussian sd=0.658 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: [(0, 9.13, 'identity'), (6, 7.32, 'identity'), (9, 9.41, 'identity')]
+   curved warps: [(2, 'sinh', 0.916)]
+== pool-029 fam=regime d=24 t=18 tnoise=gaussian sd=0.474 tmech=product npar=9 hash_ok=True
+   child 20: mech=mlp parents=[18, 19] jt=0 noise=gaussian sd=0.527 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 22: mech=mlp parents=[18, 21] jt=0 noise=gaussian sd=0.605 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 23: mech=linear parents=[9, 11, 18] jt=2 noise=gaussian sd=0.727 nu=None warp=identity a=1.000 pairs_on_t=[]
+   student_t nodes: []
+   curved warps: []
+== pool-035 fam=regime d=25 t=19 tnoise=gaussian sd=0.440 tmech=product npar=10 hash_ok=True
+   child 21: mech=mlp parents=[19, 20] jt=0 noise=gaussian sd=0.467 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 23: mech=mlp parents=[19, 22] jt=0 noise=gaussian sd=0.579 nu=None warp=identity a=1.000 pairs_on_t=[]
+   child 24: mech=product parents=[7, 16, 19] jt=2 noise=gaussian sd=0.838 nu=None warp=affine a=1.304 pairs_on_t=[(1, 2, -1.29864214098692)]
+   student_t nodes: []
+   curved warps: [(15, 'sinh', 0.882)]

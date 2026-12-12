@@ -1,0 +1,102 @@
+[
+ {
+  "id": "C102.cpu_h",
+  "file": "results/m4-spend/m4-spend-20261204/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "total",
+    "cpu_core_hours_whole"
+   ]
+  },
+  "note": "C102 CPU core-hours recorded on the paid rows, rounded to whole hours (total.cpu_core_hours_whole)"
+ },
+ {
+  "id": "C102.m3",
+  "file": "results/m4-spend/m4-spend-20261204/summary.json",
+  "fmt": "usd:2",
+  "locator": {
+   "json": [
+    "by_milestone",
+    {
+     "where": {
+      "milestone": "M3"
+     }
+    },
+    "usd"
+   ]
+  },
+  "note": "C102 milestone M3's spend: the online, real-data and second-proposer runs (by_milestone M3 .usd)"
+ },
+ {
+  "id": "C102.m4",
+  "file": "results/m4-spend/m4-spend-20261204/summary.json",
+  "fmt": "usd:2",
+  "locator": {
+   "json": [
+    "by_milestone",
+    {
+     "where": {
+      "milestone": "M4"
+     }
+    },
+    "usd"
+   ]
+  },
+  "note": "C102 milestone M4's spend: the Sonnet 5.5 arm's smoke, pilot and block (by_milestone M4 .usd)"
+ },
+ {
+  "id": "C102.tagger",
+  "file": "results/m4-spend/m4-spend-20261204/summary.json",
+  "fmt": "usd:2",
+  "locator": {
+   "json": [
+    "by_experiment",
+    {
+     "where": {
+      "milestone": "M2",
+      "experiment": "gate-strategy-tag"
+     }
+    },
+    "usd"
+   ]
+  },
+  "note": "C102 the strategy tagger's spend, its cost smoke included (by_experiment M2 gate-strategy-tag .usd)"
+ },
+ {
+  "id": "C102.total",
+  "file": "results/m4-spend/m4-spend-20261204/summary.json",
+  "fmt": "usd:2",
+  "locator": {
+   "json": [
+    "total",
+    "usd"
+   ]
+  },
+  "note": "C102 the study's recorded API spend, every costs.csv row (total.usd)"
+ },
+ {
+  "id": "C89.m3_cap",
+  "file": "results/m3-budget/m3-budget-20261128/meta.json",
+  "fmt": "usd:0",
+  "locator": {
+   "json": [
+    "params",
+    "m3_cap_usd"
+   ]
+  },
+  "note": "C89 M3's cap (D:10277 'its <value>'; meta.json params.m3_cap_usd; summary.md line 44 prints <value>.00)"
+ },
+ {
+  "id": "C89.mvp_cap",
+  "file": "results/m3-budget/m3-budget-20261128/meta.json",
+  "fmt": "usd:0",
+  "locator": {
+   "json": [
+    "params",
+    "mvp_cap_usd"
+   ]
+  },
+  "note": "C89 wording limit: the MVP cap in '$305.73 of <value>' (D:10279 'the MVP's <value>'; meta.json params.mvp_cap_usd holds it)"
+ }
+]

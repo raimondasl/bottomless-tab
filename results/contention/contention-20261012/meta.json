@@ -1,0 +1,2970 @@
+{
+ "experiment": "contention",
+ "run_id": "contention-20261012",
+ "record": {
+  "script": "analysis/pilot_contention.py record",
+  "git_commit": "4dbb9320896c3da190ebc6bb0936e8f92e11e60c",
+  "git_dirty": false,
+  "transcripts": [
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c.jsonl",
+    "source": "main",
+    "bytes": 37947828,
+    "sha256": "1d1fd4153b80094dd410f42f73907e2fc02dcceb67bc77bf5140331ee0098299",
+    "lines": 14889,
+    "unparsed_lines": 0,
+    "shell_calls": 1433,
+    "first_utc": "2026-10-04T01:37:21.906+00:00",
+    "last_utc": "2026-10-12T18:08:34.882+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-a61c44f04fb923af5.jsonl",
+    "source": "subagent",
+    "bytes": 521807,
+    "sha256": "7c2d8ea73942b704c9e30efe3c2fa3c157cb7f43aed33819eabe5a0c520879ed",
+    "lines": 64,
+    "unparsed_lines": 0,
+    "shell_calls": 8,
+    "first_utc": "2026-10-06T02:46:20.796+00:00",
+    "last_utc": "2026-10-06T02:51:56.546+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-a80ff3510b6f25f23.jsonl",
+    "source": "subagent",
+    "bytes": 866255,
+    "sha256": "f21d17f8eb508cf5c6975b43554f3baffbc3d38e75858d9ff2acfaa9c8bc2a66",
+    "lines": 234,
+    "unparsed_lines": 0,
+    "shell_calls": 33,
+    "first_utc": "2026-10-11T18:05:44.166+00:00",
+    "last_utc": "2026-10-11T18:30:32.438+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-a8b997c31e80f5b02.jsonl",
+    "source": "subagent",
+    "bytes": 2001211,
+    "sha256": "8beb3dc3b1a815dec127e102e9746dd63d5feaeca8c9c896b07e7c3afdf908a3",
+    "lines": 394,
+    "unparsed_lines": 0,
+    "shell_calls": 57,
+    "first_utc": "2026-10-11T18:07:31.469+00:00",
+    "last_utc": "2026-10-11T18:53:41.053+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-aa8b46fb56836b95c.jsonl",
+    "source": "subagent",
+    "bytes": 1488544,
+    "sha256": "41ca097e599c82abf7d7461f97ab394b5933e3126561a5aed82888a80fafe996",
+    "lines": 412,
+    "unparsed_lines": 0,
+    "shell_calls": 68,
+    "first_utc": "2026-10-11T18:05:44.347+00:00",
+    "last_utc": "2026-10-11T18:44:16.106+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-ab3f6ee72feeb330c.jsonl",
+    "source": "subagent",
+    "bytes": 1019308,
+    "sha256": "765aaa015d1ee7a131d17b70b9c14334fe826b29e0d801c0ca68730c882410f0",
+    "lines": 204,
+    "unparsed_lines": 0,
+    "shell_calls": 32,
+    "first_utc": "2026-10-11T18:05:43.951+00:00",
+    "last_utc": "2026-10-11T18:45:11.350+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\agent-ac5bc776530d17f98.jsonl",
+    "source": "subagent",
+    "bytes": 1911504,
+    "sha256": "a381221a97a2246d0124ea60b872f4bd4feb7e90413ae1e38ca1ec8da3698c4f",
+    "lines": 470,
+    "unparsed_lines": 0,
+    "shell_calls": 58,
+    "first_utc": "2026-10-11T18:00:42.402+00:00",
+    "last_utc": "2026-10-11T18:51:21.397+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_0c33b880-e99\\agent-a34591f54a8041de8.jsonl",
+    "source": "subagent",
+    "bytes": 1272475,
+    "sha256": "35d989fc00d820f55f2bc8519f313924c1c2a606eed51434b0ca77d41f377919",
+    "lines": 320,
+    "unparsed_lines": 0,
+    "shell_calls": 53,
+    "first_utc": "2026-10-12T07:11:35.883+00:00",
+    "last_utc": "2026-10-12T07:37:07.787+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_0c33b880-e99\\agent-a4220e9dbefe3c5d9.jsonl",
+    "source": "subagent",
+    "bytes": 2231546,
+    "sha256": "52453e09012fabe12a9b8565d0838feaa364b384dd1cc6977d68c3f49ae07459",
+    "lines": 726,
+    "unparsed_lines": 0,
+    "shell_calls": 95,
+    "first_utc": "2026-10-12T06:05:54.703+00:00",
+    "last_utc": "2026-10-12T07:11:33.176+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_0c33b880-e99\\agent-af2cab8f54e7d5b0d.jsonl",
+    "source": "subagent",
+    "bytes": 1658560,
+    "sha256": "12c3f5afbf621467ee82d2869a61df0fc7bc4211f0fb1cd0e36b07d1b8c856f2",
+    "lines": 388,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-12T07:37:10.354+00:00",
+    "last_utc": "2026-10-12T08:07:28.893+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_106801b4-c5e\\agent-a5b7da82079466520.jsonl",
+    "source": "subagent",
+    "bytes": 800970,
+    "sha256": "1268a8577db98b46aa4d29ada7a5c19c9e13f3ebdd0ef77243a07a243285e347",
+    "lines": 113,
+    "unparsed_lines": 0,
+    "shell_calls": 16,
+    "first_utc": "2026-10-04T04:16:27.248+00:00",
+    "last_utc": "2026-10-04T04:28:53.220+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_106801b4-c5e\\agent-a616998d51baa9e2d.jsonl",
+    "source": "subagent",
+    "bytes": 637971,
+    "sha256": "6014e8ee906f939a927ff0d4157e433624a526a1d1a552db23d615776918f2cc",
+    "lines": 109,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-04T04:16:26.068+00:00",
+    "last_utc": "2026-10-04T04:22:40.576+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_16921638-a30\\agent-a3a4dc9720213a2a0.jsonl",
+    "source": "subagent",
+    "bytes": 814685,
+    "sha256": "7763279a34d702f52287e05d92e7f97ad783d16798ce755fee044401d7793e6e",
+    "lines": 109,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-08T00:30:13.278+00:00",
+    "last_utc": "2026-10-08T00:37:17.358+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_16921638-a30\\agent-a717d77647fa5d100.jsonl",
+    "source": "subagent",
+    "bytes": 1384156,
+    "sha256": "b40adbe256e6133e437ac9eaeb7a2b93512aa77e9638b3029cce2a9e7bba4076",
+    "lines": 357,
+    "unparsed_lines": 0,
+    "shell_calls": 35,
+    "first_utc": "2026-10-08T00:37:19.187+00:00",
+    "last_utc": "2026-10-08T00:57:17.875+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_16921638-a30\\agent-ab7859bc8cce9be38.jsonl",
+    "source": "subagent",
+    "bytes": 1907368,
+    "sha256": "cdd2eb9df092bac07247e9c4af7af05d8826b470197d14df6b5d13e7caeb833f",
+    "lines": 496,
+    "unparsed_lines": 0,
+    "shell_calls": 68,
+    "first_utc": "2026-10-07T23:45:54.147+00:00",
+    "last_utc": "2026-10-08T00:18:02.794+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_16921638-a30\\agent-ad3ed466424b0bff2.jsonl",
+    "source": "subagent",
+    "bytes": 1175501,
+    "sha256": "45c04fde0896f3a6458b50780a8648720cb4dd1663fa2ddecd9424ad3e8390ec",
+    "lines": 263,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-08T00:18:07.839+00:00",
+    "last_utc": "2026-10-08T00:34:18.996+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_16921638-a30\\agent-ae768cfa0caaf7a4c.jsonl",
+    "source": "subagent",
+    "bytes": 1043012,
+    "sha256": "9460b99f14accdc67c4896a49b7e6282b6a34fe52e978edcab17171a0a01808e",
+    "lines": 242,
+    "unparsed_lines": 0,
+    "shell_calls": 40,
+    "first_utc": "2026-10-08T00:18:05.728+00:00",
+    "last_utc": "2026-10-08T00:30:11.460+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_17fa48de-73f\\agent-a0ec35ba29eb16297.jsonl",
+    "source": "subagent",
+    "bytes": 685796,
+    "sha256": "d9f899d529716de039fb873f9807564542f03515fc65395e4f1c546e242e811e",
+    "lines": 118,
+    "unparsed_lines": 0,
+    "shell_calls": 16,
+    "first_utc": "2026-10-04T05:34:19.362+00:00",
+    "last_utc": "2026-10-04T05:42:37.002+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_17fa48de-73f\\agent-a62b21da8c6356ea3.jsonl",
+    "source": "subagent",
+    "bytes": 685661,
+    "sha256": "6705b2c5858e950b6e88b0297def9ec0b24555b70b5574717f6021cc1f87b9fd",
+    "lines": 125,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-04T05:26:34.628+00:00",
+    "last_utc": "2026-10-04T05:34:17.068+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_17fa48de-73f\\agent-a6d7ad46e3f97e3f6.jsonl",
+    "source": "subagent",
+    "bytes": 600503,
+    "sha256": "a71307c071ec373f26050cfc8daecef395c4575d27c0234d375014194ba9296e",
+    "lines": 92,
+    "unparsed_lines": 0,
+    "shell_calls": 10,
+    "first_utc": "2026-10-04T05:42:39.357+00:00",
+    "last_utc": "2026-10-04T05:47:33.501+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_17fa48de-73f\\agent-ac8b715e797812f09.jsonl",
+    "source": "subagent",
+    "bytes": 675436,
+    "sha256": "49f9861fddd1b2dc54eb49d6e405f54dfab4b9417aa545cd40452d755711ef23",
+    "lines": 132,
+    "unparsed_lines": 0,
+    "shell_calls": 23,
+    "first_utc": "2026-10-04T05:26:32.431+00:00",
+    "last_utc": "2026-10-04T05:34:47.400+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_1b9b8a12-9d0\\agent-a022274f6446c9e73.jsonl",
+    "source": "subagent",
+    "bytes": 858043,
+    "sha256": "d196aca6300c241506d15dd9c9b6a783d077429f0f78f3d137fe1341857397fe",
+    "lines": 87,
+    "unparsed_lines": 0,
+    "shell_calls": 6,
+    "first_utc": "2026-10-04T03:30:12.577+00:00",
+    "last_utc": "2026-10-04T03:42:49.760+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_1b9b8a12-9d0\\agent-a667f7668260ebf31.jsonl",
+    "source": "subagent",
+    "bytes": 891756,
+    "sha256": "9005ce63e965ee509f395154d971a3ce8d2df7bb14f1baf6328f3b1024db8574",
+    "lines": 95,
+    "unparsed_lines": 0,
+    "shell_calls": 7,
+    "first_utc": "2026-10-04T03:54:57.477+00:00",
+    "last_utc": "2026-10-04T04:03:12.282+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_1b9b8a12-9d0\\agent-ad4be29aa6a5d1fdb.jsonl",
+    "source": "subagent",
+    "bytes": 973789,
+    "sha256": "0c30805efc8ccbf9559136566b04f7a84bc5f79d9ab777dfb4aaab34331da6fa",
+    "lines": 159,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-04T03:30:14.361+00:00",
+    "last_utc": "2026-10-04T03:41:08.777+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_1b9b8a12-9d0\\agent-ae8a165b758d3cc4e.jsonl",
+    "source": "subagent",
+    "bytes": 923558,
+    "sha256": "3df17d13b350ee94be6be18053999d7437013a92cbd9b99e2b7489ba09d26de6",
+    "lines": 127,
+    "unparsed_lines": 0,
+    "shell_calls": 6,
+    "first_utc": "2026-10-04T03:41:11.664+00:00",
+    "last_utc": "2026-10-04T03:54:55.064+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a0e32fb66632a0a02.jsonl",
+    "source": "subagent",
+    "bytes": 295607,
+    "sha256": "1fb4bc402691b14549385325c9ebd88b161de7743c014612889fde0fcfa03756",
+    "lines": 36,
+    "unparsed_lines": 0,
+    "shell_calls": 4,
+    "first_utc": "2026-10-04T13:56:53.533+00:00",
+    "last_utc": "2026-10-04T13:57:38.781+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a16055130889502d2.jsonl",
+    "source": "subagent",
+    "bytes": 275241,
+    "sha256": "e9f6eb9d23bf3f1c1707b4be91aa8256a475880cb99d4c9ce29c37f355b045e1",
+    "lines": 30,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-04T13:57:25.980+00:00",
+    "last_utc": "2026-10-04T13:58:41.473+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a29adc91cc64894c2.jsonl",
+    "source": "subagent",
+    "bytes": 421912,
+    "sha256": "53304bdc19b3cec956ac8e9106f66b284e4e2b46092c1368854354c9759a8b9e",
+    "lines": 78,
+    "unparsed_lines": 0,
+    "shell_calls": 4,
+    "first_utc": "2026-10-04T13:52:14.091+00:00",
+    "last_utc": "2026-10-04T13:56:03.685+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a3c0ab1446da03e6a.jsonl",
+    "source": "subagent",
+    "bytes": 279184,
+    "sha256": "5bcc45c3a801a38db51fb2638cf218fb0986043fc232f462b0fa2b0bbfbf617f",
+    "lines": 32,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-04T13:56:39.075+00:00",
+    "last_utc": "2026-10-04T13:57:23.899+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a4d42ed50f6cd0a99.jsonl",
+    "source": "subagent",
+    "bytes": 831018,
+    "sha256": "41a56381e135de5922d751f461f436b3111d7e8370383ab8e789210f162cbb26",
+    "lines": 176,
+    "unparsed_lines": 0,
+    "shell_calls": 30,
+    "first_utc": "2026-10-04T13:21:20.473+00:00",
+    "last_utc": "2026-10-04T13:40:25.084+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a748b50e385500628.jsonl",
+    "source": "subagent",
+    "bytes": 303954,
+    "sha256": "896c199b477db0a21f5450ecf3e6d53ae0493f95db51f8dbe92d857eb2641488",
+    "lines": 31,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-04T13:59:11.916+00:00",
+    "last_utc": "2026-10-04T14:00:20.128+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a7854c99adfe82d7e.jsonl",
+    "source": "subagent",
+    "bytes": 311699,
+    "sha256": "0f7c5b78be12d02962aa01172799d6b43e45000fec2a55da2127ddd67a13b820",
+    "lines": 28,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-04T13:54:33.760+00:00",
+    "last_utc": "2026-10-04T13:55:21.312+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a7b3bec3b9a6cd31c.jsonl",
+    "source": "subagent",
+    "bytes": 271244,
+    "sha256": "cbcdbfbbd4eb3dbb5278f9b17f82d1aea657efca6bb86413afeb35037eebb214",
+    "lines": 26,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-04T13:55:55.027+00:00",
+    "last_utc": "2026-10-04T13:56:36.943+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-a95da8c183b0505d2.jsonl",
+    "source": "subagent",
+    "bytes": 310324,
+    "sha256": "b1401fa946e16f820c736085a8c3410f07087a3a2bbc149a3fc46d083d31a3dc",
+    "lines": 31,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T13:53:56.808+00:00",
+    "last_utc": "2026-10-04T13:54:31.427+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-aa88f7d31d54f9854.jsonl",
+    "source": "subagent",
+    "bytes": 323118,
+    "sha256": "bc34f826deda7bd9c7c0429b09da343ccad6f126efe491c9acdfa75d54b6542b",
+    "lines": 39,
+    "unparsed_lines": 0,
+    "shell_calls": 5,
+    "first_utc": "2026-10-04T13:56:05.760+00:00",
+    "last_utc": "2026-10-04T13:56:51.151+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-ab27788dae776209c.jsonl",
+    "source": "subagent",
+    "bytes": 286220,
+    "sha256": "7ec3b0ccb48a7c22fa0402f6e5afb0d2a2d95afc492e234e872c86cca7e1d407",
+    "lines": 35,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T13:58:43.939+00:00",
+    "last_utc": "2026-10-04T13:59:08.889+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-ab4fa3c862beb57e5.jsonl",
+    "source": "subagent",
+    "bytes": 348807,
+    "sha256": "84f12b7f0566120dccc6a5257b67a8a95de4bed532f63913ec554e3687c4d1f9",
+    "lines": 48,
+    "unparsed_lines": 0,
+    "shell_calls": 4,
+    "first_utc": "2026-10-04T13:52:12.376+00:00",
+    "last_utc": "2026-10-04T13:53:54.242+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-ac82c7739acc00605.jsonl",
+    "source": "subagent",
+    "bytes": 768190,
+    "sha256": "ca4c867938faaef270747f0a75f6da63a720322de51b7fa618fc524a80976eec",
+    "lines": 173,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-04T13:21:17.132+00:00",
+    "last_utc": "2026-10-04T13:41:15.325+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-ac94abb613e44e28d.jsonl",
+    "source": "subagent",
+    "bytes": 684939,
+    "sha256": "698c2f43fe264208b997095db25b55fee455e8368f26c7fb6d415d99daece6e2",
+    "lines": 151,
+    "unparsed_lines": 0,
+    "shell_calls": 26,
+    "first_utc": "2026-10-04T13:40:28.323+00:00",
+    "last_utc": "2026-10-04T13:52:10.011+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-ad31e897e08bcceeb.jsonl",
+    "source": "subagent",
+    "bytes": 319393,
+    "sha256": "847ef5501df2e116f1c05b7466b9b5c46f34af7143c03d1bfd7824dad11a84a6",
+    "lines": 42,
+    "unparsed_lines": 0,
+    "shell_calls": 5,
+    "first_utc": "2026-10-04T13:59:07.480+00:00",
+    "last_utc": "2026-10-04T14:00:27.491+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-adb247ee5aa1e393c.jsonl",
+    "source": "subagent",
+    "bytes": 298114,
+    "sha256": "581b9324de0bc7e67ccc0dc41e923fd21d445aeed79b020c9754745fdf0da48f",
+    "lines": 36,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-04T14:00:22.454+00:00",
+    "last_utc": "2026-10-04T14:01:10.742+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-aeb1dadc7da3eb61a.jsonl",
+    "source": "subagent",
+    "bytes": 330066,
+    "sha256": "ce1801414ed6979f9a0c53bc1ad9d8c6994369176f926b21679514ae201b091f",
+    "lines": 47,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-04T13:57:40.854+00:00",
+    "last_utc": "2026-10-04T13:59:05.379+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2513137a-d60\\agent-aed19dfa7ddf260c5.jsonl",
+    "source": "subagent",
+    "bytes": 286582,
+    "sha256": "7e85004b2168f4ba170399318480671a443300ab56d3660e422d3c69c03c9dd0",
+    "lines": 28,
+    "unparsed_lines": 0,
+    "shell_calls": 2,
+    "first_utc": "2026-10-04T13:55:23.624+00:00",
+    "last_utc": "2026-10-04T13:55:52.675+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a0499c4f9388371f3.jsonl",
+    "source": "subagent",
+    "bytes": 942541,
+    "sha256": "4e17325db706974774824b3b545b518618cce91b88d4ed848a8f390a5b41959a",
+    "lines": 177,
+    "unparsed_lines": 0,
+    "shell_calls": 39,
+    "first_utc": "2026-10-06T05:07:40.517+00:00",
+    "last_utc": "2026-10-06T05:20:16.440+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a0dbadcacbbbba2d7.jsonl",
+    "source": "subagent",
+    "bytes": 1408279,
+    "sha256": "0ffc85618c413baa1289fab1d403566c66cd7b92a31ef2d1f77b578ff7c4230f",
+    "lines": 236,
+    "unparsed_lines": 0,
+    "shell_calls": 32,
+    "first_utc": "2026-10-06T04:37:32.400+00:00",
+    "last_utc": "2026-10-06T04:55:22.760+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a226023551f1d04ac.jsonl",
+    "source": "subagent",
+    "bytes": 1253629,
+    "sha256": "7136a00471c7bf4cf8031691c5030372250f507ccbfc4f528a98fe4cb7367581",
+    "lines": 381,
+    "unparsed_lines": 0,
+    "shell_calls": 94,
+    "first_utc": "2026-10-06T05:20:18.850+00:00",
+    "last_utc": "2026-10-06T05:39:10.733+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a4e5c571ff10db6a9.jsonl",
+    "source": "subagent",
+    "bytes": 919263,
+    "sha256": "07aaf99c4c91e3712dbc1d743aab4ae7ff12f08e29ea70eaad0bcd880c845f9b",
+    "lines": 232,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-06T04:55:24.958+00:00",
+    "last_utc": "2026-10-06T05:07:37.893+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a61d294c85316c674.jsonl",
+    "source": "subagent",
+    "bytes": 1423696,
+    "sha256": "089893e6e4463021ecb848cebde72704336329d3212146a07f4a92aa2ed12183",
+    "lines": 404,
+    "unparsed_lines": 0,
+    "shell_calls": 101,
+    "first_utc": "2026-10-06T04:24:49.065+00:00",
+    "last_utc": "2026-10-06T05:02:28.967+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a64da15a8754cb755.jsonl",
+    "source": "subagent",
+    "bytes": 962485,
+    "sha256": "fe08448e127d2cade5f5102b898a2d364bbaefe69a036fc4cdf9c3208402d6ff",
+    "lines": 228,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-06T05:02:35.371+00:00",
+    "last_utc": "2026-10-06T05:16:41.312+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a9826d1bad27751ab.jsonl",
+    "source": "subagent",
+    "bytes": 1060888,
+    "sha256": "b76bdbc45494fe78c8e54028a5c4133827c82243f619a5aab9068127ea43e79e",
+    "lines": 210,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-06T05:16:45.480+00:00",
+    "last_utc": "2026-10-06T05:29:11.316+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-a9db4414c336ff94f.jsonl",
+    "source": "subagent",
+    "bytes": 1258780,
+    "sha256": "95e1bfc3232ffd1487cb0c394da561f6503100436929cdac9ce870bd3a79aba8",
+    "lines": 312,
+    "unparsed_lines": 0,
+    "shell_calls": 57,
+    "first_utc": "2026-10-06T04:00:26.966+00:00",
+    "last_utc": "2026-10-06T04:24:47.026+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-ae72e47739b8415c1.jsonl",
+    "source": "subagent",
+    "bytes": 1042868,
+    "sha256": "aa9c0df4ad9bed9a777740cc3835a8fea2c3d460c75ad2f35120fc96b4c76e8c",
+    "lines": 209,
+    "unparsed_lines": 0,
+    "shell_calls": 50,
+    "first_utc": "2026-10-06T04:22:23.066+00:00",
+    "last_utc": "2026-10-06T04:37:29.977+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_2ddb9b84-6ee\\agent-aee89db9e77e205d9.jsonl",
+    "source": "subagent",
+    "bytes": 1087297,
+    "sha256": "8e46c9d608d4ab17842b84551e9d8f8669d930352b30335a75e623246ad41bda",
+    "lines": 265,
+    "unparsed_lines": 0,
+    "shell_calls": 58,
+    "first_utc": "2026-10-06T04:00:24.387+00:00",
+    "last_utc": "2026-10-06T04:20:44.635+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_322a47c9-49b\\agent-a449d3e81a2b65302.jsonl",
+    "source": "subagent",
+    "bytes": 979428,
+    "sha256": "ecbefeb70be1ddf599fab575a6f1e05b0bdbffa58aa713599858f420f8bc2302",
+    "lines": 274,
+    "unparsed_lines": 0,
+    "shell_calls": 62,
+    "first_utc": "2026-10-08T15:22:26.886+00:00",
+    "last_utc": "2026-10-08T15:48:30.836+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_322a47c9-49b\\agent-a4fa0f019d26b7e9f.jsonl",
+    "source": "subagent",
+    "bytes": 953490,
+    "sha256": "23ff3be5bc89d6e6cb64c01499317adabca6b651304573f1e35966825c2f7f50",
+    "lines": 191,
+    "unparsed_lines": 0,
+    "shell_calls": 40,
+    "first_utc": "2026-10-08T15:34:57.263+00:00",
+    "last_utc": "2026-10-08T15:45:43.615+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_322a47c9-49b\\agent-a5cfdd82ffa48da7e.jsonl",
+    "source": "subagent",
+    "bytes": 1535412,
+    "sha256": "7ae01f29bd58eb404f14859c87634b8d49dd9ca239097f742a691377260ea08e",
+    "lines": 450,
+    "unparsed_lines": 0,
+    "shell_calls": 81,
+    "first_utc": "2026-10-08T15:48:33.154+00:00",
+    "last_utc": "2026-10-08T17:24:15.852+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_322a47c9-49b\\agent-a614b9a05597455d4.jsonl",
+    "source": "subagent",
+    "bytes": 982569,
+    "sha256": "23f2ae605bc1fe598ea467c858254ca6a171c5ad333ecaec11d1bb63f8194f73",
+    "lines": 213,
+    "unparsed_lines": 0,
+    "shell_calls": 50,
+    "first_utc": "2026-10-08T15:22:28.160+00:00",
+    "last_utc": "2026-10-08T15:34:54.899+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_322a47c9-49b\\agent-a8c1a5e1628c5eebd.jsonl",
+    "source": "subagent",
+    "bytes": 2417731,
+    "sha256": "6b726e151da0d8fea4a040a12bbfa2bfee470a9790d1eda903ab20e292436cf4",
+    "lines": 748,
+    "unparsed_lines": 0,
+    "shell_calls": 123,
+    "first_utc": "2026-10-08T13:39:37.310+00:00",
+    "last_utc": "2026-10-08T15:22:22.907+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_5690dc5c-a9c\\agent-a210944eb176c1077.jsonl",
+    "source": "subagent",
+    "bytes": 882732,
+    "sha256": "91cc801dd37bbb7f8f7a46e080d2c89158fa0173d51da9d50f469f65b7ab844f",
+    "lines": 193,
+    "unparsed_lines": 0,
+    "shell_calls": 36,
+    "first_utc": "2026-10-11T22:16:19.227+00:00",
+    "last_utc": "2026-10-11T22:26:08.270+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_5690dc5c-a9c\\agent-adb403723b566cc9b.jsonl",
+    "source": "subagent",
+    "bytes": 759161,
+    "sha256": "37cc2e78f56ac9ac8549344b050a3c757ec194a149305bc9145edfc60ae9ee68",
+    "lines": 136,
+    "unparsed_lines": 0,
+    "shell_calls": 23,
+    "first_utc": "2026-10-11T22:16:16.615+00:00",
+    "last_utc": "2026-10-11T22:24:48.841+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_5690dc5c-a9c\\agent-aed0901ff4bfb7d5a.jsonl",
+    "source": "subagent",
+    "bytes": 1131327,
+    "sha256": "fcf1d38e9d7a9eba6e42b4fd68b53c83723f3feb60b72dbe93581da57a57090b",
+    "lines": 221,
+    "unparsed_lines": 0,
+    "shell_calls": 25,
+    "first_utc": "2026-10-11T22:01:05.434+00:00",
+    "last_utc": "2026-10-11T22:16:12.431+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_570a4afa-0f2\\agent-aad0b20bae53679d6.jsonl",
+    "source": "subagent",
+    "bytes": 1193102,
+    "sha256": "fc8a46cfff82b347ab233cfcb93375c59ed86930369496fba2261a1101019fe6",
+    "lines": 351,
+    "unparsed_lines": 0,
+    "shell_calls": 74,
+    "first_utc": "2026-10-09T17:46:33.517+00:00",
+    "last_utc": "2026-10-09T19:01:38.899+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_570a4afa-0f2\\agent-ae6354445489a769f.jsonl",
+    "source": "subagent",
+    "bytes": 750888,
+    "sha256": "233dc8629099cefa27d0c9cc9fe0590f5ad2d639cbc22049d4fed4b421bcdee8",
+    "lines": 192,
+    "unparsed_lines": 0,
+    "shell_calls": 32,
+    "first_utc": "2026-10-09T19:01:41.686+00:00",
+    "last_utc": "2026-10-09T19:19:30.791+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_570a4afa-0f2\\agent-aee4a73c7a7ae2522.jsonl",
+    "source": "subagent",
+    "bytes": 2177722,
+    "sha256": "de244c91d66e4afb808b5d3fd92cac1887a6c3af4f3016ca754fcbc92fedb130",
+    "lines": 735,
+    "unparsed_lines": 0,
+    "shell_calls": 127,
+    "first_utc": "2026-10-09T14:56:48.380+00:00",
+    "last_utc": "2026-10-09T17:46:30.507+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_69f15a0a-6f7\\agent-a2aa56fe7948ec95b.jsonl",
+    "source": "subagent",
+    "bytes": 778429,
+    "sha256": "76c7bb7c51954c8c6d9c3ae58c40be26ef16583660e3d9254f646ec914fe375a",
+    "lines": 124,
+    "unparsed_lines": 0,
+    "shell_calls": 25,
+    "first_utc": "2026-10-04T14:26:10.412+00:00",
+    "last_utc": "2026-10-04T14:37:46.469+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_69f15a0a-6f7\\agent-a7f9b322c24165634.jsonl",
+    "source": "subagent",
+    "bytes": 843696,
+    "sha256": "4597ac336982cc60172634dad68e7be94cca3e239aa745e9bdfe644d3194af65",
+    "lines": 164,
+    "unparsed_lines": 0,
+    "shell_calls": 28,
+    "first_utc": "2026-10-04T14:26:13.118+00:00",
+    "last_utc": "2026-10-04T14:41:48.563+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a25eb41328baaae1d.jsonl",
+    "source": "subagent",
+    "bytes": 1011586,
+    "sha256": "737c63e2bfbf6d16516a03af4222d15a7e0ece205c7f62cfff4474a7aed02365",
+    "lines": 103,
+    "unparsed_lines": 0,
+    "shell_calls": 17,
+    "first_utc": "2026-10-04T20:05:34.800+00:00",
+    "last_utc": "2026-10-04T20:19:31.619+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a3ad7d2f536db025b.jsonl",
+    "source": "subagent",
+    "bytes": 1185532,
+    "sha256": "69ff4f63b823071c19916f2d29cb424ede9f43b04706dd5826eed49936479fe1",
+    "lines": 205,
+    "unparsed_lines": 0,
+    "shell_calls": 35,
+    "first_utc": "2026-10-04T19:19:28.396+00:00",
+    "last_utc": "2026-10-04T19:33:17.595+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a3ccccdbe8a58911d.jsonl",
+    "source": "subagent",
+    "bytes": 1311614,
+    "sha256": "190eb13aec7ab112f9b4c3c89e58875e3d32450d92ec9f7a510fcd0b49ecef04",
+    "lines": 192,
+    "unparsed_lines": 0,
+    "shell_calls": 41,
+    "first_utc": "2026-10-04T20:17:48.169+00:00",
+    "last_utc": "2026-10-04T20:38:41.972+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a3d23ec61eef0b8f2.jsonl",
+    "source": "subagent",
+    "bytes": 1087545,
+    "sha256": "c4420b5cfee504074c499bc1b80019df3218cb606f7ec5dc78742cec78c8c769",
+    "lines": 182,
+    "unparsed_lines": 0,
+    "shell_calls": 31,
+    "first_utc": "2026-10-04T19:31:52.336+00:00",
+    "last_utc": "2026-10-04T19:43:32.595+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a426533d446da4ea6.jsonl",
+    "source": "subagent",
+    "bytes": 906586,
+    "sha256": "081cadf1d352d1523204f567d0e51a73d227ea97b3f2ea064ed3b3f62ea0259f",
+    "lines": 109,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-04T20:05:36.048+00:00",
+    "last_utc": "2026-10-04T20:17:44.800+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a48990825c91644cb.jsonl",
+    "source": "subagent",
+    "bytes": 1241328,
+    "sha256": "9dc9fd20413e32eaaf7e5e3566cdd633d97f03c77a4ef32df679f740c5787d2a",
+    "lines": 137,
+    "unparsed_lines": 0,
+    "shell_calls": 25,
+    "first_utc": "2026-10-04T20:38:44.300+00:00",
+    "last_utc": "2026-10-04T21:00:19.616+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-a8cad91322c378819.jsonl",
+    "source": "subagent",
+    "bytes": 1342887,
+    "sha256": "d29e4b2e51e9e1bf06dca88bad15bf03f64a9c83e8fa8f8b1285559b8ee752d3",
+    "lines": 142,
+    "unparsed_lines": 0,
+    "shell_calls": 29,
+    "first_utc": "2026-10-04T19:43:34.829+00:00",
+    "last_utc": "2026-10-04T20:05:31.822+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_6add5ef3-460\\agent-adae33a719c341908.jsonl",
+    "source": "subagent",
+    "bytes": 965466,
+    "sha256": "4042e38529eecd094e12718a77e14c1eebc56bfa6516e8a0a9826d5061e68fd5",
+    "lines": 106,
+    "unparsed_lines": 0,
+    "shell_calls": 17,
+    "first_utc": "2026-10-04T19:19:28.394+00:00",
+    "last_utc": "2026-10-04T19:31:49.546+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_867210d9-ca3\\agent-a2891be3822fe7289.jsonl",
+    "source": "subagent",
+    "bytes": 599148,
+    "sha256": "d6c2259811cd1904fefe8106ecf3759fb6237635a2984486c261a46547fde797",
+    "lines": 149,
+    "unparsed_lines": 0,
+    "shell_calls": 27,
+    "first_utc": "2026-10-06T20:12:48.305+00:00",
+    "last_utc": "2026-10-06T20:19:50.920+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_867210d9-ca3\\agent-a374b669e8012d250.jsonl",
+    "source": "subagent",
+    "bytes": 849067,
+    "sha256": "09bda5d8775c05d9a97f917915832f500ee57ff0c35202d8f17738e1bba677b2",
+    "lines": 272,
+    "unparsed_lines": 0,
+    "shell_calls": 41,
+    "first_utc": "2026-10-06T19:44:34.888+00:00",
+    "last_utc": "2026-10-06T20:12:44.443+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_867210d9-ca3\\agent-a3ce547b07076ab6f.jsonl",
+    "source": "subagent",
+    "bytes": 725745,
+    "sha256": "1e959b65a98e54e5340e93f6f37d18d422599f43ae36bd3b5004ff19eb058617",
+    "lines": 219,
+    "unparsed_lines": 0,
+    "shell_calls": 43,
+    "first_utc": "2026-10-06T20:19:07.128+00:00",
+    "last_utc": "2026-10-06T20:27:15.647+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_867210d9-ca3\\agent-a4154a6984e28b50a.jsonl",
+    "source": "subagent",
+    "bytes": 864269,
+    "sha256": "accac62125b9cf6f56b733af88ae2a664336e9eed34f33de134334b81bae22c5",
+    "lines": 265,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-06T20:27:17.800+00:00",
+    "last_utc": "2026-10-06T20:48:00.094+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_867210d9-ca3\\agent-ad3cb57dbb573abb8.jsonl",
+    "source": "subagent",
+    "bytes": 663925,
+    "sha256": "9f279cadaef380542843d3479bcd9bfe208a57560c8efb52bf9a69cd1f5a6aed",
+    "lines": 142,
+    "unparsed_lines": 0,
+    "shell_calls": 25,
+    "first_utc": "2026-10-06T20:12:47.178+00:00",
+    "last_utc": "2026-10-06T20:19:04.975+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_8bbe2050-04e\\agent-a267fcba4199fe145.jsonl",
+    "source": "subagent",
+    "bytes": 1058415,
+    "sha256": "d553d46ffa1d1f4fab7908d3bfd83573fefb2c78f50648d7fc0239d006fece8e",
+    "lines": 234,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-12T17:32:31.071+00:00",
+    "last_utc": "2026-10-12T17:50:51.934+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_8bbe2050-04e\\agent-a63358ba4781c8d00.jsonl",
+    "source": "subagent",
+    "bytes": 1139683,
+    "sha256": "30495419c33509d01c45abbc9257662f1c2023ee154b068ba45af9ac93363546",
+    "lines": 295,
+    "unparsed_lines": 0,
+    "shell_calls": 10,
+    "first_utc": "2026-10-12T17:50:54.842+00:00",
+    "last_utc": "2026-10-12T18:07:33.222+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_8bbe2050-04e\\agent-a67dfe2cde5748175.jsonl",
+    "source": "subagent",
+    "bytes": 1623464,
+    "sha256": "78b7c3c4bb0c89fbf2193b8b87eebbb0bde0fd64334ddd49a89f72ae40e37f90",
+    "lines": 302,
+    "unparsed_lines": 0,
+    "shell_calls": 57,
+    "first_utc": "2026-10-12T16:54:45.428+00:00",
+    "last_utc": "2026-10-12T17:32:26.115+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9025e883-3e3\\agent-a5d2ac0f8a2a4392c.jsonl",
+    "source": "subagent",
+    "bytes": 1144101,
+    "sha256": "7f9c391c99a479b65059364361139806b2685cc192e7113d903e86bf1fb44b32",
+    "lines": 359,
+    "unparsed_lines": 0,
+    "shell_calls": 7,
+    "first_utc": "2026-10-09T03:30:48.541+00:00",
+    "last_utc": "2026-10-09T03:55:03.560+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9025e883-3e3\\agent-a63493faefb2dd2a2.jsonl",
+    "source": "subagent",
+    "bytes": 731602,
+    "sha256": "5c3719a41c4c7b73aacd3f32effc578c5be9c7982f84fc6fd9db61fb3159c044",
+    "lines": 175,
+    "unparsed_lines": 0,
+    "shell_calls": 4,
+    "first_utc": "2026-10-09T03:55:06.615+00:00",
+    "last_utc": "2026-10-09T04:03:38.462+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_90a47669-123\\agent-a6e7f9dc71938e527.jsonl",
+    "source": "subagent",
+    "bytes": 771993,
+    "sha256": "ea84c6475223e92c343180f0613f3c07e2fdfd49875eb3cfe337d643a5f2c441",
+    "lines": 218,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T12:46:58.115+00:00",
+    "last_utc": "2026-10-04T12:56:26.876+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_90a47669-123\\agent-a7bd6525813b9ce01.jsonl",
+    "source": "subagent",
+    "bytes": 1000834,
+    "sha256": "45c0def2673c7f60be0d7a67487fc597750bfae32974a845a9225b02b7072954",
+    "lines": 265,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T12:46:56.611+00:00",
+    "last_utc": "2026-10-04T13:03:18.308+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_90a47669-123\\agent-af0aa3f871713d388.jsonl",
+    "source": "subagent",
+    "bytes": 697829,
+    "sha256": "12403a7bf7428c0978979972f55a27111c4beaed6b7e233e155103ce4a77e2c7",
+    "lines": 172,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-04T13:07:56.929+00:00",
+    "last_utc": "2026-10-04T13:15:33.684+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_90a47669-123\\agent-afb3f722f7514f1c6.jsonl",
+    "source": "subagent",
+    "bytes": 977356,
+    "sha256": "1521e4b81f3722b3f11df84663a00834cda3a8a8cdb29cd1fc410023c33dc46a",
+    "lines": 259,
+    "unparsed_lines": 0,
+    "shell_calls": 28,
+    "first_utc": "2026-10-04T12:56:29.796+00:00",
+    "last_utc": "2026-10-04T13:07:54.200+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_921f4def-004\\agent-a170b6afa3233796d.jsonl",
+    "source": "subagent",
+    "bytes": 1223543,
+    "sha256": "dd590ab6f1f40103b02fef98d24f83e2c37dd8ee03723689bfeb81354bb33945",
+    "lines": 258,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-05T07:15:49.465+00:00",
+    "last_utc": "2026-10-05T07:30:55.987+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_921f4def-004\\agent-a329acf8964655272.jsonl",
+    "source": "subagent",
+    "bytes": 2404635,
+    "sha256": "36490e5619f58b4ffb7ed492e3bace931978541a4e1c4dcc3600be44f352d06f",
+    "lines": 595,
+    "unparsed_lines": 0,
+    "shell_calls": 66,
+    "first_utc": "2026-10-05T05:54:22.185+00:00",
+    "last_utc": "2026-10-05T07:02:53.904+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_921f4def-004\\agent-a5767db3cef26a82d.jsonl",
+    "source": "subagent",
+    "bytes": 1602121,
+    "sha256": "5cb86946b89eb20a0e5d6321f69209c6a3e13af47d7f2a83f2109e4bb14059a4",
+    "lines": 406,
+    "unparsed_lines": 0,
+    "shell_calls": 53,
+    "first_utc": "2026-10-05T07:30:57.292+00:00",
+    "last_utc": "2026-10-05T08:02:20.403+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_921f4def-004\\agent-a6106a609616c1135.jsonl",
+    "source": "subagent",
+    "bytes": 1410684,
+    "sha256": "0bdf2b63210914df3a08f8faba61e8bab19aed8907a8f5be7be15398dd7ab54a",
+    "lines": 328,
+    "unparsed_lines": 0,
+    "shell_calls": 58,
+    "first_utc": "2026-10-05T07:03:00.679+00:00",
+    "last_utc": "2026-10-05T07:23:47.383+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_921f4def-004\\agent-ae2a0030a0f2b5887.jsonl",
+    "source": "subagent",
+    "bytes": 1261955,
+    "sha256": "d1afe58e1a2d5e595b87ffd6fcc6b4f222a07f0190d283d3010d7ef1ea28d01d",
+    "lines": 232,
+    "unparsed_lines": 0,
+    "shell_calls": 42,
+    "first_utc": "2026-10-05T07:02:58.420+00:00",
+    "last_utc": "2026-10-05T07:15:48.031+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_93e7eec3-802\\agent-a518c5d9447bc227d.jsonl",
+    "source": "subagent",
+    "bytes": 713592,
+    "sha256": "d3f5e06cc5a01900594fb74306824e7616a6e8a5073e85886f9e89c842a26a7b",
+    "lines": 101,
+    "unparsed_lines": 0,
+    "shell_calls": 15,
+    "first_utc": "2026-10-04T04:50:37.581+00:00",
+    "last_utc": "2026-10-04T05:01:30.749+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_93e7eec3-802\\agent-ae4ccbc4274bda342.jsonl",
+    "source": "subagent",
+    "bytes": 768981,
+    "sha256": "c7a44d1adc96c3a9e7393cd5f8c6024f0c7ad0058ca20faf8f4033e3959e5078",
+    "lines": 118,
+    "unparsed_lines": 0,
+    "shell_calls": 17,
+    "first_utc": "2026-10-04T04:50:35.765+00:00",
+    "last_utc": "2026-10-04T05:03:06.669+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9481be30-374\\agent-a020053b3b43c2950.jsonl",
+    "source": "subagent",
+    "bytes": 1136440,
+    "sha256": "2ead5d5e1f551e7e9c7388415909a9f2314f040083c70420c58ff227043949ef",
+    "lines": 345,
+    "unparsed_lines": 0,
+    "shell_calls": 71,
+    "first_utc": "2026-10-07T14:09:28.797+00:00",
+    "last_utc": "2026-10-07T14:38:02.003+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9481be30-374\\agent-a13c061955627e4d1.jsonl",
+    "source": "subagent",
+    "bytes": 1049775,
+    "sha256": "98c152f186fb41b2361e21aa1389cd126b533b2f7dff57577fd1a3c5ff4ddb41",
+    "lines": 211,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-07T14:09:28.793+00:00",
+    "last_utc": "2026-10-07T14:29:37.603+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9481be30-374\\agent-a807dda020b1d9cff.jsonl",
+    "source": "subagent",
+    "bytes": 357857,
+    "sha256": "8a2250bcac04b3f7ccd0944326e620d2acea1a4c90c7f18e2762a5087336aeac",
+    "lines": 70,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-07T14:29:39.256+00:00",
+    "last_utc": "2026-10-07T14:31:55.668+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9481be30-374\\agent-aaaeb979c43a2050d.jsonl",
+    "source": "subagent",
+    "bytes": 491979,
+    "sha256": "58f7e7caff8edaf692c65b86099cb5a222ab3e4c953d6f0fe37ef946713bd9cd",
+    "lines": 45,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-07T14:52:51.323+00:00",
+    "last_utc": "2026-10-07T14:56:11.703+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9481be30-374\\agent-ac12715acbb764c5c.jsonl",
+    "source": "subagent",
+    "bytes": 990922,
+    "sha256": "f0e589583122a9981de5155ac04a60d5db831486fb016dce74ae115c20050ce3",
+    "lines": 167,
+    "unparsed_lines": 0,
+    "shell_calls": 32,
+    "first_utc": "2026-10-07T14:38:03.461+00:00",
+    "last_utc": "2026-10-07T14:52:49.662+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_951d976c-ac7\\agent-a2a97052ae26f8952.jsonl",
+    "source": "subagent",
+    "bytes": 964066,
+    "sha256": "2f536d22e63259c1b760c219dd0fa0e7b0d7d9847a62229d1b6d6c0381c4a55e",
+    "lines": 267,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-08T22:42:47.528+00:00",
+    "last_utc": "2026-10-08T22:56:37.138+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_951d976c-ac7\\agent-a526a7c69d62e628e.jsonl",
+    "source": "subagent",
+    "bytes": 1463194,
+    "sha256": "7724565135641cebe56e81fdaf07269538a2fd3b9e9e1894d5e53b122bc49e5f",
+    "lines": 524,
+    "unparsed_lines": 0,
+    "shell_calls": 102,
+    "first_utc": "2026-10-08T21:24:57.001+00:00",
+    "last_utc": "2026-10-08T22:42:44.699+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_951d976c-ac7\\agent-a9118d52da2f3b3c0.jsonl",
+    "source": "subagent",
+    "bytes": 955016,
+    "sha256": "cc685fd35c15aa3b48e7c5917d5b4ad444bd884e2b4d740ecf8c23074b7825d7",
+    "lines": 266,
+    "unparsed_lines": 0,
+    "shell_calls": 36,
+    "first_utc": "2026-10-08T22:56:39.348+00:00",
+    "last_utc": "2026-10-08T23:09:51.634+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-a08c0a482596791fe.jsonl",
+    "source": "subagent",
+    "bytes": 1573064,
+    "sha256": "e07d2bc43d168766a4d6b1e284ac6b555631b8c7a8765582e4a7cc91f14c3d99",
+    "lines": 476,
+    "unparsed_lines": 0,
+    "shell_calls": 100,
+    "first_utc": "2026-10-08T19:15:18.853+00:00",
+    "last_utc": "2026-10-08T20:34:18.895+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-a1657707c90530bf3.jsonl",
+    "source": "subagent",
+    "bytes": 1098428,
+    "sha256": "1678a93f919ac3a4be614448115d9e9b9967dedc46f43fd7dff8f51716c0b8b4",
+    "lines": 240,
+    "unparsed_lines": 0,
+    "shell_calls": 43,
+    "first_utc": "2026-10-08T18:16:12.109+00:00",
+    "last_utc": "2026-10-08T18:45:13.419+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-a1cc084a0b25b8a13.jsonl",
+    "source": "subagent",
+    "bytes": 2549783,
+    "sha256": "edfbafd1729ef494ce17d6a0e6d4c841ed43d546fb546b079f83033e54769e22",
+    "lines": 575,
+    "unparsed_lines": 0,
+    "shell_calls": 73,
+    "first_utc": "2026-10-08T16:25:14.326+00:00",
+    "last_utc": "2026-10-08T18:16:04.505+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-a652d6f1a759d1987.jsonl",
+    "source": "subagent",
+    "bytes": 1158490,
+    "sha256": "d72abb06f04ed897315c96f4e911b887abed927f1142b41d9e3e5ba70522ecd7",
+    "lines": 141,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T16:11:36.576+00:00",
+    "last_utc": "2026-10-08T16:19:54.419+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-ac123d699bd69dd8f.jsonl",
+    "source": "subagent",
+    "bytes": 1198261,
+    "sha256": "9c6aec7a6acfb21cada97ed078180305d1fd89ddbba942adac256c2851e90fcd",
+    "lines": 312,
+    "unparsed_lines": 0,
+    "shell_calls": 70,
+    "first_utc": "2026-10-08T18:28:48.946+00:00",
+    "last_utc": "2026-10-08T19:15:16.012+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-ad6b889cbe7f1ba48.jsonl",
+    "source": "subagent",
+    "bytes": 1020776,
+    "sha256": "75aa756c01c36a07084dfd9420a1431071ef98137d7c7256fee2d834aea4a2aa",
+    "lines": 112,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-08T16:19:57.220+00:00",
+    "last_utc": "2026-10-08T16:25:11.218+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_966715b3-bc6\\agent-afea67a6c1b0e5116.jsonl",
+    "source": "subagent",
+    "bytes": 1151343,
+    "sha256": "a73b61853cb94170157325744f94a8bd9131b0594074552e3d9c4fbd89ce5724",
+    "lines": 235,
+    "unparsed_lines": 0,
+    "shell_calls": 49,
+    "first_utc": "2026-10-08T18:16:07.803+00:00",
+    "last_utc": "2026-10-08T18:28:46.633+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9969056e-dca\\agent-a0f89c5434bf1f428.jsonl",
+    "source": "subagent",
+    "bytes": 1783525,
+    "sha256": "d049d37ae1d6a7f4e1ac8923afbee69f7a1368fd721b50e5ebd6d92c2a68bb31",
+    "lines": 542,
+    "unparsed_lines": 0,
+    "shell_calls": 116,
+    "first_utc": "2026-10-08T18:33:44.920+00:00",
+    "last_utc": "2026-10-08T21:02:24.548+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9969056e-dca\\agent-a9f6e512d3ea49634.jsonl",
+    "source": "subagent",
+    "bytes": 629371,
+    "sha256": "7a006abfa1996ba8e866bf14d325232a2c848688a01299889f03e692face2f49",
+    "lines": 145,
+    "unparsed_lines": 0,
+    "shell_calls": 30,
+    "first_utc": "2026-10-08T21:15:14.740+00:00",
+    "last_utc": "2026-10-08T21:22:30.367+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_9969056e-dca\\agent-af2ac296fe877db6d.jsonl",
+    "source": "subagent",
+    "bytes": 933515,
+    "sha256": "1313184a7800523a723828cf0ae23722120ef97f259ca7ca789e10350ecb1d6f",
+    "lines": 201,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-08T21:02:27.821+00:00",
+    "last_utc": "2026-10-08T21:15:12.429+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a0cfea1c5bdf3d99a.jsonl",
+    "source": "subagent",
+    "bytes": 494421,
+    "sha256": "88e79229bc7cb6de7a780185cfa16bf8648ab359689770ce368b14901131016c",
+    "lines": 105,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T19:27:26.546+00:00",
+    "last_utc": "2026-10-04T19:32:44.796+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a0e3dd10c2bb35f38.jsonl",
+    "source": "subagent",
+    "bytes": 855967,
+    "sha256": "fcfacc739496ece52202ead9e13dc74be263432796cd9388968d414ea1e77482",
+    "lines": 187,
+    "unparsed_lines": 0,
+    "shell_calls": 22,
+    "first_utc": "2026-10-04T19:16:56.214+00:00",
+    "last_utc": "2026-10-04T19:27:19.575+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a3c282715eefd7551.jsonl",
+    "source": "subagent",
+    "bytes": 541733,
+    "sha256": "afe5552b62d5648305d7c9a77eb405cecaab2a0db9604a067571f436429290f0",
+    "lines": 59,
+    "unparsed_lines": 0,
+    "shell_calls": 3,
+    "first_utc": "2026-10-04T19:38:33.118+00:00",
+    "last_utc": "2026-10-04T19:43:21.751+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a5e9ec1c9d0b8fac8.jsonl",
+    "source": "subagent",
+    "bytes": 652870,
+    "sha256": "1893768a0ebef61cea8a730be69550f2b6aa84d8e4545fe568c825c607aa0f6a",
+    "lines": 55,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-04T19:16:57.968+00:00",
+    "last_utc": "2026-10-04T19:19:17.203+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a714a9de0354e6708.jsonl",
+    "source": "subagent",
+    "bytes": 712625,
+    "sha256": "e8b8d7bcaf76bd13e8ef8828d6feca906b1bce89ab7114b872bf08d4f5819e76",
+    "lines": 193,
+    "unparsed_lines": 0,
+    "shell_calls": 42,
+    "first_utc": "2026-10-04T19:19:20.010+00:00",
+    "last_utc": "2026-10-04T19:28:22.802+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a27fda45-2d5\\agent-a8b66be50f1235546.jsonl",
+    "source": "subagent",
+    "bytes": 868707,
+    "sha256": "ab575e25ca37cfce8ec184c268958f3d43474d3d55c158ac541af37c7f6d239a",
+    "lines": 200,
+    "unparsed_lines": 0,
+    "shell_calls": 43,
+    "first_utc": "2026-10-04T19:28:25.627+00:00",
+    "last_utc": "2026-10-04T19:37:49.016+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a2f86c53-c6c\\agent-a0a9b009c5d4ae370.jsonl",
+    "source": "subagent",
+    "bytes": 1410888,
+    "sha256": "d5c19b78dbf696ce1d8fa84caec55f907d1d49f7c4d93335585251c82f668968",
+    "lines": 270,
+    "unparsed_lines": 0,
+    "shell_calls": 41,
+    "first_utc": "2026-10-05T04:53:02.932+00:00",
+    "last_utc": "2026-10-05T05:08:39.825+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a2f86c53-c6c\\agent-a21e2667ab4f25962.jsonl",
+    "source": "subagent",
+    "bytes": 2868494,
+    "sha256": "344563969e5bb28b25f714ece63a86d2f999d2d5b46880dc62995bf38e61a5fb",
+    "lines": 697,
+    "unparsed_lines": 0,
+    "shell_calls": 112,
+    "first_utc": "2026-10-05T03:40:32.335+00:00",
+    "last_utc": "2026-10-05T04:41:51.010+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a2f86c53-c6c\\agent-a268b29a504c5819d.jsonl",
+    "source": "subagent",
+    "bytes": 1442772,
+    "sha256": "b25ea4e08ccb55dcdbdd90504d6adbecc29a0641798432121a0388254568f68c",
+    "lines": 343,
+    "unparsed_lines": 0,
+    "shell_calls": 63,
+    "first_utc": "2026-10-05T04:41:56.851+00:00",
+    "last_utc": "2026-10-05T05:04:23.657+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a2f86c53-c6c\\agent-a8d5a36c2370f00f1.jsonl",
+    "source": "subagent",
+    "bytes": 1345836,
+    "sha256": "4da0ea95e57441d8108624af32a218e30f55b18baccf0f35d9cec81b3741b918",
+    "lines": 254,
+    "unparsed_lines": 0,
+    "shell_calls": 38,
+    "first_utc": "2026-10-05T04:41:55.286+00:00",
+    "last_utc": "2026-10-05T04:52:59.681+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a2f86c53-c6c\\agent-aa92c5c525309aa93.jsonl",
+    "source": "subagent",
+    "bytes": 2303950,
+    "sha256": "e0ad47a8d8e2cb1e43af8394c196a5fdd9695b5f6c0504e8e51c601184966a9b",
+    "lines": 633,
+    "unparsed_lines": 0,
+    "shell_calls": 100,
+    "first_utc": "2026-10-05T05:08:42.148+00:00",
+    "last_utc": "2026-10-05T05:53:11.031+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a2fb08cf6c6adff74.jsonl",
+    "source": "subagent",
+    "bytes": 620734,
+    "sha256": "2442e8001a405d2c826f6db18e213cba5f427c6db3eeff08962a2e0871a43e79",
+    "lines": 97,
+    "unparsed_lines": 0,
+    "shell_calls": 6,
+    "first_utc": "2026-10-08T13:29:40.751+00:00",
+    "last_utc": "2026-10-08T13:34:19.661+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a4720a6f7430f5586.jsonl",
+    "source": "subagent",
+    "bytes": 462068,
+    "sha256": "5ddbc67c5fe6eb9ab441db3bf120cb985fb57eab195e46ee666b89039aa17854",
+    "lines": 86,
+    "unparsed_lines": 0,
+    "shell_calls": 1,
+    "first_utc": "2026-10-08T13:38:56.750+00:00",
+    "last_utc": "2026-10-08T13:42:24.957+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a5a6fd2b4920613fd.jsonl",
+    "source": "subagent",
+    "bytes": 426151,
+    "sha256": "f49e5b24278d1d089c0823a4ad330bf4c877702d9234eb48f8d7fdfc2e0c193e",
+    "lines": 63,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T13:40:46.304+00:00",
+    "last_utc": "2026-10-08T13:43:41.805+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a6c12d141c0334e40.jsonl",
+    "source": "subagent",
+    "bytes": 621048,
+    "sha256": "3036c0bc2c23b56b56f2379b171f1a443e3e67440f6f14afe3887f597a402a67",
+    "lines": 86,
+    "unparsed_lines": 0,
+    "shell_calls": 8,
+    "first_utc": "2026-10-08T13:35:20.869+00:00",
+    "last_utc": "2026-10-08T13:40:35.625+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a8183b3ba40c551e9.jsonl",
+    "source": "subagent",
+    "bytes": 455381,
+    "sha256": "ff4e5e062f34a781108d13e0310d2aebdaf88d9835e6d2d73c8e5b4816efc680",
+    "lines": 88,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T13:34:22.420+00:00",
+    "last_utc": "2026-10-08T13:38:54.684+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a76d2d53-8f6\\agent-a85d0847745db1d42.jsonl",
+    "source": "subagent",
+    "bytes": 481043,
+    "sha256": "c948f4ac88598b3adb6909a64396261bd900764173e2ddc63f53258dfe38ab01",
+    "lines": 104,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T13:29:36.811+00:00",
+    "last_utc": "2026-10-08T13:35:18.763+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a8754111-007\\agent-a26a47c0915f392ad.jsonl",
+    "source": "subagent",
+    "bytes": 875596,
+    "sha256": "ea838a4b98da9d665d0719aa35ba43c8f24e1ad1fddef1658e4e08861810e043",
+    "lines": 211,
+    "unparsed_lines": 0,
+    "shell_calls": 37,
+    "first_utc": "2026-10-12T07:09:38.105+00:00",
+    "last_utc": "2026-10-12T07:20:14.755+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a8754111-007\\agent-a7dfd3386c7e4fa76.jsonl",
+    "source": "subagent",
+    "bytes": 994072,
+    "sha256": "57c4bf1730c1737c2d986aaafb88c1017baa8c0f608040e56db7068f16b21ab8",
+    "lines": 227,
+    "unparsed_lines": 0,
+    "shell_calls": 48,
+    "first_utc": "2026-10-12T06:47:27.693+00:00",
+    "last_utc": "2026-10-12T07:09:34.679+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a8754111-007\\agent-a87d0f75e163350a3.jsonl",
+    "source": "subagent",
+    "bytes": 1348961,
+    "sha256": "9d954c9c6d4de35e55d675235aa786b32816e1a9d88915ba8b9459c9a1b88a24",
+    "lines": 379,
+    "unparsed_lines": 0,
+    "shell_calls": 54,
+    "first_utc": "2026-10-12T06:12:48.104+00:00",
+    "last_utc": "2026-10-12T06:47:23.323+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a90637b2-bd8\\agent-aae04ea324511283a.jsonl",
+    "source": "subagent",
+    "bytes": 2206700,
+    "sha256": "e3fc09039454263604d5d4662ca8ddcbce46024138fcba774214adbfffaeb6fa",
+    "lines": 611,
+    "unparsed_lines": 0,
+    "shell_calls": 89,
+    "first_utc": "2026-10-05T17:58:03.163+00:00",
+    "last_utc": "2026-10-05T19:01:16.119+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a90637b2-bd8\\agent-ab1ab3dc04b8ab298.jsonl",
+    "source": "subagent",
+    "bytes": 3810276,
+    "sha256": "c1d1cf11e791198ad4864d4b746c795959b723449ad4086bb73466800df82b83",
+    "lines": 1358,
+    "unparsed_lines": 0,
+    "shell_calls": 205,
+    "first_utc": "2026-10-05T15:40:19.520+00:00",
+    "last_utc": "2026-10-05T17:15:18.151+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a90637b2-bd8\\agent-ab9c2434b7281f7f6.jsonl",
+    "source": "subagent",
+    "bytes": 1257440,
+    "sha256": "5e1c3859e20a8f6828c3b28ca53180aeab8a9618f60b328d41467ba4ec1f7de3",
+    "lines": 241,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-05T17:29:59.269+00:00",
+    "last_utc": "2026-10-05T17:45:44.065+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a90637b2-bd8\\agent-ac6364d9c6c9d62d3.jsonl",
+    "source": "subagent",
+    "bytes": 1272072,
+    "sha256": "e2712e0af1038cc58ba51556b07fbe765a36753a277f219dfaa5d9a090afd306",
+    "lines": 242,
+    "unparsed_lines": 0,
+    "shell_calls": 44,
+    "first_utc": "2026-10-05T17:15:22.391+00:00",
+    "last_utc": "2026-10-05T17:29:57.110+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_a90637b2-bd8\\agent-ad82a8e83ac6743cf.jsonl",
+    "source": "subagent",
+    "bytes": 1457831,
+    "sha256": "c007dc167e38a3711758b23f6bdfcd73471d8aa77096efbc27c12764e15351e9",
+    "lines": 392,
+    "unparsed_lines": 0,
+    "shell_calls": 77,
+    "first_utc": "2026-10-05T17:15:24.012+00:00",
+    "last_utc": "2026-10-05T17:58:00.775+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-a2cc074b2fcbaab83.jsonl",
+    "source": "subagent",
+    "bytes": 1048103,
+    "sha256": "cc5147e2e7118e7c170c49570941c59e713dccd15e85477d11d948654c3fd208",
+    "lines": 205,
+    "unparsed_lines": 0,
+    "shell_calls": 46,
+    "first_utc": "2026-10-09T10:56:48.202+00:00",
+    "last_utc": "2026-10-09T11:14:38.316+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-a3f82bed2e61ffe4e.jsonl",
+    "source": "subagent",
+    "bytes": 844575,
+    "sha256": "de9b72c208ce5ec2645643b46789b7cacf00b0a1abf98e335cdb8419eb5b11ac",
+    "lines": 142,
+    "unparsed_lines": 0,
+    "shell_calls": 28,
+    "first_utc": "2026-10-09T11:14:40.728+00:00",
+    "last_utc": "2026-10-09T11:27:05.515+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-a66a31805f118e0d9.jsonl",
+    "source": "subagent",
+    "bytes": 1069422,
+    "sha256": "04b4db785464c755b5a6350ccbbe165aa310ec0420965b4a6bdc4fd366c66c61",
+    "lines": 290,
+    "unparsed_lines": 0,
+    "shell_calls": 68,
+    "first_utc": "2026-10-09T11:22:07.242+00:00",
+    "last_utc": "2026-10-09T11:37:23.801+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-a94476167f4231ccb.jsonl",
+    "source": "subagent",
+    "bytes": 3130341,
+    "sha256": "f68e7a7a6531660de88ac2a69841ca3b23dd87c49427d3967b4aa1b3c3220c22",
+    "lines": 918,
+    "unparsed_lines": 0,
+    "shell_calls": 145,
+    "first_utc": "2026-10-09T06:26:41.929+00:00",
+    "last_utc": "2026-10-09T10:56:44.031+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-add609e3c4d85b9d5.jsonl",
+    "source": "subagent",
+    "bytes": 1096396,
+    "sha256": "afd330f436ddcb0c54ee09b0343a491d3a3cddc59743528a1254d1d0e52ef64c",
+    "lines": 275,
+    "unparsed_lines": 0,
+    "shell_calls": 64,
+    "first_utc": "2026-10-09T10:56:52.854+00:00",
+    "last_utc": "2026-10-09T11:22:04.757+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_bfd29dc0-890\\agent-aeee946b04edd2a2a.jsonl",
+    "source": "subagent",
+    "bytes": 1752165,
+    "sha256": "062febeda05e2f5b9161628545dce775faed552ff0584f28d20c17056aee6b35",
+    "lines": 527,
+    "unparsed_lines": 0,
+    "shell_calls": 101,
+    "first_utc": "2026-10-09T11:37:28.429+00:00",
+    "last_utc": "2026-10-09T14:39:35.221+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_c80461ec-3e3\\agent-a1c52188cf2c17979.jsonl",
+    "source": "subagent",
+    "bytes": 1147594,
+    "sha256": "f90ddb258ac7f8a9bc8726858ca425245dc98238ab2b22b166a4f8b4e40fccca",
+    "lines": 311,
+    "unparsed_lines": 0,
+    "shell_calls": 43,
+    "first_utc": "2026-10-09T07:07:49.552+00:00",
+    "last_utc": "2026-10-09T07:29:44.963+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_c80461ec-3e3\\agent-a2c2641a73c1a9663.jsonl",
+    "source": "subagent",
+    "bytes": 1274775,
+    "sha256": "e38356b59325a85a3c09a48f1ba26f9276b05a1dcd73bb0cc5cdb44395e315cb",
+    "lines": 287,
+    "unparsed_lines": 0,
+    "shell_calls": 63,
+    "first_utc": "2026-10-09T06:45:39.555+00:00",
+    "last_utc": "2026-10-09T07:07:46.132+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_c80461ec-3e3\\agent-a3c2d84f7297f2cf9.jsonl",
+    "source": "subagent",
+    "bytes": 1776754,
+    "sha256": "10e3114ed3a631a0bb8324557d6b959ab2f32a4638210127a4a696f8ebcc4c73",
+    "lines": 407,
+    "unparsed_lines": 0,
+    "shell_calls": 64,
+    "first_utc": "2026-10-09T06:06:37.452+00:00",
+    "last_utc": "2026-10-09T06:45:36.211+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cb883884-ac3\\agent-a100a64f71952b579.jsonl",
+    "source": "subagent",
+    "bytes": 1713009,
+    "sha256": "85f6027f85faef8ceb1e7eb428b8381472db76bfa049b2f70914b002925e9624",
+    "lines": 374,
+    "unparsed_lines": 0,
+    "shell_calls": 67,
+    "first_utc": "2026-10-07T03:39:31.153+00:00",
+    "last_utc": "2026-10-07T04:14:39.406+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cb883884-ac3\\agent-a405105baf955b1f4.jsonl",
+    "source": "subagent",
+    "bytes": 840216,
+    "sha256": "3a93a3608c819a40cc0c85e935a0491d73765f4ce28875f96627e1b11bd9e6af",
+    "lines": 148,
+    "unparsed_lines": 0,
+    "shell_calls": 25,
+    "first_utc": "2026-10-07T03:31:04.546+00:00",
+    "last_utc": "2026-10-07T03:39:29.112+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cb883884-ac3\\agent-a60d92fbe5bb947b9.jsonl",
+    "source": "subagent",
+    "bytes": 1056034,
+    "sha256": "40a21c197a11c96fad3c8a6da5034a7e28eb6eba01e176088f078fd4cae7f5b6",
+    "lines": 183,
+    "unparsed_lines": 0,
+    "shell_calls": 32,
+    "first_utc": "2026-10-07T03:16:03.820+00:00",
+    "last_utc": "2026-10-07T03:36:42.836+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cb883884-ac3\\agent-ae2ed06e35212d533.jsonl",
+    "source": "subagent",
+    "bytes": 1950217,
+    "sha256": "c1065ea5ba65b7e4f7ea27b8d43984a32ec4a353b73a972f75a06ef45c8dc7aa",
+    "lines": 386,
+    "unparsed_lines": 0,
+    "shell_calls": 79,
+    "first_utc": "2026-10-07T02:42:49.079+00:00",
+    "last_utc": "2026-10-07T03:15:58.908+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cb883884-ac3\\agent-ae47770f662f6993c.jsonl",
+    "source": "subagent",
+    "bytes": 1042229,
+    "sha256": "81228136bd5f397b28c7f249cb7b044f0a8b3e9078e7311687499015acc96e35",
+    "lines": 202,
+    "unparsed_lines": 0,
+    "shell_calls": 40,
+    "first_utc": "2026-10-07T03:16:02.174+00:00",
+    "last_utc": "2026-10-07T03:30:58.656+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cc7b71e7-cd8\\agent-a720a014ddc4cadfb.jsonl",
+    "source": "subagent",
+    "bytes": 894935,
+    "sha256": "97e77bdfb818cf932cd015a97eca87f33c12646d3428ee104b1aadd3545dd96b",
+    "lines": 144,
+    "unparsed_lines": 0,
+    "shell_calls": 6,
+    "first_utc": "2026-10-07T21:03:49.796+00:00",
+    "last_utc": "2026-10-07T21:09:02.725+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_cc7b71e7-cd8\\agent-ab54a8bf15e7284cb.jsonl",
+    "source": "subagent",
+    "bytes": 746595,
+    "sha256": "5cfcead5ad05547d8da0f044d2deff43585f28db8ef9318aeea785736a95d5ff",
+    "lines": 185,
+    "unparsed_lines": 0,
+    "shell_calls": 39,
+    "first_utc": "2026-10-07T21:09:05.465+00:00",
+    "last_utc": "2026-10-07T21:25:47.265+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d2ab1292-498\\agent-a219212cf4579005e.jsonl",
+    "source": "subagent",
+    "bytes": 773336,
+    "sha256": "8292ac8b2451fbc9d3d6f2e2ccf91c4bee12b14314a632c19a5eb2fa0e5c0087",
+    "lines": 120,
+    "unparsed_lines": 0,
+    "shell_calls": 19,
+    "first_utc": "2026-10-07T16:07:03.570+00:00",
+    "last_utc": "2026-10-07T16:14:15.753+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d2ab1292-498\\agent-a3fd2b967ef2f4e78.jsonl",
+    "source": "subagent",
+    "bytes": 973107,
+    "sha256": "29342efb378f0b3b13d2320f456c9b7c2d50b70ab7a47db0a95363c6bf3e8367",
+    "lines": 260,
+    "unparsed_lines": 0,
+    "shell_calls": 48,
+    "first_utc": "2026-10-07T15:54:51.752+00:00",
+    "last_utc": "2026-10-07T16:09:03.645+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d2ab1292-498\\agent-a8042128ab12132fe.jsonl",
+    "source": "subagent",
+    "bytes": 1499328,
+    "sha256": "76b2768aa97d9c958b237997f13ef95f63d99a1dfd0df48b0570346a62b3371a",
+    "lines": 430,
+    "unparsed_lines": 0,
+    "shell_calls": 60,
+    "first_utc": "2026-10-07T15:23:43.048+00:00",
+    "last_utc": "2026-10-07T15:54:48.809+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d2ab1292-498\\agent-a8b0b5c8e2172f0ef.jsonl",
+    "source": "subagent",
+    "bytes": 1621976,
+    "sha256": "af6a8c48830411fc57264c075370fe900244a0b0fba1417becdc6c8f167328c9",
+    "lines": 480,
+    "unparsed_lines": 0,
+    "shell_calls": 73,
+    "first_utc": "2026-10-07T16:14:23.764+00:00",
+    "last_utc": "2026-10-07T16:46:00.895+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d2ab1292-498\\agent-aa60e681ce09f384a.jsonl",
+    "source": "subagent",
+    "bytes": 989187,
+    "sha256": "7ab79d403279f3f8a2a94cbaecdb01ccee9776edbdd85256376ccb235025d551",
+    "lines": 195,
+    "unparsed_lines": 0,
+    "shell_calls": 31,
+    "first_utc": "2026-10-07T15:54:53.259+00:00",
+    "last_utc": "2026-10-07T16:07:01.132+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d5048e55-dce\\agent-a4c0c6f464cbe1e9d.jsonl",
+    "source": "subagent",
+    "bytes": 1147177,
+    "sha256": "d156e00a008eb59f8c3699c692b699e8ecca10b106099f23d11c1a56fd977299",
+    "lines": 273,
+    "unparsed_lines": 0,
+    "shell_calls": 40,
+    "first_utc": "2026-10-11T22:27:06.643+00:00",
+    "last_utc": "2026-10-11T22:41:06.560+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d5048e55-dce\\agent-aa6af27b18881b310.jsonl",
+    "source": "subagent",
+    "bytes": 943040,
+    "sha256": "ac5f04d0555b5818c35cfa6a15aebdc85ecae13d8bbcf67468ff1b3d5c65d8c1",
+    "lines": 183,
+    "unparsed_lines": 0,
+    "shell_calls": 30,
+    "first_utc": "2026-10-11T22:41:10.279+00:00",
+    "last_utc": "2026-10-11T22:50:04.137+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d75ff6a3-f1e\\agent-a037e5009948fb530.jsonl",
+    "source": "subagent",
+    "bytes": 1469624,
+    "sha256": "12cef2749c03b854cfaa8fd3e149110659f6a94748e3474d4250c82f2b0f9f33",
+    "lines": 256,
+    "unparsed_lines": 0,
+    "shell_calls": 41,
+    "first_utc": "2026-10-04T23:54:29.724+00:00",
+    "last_utc": "2026-10-05T00:24:54.068+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d75ff6a3-f1e\\agent-a144ec8dd3b587828.jsonl",
+    "source": "subagent",
+    "bytes": 2755089,
+    "sha256": "0f7bd3499f57229099d1983cd506d2f590e6e5df64d1f66865344f6ad1295c05",
+    "lines": 633,
+    "unparsed_lines": 0,
+    "shell_calls": 84,
+    "first_utc": "2026-10-04T22:47:07.585+00:00",
+    "last_utc": "2026-10-04T23:54:23.732+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d75ff6a3-f1e\\agent-a1f6facc142aa88c6.jsonl",
+    "source": "subagent",
+    "bytes": 2380199,
+    "sha256": "d21d71aad206e9a434cda1e204cac3d84f809b5535d97fbb0583d6af3d0195ab",
+    "lines": 662,
+    "unparsed_lines": 0,
+    "shell_calls": 58,
+    "first_utc": "2026-10-05T00:24:56.488+00:00",
+    "last_utc": "2026-10-05T01:20:17.089+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d75ff6a3-f1e\\agent-a63a93c483b0fb595.jsonl",
+    "source": "subagent",
+    "bytes": 1246260,
+    "sha256": "a30cb0d8c7f62cd01fc44628c8fc10507c763fef20a17d5923a549ce00c3c408",
+    "lines": 139,
+    "unparsed_lines": 0,
+    "shell_calls": 13,
+    "first_utc": "2026-10-05T00:09:23.761+00:00",
+    "last_utc": "2026-10-05T00:22:47.116+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_d75ff6a3-f1e\\agent-adee915b844d021b7.jsonl",
+    "source": "subagent",
+    "bytes": 1373749,
+    "sha256": "3e5ca8f5b3bf2e9ea1f919c704115d2be5fde52e84ee007a9605bda89f1cd46f",
+    "lines": 184,
+    "unparsed_lines": 0,
+    "shell_calls": 18,
+    "first_utc": "2026-10-04T23:54:28.216+00:00",
+    "last_utc": "2026-10-05T00:09:21.586+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_db5cd84f-b8b\\agent-a269851ad1904e88b.jsonl",
+    "source": "subagent",
+    "bytes": 2012262,
+    "sha256": "59d591f448d6e744f94b3f67c85cb429aef3fdc1458aaa6ef7ca7cf751bc1c6f",
+    "lines": 397,
+    "unparsed_lines": 0,
+    "shell_calls": 75,
+    "first_utc": "2026-10-12T15:45:52.584+00:00",
+    "last_utc": "2026-10-12T16:15:59.604+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_db5cd84f-b8b\\agent-a9adac7748c5ddfe8.jsonl",
+    "source": "subagent",
+    "bytes": 1575595,
+    "sha256": "ad05b9d797c98447f43aa99e9eac3d064c2f5b5a3139fd111c1ee5614646d5e5",
+    "lines": 334,
+    "unparsed_lines": 0,
+    "shell_calls": 53,
+    "first_utc": "2026-10-12T15:45:47.556+00:00",
+    "last_utc": "2026-10-12T16:15:59.604+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de1797bd-d6a\\agent-a529bb4ca946e5f70.jsonl",
+    "source": "subagent",
+    "bytes": 1587837,
+    "sha256": "294f8164265c256c07373602798deb9e0e6a7aa43e38619cf4c00c675dc0ab68",
+    "lines": 544,
+    "unparsed_lines": 0,
+    "shell_calls": 80,
+    "first_utc": "2026-10-08T17:26:32.525+00:00",
+    "last_utc": "2026-10-08T18:02:36.349+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de1797bd-d6a\\agent-acdb4bff598530904.jsonl",
+    "source": "subagent",
+    "bytes": 816662,
+    "sha256": "ddf8476ed392ddc2d642447fecd031b96605cbc4b0a695a10eda7ebbfcf3edd3",
+    "lines": 203,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-08T18:02:39.295+00:00",
+    "last_utc": "2026-10-08T18:18:33.078+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de1797bd-d6a\\agent-af05b4ee46d1ba76c.jsonl",
+    "source": "subagent",
+    "bytes": 939677,
+    "sha256": "13464330d296144b9143f131bad94fee46c46b82631632add0d69b9b8c8911f5",
+    "lines": 241,
+    "unparsed_lines": 0,
+    "shell_calls": 50,
+    "first_utc": "2026-10-08T18:18:35.223+00:00",
+    "last_utc": "2026-10-08T18:32:58.129+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a01819102051ec25a.jsonl",
+    "source": "subagent",
+    "bytes": 1443102,
+    "sha256": "9b90b1242486d653d7f5f1b78d208938c80608f853e6ea080d97d462b55a2a28",
+    "lines": 327,
+    "unparsed_lines": 0,
+    "shell_calls": 63,
+    "first_utc": "2026-10-12T04:21:29.953+00:00",
+    "last_utc": "2026-10-12T04:39:44.686+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a1b884237fae7f438.jsonl",
+    "source": "subagent",
+    "bytes": 1498290,
+    "sha256": "57f2ee88d5f4582075437923a473529db6d0d82894669f24b2976485b99a2737",
+    "lines": 518,
+    "unparsed_lines": 0,
+    "shell_calls": 65,
+    "first_utc": "2026-10-12T04:47:51.696+00:00",
+    "last_utc": "2026-10-12T05:07:57.067+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a1f82447893316f3c.jsonl",
+    "source": "subagent",
+    "bytes": 1274517,
+    "sha256": "ac2780beef05361c16b769f6e80d8a25b80d2691c48723f4a9e84668c29df7a4",
+    "lines": 169,
+    "unparsed_lines": 0,
+    "shell_calls": 27,
+    "first_utc": "2026-10-12T03:59:24.666+00:00",
+    "last_utc": "2026-10-12T04:10:11.029+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a6e40c0e986827de6.jsonl",
+    "source": "subagent",
+    "bytes": 1463536,
+    "sha256": "fdd2a17644ebd0ca2c3b60cd5f40477320e78fd981d54b37670c07d9d4ecddc9",
+    "lines": 447,
+    "unparsed_lines": 0,
+    "shell_calls": 87,
+    "first_utc": "2026-10-12T04:06:22.025+00:00",
+    "last_utc": "2026-10-12T04:36:40.604+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a84a9dad0b6441ce4.jsonl",
+    "source": "subagent",
+    "bytes": 1034479,
+    "sha256": "1eb25ce7c5918978febf69d4b7d46f2be1fd2027b2c7188f2c9d75a541870ed5",
+    "lines": 178,
+    "unparsed_lines": 0,
+    "shell_calls": 28,
+    "first_utc": "2026-10-12T04:10:13.356+00:00",
+    "last_utc": "2026-10-12T04:21:26.398+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-a8fa71fb35aa7b8b9.jsonl",
+    "source": "subagent",
+    "bytes": 1656803,
+    "sha256": "eb3c97f91dc49ae3dc19d18b33d6dc46aaa35ecda1db3acdd12ddba48df98bac",
+    "lines": 386,
+    "unparsed_lines": 0,
+    "shell_calls": 34,
+    "first_utc": "2026-10-12T03:36:36.915+00:00",
+    "last_utc": "2026-10-12T03:59:21.755+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-aa6062e47f7ab980a.jsonl",
+    "source": "subagent",
+    "bytes": 1393674,
+    "sha256": "1a3bbecc27a1e07c353e57dd58ae0bd4362a566be6cb38169317f265561004b5",
+    "lines": 303,
+    "unparsed_lines": 0,
+    "shell_calls": 51,
+    "first_utc": "2026-10-12T04:39:47.039+00:00",
+    "last_utc": "2026-10-12T04:58:56.802+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-aa7dadaccc10f10bf.jsonl",
+    "source": "subagent",
+    "bytes": 1360998,
+    "sha256": "a8ce5213ca4062987dfe34be5e8a64a71a74441e685b7792c0cfd914d51a3872",
+    "lines": 357,
+    "unparsed_lines": 0,
+    "shell_calls": 39,
+    "first_utc": "2026-10-12T04:36:42.780+00:00",
+    "last_utc": "2026-10-12T04:47:48.966+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-ac70c6f1c0602ecc2.jsonl",
+    "source": "subagent",
+    "bytes": 2676226,
+    "sha256": "d67c18b3ab2d1ef8a11c0df0876e3dbd153af5a12b30904e2a5e74ffd7eb3434",
+    "lines": 775,
+    "unparsed_lines": 0,
+    "shell_calls": 108,
+    "first_utc": "2026-10-12T02:59:50.061+00:00",
+    "last_utc": "2026-10-12T03:50:36.941+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-ad68d84a492433e21.jsonl",
+    "source": "subagent",
+    "bytes": 1456718,
+    "sha256": "59bf89af00733a7ea1222af4f800ff32c8c82f8fe144bd925dd6ac3e1b4dc967",
+    "lines": 319,
+    "unparsed_lines": 0,
+    "shell_calls": 78,
+    "first_utc": "2026-10-12T03:50:40.045+00:00",
+    "last_utc": "2026-10-12T04:06:19.700+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-af1cbf2c8f5de4e49.jsonl",
+    "source": "subagent",
+    "bytes": 1408327,
+    "sha256": "8c0e5e170a5849935305e3ba9d5be62c803e5b4c0bddfd2ef2430b23e93a12ca",
+    "lines": 187,
+    "unparsed_lines": 0,
+    "shell_calls": 23,
+    "first_utc": "2026-10-12T03:22:42.013+00:00",
+    "last_utc": "2026-10-12T03:36:34.434+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_de54b468-1c3\\agent-af6b20aa94284cb19.jsonl",
+    "source": "subagent",
+    "bytes": 1878672,
+    "sha256": "ce5f75620386e3a2a16721e861aa1286e627c62912f2d0155b3b9ef938baf8ed",
+    "lines": 358,
+    "unparsed_lines": 0,
+    "shell_calls": 49,
+    "first_utc": "2026-10-12T02:59:55.055+00:00",
+    "last_utc": "2026-10-12T03:22:39.335+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e5b67bbe-d69\\agent-a33a83c97e7e521d7.jsonl",
+    "source": "subagent",
+    "bytes": 1359389,
+    "sha256": "18dedc9be5c815f98ed2f90d5b2960e997a6a724aad0c30d7be5d55549b416a8",
+    "lines": 251,
+    "unparsed_lines": 0,
+    "shell_calls": 33,
+    "first_utc": "2026-10-05T02:25:32.679+00:00",
+    "last_utc": "2026-10-05T02:37:55.964+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e5b67bbe-d69\\agent-a3a0052b1a8f24797.jsonl",
+    "source": "subagent",
+    "bytes": 2352142,
+    "sha256": "c1b516f9c55a2981da3887411e5a5c7c190e273e0dc3c7191dfa5c73c4861655",
+    "lines": 592,
+    "unparsed_lines": 0,
+    "shell_calls": 49,
+    "first_utc": "2026-10-05T02:50:47.724+00:00",
+    "last_utc": "2026-10-05T03:30:56.195+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e5b67bbe-d69\\agent-a40df49b29badcf49.jsonl",
+    "source": "subagent",
+    "bytes": 1052999,
+    "sha256": "ba5bdcb6902bf8d7b7ce003d175e016422b3b55911651fbdb95839d08135aa76",
+    "lines": 210,
+    "unparsed_lines": 0,
+    "shell_calls": 39,
+    "first_utc": "2026-10-05T02:25:34.435+00:00",
+    "last_utc": "2026-10-05T02:40:18.275+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e5b67bbe-d69\\agent-a6d5cf2a99d91ded9.jsonl",
+    "source": "subagent",
+    "bytes": 1212524,
+    "sha256": "85022246aa24d7a9cb3af30e59afb3ab66963a51b75d5445e630c4900ad08fcc",
+    "lines": 202,
+    "unparsed_lines": 0,
+    "shell_calls": 36,
+    "first_utc": "2026-10-05T02:37:58.232+00:00",
+    "last_utc": "2026-10-05T02:50:43.005+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e5b67bbe-d69\\agent-a986c77016b0aeb85.jsonl",
+    "source": "subagent",
+    "bytes": 2636882,
+    "sha256": "455c5bc7f86a509f74b4122d004a064e18917169624db1407fef9cf0805189b3",
+    "lines": 594,
+    "unparsed_lines": 0,
+    "shell_calls": 75,
+    "first_utc": "2026-10-05T01:29:27.979+00:00",
+    "last_utc": "2026-10-05T02:25:28.740+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e603f7e8-17f\\agent-a2c826180de3a9669.jsonl",
+    "source": "subagent",
+    "bytes": 1237902,
+    "sha256": "1559828d080b36e44f7fe37e493d07e7da4848f415a27163485542d3141cd388",
+    "lines": 191,
+    "unparsed_lines": 0,
+    "shell_calls": 45,
+    "first_utc": "2026-10-05T20:09:54.538+00:00",
+    "last_utc": "2026-10-05T20:26:51.788+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e603f7e8-17f\\agent-a3dad1de1de97eacf.jsonl",
+    "source": "subagent",
+    "bytes": 2441836,
+    "sha256": "ec651e11cfcf15b3bdcfe7fab604e33d6ac639def3ebf4a084cb58b26a067e73",
+    "lines": 499,
+    "unparsed_lines": 0,
+    "shell_calls": 75,
+    "first_utc": "2026-10-05T19:04:47.806+00:00",
+    "last_utc": "2026-10-05T19:55:21.343+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e603f7e8-17f\\agent-a45921ccd1ec65c8e.jsonl",
+    "source": "subagent",
+    "bytes": 1844313,
+    "sha256": "306cc169b62e9738b2fc5f12d9a33ecb32201cc1b4cd53e312ce94c3b83f0b86",
+    "lines": 450,
+    "unparsed_lines": 0,
+    "shell_calls": 72,
+    "first_utc": "2026-10-05T20:26:54.044+00:00",
+    "last_utc": "2026-10-05T21:09:02.942+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e603f7e8-17f\\agent-a4c9a898113ff6a4d.jsonl",
+    "source": "subagent",
+    "bytes": 1290033,
+    "sha256": "1ea557af17de02900ab81a6b5ffbd4d826e146f5db366d96b235fb45d6371044",
+    "lines": 262,
+    "unparsed_lines": 0,
+    "shell_calls": 41,
+    "first_utc": "2026-10-05T19:55:26.501+00:00",
+    "last_utc": "2026-10-05T20:19:20.078+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e603f7e8-17f\\agent-a82b2a3b598992c24.jsonl",
+    "source": "subagent",
+    "bytes": 1302952,
+    "sha256": "0ad46bfdeb404e5bc6b4b39f8fe340f25173d1a55b13ecbda6d6452becd3146b",
+    "lines": 205,
+    "unparsed_lines": 0,
+    "shell_calls": 47,
+    "first_utc": "2026-10-05T19:55:25.266+00:00",
+    "last_utc": "2026-10-05T20:09:52.059+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-a5f3e9f5755d89393.jsonl",
+    "source": "subagent",
+    "bytes": 714305,
+    "sha256": "dcba64745ac6941a39a81630c3f9ca862ca6a1e6d599dda983e35af6dc8f4a9a",
+    "lines": 168,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T16:34:47.488+00:00",
+    "last_utc": "2026-10-08T16:41:11.983+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-ab748788fc65c0da5.jsonl",
+    "source": "subagent",
+    "bytes": 1292579,
+    "sha256": "18c94b865c59d44e5414c8c4cc08731da1798e8142e91455834601fff702ebb4",
+    "lines": 261,
+    "unparsed_lines": 0,
+    "shell_calls": 43,
+    "first_utc": "2026-10-08T16:58:49.203+00:00",
+    "last_utc": "2026-10-08T17:11:24.981+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-ac7c9e602ff0a2d1a.jsonl",
+    "source": "subagent",
+    "bytes": 1936005,
+    "sha256": "9d9d98f05fc00d6f026251610e97916e1d7fee51f03850901c0582959ea56377",
+    "lines": 491,
+    "unparsed_lines": 0,
+    "shell_calls": 67,
+    "first_utc": "2026-10-08T17:11:51.484+00:00",
+    "last_utc": "2026-10-08T18:41:11.341+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-ad5472e25787c5262.jsonl",
+    "source": "subagent",
+    "bytes": 997145,
+    "sha256": "1fd1bfbbb5b93943d6d325900e0b539fe9d3ef6a8ba9a3cdde9339aeaff8cf1e",
+    "lines": 245,
+    "unparsed_lines": 0,
+    "shell_calls": 40,
+    "first_utc": "2026-10-08T16:58:48.103+00:00",
+    "last_utc": "2026-10-08T17:11:49.252+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-ae3ebd196c9783ed3.jsonl",
+    "source": "subagent",
+    "bytes": 2562802,
+    "sha256": "25c860e37eebed8de40d2cb550721396600130d1a12fa2fc1330b52e1ef41662",
+    "lines": 591,
+    "unparsed_lines": 0,
+    "shell_calls": 87,
+    "first_utc": "2026-10-08T16:18:44.983+00:00",
+    "last_utc": "2026-10-08T16:58:44.969+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_e849dfc1-c90\\agent-af47a3dc59fcc05e7.jsonl",
+    "source": "subagent",
+    "bytes": 911847,
+    "sha256": "3cfdfd0cb2cd5b1cc5fae29a20439428547db3d05109f47e6590bc646b023c69",
+    "lines": 266,
+    "unparsed_lines": 0,
+    "shell_calls": 0,
+    "first_utc": "2026-10-08T16:18:45.095+00:00",
+    "last_utc": "2026-10-08T16:34:45.023+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_ea01d41f-2d2\\agent-a1fa323d3572cfba8.jsonl",
+    "source": "subagent",
+    "bytes": 978545,
+    "sha256": "83246633dee2d7530a153300ccaef00d958c30ae26b28059939d8380c54a9817",
+    "lines": 111,
+    "unparsed_lines": 0,
+    "shell_calls": 22,
+    "first_utc": "2026-10-04T21:49:47.283+00:00",
+    "last_utc": "2026-10-04T22:00:01.016+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_ea01d41f-2d2\\agent-a7558f519611f850f.jsonl",
+    "source": "subagent",
+    "bytes": 1640338,
+    "sha256": "73aa2553682d5e1d2ff9d92cb7c697ba0f7c456574be640e849796076bc6c98f",
+    "lines": 360,
+    "unparsed_lines": 0,
+    "shell_calls": 37,
+    "first_utc": "2026-10-04T22:13:24.357+00:00",
+    "last_utc": "2026-10-04T22:42:42.201+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_ea01d41f-2d2\\agent-a97e7812a7f27ea44.jsonl",
+    "source": "subagent",
+    "bytes": 1824178,
+    "sha256": "4f8070eeb967cdbc4f29659616abe6ea2b1f306ec91c7d6919bab5f13d5a131b",
+    "lines": 427,
+    "unparsed_lines": 0,
+    "shell_calls": 63,
+    "first_utc": "2026-10-04T21:03:14.146+00:00",
+    "last_utc": "2026-10-04T21:49:43.489+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_ea01d41f-2d2\\agent-abcdc534e7ee6a4ec.jsonl",
+    "source": "subagent",
+    "bytes": 1055935,
+    "sha256": "d108aaacf7faeb3875b30402bdfe9628617b6db61c00496fa5693bf5d9415445",
+    "lines": 122,
+    "unparsed_lines": 0,
+    "shell_calls": 24,
+    "first_utc": "2026-10-04T22:00:03.255+00:00",
+    "last_utc": "2026-10-04T22:13:22.234+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_ea01d41f-2d2\\agent-ac152d84b87fa4095.jsonl",
+    "source": "subagent",
+    "bytes": 1131937,
+    "sha256": "84f96715854219d00f680639c899ac84d828a0bd9fd451ad3ef84c9b57ef44c1",
+    "lines": 148,
+    "unparsed_lines": 0,
+    "shell_calls": 24,
+    "first_utc": "2026-10-04T21:49:48.790+00:00",
+    "last_utc": "2026-10-04T22:08:15.885+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_eb01a478-3f9\\agent-a8f8ed7a6a460f65f.jsonl",
+    "source": "subagent",
+    "bytes": 498941,
+    "sha256": "a9f130c8a01dc36577a90decba75646822be06263a2e7514a67e8015f987179b",
+    "lines": 76,
+    "unparsed_lines": 0,
+    "shell_calls": 10,
+    "first_utc": "2026-10-04T05:40:49.725+00:00",
+    "last_utc": "2026-10-04T05:45:54.090+00:00"
+   },
+   {
+    "path": "~\\.claude\\projects\\~-bottomless\\a61408b2-d83d-4aac-a13d-613ce987759c\\subagents\\workflows\\wf_eb01a478-3f9\\agent-aac7f423310c00217.jsonl",
+    "source": "subagent",
+    "bytes": 453466,
+    "sha256": "3f56c33ae277ecc81d5d7461bfa8fc11c2c748b1da211a9322325f26d581aa05",
+    "lines": 68,
+    "unparsed_lines": 0,
+    "shell_calls": 8,
+    "first_utc": "2026-10-04T05:40:48.608+00:00",
+    "last_utc": "2026-10-04T05:45:33.456+00:00"
+   }
+  ],
+  "transcripts_count": 206,
+  "transcripts_bytes": 277008997,
+  "since_utc": "2026-10-09T22:00:00.000+00:00",
+  "coverage_start_utc": "2026-10-09T22:00:00.000+00:00",
+  "coverage_end_utc": "2026-10-12T18:08:34.882+00:00",
+  "intervals": 432,
+  "intervals_sha256": "43831509672864d9be2226e320b9b999e9ea8869c4989ab77c382ac2f464acd6",
+  "intervals_bytes": 119837,
+  "by_source_kind": {
+   "main/docker": 1,
+   "main/poll": 13,
+   "main/pytest": 7,
+   "main/script": 59,
+   "subagent/pytest": 75,
+   "subagent/script": 277
+  },
+  "capped": 1,
+  "poll_intervals": 13,
+  "end_basis": {
+   "no_result": 1,
+   "notification": 17,
+   "result": 414
+  },
+  "excluded": {
+   "detached_launch": 4,
+   "pilot": 4,
+   "denied": 0
+  },
+  "not_compute": 1448,
+  "ended_before_since": 7573,
+  "duplicate_calls": 275,
+  "rules": {
+   "interval": "a Bash or PowerShell tool call whose command runs pytest, a Python interpreter, uv run, uvx or a docker subcommand other than ps/stats/inspect in some simple command (split outside quotes at ; && || | & and new lines; heredoc bodies dropped; $(...) read as its own command; timeout, nice, env, bash -c, powershell -Command and variables followed)",
+   "not_compute": "gh, git, docker ps/stats/inspect, ls, cat, grep, sed, tail, head, wc, echo, find, sleep, uv sync/lock/venv, shell script files, PowerShell cmdlets, and anything else without the programs above",
+   "excluded": "bottomless.detach start (a detached launch) and harness.runner run/budget (the pilot's own commands), when the command has no other compute; calls whose result says permission was denied",
+   "poll": "intervals of kind poll (only compute: bottomless.detach other than start, harness.runner other than run/budget, '<module> status') count as the approved rule says; leaving them out is a sensitivity reading that is not in the approved design",
+   "since": "with --since, calls of any kind that ended before it are counted only as ended_before_since",
+   "start": "the tool_use line's timestamp",
+   "end": "the timestamp of the line holding the matching tool_result; a background run (its result names a background task, including a foreground call moved to the background after its time limit, or a run_in_background call has no logged result): the earliest later task-notification with status completed/failed/killed, or a TaskStop/KillShell on its task id",
+   "cap": "a background run with no such end: 30 minutes after its start (or at a 'stopped' notice, if earlier), marked capped; a foreground call with no logged result: its own time limit (default 120 s), marked capped",
+   "duplicates": "a tool_use id seen again (a forked agent's copy of earlier history) counts once, in the first file read (main first, then the agents by path)"
+  },
+  "started_utc": "2026-10-12T18:08:56.225957+00:00",
+  "finished_utc": "2026-10-12T18:09:37.491346+00:00",
+  "exit_reason": "completed"
+ },
+ "summarise": {
+  "script": "analysis/pilot_contention.py summarise",
+  "git_commit": "4dbb9320896c3da190ebc6bb0936e8f92e11e60c",
+  "git_dirty": false,
+  "pilot_run": "pilot-luna-20261010",
+  "raw_root": "~\\bottomless\\results\\raw",
+  "inputs": {
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "a966cab93f01bd63d5d12a85710470bcc22cf5b7d12ccdf16914ee1dd448e132",
+    "bytes": 526957
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "136f135d9cdbd81068cafd1ccd4961229238d878001db280c91bb074751dad07",
+    "bytes": 514631
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "ed8486fabf7eb4bc8cb1e828b6936a3b13475ded5c8d4cbb466049114bce1c05",
+    "bytes": 519432
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "5bd87804f081f7e37e2568b9ed905751ce5de0b01123ac8b6651ff942177972d",
+    "bytes": 547703
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "4377a9d7304b7605a92c1f7f3ced148858f69101c8e112fce6ff7c08f2627757",
+    "bytes": 573369
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "5aac4af7b822d59a4e086de3f07ca0efb7d6751d76adba4197dbfe8beb62ee0e",
+    "bytes": 611617
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "fb5b1d4c21334ffdaa98689e1e21200c417f7a3136eceeb149958516fb9f6961",
+    "bytes": 499257
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "e1f446c724b7458fc78a9ae9520367dce458729e75164eb77b4dbc1678457db5",
+    "bytes": 561140
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "1961aacff49d480bf5dcd6003045f58549ba8eb1ee4586a6967ae41398da18d7",
+    "bytes": 495176
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "d2122557d77528ed56fc21c5d2182288aea31ae8ba0ebd01f6b28a7c69b22614",
+    "bytes": 617511
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "c6416cb1cd78e7ccbb83fb404026f01c9881492b42c3abbae8535961e7784a33",
+    "bytes": 530180
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "4e7108c21db5cc2dc2bb44ee47f85241e0751b845a555c757c5a0faa8cb2ed63",
+    "bytes": 117996
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "1dca40cacc9b2c290982c20662c534f8b304df78b69418c8d9ab13828fcecbd6",
+    "bytes": 41281
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "8b1dec30d10dbd578577ea756b745591fbcd7580631d699e0f439c3438b1206f",
+    "bytes": 499156
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "9ab1d4c2de77f73985c18b259cda333451f9623058d876c89e8f798b8bd1d8d8",
+    "bytes": 533848
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "784b75ba9bb613deafe7a40f7f7f9afe791b06b6b30f177d167398205c4dfd8e",
+    "bytes": 4038
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "a0f8711ab716be9ababaeecfef0a9267e76873d1f3b408a6ed61528ac8700c13",
+    "bytes": 4075
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "3a451bb10471297dd8a83a1e1b56d595d8e4c8661555c685f409d61ea7a32b15",
+    "bytes": 517200
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "31520744ba2b1ff82348a8815cf1a082a7f92fee4304c08796c8b2edf69b43ae",
+    "bytes": 4047
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "28138a01cc227c29450855aacc076ae9d0427ed1d82e63be5c32ed48d6563061",
+    "bytes": 4078
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "38e419916b06ed04b96d36a445ed1464502d7ff75e8cd5c5ecdeb511aaa7cd93",
+    "bytes": 4118
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "cb6c9c2c2e5bd5f127c9fbe49f707a5a3a4649efeda58e56a680a3b1a55926b8",
+    "bytes": 519591
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-009-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "3ae11ff7edb3eb9608186c22b58acf83d0b3c7580fd4617e9cf44d450f30a33e",
+    "bytes": 192364
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-010-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "b8f95d342dced86fe74be88d451653bdcb31fe0a64f923d7b8174e16606987b6",
+    "bytes": 148164
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-013-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "e88d1c5acc384f2233daad8f20015bb65bb3a78e3fb65a449915fbe2d2d6b4b0",
+    "bytes": 121545
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "e94b3787888962f5424eb0c5b570b1bde26c90286b278eb995b6ba5361265204",
+    "bytes": 488015
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "f434c96ce82b6e695425abfcd03bf63dce5a30b249619997056ee2bc1cd7a4ca",
+    "bytes": 4072
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "b16985aa298e8dc1f8845889777c2deb27fb6ff2bcdb008d184c492ba26ca5c7",
+    "bytes": 4099
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "c790d1a8e335d9b3330ad48f082aa73394ef0dc78bfdc763d2de73ad60c933eb",
+    "bytes": 4039
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "bdcc73935b9912e65eb8e1ddcc083faa5d8970e45b888d50cf993384a584ea55",
+    "bytes": 4071
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "ddfb13bf98825ffea81528763eb5e2e143704aa476db65855ffd2a9206a9b14d",
+    "bytes": 4115
+   },
+   "raw:loops/pilot-luna-20261010/loops/pilot-pool-035-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+    "sha256": "828e5a76e69c2e97e14e6f49e84b7e618a892576da13cb13b90d8b393f7c6f0e",
+    "bytes": 112735
+   }
+  },
+  "intervals_sha256": "43831509672864d9be2226e320b9b999e9ea8869c4989ab77c382ac2f464acd6",
+  "torn_lines_skipped": 0,
+  "attempts_after_coverage_end": 1,
+  "attempts_rows": 2071,
+  "analysed": 2068,
+  "loops": 22,
+  "left_out": {
+   "no container (the reply failed before training)": 3
+  },
+  "busy_share_threshold": 0.5,
+  "strata": "loop x attempt-index tercile (thirds by rank of a in the loop)",
+  "container_phase": "[created_utc + api_seconds + slot_wait_seconds, committed_utc] (approximate; starts too early for attempts with tries > 1 or HTTP retries or backoff)",
+  "analysed_tries_gt_1": 47,
+  "exposures": {
+   "busy": "approved",
+   "any_overlap": "sensitivity",
+   "busy_no_polls": "sensitivity, not in the approved design (poll intervals left out)"
+  },
+  "busy_only_because_of_polls": 8,
+  "bootstrap": {
+   "reps": 2000,
+   "seed": 20261012,
+   "method": "loops resampled with replacement within each n_val; percentile intervals; NaN replicates left out and counted, infinite ones kept (ranked last) and counted"
+  },
+  "estimates": {
+   "predict_timeout|busy": {
+    "strata": 66,
+    "informative": 30,
+    "busy_n": 115,
+    "busy_events": 64,
+    "quiet_n": 1953,
+    "quiet_events": 216,
+    "odds_ratio": 20.550003704638247,
+    "or_lo": 10.70693705437774,
+    "or_hi": 39.441966466775774,
+    "log_or_var": 0.11065169377758247,
+    "rd": 0.4323542767376443,
+    "rd_lo": 0.34563091286185793,
+    "rd_hi": 0.5190776406134308,
+    "rd_var": 0.0019578348208280595,
+    "observed": 64.0,
+    "expected": 14.93375781898459,
+    "excess": 49.06624218101541,
+    "excess_var": 13.892049703219156,
+    "excess_lo": 41.76105656599149,
+    "excess_hi": 56.371427796039335,
+    "excess_busy_strata": 30,
+    "excess_busy_rate_0_or_1": 21,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      10.094763551271072,
+      57.410869560958155,
+      0,
+      0
+     ],
+     "rd": [
+      0.27492483906688897,
+      0.5416739913912927,
+      0,
+      0
+     ],
+     "excess": [
+      25.392164490860512,
+      74.39405391778708,
+      0,
+      0
+     ]
+    }
+   },
+   "predict_timeout|any_overlap": {
+    "strata": 66,
+    "informative": 43,
+    "busy_n": 269,
+    "busy_events": 137,
+    "quiet_n": 1799,
+    "quiet_events": 143,
+    "odds_ratio": 12.082567768803825,
+    "or_lo": 7.872184252495713,
+    "or_hi": 18.544845903658107,
+    "log_or_var": 0.04778150794414325,
+    "rd": 0.4033170601454682,
+    "rd_lo": 0.3398162816163073,
+    "rd_hi": 0.4668178386746291,
+    "rd_var": 0.0010496920732527666,
+    "observed": 137.0,
+    "expected": 30.290464731973636,
+    "excess": 106.70953526802637,
+    "excess_var": 53.170811086085315,
+    "excess_lo": 92.41780754706473,
+    "excess_hi": 121.00126298898802,
+    "excess_busy_strata": 43,
+    "excess_busy_rate_0_or_1": 26,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      6.447654813634301,
+      21.82029159404824,
+      0,
+      0
+     ],
+     "rd": [
+      0.2699176768252456,
+      0.4956661578756298,
+      0,
+      0
+     ],
+     "excess": [
+      50.60178951713667,
+      169.2870256696837,
+      0,
+      0
+     ]
+    }
+   },
+   "predict_timeout|busy_no_polls": {
+    "strata": 66,
+    "informative": 23,
+    "busy_n": 107,
+    "busy_events": 57,
+    "quiet_n": 1961,
+    "quiet_events": 223,
+    "odds_ratio": 17.97837846936335,
+    "or_lo": 9.185690848005477,
+    "or_hi": 35.18756484797766,
+    "log_or_var": 0.1173884814286292,
+    "rd": 0.40357726191435916,
+    "rd_lo": 0.3132065468601161,
+    "rd_hi": 0.4939479769686022,
+    "rd_var": 0.0021259803945886087,
+    "observed": 57.0,
+    "expected": 14.026649611876383,
+    "excess": 42.97335038812362,
+    "excess_var": 13.863950738308652,
+    "excess_lo": 35.67555648493996,
+    "excess_hi": 50.27114429130728,
+    "excess_busy_strata": 23,
+    "excess_busy_rate_0_or_1": 14,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      8.210096147928697,
+      50.797127539518534,
+      0,
+      0
+     ],
+     "rd": [
+      0.22772645710196168,
+      0.5198224977888023,
+      0,
+      0
+     ],
+     "excess": [
+      18.769852964406468,
+      69.12310502997208,
+      0,
+      0
+     ]
+    }
+   },
+   "train_timeout|busy": {
+    "strata": 66,
+    "informative": 30,
+    "busy_n": 115,
+    "busy_events": 4,
+    "quiet_n": 1953,
+    "quiet_events": 11,
+    "odds_ratio": 20.231372549019607,
+    "or_lo": 2.809464031703245,
+    "or_hi": 145.68915301936775,
+    "log_or_var": 1.0146214727112703,
+    "rd": 0.03239746162246322,
+    "rd_lo": -0.0010808760783232105,
+    "rd_hi": 0.06587579932324966,
+    "rd_var": 0.00029176392290608424,
+    "observed": 4.0,
+    "expected": 0.35311355311355314,
+    "excess": 3.646886446886447,
+    "excess_var": 1.9297864349777163,
+    "excess_lo": 0.9241681135473154,
+    "excess_hi": 6.369604780225578,
+    "excess_busy_strata": 30,
+    "excess_busy_rate_0_or_1": 29,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      14.666666666666668,
+      "inf",
+      200,
+      486
+     ],
+     "rd": [
+      0.0,
+      0.07393027033023676,
+      0,
+      0
+     ],
+     "excess": [
+      0.0,
+      10.017582417582418,
+      0,
+      0
+     ]
+    }
+   },
+   "train_timeout|any_overlap": {
+    "strata": 66,
+    "informative": 43,
+    "busy_n": 269,
+    "busy_events": 7,
+    "quiet_n": 1799,
+    "quiet_events": 8,
+    "odds_ratio": "inf",
+    "or_lo": null,
+    "or_hi": null,
+    "log_or_var": null,
+    "rd": 0.02922021146690614,
+    "rd_lo": 0.008666409846369592,
+    "rd_hi": 0.04977401308744269,
+    "rd_var": 0.00010997352328250013,
+    "observed": 7.0,
+    "expected": 0.10526315789473684,
+    "excess": 6.894736842105263,
+    "excess_var": 3.349693022954431,
+    "excess_lo": 3.3075781043790013,
+    "excess_hi": 10.481895579831525,
+    "excess_busy_strata": 43,
+    "excess_busy_rate_0_or_1": 41,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      "inf",
+      "inf",
+      200,
+      1800
+     ],
+     "rd": [
+      0.0,
+      0.06768005828844072,
+      0,
+      0
+     ],
+     "excess": [
+      0.0,
+      18.789473684210527,
+      0,
+      0
+     ]
+    }
+   },
+   "train_timeout|busy_no_polls": {
+    "strata": 66,
+    "informative": 23,
+    "busy_n": 107,
+    "busy_events": 3,
+    "quiet_n": 1961,
+    "quiet_events": 12,
+    "odds_ratio": 14.666666666666668,
+    "or_lo": 1.7640586787584018,
+    "or_hi": 121.94101800656254,
+    "log_or_var": 1.1677217678515257,
+    "rd": 0.025040608180760503,
+    "rd_lo": -0.005979354225760666,
+    "rd_hi": 0.05606057058728167,
+    "rd_var": 0.000250487669558857,
+    "observed": 3.0,
+    "expected": 0.2761904761904762,
+    "excess": 2.723809523809524,
+    "excess_var": 1.9279657704351583,
+    "excess_lo": 0.0023758731697580693,
+    "excess_hi": 5.44524317444929,
+    "excess_busy_strata": 23,
+    "excess_busy_rate_0_or_1": 22,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      14.666666666666668,
+      14.666666666666668,
+      686,
+      0
+     ],
+     "rd": [
+      0.0,
+      0.06881559426140947,
+      0,
+      0
+     ],
+     "excess": [
+      0.0,
+      8.17142857142857,
+      0,
+      0
+     ]
+    }
+   },
+   "any_failure|busy": {
+    "strata": 66,
+    "informative": 30,
+    "busy_n": 115,
+    "busy_events": 70,
+    "quiet_n": 1953,
+    "quiet_events": 270,
+    "odds_ratio": 13.008677964606417,
+    "or_lo": 7.620782669034153,
+    "or_hi": 22.2058166117843,
+    "log_or_var": 0.07443638142645377,
+    "rd": 0.4518849910799807,
+    "rd_lo": 0.3637683949332031,
+    "rd_hi": 0.5400015872267583,
+    "rd_var": 0.002021246323054765,
+    "observed": 70.0,
+    "expected": 18.670603537219748,
+    "excess": 51.32939646278025,
+    "excess_var": 13.988023187068647,
+    "excess_lo": 43.99902027488656,
+    "excess_hi": 58.65977265067394,
+    "excess_busy_strata": 30,
+    "excess_busy_rate_0_or_1": 20,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      6.673603615418389,
+      23.36869676873171,
+      0,
+      0
+     ],
+     "rd": [
+      0.2849972395322471,
+      0.5666714077122343,
+      0,
+      0
+     ],
+     "excess": [
+      26.017926591119906,
+      80.74130624659179,
+      0,
+      0
+     ]
+    }
+   },
+   "any_failure|any_overlap": {
+    "strata": 66,
+    "informative": 43,
+    "busy_n": 269,
+    "busy_events": 146,
+    "quiet_n": 1799,
+    "quiet_events": 194,
+    "odds_ratio": 8.771947129682271,
+    "or_lo": 6.075782080107143,
+    "or_hi": 12.664551728719035,
+    "log_or_var": 0.03510935876291481,
+    "rd": 0.4111221879936088,
+    "rd_lo": 0.34592594674389465,
+    "rd_hi": 0.4763184292433229,
+    "rd_var": 0.0011064936711524817,
+    "observed": 146.0,
+    "expected": 37.855364592429275,
+    "excess": 108.14463540757072,
+    "excess_var": 54.917402898074116,
+    "excess_lo": 93.62007201404938,
+    "excess_hi": 122.66919880109205,
+    "excess_busy_strata": 43,
+    "excess_busy_rate_0_or_1": 25,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      4.5389683204878075,
+      15.497612916245773,
+      0,
+      0
+     ],
+     "rd": [
+      0.265118511542192,
+      0.5150559350729026,
+      0,
+      0
+     ],
+     "excess": [
+      49.25593974256749,
+      175.10957483956204,
+      0,
+      0
+     ]
+    }
+   },
+   "any_failure|busy_no_polls": {
+    "strata": 66,
+    "informative": 23,
+    "busy_n": 107,
+    "busy_events": 62,
+    "quiet_n": 1961,
+    "quiet_events": 278,
+    "odds_ratio": 11.166231821726479,
+    "or_lo": 6.4505613550949,
+    "or_hi": 19.329284109212644,
+    "log_or_var": 0.07838203886369188,
+    "rd": 0.41607756082564606,
+    "rd_lo": 0.3233896270880044,
+    "rd_hi": 0.5087654945632878,
+    "rd_var": 0.002236403788652643,
+    "observed": 62.0,
+    "expected": 17.554844371460582,
+    "excess": 44.44515562853942,
+    "excess_var": 13.955772219233117,
+    "excess_lo": 37.123234822414084,
+    "excess_hi": 51.76707643466475,
+    "excess_busy_strata": 23,
+    "excess_busy_rate_0_or_1": 13,
+    "no_ref_busy": 0,
+    "no_ref_events": 0,
+    "boot": {
+     "odds_ratio": [
+      4.981735974916931,
+      20.80538826544821,
+      0,
+      0
+     ],
+     "rd": [
+      0.22699891285058704,
+      0.543212315280641,
+      0,
+      0
+     ],
+     "excess": [
+      18.802120960278398,
+      74.35066852997424,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "predict_time": {
+   "busy": {
+    "strata": 15,
+    "busy_valid": 45,
+    "quiet_valid": 1683,
+    "busy_median_s": 158.4474416000303,
+    "quiet_median_s": 216.8752797000343,
+    "median_ratio": 1.04905858951408,
+    "q1": 0.7653488627026868,
+    "q3": 1.3713391791351384,
+    "boot": [
+     0.7653488627026868,
+     1.2241064563970103,
+     0,
+     0
+    ]
+   },
+   "any_overlap": {
+    "strata": 30,
+    "busy_valid": 123,
+    "quiet_valid": 1605,
+    "busy_median_s": 214.02523869997822,
+    "quiet_median_s": 216.48536319995765,
+    "median_ratio": 1.1688671322041113,
+    "q1": 0.9793551676762596,
+    "q3": 1.3513389831204698,
+    "boot": [
+     1.0300732574015923,
+     1.2420634164904767,
+     0,
+     0
+    ]
+   },
+   "busy_no_polls": {
+    "strata": 15,
+    "busy_valid": 45,
+    "quiet_valid": 1683,
+    "busy_median_s": 158.4474416000303,
+    "quiet_median_s": 216.8752797000343,
+    "median_ratio": 1.04905858951408,
+    "q1": 0.7653488627026868,
+    "q3": 1.3713391791351384,
+    "boot": [
+     0.7653488627026868,
+     1.2241064563970103,
+     0,
+     0
+    ]
+   }
+  },
+  "intervals_in_span": {
+   "total": 432,
+   "in_span": 416,
+   "by_source_kind": {
+    "main/docker": 1,
+    "main/poll": 8,
+    "main/pytest": 6,
+    "main/script": 50,
+    "subagent/pytest": 75,
+    "subagent/script": 276
+   },
+   "capped_in_span": 0,
+   "background_in_span": 13,
+   "busy_hours_in_span": 4.054825820061896,
+   "span_hours": 67.06861353576183
+  },
+  "summary_sha256": "c481837c211754484ea1b0ea5247de929655554873fa386f9bd5af3c8fe25f58",
+  "attempts_csv_sha256": "e5ff566a13b48bb8e5a2afcfe2f65deb11093ef1114c74be306875eec96012b8",
+  "started_utc": "2026-10-12T18:09:49.087247+00:00",
+  "finished_utc": "2026-10-12T18:09:51.481632+00:00",
+  "exit_reason": "completed"
+ }
+}

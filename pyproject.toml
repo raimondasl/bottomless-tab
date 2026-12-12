@@ -1,0 +1,32 @@
+[project]
+name = "bottomless"
+version = "0.0.1"
+description = "Tabular ML research tasks from hidden, fully known data-generating processes, with an exact oracle"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lightgbm>=4.7.0",
+    "numpy>=2.5.3",
+    "optuna>=5.0.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bottomless", "controls", "harness", "real"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: long-running statistical tests (deselect with -m 'not slow')",
+]
+addopts = "-m 'not slow'"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

@@ -1,0 +1,21 @@
+{
+ "script": "analysis/rederive/compare.py",
+ "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+ "git_dirty_tracked": false,
+ "numbers": "results/paper-numbers/m4-paper-numbers-20261205/numbers.json",
+ "numbers_sha256": "77384e2309abcd6898ca8d4f8aaeed4143da2069f78178e568073e1f3a41d4f3",
+ "classes": "docs/rederive/classes.json",
+ "classes_sha256": "3118da6fff5e893856ac0a4cb3d7679516f3f7c303436ded090d322d1fb065e8",
+ "values": [
+  {
+   "dir": "results/rederive/rederive-n100-20261205/spend",
+   "sha256": "efcd5ce356491c1076cae0cd724f97b1f3cda99f58b4a75605f986ad5a1c66f1"
+  },
+  {
+   "dir": "results/rederive/rederive-n100-20261205/fpr",
+   "sha256": "41837da3905be29876c3542632fa1eaece10b38fa07f0932ac0606d01f36b161"
+  }
+ ],
+ "cpu_seconds": 0.375,
+ "wall_seconds": 0.866
+}

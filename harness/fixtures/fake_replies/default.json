@@ -1,0 +1,23 @@
+{
+ "comment": "Every fixture once (the dry run, design §10.1). Each code block carries a '# fake-sandbox:' directive that harness.evaluator.FakeSandboxEvaluator reads as data; in a real sandbox it is an ordinary comment and the code behaves as the directive says.",
+ "replies": [
+  {"file": "valid_lgbm.md", "finish_reason": "stop"},
+  {"file": "custom_class.md", "finish_reason": "stop"},
+  {"file": "syntax_error.md", "finish_reason": "stop"},
+  {"file": "valid_logistic_c.md", "finish_reason": "stop"},
+  {"file": "parser_bomb.md", "finish_reason": "stop"},
+  {"file": "truncated_complete.md", "finish_reason": "length"},
+  {"file": "truncated_cut.md", "finish_reason": "length"},
+  {"file": "no_code.md", "finish_reason": "stop"},
+  {"file": "valid_spline.md", "finish_reason": "stop"},
+  {"file": "exit_125.md", "finish_reason": "stop"},
+  {"file": "slow.md", "finish_reason": "stop"},
+  {"file": "batch_dependent.md", "finish_reason": "stop"},
+  {"file": "output_flood.md", "finish_reason": "stop"},
+  {"file": "train_error.md", "finish_reason": "stop"},
+  {"file": "invalid_proba.md", "finish_reason": "stop"},
+  {"file": "missing_predict.md", "finish_reason": "stop"},
+  {"file": "empty.md", "finish_reason": "stop"},
+  {"file": "slow_predict.md", "finish_reason": "stop"}
+ ]
+}

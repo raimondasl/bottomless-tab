@@ -1,0 +1,2 @@
+production kink finder: {'rows': 2904, 'silent': 64, 'flagged': 1370, 'worst': 7.256772971420133e-08}
+PATCHED kink finder: {'rows': 2904, 'silent': 0, 'flagged': 0, 'worst': 7.799316747991725e-12}

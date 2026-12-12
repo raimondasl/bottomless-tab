@@ -1,0 +1,5 @@
+# F1 pilot with gpt-6-luna and the predict headroom rule (m1-pilot-luna-h80.json; from 2026-10-09), stage 1 (design §10.3): one loop per pilot instance, one n each
+pilot-pool-000-d0-n200-F1-D1-K100-luna-flex
+pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex
+pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex
+pilot-pool-029-d0-n200-F1-D1-K100-luna-flex

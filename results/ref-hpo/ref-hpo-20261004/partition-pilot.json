@@ -1,0 +1,1 @@
+{"instances": ["pool-000", "pool-003", "pool-007", "pool-029"], "draws": [0, 1], "workers": 3, "trials": 200, "replay": true}

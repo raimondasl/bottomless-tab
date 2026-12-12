@@ -1,0 +1,164 @@
+[
+ {
+  "id": "C55.d_n200",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "200",
+    "mean"
+   ]
+  },
+  "note": "C55 T(child) - T(projection), nats, B = 32, n = 200 (OP 'B = 32' table; summary.json per_n.mean)"
+ },
+ {
+  "id": "C55.d_n2000",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "2000",
+    "mean"
+   ]
+  },
+  "note": "C55 T(child) - T(projection), nats, B = 32, n = 2,000 (OP 'B = 32' table; summary.json per_n.mean)"
+ },
+ {
+  "id": "C55.d_n20000",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "20000",
+    "mean"
+   ]
+  },
+  "note": "C55 T(child) - T(projection), nats, B = 32, n = 20,000 (OP 'B = 32' table; summary.json per_n.mean)"
+ },
+ {
+  "id": "C55.d_n20000_hi",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "20000",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C55 n = 20,000 95% interval, upper (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.d_n20000_lo",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "20000",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C55 n = 20,000 95% interval, lower (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.d_n2000_hi",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "2000",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C55 n = 2,000 95% interval, upper (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.d_n2000_lo",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "2000",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C55 n = 2,000 95% interval, lower (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.d_n200_hi",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C55 n = 200 95% interval, upper (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.d_n200_lo",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "signed:6",
+  "locator": {
+   "json": [
+    "per_n",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C55 n = 200 95% interval, lower (OP summary.json per_n.ci95)"
+ },
+ {
+  "id": "C55.edits_n200",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_n",
+    "200",
+    "with_projection"
+   ]
+  },
+  "note": "C55 n = 200 edits with a projection (OP column 'With a projection'; summary.json per_n.with_projection)"
+ },
+ {
+  "id": "C55.edits_n2000",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_n",
+    "2000",
+    "with_projection"
+   ]
+  },
+  "note": "C55 n = 2,000 edits with a projection (OP column 'With a projection'; summary.json per_n.with_projection)"
+ },
+ {
+  "id": "C55.edits_n20000",
+  "file": "results/m4-occam-projection/m4-occam-projection-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_n",
+    "20000",
+    "with_projection"
+   ]
+  },
+  "note": "C55 n = 20,000 edits with a projection (OP column 'With a projection'; summary.json per_n.with_projection)"
+ }
+]

@@ -1,0 +1,12 @@
+pool-000 dP 8.88e-16 err o/n 5.55e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-002 dP 7.77e-16 err o/n 5.55e-16/5.55e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-004 dP 8.88e-16 err o/n 5.55e-16/5.55e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-006 dP 9.99e-16 err o/n 6.66e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-008 dP 8.88e-16 err o/n 6.66e-16/7.77e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-009 dP 6.66e-16 err o/n 1.22e-15/1.22e-15 win 0 scanEq True ext 98945 98945 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-010 dP 7.77e-16 err o/n 5.55e-16/5.55e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-007 dP 9.99e-16 err o/n 6.66e-16/7.77e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif 0 rootdz 1.6940658945086007e-21 kflag 0 pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-003 dP 9.99e-16 err o/n 6.66e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif 0 rootdz 0.0 kflag 0 pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-013 dP 8.88e-16 err o/n 5.55e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif 0 rootdz 4.235164736271502e-22 kflag 0 pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-029 dP 1.22e-15 err o/n 5.55e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0
+pool-035 dP 6.66e-16 err o/n 5.55e-16/6.66e-16 win 0 scanEq True ext 0 0 resolve 0 flag 0 kinkDif - rootdz - kflag - pan 0 0 0 inf 0 warn 0 errgt1e-14 0

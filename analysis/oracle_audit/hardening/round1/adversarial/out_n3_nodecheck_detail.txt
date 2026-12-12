@@ -1,0 +1,2 @@
+default: row 451 true 6.79e-09 err 2.22e-16 roots [0.329762] position in its uniform panel (0..1) [0.99928]; first Kronrod node at 0.00427 of a panel from each edge
+1panel: row 240 true 5.53e-07 err 4.32e-09 roots [-0.885548] position in its uniform panel (0..1) [0.3394]; first Kronrod node at 0.00427 of a panel from each edge

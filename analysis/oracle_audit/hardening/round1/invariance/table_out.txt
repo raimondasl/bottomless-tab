@@ -1,0 +1,32 @@
+CLASS PATH
+card      fam            lapl      maxdP relAbvClip flip    errOld    errNew winDif scanEq  ext extOK resol kinkDif   rootDz   roots panDif pan>32o/n inf    trunc warn
+pool-000  skew_interact  F      7.77e-16   6.38e-10    0  4.44e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  6.3e-28    0
+pool-002  warp_interact  F      9.99e-16   4.26e-10    0  5.55e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  2.7e-28    0
+pool-003  interactions   T      8.88e-16   5.29e-10    0  6.66e-16  5.55e-16      0      T    0     0     0       0  0.0e+00   17654      0    0/0      0  1.0e-26    0
+pool-004  skew_interact  F      7.77e-16   3.85e-10    0  4.44e-16  4.44e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  1.8e-29    0
+pool-006  warp_interact  F      7.77e-16   5.35e-10    0  5.55e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  3.4e-26    0
+pool-008  skew_interact  F      7.77e-16   5.50e-10    0  6.66e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  8.2e-30    0
+pool-007  additive       T      1.11e-15   4.62e-10    0  5.55e-16  6.66e-16      0      T    0     0     0       0  0.0e+00   39824      0    0/0      0  1.5e-24    0
+pool-009  interactions   F      5.55e-16   1.76e-10    0  1.44e-15  1.78e-15      0      T 19806 19806     0       -  0.0e+00       -      0    0/0      0  5.2e-19    0
+pool-010  warp_interact  F      6.66e-16   2.71e-10    0  4.44e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  8.6e-27    0
+pool-013  additive       T      8.88e-16   4.71e-10    0  5.55e-16  5.55e-16      0      T    0     0     0       0  0.0e+00   19941      0    0/0      0  5.2e-27    0
+pool-029  regime         F      6.66e-16   3.27e-10    0  5.55e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  6.1e-27    0
+pool-035  regime         F      7.77e-16   3.84e-10    0  5.55e-16  5.55e-16      0      T    0     0     0       -  0.0e+00       -      0    0/0      0  1.2e-27    0
+PIT PATH
+pool-000  maxdcdf  6.66e-16 errOld  4.44e-16 errNew  4.44e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 8.9e-16
+pool-002  maxdcdf  5.55e-16 errOld  5.55e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-003  maxdcdf  6.66e-16 errOld  5.55e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif 0 panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-004  maxdcdf  5.55e-16 errOld  4.44e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 8.9e-16
+pool-006  maxdcdf  6.66e-16 errOld  5.55e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-008  maxdcdf  5.55e-16 errOld  4.44e-16 errNew  4.44e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 8.9e-16
+pool-007  maxdcdf  6.66e-16 errOld  5.55e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif 0 panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-009  maxdcdf  4.44e-16 errOld  8.88e-16 errNew  9.99e-16 winDif 0 scanEq True ext 19806/19806 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-010  maxdcdf  5.55e-16 errOld  5.55e-16 errNew  4.44e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-013  maxdcdf  6.66e-16 errOld  4.44e-16 errNew  5.55e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif 0 panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-029  maxdcdf  4.44e-16 errOld  5.55e-16 errNew  4.44e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+pool-035  maxdcdf  4.44e-16 errOld  4.44e-16 errNew  4.44e-16 winDif 0 scanEq True ext 0/0 resolve 0 kinkDif - panDif 0 pan>32 0/0 inf 0 warn 0 dlogZ 1.8e-15
+hash ok all: True  any error: []
+old_hit_cap16: {'pool-003': 0, 'pool-007': 0, 'pool-013': 0} max roots old/new: {'pool-003': (1, 1), 'pool-007': (2, 2), 'pool-013': (1, 1)}
+rows dP nonzero: {'pool-000': 11993, 'pool-002': 12365, 'pool-003': 12590, 'pool-004': 13554, 'pool-006': 9891, 'pool-008': 13979, 'pool-007': 14481, 'pool-009': 384, 'pool-010': 13121, 'pool-013': 13445, 'pool-029': 9411, 'pool-035': 9629}
+scan points old/new: {'pool-000': (8020000, 8020000), 'pool-002': (8020000, 8020000), 'pool-003': (8020000, 8020000), 'pool-004': (8020000, 8020000), 'pool-006': (8020000, 8020000), 'pool-008': (8020000, 8020000), 'pool-007': (8020000, 8020000), 'pool-009': (8020000, 8020000), 'pool-010': (8020000, 8020000), 'pool-013': (8020000, 8020000), 'pool-029': (8020000, 8020000), 'pool-035': (8020000, 8020000)}
+dlo/dhi/dm: 0.0

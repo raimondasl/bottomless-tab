@@ -1,0 +1,12 @@
+pool-000: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 1.22e-14 r1 5.55e-16 cpu r1 6.41 new 6.34
+pool-002: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 1.97e-14 r1 5.55e-16 cpu r1 5.00 new 4.27
+pool-003: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 2.96e-14 r1 5.55e-16 cpu r1 6.23 new 6.55
+pool-004: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 1.34e-14 r1 4.44e-16 cpu r1 2.30 new 2.58
+pool-006: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 3.08e-14 r1 6.66e-16 cpu r1 9.66 new 8.94
+pool-007: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 6.54e-14 r1 6.66e-16 cpu r1 18.80 new 18.59
+pool-008: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 1.33e-14 r1 5.55e-16 cpu r1 1.98 new 2.23
+pool-009: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 3.17e-13 r1 7.77e-16 cpu r1 5.41 new 5.31
+pool-010: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 1.98e-14 r1 4.44e-16 cpu r1 4.42 new 4.03
+pool-013: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 2.89e-14 r1 5.55e-16 cpu r1 5.83 new 6.34
+pool-029: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 4.83e-14 r1 5.55e-16 cpu r1 9.53 new 9.55
+pool-035: max|dP| 0.00e+00 identical True PIT max|d| 0.00e+00 err new 4.49e-14 r1 5.55e-16 cpu r1 12.48 new 10.75

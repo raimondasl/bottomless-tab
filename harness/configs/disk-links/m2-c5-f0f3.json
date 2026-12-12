@@ -1,0 +1,752 @@
+{
+ "what": "The control loops of this run that write to the 285H's archive drive through junctions (results/decisions.md, 2026-11-09 (afternoon), item 1(c)), and their split into --only-file parts. Written by analysis/disk_links.py plan from committed files only; design data, no outcome.",
+ "version": 1,
+ "run_id": "m2-c5-f0f3",
+ "config": {
+  "path": "harness/configs/m2-c5-f0f3.json",
+  "sha256": "a15211b26d49e0340f901d34741da7daea873c162066af5b1252c8821a997b4f"
+ },
+ "only_file": {
+  "path": "harness/configs/m2-c5-f0f3-f3.txt",
+  "sha256": "0b86925dbbef56b2597d2460b2520ebfe83593d3fe5f02fc01f541555cb0cb97"
+ },
+ "started_files": [],
+ "n_loops": 120,
+ "max_part_gb": 100.0,
+ "projection": "harness/runner.py projected_bytes of a loop not yet started (Session._remaining with no records: max_attempts + 1 attempts and K valid proposals left), on runner.CardData's stream layout and each instance card's n_classes",
+ "target": "live/<run_id>/loops/<loop_id> below the drive's archive folder (the folder holding VOLUME.json)",
+ "projected_bytes_total": 16750128000,
+ "projected_gb_total": 16.75,
+ "parts": [
+  {
+   "part": 1,
+   "file": "m2-c5-f0f3-part1.txt",
+   "sha256": "18e956a14eb4eb2900b26121051455b6c5d5de8e5c800e34276516238a1ff63f",
+   "n_loops": 120,
+   "projected_bytes": 16750128000,
+   "projected_gb": 16.75
+  }
+ ],
+ "loops": [
+  {
+   "loop_id": "main-pool-000-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-000-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-000-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-002-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-002-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-003-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-003-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-004-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-004-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-006-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-006-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-007-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-007-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-008-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-008-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-009-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-009-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-010-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-010-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-013-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-013-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-029-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-029-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d0-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d0-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d1-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d1-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d2-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d2-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d3-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d3-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d4-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d4-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d5-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d5-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d6-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d6-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d7-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d7-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d8-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d8-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  },
+  {
+   "loop_id": "main-pool-035-d9-n200-F3-D1-K100-c5",
+   "part": 1,
+   "target": "live/m2-c5-f0f3/loops/main-pool-035-d9-n200-F3-D1-K100-c5",
+   "projected_bytes": 139584400
+  }
+ ]
+}

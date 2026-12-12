@@ -1,0 +1,9 @@
+b=  512 centre=0.06 sharpness sd/slope=0.0003: prod P0=0.999996 err=6.0e-03 warn=1 | brute P0=0.999994 (err 4e-20) | ref P0=0.999994 |dP|=1.76e-06
+b= 2048 centre=0.06 sharpness sd/slope=0.0001: prod P0=0.998883 err=4.0e-01 warn=1 | brute P0=0.999976 (err 8e-19) | ref P0=0.999976 |dP|=1.09e-03
+b= 8192 centre=0.06 sharpness sd/slope=0.0000: prod P0=0.598706 err=1.1e-16 warn=0 | brute P0=0.999903 (err 4e-17) | ref P0=0.999903 |dP|=4.01e-01
+b=  512 centre=0.01 sharpness sd/slope=0.0003: prod P0=0.999996 err=1.5e-03 warn=1 | brute P0=0.999994 (err 8e-21) | ref P0=0.999994 |dP|=1.68e-06
+b= 2048 centre=0.01 sharpness sd/slope=0.0001: prod P0=0.598706 err=3.4e-11 warn=0 | brute P0=0.999976 (err 2e-18) | ref P0=0.999976 |dP|=4.01e-01
+b= 8192 centre=0.01 sharpness sd/slope=0.0000: prod P0=0.598706 err=0.0e+00 warn=0 | brute P0=0.999903 (err 2e-16) | ref P0=0.999806 |dP|=4.01e-01
+b=  512 centre=0.03 sharpness sd/slope=0.0003: prod P0=0.999988 err=1.8e-04 warn=1 | brute P0=0.999994 (err 5e-20) | ref P0=0.999994 |dP|=5.94e-06
+b= 2048 centre=0.03 sharpness sd/slope=0.0001: prod P0=0.598706 err=3.8e-11 warn=0 | brute P0=0.999976 (err 1e-19) | ref P0=0.999976 |dP|=4.01e-01
+b= 8192 centre=0.03 sharpness sd/slope=0.0000: prod P0=0.598706 err=1.1e-16 warn=0 | brute P0=0.999903 (err 2e-18) | ref P0=0.999903 |dP|=4.01e-01

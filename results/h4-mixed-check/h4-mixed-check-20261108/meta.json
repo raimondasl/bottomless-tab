@@ -1,0 +1,428 @@
+{
+ "experiment": "h4-mixed-check",
+ "run_id": "h4-mixed-check-20261108",
+ "generated_by": "analysis/h4_mixed_check.py",
+ "kind": "code check before any real-data gate score (PREREG section 1; docs/prereg-open-items.md item 6)",
+ "synthetic_only": true,
+ "exploratory": false,
+ "decides_h4": false,
+ "started_utc": "2026-11-08T20:19:43.804643+00:00",
+ "finished_utc": "2026-11-08T20:26:03.681833+00:00",
+ "git": {
+  "commit": "4b619ad06f703eeb18bbccb9533a2da1a41bfa61",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "prereg_sha256_at_run": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "checked": {
+  "function": "analysis.mixed_model.h4_fpr_cut",
+  "per_loop": "delta",
+  "reference_distribution": "t",
+  "draw_within_dataset_intercept": true,
+  "file_sha256": "0f36ff6bca05e76c451f092ad1d3be07ae67278fadc283550b61dc07da8f2c7b",
+  "is_frozen_file": true
+ },
+ "independent": {
+  "lmm": "tests/reference_mixed.py reml_dense",
+  "file_sha256": "917ad8e84676bea6357b578bea829c490a9e0ec891b06697b6f91535388a62a0",
+  "counts": "analysis/h4_mixed_check.py independent_counts"
+ },
+ "seed": 20261108,
+ "reps_per_setting": 50,
+ "design": {
+  "datasets": 6,
+  "draws": 10,
+  "n": [
+   200,
+   2000
+  ],
+  "tpr": 0.8,
+  "clip": [
+   0.02,
+   0.98
+  ],
+  "alphas": [
+   0.00625,
+   0.05
+  ],
+  "settings": [
+   {
+    "name": "balanced, no effects",
+    "fa": 0.3,
+    "sd_ds": 0.0,
+    "sd_draw": 0.0,
+    "edits": {
+     "200": [
+      5,
+      29
+     ],
+     "2000": [
+      5,
+      29
+     ]
+    },
+    "p_pos": {
+     "200": 0.3,
+     "2000": 0.3
+    }
+   },
+   {
+    "name": "dataset and draw effects",
+    "fa": 0.3,
+    "sd_ds": 0.05,
+    "sd_draw": 0.08,
+    "edits": {
+     "200": [
+      5,
+      29
+     ],
+     "2000": [
+      5,
+      29
+     ]
+    },
+    "p_pos": {
+     "200": 0.3,
+     "2000": 0.3
+    }
+   },
+   {
+    "name": "unbalanced (empty loops, n-dependent label rate)",
+    "fa": 0.3,
+    "sd_ds": 0.05,
+    "sd_draw": 0.08,
+    "edits": {
+     "200": [
+      0,
+      19
+     ],
+     "2000": [
+      0,
+      9
+     ]
+    },
+    "p_pos": {
+     "200": 0.25,
+     "2000": 0.4
+    }
+   },
+   {
+    "name": "large effects",
+    "fa": 0.3,
+    "sd_ds": 0.1,
+    "sd_draw": 0.15,
+    "edits": {
+     "200": [
+      2,
+      29
+     ],
+     "2000": [
+      2,
+      29
+     ]
+    },
+    "p_pos": {
+     "200": 0.3,
+     "2000": 0.3
+    }
+   },
+   {
+    "name": "weak gate, unbalanced",
+    "fa": 0.65,
+    "sd_ds": 0.05,
+    "sd_draw": 0.08,
+    "edits": {
+     "200": [
+      0,
+      19
+     ],
+     "2000": [
+      0,
+      9
+     ]
+    },
+    "p_pos": {
+     "200": 0.25,
+     "2000": 0.4
+    }
+   }
+  ]
+ },
+ "tolerances": {
+  "d_abs": 1e-12,
+  "counts_abs": 1e-12,
+  "beta_abs": 1e-06,
+  "se_rel": 0.001,
+  "sd_rel": 0.001,
+  "sd_abs": 0.0001,
+  "crit_abs": 1e-06
+ },
+ "tolerances_why": {
+  "d_abs": "the per-loop values are the same arithmetic in another order (floating point only)",
+  "counts_abs": "FPR_gate, FPR_greedy and the cut are sums and ratios of the same integers",
+  "beta_abs": "the GLS estimate at two optimisers' variance estimates; 1e-6 is about 3e-5 SE here; the unit tests' tolerance (tests/test_mixed_model.py)",
+  "se_rel": "the SE depends on the variance estimates, which two optimisers reach to about the third digit where the criterion is flat; it moves an interval end by 0.1% of its half-width; the unit tests' tolerance",
+  "sd_rel": "the dataset and draw SDs: as the SE, relative where they are not near zero (the unit tests' tolerance)",
+  "sd_abs": "the SDs near zero, where the criterion is flat and the dense search stops at a small positive SD; the unit tests' tolerance",
+  "crit_abs": "the module's -2 log REML may not exceed the reference's by more than this: its optimum is at least as good"
+ },
+ "lmm_settings": {
+  "starts": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.02,
+    0.02
+   ],
+   [
+    5.0,
+    5.0
+   ]
+  ],
+  "log_ratio": [
+   -25.0,
+   14.0
+  ],
+  "reml": true
+ },
+ "cpu_seconds": 351.1,
+ "python": "3.12.15",
+ "packages": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "summary": {
+  "reps": 250,
+  "settings": [
+   {
+    "setting": 0,
+    "name": "balanced, no effects",
+    "reps": 50,
+    "failed_rule": 0,
+    "fit_errors": 0,
+    "max_counts_diff": 0.0,
+    "max_d_diff": 0.0,
+    "max_beta_diff": 8.881784197001252e-16,
+    "max_se_rel_diff": 2.603680787756068e-07,
+    "max_sd_dataset_diff": 8.532735329937837e-08,
+    "max_sd_draw_diff": 9.39995554987555e-08,
+    "max_crit_excess": 1.7905676941154525e-12,
+    "min_crit_excess": -5.172751116333529e-12,
+    "dataset_sd_at_zero": 26,
+    "draw_sd_at_zero": 26,
+    "held_flat": 0,
+    "mean_empty_loops": 0.0,
+    "mean_cells_one_loop": 0.0,
+    "max_abs_gls_minus_ratio": 2.220446049250313e-16,
+    "decisions": [
+     {
+      "alpha": 0.00625,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 48
+     },
+     {
+      "alpha": 0.05,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 48
+     }
+    ],
+    "failing": [],
+    "agrees": true
+   },
+   {
+    "setting": 1,
+    "name": "dataset and draw effects",
+    "reps": 50,
+    "failed_rule": 0,
+    "fit_errors": 0,
+    "max_counts_diff": 0.0,
+    "max_d_diff": 0.0,
+    "max_beta_diff": 1.0547118733938987e-15,
+    "max_se_rel_diff": 2.7764126595520395e-07,
+    "max_sd_dataset_diff": 5.3030101340549585e-08,
+    "max_sd_draw_diff": 1.2759206358126107e-08,
+    "max_crit_excess": 5.400124791776761e-13,
+    "min_crit_excess": -1.9895196601282805e-13,
+    "dataset_sd_at_zero": 5,
+    "draw_sd_at_zero": 2,
+    "held_flat": 0,
+    "mean_empty_loops": 0.0,
+    "mean_cells_one_loop": 0.0,
+    "max_abs_gls_minus_ratio": 2.498001805406602e-16,
+    "decisions": [
+     {
+      "alpha": 0.00625,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 44
+     },
+     {
+      "alpha": 0.05,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 44
+     }
+    ],
+    "failing": [],
+    "agrees": true
+   },
+   {
+    "setting": 2,
+    "name": "unbalanced (empty loops, n-dependent label rate)",
+    "reps": 50,
+    "failed_rule": 0,
+    "fit_errors": 0,
+    "max_counts_diff": 0.0,
+    "max_d_diff": 0.0,
+    "max_beta_diff": 4.982611545578663e-10,
+    "max_se_rel_diff": 1.2197152522067455e-07,
+    "max_sd_dataset_diff": 4.973483407377152e-08,
+    "max_sd_draw_diff": 5.8372766656797726e-08,
+    "max_crit_excess": 9.592326932761353e-13,
+    "min_crit_excess": -2.7355895326763857e-13,
+    "dataset_sd_at_zero": 9,
+    "draw_sd_at_zero": 17,
+    "held_flat": 0,
+    "mean_empty_loops": 9.54,
+    "mean_cells_one_loop": 8.74,
+    "max_abs_gls_minus_ratio": 0.004493078740026829,
+    "decisions": [
+     {
+      "alpha": 0.00625,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 36
+     },
+     {
+      "alpha": 0.05,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 36
+     }
+    ],
+    "failing": [],
+    "agrees": true
+   },
+   {
+    "setting": 3,
+    "name": "large effects",
+    "reps": 50,
+    "failed_rule": 0,
+    "fit_errors": 0,
+    "max_counts_diff": 0.0,
+    "max_d_diff": 0.0,
+    "max_beta_diff": 9.43689570931383e-16,
+    "max_se_rel_diff": 1.3823760061274017e-07,
+    "max_sd_dataset_diff": 2.470340807714334e-08,
+    "max_sd_draw_diff": 9.567142043864774e-09,
+    "max_crit_excess": 5.400124791776761e-13,
+    "min_crit_excess": -2.0605739337042905e-13,
+    "dataset_sd_at_zero": 2,
+    "draw_sd_at_zero": 0,
+    "held_flat": 0,
+    "mean_empty_loops": 0.0,
+    "mean_cells_one_loop": 0.0,
+    "max_abs_gls_minus_ratio": 2.220446049250313e-16,
+    "decisions": [
+     {
+      "alpha": 0.00625,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 46,
+      "reference_passes": 36
+     },
+     {
+      "alpha": 0.05,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 50,
+      "reference_passes": 37
+     }
+    ],
+    "failing": [],
+    "agrees": true
+   },
+   {
+    "setting": 4,
+    "name": "weak gate, unbalanced",
+    "reps": 50,
+    "failed_rule": 0,
+    "fit_errors": 0,
+    "max_counts_diff": 0.0,
+    "max_d_diff": 0.0,
+    "max_beta_diff": 3.804976680954475e-10,
+    "max_se_rel_diff": 1.250919869917308e-07,
+    "max_sd_dataset_diff": 3.485152001196397e-08,
+    "max_sd_draw_diff": 5.098258639608986e-08,
+    "max_crit_excess": 1.4779288903810084e-12,
+    "min_crit_excess": -1.4210854715202004e-13,
+    "dataset_sd_at_zero": 17,
+    "draw_sd_at_zero": 20,
+    "held_flat": 0,
+    "mean_empty_loops": 8.74,
+    "mean_cells_one_loop": 8.22,
+    "max_abs_gls_minus_ratio": 0.0013397951300964384,
+    "decisions": [
+     {
+      "alpha": 0.00625,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 8,
+      "reference_passes": 0
+     },
+     {
+      "alpha": 0.05,
+      "judged": 50,
+      "agree": 50,
+      "near_boundary": 0,
+      "no_decision_failed_fit": 0,
+      "reference_rejects": 38,
+      "reference_passes": 0
+     }
+    ],
+    "failing": [],
+    "agrees": true
+   }
+  ],
+  "tolerances": {
+   "d_abs": 1e-12,
+   "counts_abs": 1e-12,
+   "beta_abs": 1e-06,
+   "se_rel": 0.001,
+   "sd_rel": 0.001,
+   "sd_abs": 0.0001,
+   "crit_abs": 1e-06
+  },
+  "agrees": true
+ },
+ "command": "uv run python analysis/h4_mixed_check.py --run-id h4-mixed-check-20261108 --reps 50"
+}

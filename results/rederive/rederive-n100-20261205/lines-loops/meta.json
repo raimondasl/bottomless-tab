@@ -1,0 +1,68 @@
+{
+ "script": "analysis/rederive/compare_lines.py",
+ "unit": "loops",
+ "argv": [
+  "loops",
+  "--second",
+  "results/raw/rederive/rederive-n100-20261205/loops",
+  "--out",
+  "results/raw/rederive/rederive-n100-20261205/cmp-loops",
+  "--n100"
+ ],
+ "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+ "git_dirty_tracked": false,
+ "inputs": [
+  {
+   "target": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/m2-f1-grid.jsonl",
+   "second_sha256": "18c4df364dc5b277bd54dc0914008e6cb01e0f0c54b1dd3e0749218633a83b0c"
+  },
+  {
+   "target": "results/loops/dryrun-20261006/loops.jsonl",
+   "sha256": "6c5cdbd6240dae8c554311f0cab8d940acc2fb2a05421c02016e4439d949b73b",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/dryrun-20261006.jsonl",
+   "second_sha256": "83880f362f3b01ef4e6fc35ec6e72542408da9a714854a8a8689c95a5810b2f3"
+  },
+  {
+   "target": "results/loops/shakedown-20261006/loops.jsonl",
+   "sha256": "9ac72fd40a12f98a72cd82f713a51d449b56de2c2a03f311f7059491dbf87f3e",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/shakedown-20261006.jsonl",
+   "second_sha256": "8f494d835eb5c05a1bf3d369c45b64744bf3d78ffbd4ecdb9349d339ae55e7c2"
+  },
+  {
+   "target": "results/loops/pilot-luna-20261009/loops.jsonl",
+   "sha256": "9027f7b50022081d000ad2e52e8578e9030335a8f08a8d9a3db438f3ef5e36f5",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/pilot-luna-20261009.jsonl",
+   "second_sha256": "b09b83bdce48944fd626e63c1abbb44e95ed61113caed098fddfd76848443716"
+  },
+  {
+   "target": "results/loops/pilot-luna-20261010/loops.jsonl",
+   "sha256": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/pilot-luna-20261010.jsonl",
+   "second_sha256": "f3bbde180b79f897a4cbd13457ffa2d741bfbd234681cd09efe6c542c0e45d6b"
+  },
+  {
+   "target": "results/loops/pilot-controls-20261010/loops.jsonl",
+   "sha256": "96acc1e045c5acae5bb9d7bebf09d5f2cbe40e35525b0c4f2fb07f258e34c3f1",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/pilot-controls-20261010.jsonl",
+   "second_sha256": "1631973dbac84e8a84bdcce731cdaa6fc5cf6e6d318b10c0e7d829dbf7709461"
+  },
+  {
+   "target": "results/loops/pilot-c2-20261014/loops.jsonl",
+   "sha256": "f1391033209849ff473909e6f5218c8b52b6b869228e5fb32d26c1175ec88414",
+   "second": "results/raw/rederive/rederive-n100-20261205/loops/views/pilot-c2-20261014.jsonl",
+   "second_sha256": "1e338bc5103101c1c3661b8130c27cfb6259495ef93ca740ad3f208d1927a77f"
+  },
+  {
+   "target": "results/loops/sens-listed8-pilot-luna-20261010/loops.jsonl",
+   "sha256": "ac08f28cf9a1b9cf19fe718e21cf833c273e1a817cba3614c6d05d9e8e61c602"
+  },
+  {
+   "target": "results/loops/sens-rule6-pilot-luna-20261010/loops.jsonl",
+   "sha256": "17d02d51e490420e94450344abe4dd0733af629eba8b8ee8774f1769f44386ce"
+  }
+ ],
+ "cpu_seconds": 1.062,
+ "wall_seconds": 1.779
+}

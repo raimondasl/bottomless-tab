@@ -1,0 +1,17 @@
+{
+ "script": "analysis/rederive/compare.py",
+ "git_commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+ "git_dirty_tracked": false,
+ "numbers": "results/paper-numbers/m4-paper-numbers-20261205/numbers.json",
+ "numbers_sha256": "77384e2309abcd6898ca8d4f8aaeed4143da2069f78178e568073e1f3a41d4f3",
+ "classes": "docs/rederive/classes.json",
+ "classes_sha256": "3118da6fff5e893856ac0a4cb3d7679516f3f7c303436ded090d322d1fb065e8",
+ "values": [
+  {
+   "dir": "results/raw/rederive/diag-n100-20261205/selection",
+   "sha256": "66ae9ce1a427039ea11d6fcf076718e6700aec3af9a6ec2c3aaadb1d8e3ad331"
+  }
+ ],
+ "cpu_seconds": 0.375,
+ "wall_seconds": 0.31
+}

@@ -1,0 +1,3 @@
+31 normal rows alone: 0.98s peak 45 MiB (err max 1.6e-13) | bad row alone: P=[0.69175549 0.30824451] err=1.7e-15 warnings=0, 4.30s peak 33 MiB | mixed (32 rows): 5.12s peak 45 MiB; normal rows max|dP| vs alone=0.0e+00, bad row err=1.7e-15
+127 normal rows alone: 4.02s peak 46 MiB (err max 2.4e-13) | bad row alone: P=[0.70588594 0.29411406] err=1.7e-15 warnings=0, 4.22s peak 33 MiB | mixed (128 rows): 8.17s peak 46 MiB; normal rows max|dP| vs alone=0.0e+00, bad row err=1.7e-15
+EXIT 0 after 32 s

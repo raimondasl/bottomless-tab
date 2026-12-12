@@ -1,0 +1,13 @@
+C:\Users\USER\bottomless\bottomless\oracle.py:304: RuntimeWarning: overflow encountered in exp
+  w = np.exp(vals - m[:, None, None]) * (0.5 * h)[..., None]
+C:\Users\USER\bottomless\bottomless\oracle.py:313: RuntimeWarning: invalid value encountered in divide
+  out["cdf"] = np.take_along_axis(cum, user_pos, axis=1) / total[:, None]
+C:\Users\USER\bottomless\bottomless\oracle.py:308: RuntimeWarning: invalid value encountered in multiply
+  pan = (w * wts).sum(axis=2)  # [r, E-1]
+z16=10000 mu-thr=1500 (parent 0 -> 0.8): RAISED FloatingPointError: non-finite log_norm in the posterior
+    coarse max m=-5.82992e+06, true max on hull (2e6 pts)=-5.8238e+06, gap=6119.93 nats, hull=[-0.1670,0.2539]
+    batch with 2 normal rows + this row: RAISED FloatingPointError (normal rows lost)
+z16=10000 mu-thr=200 (parent 0 -> -0.1): P=[0.41174807 0.58825193] err=1.2e-11 warn=0
+z16=1000 mu-thr=1500 (parent 0 -> 10.2): P=[1.20026483e-62 1.00000000e+00] err=1.7e-66 warn=0
+z16=1000 mu-thr=50 (parent 0 -> 0.1): P=[0.28663452 0.71336548] err=1.2e-14 warn=0
+z16=300 mu-thr=50 (parent 0 -> 0.9): P=[0.03049577 0.96950423] err=3.8e-15 warn=0

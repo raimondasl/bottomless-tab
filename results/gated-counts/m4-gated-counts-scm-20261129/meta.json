@@ -1,0 +1,2997 @@
+{
+ "experiment": "m4-gated-counts",
+ "run_id": "m4-gated-counts-scm-20261129",
+ "generated_by": "analysis/m4_gated_counts.py",
+ "reading": "R32 (with Gap 22a's fix)",
+ "role": "descriptive",
+ "exploratory": false,
+ "started_utc": "2026-11-29T06:56:40.441141+00:00",
+ "finished_utc": "2026-11-29T06:56:43.627445+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "code_sha256": {
+  "analysis/gated_summary.py": "aa9ead782b76cb6e71be5edf05c5d1a280766cc9f9a1be860ce3eb8e3087af61",
+  "analysis/m4_gated_counts.py": "6ff366cfa177548f66b936552dc04dcd22258e31103eb2b599720c06d2515a7b"
+ },
+ "inputs": [
+  {
+   "path": "results/loops/m3-online-confirmation/meta.json",
+   "sha256": "7f3e8e909512e8d16e6787bb8b0e520e9d4e5d9100eff18413405b602676dbe5"
+  },
+  {
+   "path": "results/loops/m3-online-confirmation/partition.json",
+   "sha256": "66f7434e945aad7d2f48f06f88755edafa4f33765ef858025371fe480e7dadc1"
+  },
+  {
+   "path": "results/loops/m3-online-confirmation/sessions.jsonl",
+   "sha256": "929c684d05361ad8aa984632a396b75c4db8e9bc77a1708b1c156694f9ac6032"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/ledger.jsonl",
+   "sha256": "7684553aa42b9b6c53e9e8bb4139540f878d3363c3e0f528fd2b8c9c65b37a77"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8106706889b0439480f72447a65a41b778b7ad422c417a11b55fb09bb8a4cdab"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "582008779bdcfdfa211a532eee30b7456185324357fe021c5ff5f7eac902dcd9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "70e6ebfad14a95ddd0930e24e2a186b0c788b580bb1c9331a317601982d714de"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a06f76e31d6433caab2a54bf97971ff63f0cd07f4091db332ade5efeac05fbf6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2aaf08cf0c8e5eb928dcef5ac2bf7499fd1748f5ab8963d62476b9422bd7d237"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cda4324f4c1cf50674946dcb9e5a4e78a9d99e1a29b829d5008f9b4d433e8cbe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e11ab226f8448e6044d37a60fae74ac218b68ae6758883e63d5e1529745ea6ce"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "bf672c2fd59e36345cb144991abab0704c3c02ff987e497ea9b7a3408d0dbfdb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6ecee49707ad2c1545eafaa6f6f99ef7a520020fe929f34c73bf9eede4174c4f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c06a14fe06555d30ecc171c5ec627b7f36d35f45153c7522f8240289f162ed4c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "dd27d379fa3f4c28efa9510eb7b6ee162c75567fecbd7cae4ad8455949b34a35"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d96d1b1bb2b977b6ccecb43ecdb25aeb8c85b996cdcc2924d5243badfd1ebcce"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cdbf50b688e92ea9ae0d4bb2dec6f44687ceec5eb47f7e72c4aa3432a90ced91"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "636dac9e17f94c431c459c3925c7a0a1a4ed30d1695ac85e5571b911dfca3bcf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b5f7deecd1c91228b9c4008674931d8e5536b938e4465a36a97af234b361a295"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "675e3aea5ceca073c54426c991f96704d190e03e2abd1d9cf5efad0077d21c5f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "14192f768ec88cbfe097d5046e241b7d0c96625df3366de1166081d4e801e261"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "074daac57d1e88978a162210cd556d02fe8cc3e020363b88e3f803c7a74f6440"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8be3f83780c0ece7df06f3af455ff16f567b53a65fb4b6b7555843d325a43f3e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "58f7bfdf85686fb81cbba1abacf6ee34fd7cf40e53271252525844a5b87ad0f3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e84ea324949657be5c270ca3f46f37a6ca4259081dff5ec116749efb409d5991"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3c6ac44494ca299a6f025a6153e3cabef77fb9b34d1a840b3ea8f88194a58168"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "d34ab987a5b83470a10c49aae42ba95df21c9afb916235d2811ffa8950edbb80"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a23fdca62de9d27c1317bc8375d227cf7c34c2d50a90b610223103f05c81cdcc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8e331d1b0b6880763da868ddb2805cee24f0339a10ff2d5a357817e6b8e3f41e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8a105489f24f5ead3b2db19612d798ff728316154b3287ebe41be4ab23315b6c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "70c80d2b57746bbdfe6f0c123de008ed2cb95682167dfb5ef601a464542e435f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "061d4d931f359af7643a4cfd5792338536a105ec315ac17d737a9e38376a5ac9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a58658b270cc8faec9af29dd90023641bc6b5199de2125bb94faf820703e78fe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "973c26d261457ddfe6a155f1a9b40a97956f663a79a762a533b9922158ecc44a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fa1578a451a76a3c849b2a24f0a338307f73991c8627a2794a1e5500c07ce2e9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "cda84242fe2219811c2940a4b194117e7d93fc4c4f2a63bcf8d7f8634aaddf1c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "42a802b46a36b7488614403b00eb74ba33929eb04596cea2ca892c59a3dc3111"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "cded1536e0f73049076e85532429275dfc58a1dac2fb7afce0955a2d1a6bccf5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "12b24ad3da3a324910bdd095b03d2a7ecb7eeaf6e29841056137907378ada7b5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7eb9f739b671a3d81a2947ef6e707f7822b398591b319419cd71e5cb856919a6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1034f1a4cc51325ac7e40740ff0882e2adf7cb9fe1bb1a5434ee1d26d6b3cc10"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f049bf8684d4baea54cb3ff27d3ede5fde062778c403037cd2517c119750ed56"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dbf34fcb22ef76032eebde9a5384c07b10347dfb63410a34e9d9a22a576fb711"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "7cd9bc8e83f4bd1b2da3f837d74e28790dde63a56f60c5d1cbbd170a16811df9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "87f7598b88bd500f2f64b4c04d21a12501219a8618b0241b7dfd872fff414a43"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6d0c6a6f98e53942bf6bf30b0e744df5a5b381deb42e1aa3b0c27f329f9bb5d8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "53b525573b4556d2052a8b3c5d60e0d55a621b2fa633088ad89d27cc00be04fd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "cf3c8e76acd5ba1618f66f11924b814c7935ab9bee0093e5f643f4b01ca5086f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "64336ed204471cc15df46803ac7a96afef616a24f35769750b43420e4924af4b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "fc69a7177107bca0b1ae7d1df0ad82cafeea36b1b25467c864fba1693baffa48"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "773f5f0fcadc9b0abb73122f75e11abf07ec2a2ac31f04fd18f0c1134bf03ebe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4b616f9bc0ebdc11dea48ded90e5d4786d02e71f5ffbecb8c8b1a63bc76dd95e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "eb9faed4a80db35fef5bde5299ce64b7805770077921d3710063db5b18be0329"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "21146c714e566bb339debf95e93e6ab0133205d4b24870836533bb3d00f002bc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8f728459fbcbeb2c90d157df33870867e1a6fcbea62a437d2534345281141f71"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0ce29389d04763c6dbe50035b5d4b74ea9eb32823390d5454ebf8365ae27ea0f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7b4ac343e66de5b4fed8336ef2e9fa1d3402276c95c8651f60e1f48a02b35f81"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c7f033b581ca59653f5df73ce3ff0300489d441e332fd75904bbccf448af0efb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "732e48f8aef301f7ebfdc9bd99f0715e39ce0ef1ae91e7dd28d63d038521469a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "7ed6aa773550f61e675386abdace515d222f0c687bdf33b780592418d8f833b3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ea185d488129a483aec3f7bbe253999af876ff4764443371314b43613495b7e7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "cf2c646bbc60b67522ba75f9f50fe6e350c70baeda7771efe589dce3d4380e2d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "cce84bc1d3800a81fada058179ab0ae42ba745919133f743a8af27ef66fe08d1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "614b4fe0b15b820c42d17bcfd42a7578969d34d14263e10f8bc666e9f662bee7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "acd4295f45b663461fc70b386df25bfe0f139fdf1f3a5a1487ad8e4e84724ff9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4f287177e4d03bbdd2b826e0eeeae7160ade44da4448a628310f26325bba9456"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4ad4ae425712d40e332d89f2ed8826adc38f9a363054dc049fa0a30ef905db37"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "32c820708394b7917434475fa7f65377c28efcec244172d63f278cfd3101646f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "fe8ba7eadd435324f4a6302c6ab733da3d34d2fa2cf70887cb3236559d6823b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6d564925e37247519947477ee9bdb725b8870170d4cb63d635ead76188ae2845"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f0b83a54b093e431724b9e750e51a78bade77a88f27d7078edd29979109be39b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "82e44be2810652ac14eddf92786100d136580052e5691e2770557f2a48b4f754"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "22fbffeaad59e35a2e3238ae331a49aae5dd5f9d4ed3c36dacf4d8b9d3200335"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "8444f25e00882ee4e8e14b5b6b3d871e5c9e6722e277292f38e2094c9e666fe0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "082d44ca593b3bf76ac1828ec11e8afce4d5ee6f60010040bcabf8705d44aa6c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f709565f55a24758fac700f954c7cf4eeef97ff24c8fd5ab2d58e9211783d05e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f6e16cbe06698ab15dbf963e7a7138fbd06e0111ca2b9dedd1ff5c9b336787a0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "40c2e65a8666af7822fd8c1707c164773a8b9b06e713eb9915c4dfa62cea4c9c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "044a794fcba0601ac59017ab545db55c13adc6667a122c8a53a937b061998b39"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "deb9d0f3e553830dc05bfd8c0ec209ec12082bc3f0d81608c1d887e9dfbab348"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2cbbc75cf06390a6d16e75b979581d5ac441f2fcda539ee154f26a2351f6d3d0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "80f4afaa47e1ca4bafae80f951ef82929a85f7d4178b33f82aeb092743bed513"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "3ef6455bf9855b880029f43ef1c312aa4125ca9d3361b0456f64863871210af3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6495c8a13970a9eb1c310c14a5a7ec4b46768873adf7a8f88be18f75f51ef234"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6f9dedf6dd787e23a89d987080d884f4abff937bc7c421d13e193411d6796516"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "e610ca92010d9f9c6e872d16df0a710d799c3b07f18ca5155d3709da152f9673"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "5b8742dcd660bb9c22d53f7d54cca557c46a542c3ebf2e4abe82da4613996b7b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ef2e31af01de6b46cd5f2f46985c04af7adafdfff95909d17d54947618a90180"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b6208124855bb39fc8b4609649df38efed3efb510473955af07663922e1c07cf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "7c5161fce250827b29a6296e0b85fd88bca8ac9bd0dc653fe64db8f156e65bfd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b226c4770b0d425375d55821bae174f1d6a6af7198d335caf82e83c7ec15a504"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ad2382de88172a39728f6cfc76854bfdd9f4b444b7e4a1193aa07ad8e2a2bb58"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "6bae65be16fd9dfcfcdf5e49411921c687e2960065076df3cd7b3f0d7d3b3205"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6dbab4546ce0093d7e87e904aca0850084c8d3099af7221a40a93b2afa11fecc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b20f6ab417959fdfc2143d5dcbd4d15b388c581494a85db84832b3e4a5c044ad"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c9ba79bb4daf7e098e6161641d9bed0cfffdfff480be78f39eb21ef43e7d070b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "675f919fab13a7e812670e2ad8b93867c57ab90486d16ffa2043f78f82f9ec92"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ac2b1f752a8a736182411b158a25af625b9f8f858c5297393302e82ca639128b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "0be93c0048e9e43e15e6700ecc981436cefefb98f9f2ba30a444422fec9e3dad"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c213b05d8fae70dd6b6190483dcbd46c8d76621172872b5c8eadb92cbe41ee0f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "5a7f6317f4d08a34df74a0800df91e1f88a0a3550b3eb9dc19ce4434ac2eb43a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ceb80af196205495f1804dd02ea8d4ef48c92b1200c3306e24cf4bcdc1a57a74"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "601e8178489bb3d58eb42d5af39d7f83d1c27d56a7f918104832b82e345226d7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "848db155033906eeff10a6767da1f9fbff288fe21c22d422c656fa2abec60ee2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "8869b5f3bba7d158688b803632c6505fe057fcd2ac3181dc8a2541b4cfde1fb1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fa5c8f2a04f03cbf19dc00a5a639f937e7ed0eedc9e239d333b6e1b6cf95e8ec"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6eaefdaa79e00bd21f5b7364931ab6e2fef5bf0d4c955156102aa127c3ea8b8b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b148ff6ad61bbd85636cef7e2a905f6b265858a3b419efe43e9467ba2191e830"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "947a19ec2cbceb639adc574ff9d87d364d289b42f10b3d7fc059cb89d4577c35"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4adbdddfd0d72ff9eb01a60fe5c33f64f420b67feab55a167c2d3fb6e38c651e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3963ed49870023acfd637bacf98e20d809f30643d4ba6974fcad900b8af0090f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6b99f012e4fcda373c419eec804e24b0be321f291b8c82d8fb95194630cee8b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fd9b8ef8c5af8ced4f19238479e63bcb67e138ab100c48b89ae429f92b866d80"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6845598498a757cb9c6d5f3f9673909bd65c4c9c2196148de0dd3b09eca961b3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "44c25610f2db62ad63a8b89fe038eaf8185d57674152abdbafd67df58f75d929"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3320d4e25245efc4a65164d6e56c147cefd5658de870099362f7194bca7de10c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "699771c5268238065c8106f3482686548be3dfe9ba2b1f4fec3f50438c66f8ba"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "701ccee910bb2b13271e708844b5bdb2384ce2c5c0c984af067cc3c0dedc0fbe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "dbd2f96d1ac2514b40dfc6c89773a988adf8f93d30d68d7e32a3c3f3e4cc7e13"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6026d2dbf1daf075d725732aa6cfee4c7f735b07b2068ebf0eb3e3920d03f4c8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9d829d2aa26d2e99d33d8c10a6405422edc384cf0314560917294e2aa08cb10e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5c69482569076d027d7e27bb71443cd5a8996ae71ecf38fae5ddec6e7222d490"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b39c2685ea47d6d30c41109f7e52d39e402b5cb65fe732c08c2ff17a441a5be6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-002-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "04fcefef3bbf9386e2604dab9e62a7f88080bc0298584fd6ae8446ebf44499f5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fef6ff4ed7896cef0826dc322bf224509e63c7fbead2325b81321ddd58225d41"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c53fbf2d114b1273184680a88c79a844eed5ab07990840bcee9f2887af165418"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "77dc1e778f5b6330459c1dbc5adc5766b39442ccb595d2e1d1a6e87539a49a2a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "02b152d92839ad2c0fa90ff20e587b0ba22bf0a8d7ecbcbb13b4ec8aa9f99886"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "9541daaf96946381a25a896c4be160aad8afa45891b228cd1501dbbf3005d483"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c95fee2c486304a199e9fb41c763360283037f123a117e80126d5216dae1021a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d107eb939f0c7aeab0d0a9119773e941eb18f3a99b652242d550e5a9b9f197ae"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "feeee30889d6b32d2cfdafa809ee82770f11816f809b4ab9257fe02cf2fcb317"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "203069578e2b641c3fd49546c8a70a68ae52e777c62e5dc40f194b9891575bab"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a9cdca346c7fab2dfc634714199e19ff7067e01751bb5a6425c502f4fb92c4e4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "cc127a704e255fbc63035c9a8dbe8aab898bbfb5977ee0d85153f8a6e17bfe4c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "83877ea084ffaa05aaa2cb5593e35e101cbef12883bd5698818d5abe1864409b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "3ee6a25cbea78faef71c24c8eafbc6e4b439856c8ab14a76f762cb7f1f6af44f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "375e7e9a8d8d735708d163340a22229a7ee0f0b7a67c480b70cf4f9103764896"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "87a40a27d0bda89a71f2805653d7b5b910627514b89a4685a74ce33cdb957288"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "eec869d08c7a23fbaa2b12e231f517f1c2827f98369df6a555c4ff86f2369477"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c183860c0d59370261e99cfcca827efb9032f474dc32512dd02105b30a6ec9ea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "096320730fd552f98132fdc6439000d1be6cb470abbf41b50670afe151ef0a51"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "ca388b80a2afd2d6251d74713c7d83e2e46d915a84a806ade0ba9f2e05698038"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "519ef3cc2f50b6ddb2dd62c334a5ca81b81b8ba7cd85cf6079731248022362f5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9e841f2d96a08fb16430ebfb70f50392e73e83c4155c0143f6b93624ecb042a4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bb8d32179f8cd92641f781233c324ba6f9c60463559dd30fdac4122484f2e0f8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "f6951c4441f24db7b2a96edb8c4b4b611ee52b0e8b4f7bdec8024eb054aa6998"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "605ce5f9f7def58ac96ab8d50241ef05be2c0bcd1bc28caf469a70d495d7e326"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f7e910bd3b630cb64f78a75c7aa01f3e60313b42ad67eed40e8855a75a8f8609"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "261ea3c45cfca0e980a0078f67e26bd97af7d9809e2a70a59b6d756319550b82"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "db4d65671fbfa7d762faeed60e1416c4ba1fb6034c7775898696732720068011"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "96ae9fcd7a16887255a77567967908939e05c58f9d9baabba607b1de29673bbc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ee3d6d970b396cd77eb96a104404539d51cb6fb6374b2209b02ac803f1fc4c71"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bd96f0fd9582741b3e05ecb942ed7a564e3fce09369da7adacb88c88bfebdca9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "7453da33b5474c14d76bbadd08d1a2cabe092697c8bedc231decec180035e19d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "fc31c7de93105ca7f3abfb8f6278cd6b55e6ff1642d0b74c9703d920f9186334"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "002c6a0583df3f019953fcd68f43c2af0444808949aaef072ece262e5fa9466d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "18c01ca844ff7ba7474d80ae5b72ec05d3158374e0b866f48694a5532d5c68e2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3316ad6846eca303a38666f54dec3c6a727581d21c5baed37b6d63fcba973243"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4b59f388972b26d2dfc6608c69b5de2791f4e719d24c9b25724e919693ca9e90"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "09a4896f58870f758b8c2c29c44338db69c1e701eed6d120c00405b21256a816"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f83ca8c3fc7ed6080614c5add6df7ffbaea9273f9e37e32c824dc47564b4dff1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "33ebf9521a410bcd97f0269c6f01fc7c59e33a7dc883c75dff58e507c4dbbbf4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c18eb43c244d21e770bbcc99211dfb2e539960a03a00d85c690889cd9eb16c78"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3b4516e7a9c5bd24b5ea0acab1c57b77e05dabc72fbcdc99420ceff3fb41493d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "17940c33fa7ae49d6709c2a61280160ad5015ab7456191f56ac45368f5b55b8b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8a9529a3fd6b808ae9a86e6585b5ed2a0e729b849f0eeed9106fb5b1b0aa4bc3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "90e6a621be99637becce5312333444893d326a7cb972a6acf943d6a4355ef783"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "35694e5de91601f9e693d1cc2bfe822257f90008563be4c5f9cb4783494d639f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a552b649f898c0c8d33b4044f58cb50fdf6b684935c8aa6a4f69fd1646537087"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "079d27c2d81942c9752657b92d84091d6c7e62ae1a18dc7549df7d03cad362b2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9b7596bd79fca7c8e526421486940cdbc6a544c33f8c96ed7409c23800c84789"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "af74684f4bdd5c04de0c5a4bfb73bfc093ca453fb47408f8712646d936844251"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "0c44a5cb9423622f9824c789375c81924a9a5ef034954591f540467104d5b809"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0ec451d4502282595bd8bdbce08c49c0fb8d2e99fb23512b76b30db0e78b0dea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bdde99d73589828deb4be681fef9f8ff839a9dd32d05eefe5e3973880241aaf2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "970593a97f3a7e6b680a78d53aec3ef3a5d28d16cc48e05b6b9d814a6f723aa4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f68034e6235ee6f50d322ca72a6b2c0e340f990ed4ecdf89733bc1e5621adcc8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "49d0d5fa3610730bb54769539d0c2d24c8154fc7a038fe95d320fc87d123f067"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "11d340d07e170ceb8b9ee2adc1e2f35bf1783fe6352e22fbd05ec4fe04704910"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5e92b28bd2cc25b0309fb06f7ef5c61aa16fea2cfb8ccc64050bd7960a4b1813"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b8dbec415c854c7fe5f3e83318ed5e2c25526495c51d288b63510b80ba81c446"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "aef45400bbfc6e1c2fc3a0639a81c9a4b96f12c97103fa911e6ebc305d9bf486"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "29bae9ec0fadacd83a9156d63c61b9de9ff99ed32fdce6f91f7eed73a02cbc09"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "5a7047a5b002d335ec17db9cd45939c89dcde0337a68173f3eaac07dd7caf02d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "3ca991305e803533b17b7876199253b450f25a1395c2550c1f3c895ce65271b5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9a4def46728f2700139eb24564e822f590c5e310202712813b458d0742ef2f81"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4cff773d98ddc9bd67327fb17b5766b5d8cf4b418ab096dc44fa45395dfb93e4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2c3864e46b804c42d3245d80efb344eeccf0aa154fd2bfa5a57bacdf5054c919"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ed2f105be78d863e722095d1339c825b7dacb8f23655b485415d900c8ab152d9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6bb44c9889d96c1d6fb205ed4e0ef39e2b659ee1083fe58a9d5ed1514a2c7ae5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f3859148c972f5c932e41680fc1db1fa133c06f6e46e00fa51608d4d6f2878e1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ffba1e4b424d8c82d48965d6bf246b45bba574fdc4e44103ab0580d1775cd020"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "156b0f42bd2654624c911196ea5fdf392a91a9eff2dde388a86dbe47e47517a8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a2419b85ec870d2d2b1176191b61bfcd7c9bd23fa5507858d35cbfd665fe5e98"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "96688e3224fbef4cc4bfd5a7008d855edb073d201b3ba1de31d303f210385be9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6ece2c298920d9a1f0e69e8121bfee3825119fbff24dfd68cc02971e5e552432"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "3e2ab545cedadab63901b587ddc4ab195a1bc39b2b047d51cf5d88efb2bbf565"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "20a77b4882361eed80da9b77243ff139fedc3d46dbab1b101b123898d0f6bb19"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b58b0008ba1156e91e26ef5c77dc4038dc6ea1c4d1fb928b6edd38b1f7d393c6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "5d4acdf7063466d95699aaa7c740cb602b135d71fbb91f95875cc9d3a4bbf93e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "31d6ee7e575499fe906a04ad3a318b94cfb33fa45550b43f2ca822edc574568d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "505d37a407205c69e5ec1ab9ac3052854d06e8b6885fea3aa13a63de0bb75178"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "aea34a951869aee8a1c1e8c10c42d2f82d802399ab51c14d58180d2a30d562e1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "677aecf980e451daf58f96e4bbf7fc788b64c56ab07160e3fd82ac80eeef7f64"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4495d03284ff471412a29cb0a9be51a5da591bcda9c8405da752aebcd977dedc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "66ecb9bbcd8573b4f5260ee0d734a3ec65c8fab1279f76c29a5c031089e5a078"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6fb18f497464777ac1099556131f68852b3c377daba79f7f934e78993114c94a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6ae7e7f418f4a67f4b417292396f51920c18236d8013f15a57c8c30df073c712"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "6c432bdeb16edfd9ed59ed0f94729c9cb8921697fc0d8df86f905f5a8cad15fc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "68c9c33dcc0b0b1966aca200d44e5f010124cce0bb2d836f0eea976d781f45b2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b060b361182214589472143488396a294bee5b344c5c5129db05c2d5ec68ef28"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "75e34a885bb9fd8a3b71fc8e3d29406566e78ad31c62ca2078fb02297ad28d93"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7f790ffdcdd72557275e2f2bbee83741643a8ba621c17a77c390e55cd7ce933a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "05c8cacd9128bf9efb483295899512f420a79374e84aaa9f28f87e6daa5afdec"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "12e96290e1d4db461762f330232dd87e1f59fbfb1d3a920aaa32e0fac82a7e23"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "070a37de08ca2e1e6aa33a30af11c57f1f9bf1134c63d678a38c17d8fd3b9234"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "066d6224b7093ce4a4991460174d1e2fbddbe4c03c3f4c10b054931d086b84aa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "de32c6b21ba56f4aeed7f256a4e9a598312f4bd8e1d6948d913a6ee20a56c011"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6a7981e6e2d84bbaea9a00f2cd1ff1b71b45de3d8a82322278efdf25ff4ff6d4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "26ae27cc622365b731bd1e06d8825e8353437339c3828c61ba38b5eaec0545c7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "be3a232557045adcd94ed60ad55deafe663fae019538fcffadbcf2d1cb9f396b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d534a8d99ec8e6af724e26b04dca2ed4c5068354f427a41bf77eb725e0351136"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bb19ca9bdb77316137876ba67c6a89a6fd6202687a8ed2c746f7cc08170a9897"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "baf4d50c35ce6c1f76cb59837b135e23894399359b2b8393c7a3281cea573ff9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2aa8290a05960df057b197bf8461864b475a8bbc2710425dc1c8bf10a93e2c82"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f4201dfef4ee71b9022d28123c82517cb9f2d0ab24b33ae63e9499a3d49f8005"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "7b51b72c53e147f80a3624bc89dd4dd0b14e4be43ba4baf697d997fcd15c20af"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bdc86322227b979d8c55e4530c62771d29c21c3a242dd74260c70c17bda1e179"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "fbd28acd8d8cb858d6189934131a6a32238d432e134cbc996dddac1b37fee372"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "5f54fb30425758c7e80af199d37a631cc762458a1c41f91b6dd5456db7500bca"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ada63966f2c0c56f4f2dbcbf6930831efbac0c53df1199b7e15d7c8c087fc17e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "957046a83aa79444aa9d95ee863bf8a303ba66a9ee0202e4206b6dee0ada1a5b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "87f0991e58eea8911b01941761daf268320386caeca7dcf3c14f9a1766f59a01"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "61b76608d3fb4ceeac8372e8b2d5cdbb375666d7014c18cc9b4873046f1f1c63"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "568940976671c5162518e1dbee21c67e9ad5a6367869d3fb33dcabcdba58bc71"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "062c17da4777a4b91355a2526d244a56b4a6962e36166d7f08b3534d6f91c89d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dd06495d65cf1871298c5d25a301a3deb878addc3ab90ee4c36e0574f961609e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c07d765a704bb6d06667a8a392cd58e83907ab4b3694a1cd32225cf1e4db29b1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2161c6387b55389b1ca984bca289e9d2ccf7f68a3397179326759aca7955126e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "16482ebe32dfde646ce941a25a7bc274326efef42a6ef4e04a4a19eb8e3b3fc9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "55c9b42884a6defe3534756122cda782fba53b6c126d900ef8c3710962a0c73f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "63e220e344e83046b2e62912e7215566ebaf031345bc8354a3745afa006a453e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-004-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f328602251e11ee80575acea0574f1638dda644e383658e29837780e02debf0e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "52f31c759ec36af94b3a0f910e8b9831876c4e304ffd8c24f2f413e66cd56e6f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "0d295be52828060fce4967afdcc988d840892fa0ed1a89736987f10fdadf0944"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "57fc281589a88e9f90afb82bbed0defef0a43ff11fb063a35b2708573ee074ea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "2610cd68c198f11da9c30e4a71253265a5d63444bd6bb95d1eb91d421492b8f4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "fc5856637994ee04bbd9d3c02df65e746062899661266bb1a2b7c20f14e91124"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "631a96d1df23a27726bf12d470034fc7859fea5bddd46c87982f2d90a0bc59a0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b650c83e0905566f9c6a9260bc1fac2677a736e98b9026e8b1dd5f961f609ff5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "9529cdefce8cd18a7957968ec28ec2fb90ed270c5e610a0d09a7d3c4faa6ac20"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ef8ff7ff8f1e272e82c27ffb226d830d8af1a9ddb4fd213f6c31869f3d17d970"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5bf726971787d6093a77506d3f1f60256daba356c2f56f2aef2d158df29bddd5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "12fc293be523fb069e1bf9f4a294f9fea53a8a8fb82e879cab6380ff8924481f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5a38f5035e5719a9bf61ff87e7d3f5b65cdfbb22941e90e84962fd3e2252df48"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cc734687bb6a9520576f280cb2027cd09f14a42cab30db8bb1089b0c19624276"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "59329ec62ab4923dbebadbf6a4365ab9d3cffd8a23b074d7667e885dc9b4d70d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9a33bc82555c8545717f3d6aab8b6b4807d7f408873db9d14192408a702a6dea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "7bd0c6188a930ed5809a0bc5a7a4687c4487b96025845e19d84b0d260cb373b4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "26422a0cffe0d37adcb2aa9b09062fcaff375489e6bd763089f05cba08734376"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cb470b9bb45cad6fb9c57b7d78e55266181fdd99432bedbf957436857c7f158d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "71df83636da258e6f2ffaea37ece39854f0bb719db5edb2a0565f1acdb719f9a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "986f0c032dadb7002378ecf8a9438d11f1e11149ffc8454f0819d8a1ccfea3d6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6ac272667dd07909b397b6e8f467bfa3ae11d7115a2d45c3cf20209e5dea7304"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4adf409aad2964758343ae876dced8f461b34d4d8cf0e034b9b6310fdc17d032"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3f480ab16758b6a0fe9297f1ccf59aab0ba4afb539c0065815507d458761a848"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "740ea7c1d1265cbcaa66e62006a8b92293ee50564f3b8a2951da1b7371bce40e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a23ebce5c7abec950cfda8fd99216db70af9386f07797b049b5c84115990be86"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "657e8b838e73296a0c02a9453cc4d7b8c610af85366ad2c72bc659f4330d9cd3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "65e75df624c0ab540a7e652ae823759efe1e40bb51412f5327ed1c33de7061f9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a05b5aa21f1a42f08b8e71499e7664884f0ebdd088587a72745c6e8d50dbba1e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "92f5982c9832a21cfb10bc083246d2ed1d086b9bfbf010a17bddc26ebd2cbeea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "507998459490234b3e9d53ba554759a30981edcb934dfa67db83ec8907415217"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "f953bcf8690bea7909158266ccc989a1e15b3c91e4c1c9944837d1154a6457cf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "3ea372e9f17a4b0c8d0b9006934e76c5b85bc91bf29d497b9851bcb0372ec981"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "55c65db9bfca996873468364bae585e2cac5258bd26a550cd6c13280f6ee5591"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3934edd4e5a979a51e89da0e8b0261bc279613843df12ac653661d12444cd6a9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "52ddabd23cd33588a9f20b0c6f7317d83c4b1fcee83e37777e225916774900f6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6afe6da05214555b0205683caff99e5fdd70f2b140a37f4b629b6505c4114f44"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c806e30e159b5e4c0530bbdffddd5d76adeb829cc56840bc5ddc4dd4ff4b50ae"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "22f4eae13cf788eeba4b938d9462a60c620e4ef42ad071f50feb0d1654338fc4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a2b8e1032ae19672f6fbb8daa267bc888e41b9e0d9780b711b25a4f236c190f5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "fb9e3066331de8c9adbb1e032d08be7b51ea14ce2b09c8f1ac9b34e6a5e420e1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b1c777df28f2f3b8c6f0616b4dea91c59ad4b82d3a49f1d5f88256d84236b3cc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0636dbb0d3d17e5782005b115a5d6422a01a21c30e53a09545c08dd931b5c430"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fd3727e78a748d3f6d75fbdf9f5acf33acd2263d4c163b261f6a53f9bf67dfce"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b15606765981119c26b4a160044f4d80529e9945ee9f781e0b5c12542fd3e69f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "31dc64da513c3ae0593ec3be555b01b5bcb6b53265f739aeb4337ab2cdc509dc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "cf70c0edf492bdd53f55fb605074fd516c819a667384f99e28a16d18a4ed7ec5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2a060e471daf8b13073db87dbdb997d0460d591913aa79f6a5d867a65a6f7d13"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3372380832a3256aa896bddf1e9ec8bd96a0561c1a51943b03de53445e1919d9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9eaf75aaf94348cc1a466eb4436a8501d485feb04a612e50fc36127327fbd4b6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2e97e9d0a50264d77c88c1045ef3a31918008d5d8feed8d2df3232f2453fe5bb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "afe692b9b91d85a7310d72fd61f43768c5e2f82af89b57a33ed9dcad8163a991"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "792d79700f07624d3ccd5e67b9e6d6a16b5df66f20b91a83014326bb4571e55a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1c95bfe4ecf512939a87ac4fb381c2d176f14a07b42b9d9bbf14ea31b809f031"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1a27fb98e7c8dbd0ccc0da468154c8d63fd0c8283e8696a8f3c477427642e311"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9ca8b17be7874183d872bc56f5b0260975571e586223e20d7ca2c79576863ae9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "dd2f46433bdd6e901198922236900dc3294522746bd01d004265df3c2b193121"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c9504e5766655f5d046a9e9566f880f69131bff4381361ee94193cae3a12dd96"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "efad5dbde5a0fb92c3aa00897d199bd00be3070a4e7bf2553262856a281b65b7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2bd0c72519731ff0328d5d94c43c71017fd6c9a7569c4b7c8697a09ffac36139"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c9f9d60efecc52c5af047cd62a68579bb00b252e221ffeb7abecda700770b651"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "aa0b477093f6e022d2f9b187c76cfc93e50542c25435f484799a0752b916279f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ca3294cacad7b6741642964a2096b9df066b08de43dafead9e1dd11d96506458"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "26f53fc98e7be1835370f2eab372959b920e6f2b1ede88963fe1197ab2e4cf84"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4a3366badc2f4b38712d811887fd4468b6bc7270f2ac6ffa2cef0351e7bfac1e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "6b7de524af405a50e1560ab351cf3eee2a3414bb81012a7b50a04da6f3ddcd14"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b06f44a443c4e685626a0d085ef2a97b800d5237755f88508281d87d798cbb4d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "0340a2890f40f940aba4bf53e33025b53273707baba3d73f62e49e8fe7e26a83"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "925ca3711240e3b87e74f6a2a2e38b302f81e0b262177f2613482cdbbd9a2391"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "28e44233995ad73ea94160819b437791fde4dd09b7663f13b33263a6a3cd8e7f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "51dc8f528d1743f51276c06fd67da9825fb0e1e5cdbc04adf85f43cb2c3c7e2f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "44fc90a55ba7ba220199fd9de5aaefc3e218c5485bdea53dd5890fb94af6c000"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "68ca8260df1dc0bb5c6be34f03d7aa196a97ef49971495a8425a67af7920cb8d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c37ece250fa0c96d0fa4ddbd3d61feaf8df1e7eb819a97f7f6351584a8d984ed"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "1315dd8a303dfd33ad961686f8d31be3ce0f82070b1427f70740f293b1210b87"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4d48f094613ec866b4deb151544e29df9c92deedee0c52a25910fc5559288e63"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4b74bac325c1da62b6a684454b7abe76647bd567868707dd503cfdd899f6079a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c30b71709bf7e3a3738edf2bcf106ff4ec9e74060f354e0fbb8916c69e6c1e78"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "caeb1cf53ee7a0a96c75caf6c28a380db8fe701243de4e3f233fc85f8f051400"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fd96c2819dfc5c284416de38fca9fb6d5a525eb4087170e16e7e812d37f66de3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "19a03bfde925e9828691ed87a55aa09e8cffbc8b7387e644f1a18a51ab0689da"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a4628b9b2b1c0871bd35a14a62ab94b5c684f169d9a3b28f81da9d1aad579225"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "54b6131a1a51748afa4c3cb37439fca061e6b7656a7c037c454e7d6931204779"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "eb5cf057b314f272ac0fa17afe263fd68389620e9e3aca8015cd26edaa2732fa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8b5a6441e2aeede4664e11cfb0976837dca606514dc091e9713fb4705938a6ba"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "00691fb5c9177abdd90b10fc03d3648a28e185750d41e3d6efbec75b4402b43c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f891e6a14e0aa4620c2237545794ac7993d702c1fe4469fb928ebc896579b89f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b67b5195333e6b5aa05ed41ba3cc4f1c7ff01203a33933c6a2f1680e0bb50530"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c80fc43a846e0cef56103367ff5c6b6b9bde8c2af0fd81c16ddf84dae6636948"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "99b083722f5e1df6f6809b2efa7f7a02c1a199b85b402811c7547a4d74d5de45"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "055ae7a6bc01dad25ccf9cfd152ea3e8a95a8e61e1773c090b888f30ca598299"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "aa948e3edd2b669e21c580535407b3a91e384212592091821054cd9887683fc9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "82d766068ba5fe8e63fda4e8b8c56c3fe30be7b889b37deff865093d2dd696be"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e85e9d501269f98fc723dbcf54c8e7e4de02967fd920bfb16c3c198c7e5450bc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d4f47263d8310f85a29219c7b4aaf494c4e8651a50e766d356a4219b5b37a803"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e19ba35781e009b04e73bcd32f92b77413f9d19213cdceddc7e159aa27b5b9a5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b747336e52ae44cefc5df2cd5e92fcdd8dd1d5f1622e58fc438273a93981b074"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "00c6d2c0191d3df32a523034bebf99ac571764fbf25804a3dd5e195dc2725311"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4f145ff989bbfa817379dcb67d926836e7e2016aff33190a2155a3dc5ede19e2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b96be0afcdf702253247c5821b1a59292f5e8a183f4fe652148a39ecb74228b4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "1f1f81ab8e9af410c70d6aaadb023d16ca8b94f61fe79c97357c9904652c87fa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "8f48cb7a298233663527477e5e622f8ed8e8d80e32b8891b2ffab9127e3a50fd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2e4750e6cfbf1561bc3e92922674b3c6b80353207ff40dcfedc435cfa9df4424"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "ae27d2b9aeff358e89d1f0f6d864e183bb16ed571053867132a43257ab625961"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "17e1db7bb0986f682403586940fbdd0cbc8a437f4ad204c5aa77c7923d554e59"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "82b20fca4c883a290f031d5dfa8f0204e81f2c3749e027bb012f2098e3943215"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ba50c96a74003405c468b1296c6ac1bc72541806c71ff65802779e7038fe4e4a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7bbf76391f81dc688009a6aad91360435e19732992dbee8a1156f66d7dc1f4b1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "010f1fb4f7ab4492bc9ba98f26d30ee636931cd6b0aa5407a058f2101f6bc7e0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "24fe5477a7620b9f05c4dda6138b57ceab6793bcfc021b9311e992ecb1896eee"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8c3515ea2ae1996c1cf542cce433c40215ffe152c4c2d356926c9cecafaa00c8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "bb6b3e0d028bed07c8bb5202acd27dfc0fc508c7641fbfcb086a9a5004057de6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "e39b011e0861fd69633e1c5df59da8fd31d1a6f6188c25990d5a3bab9cdd90cb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "562cd8c0671866409744403486823f2c59f5e98d72e0f2405405272e8dfbca9d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "297b15928a47aab3fb07db03df2dc96144bfa1e0b3afa28060071d6c3a02c95b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "94ec335bfbde8b9cae78f4939aee8d2ec09b6d07946f47173008615ee44be226"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5c67388be043f9d3228d5320e5503cd4460e2831906c32815bb31d627b9fdb64"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a7df6d15879e331c26eccfcada873bc10134b7d1e25c6fe77dc2ea00a7f002ed"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "58867c7787040f363f04cfd8ec832e0a01b6122fb9a43f58497cb72822cd09d6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "40472b9c0a27f514f81b0d36b96a30034c988b57cb7a240f6b1d26a12589e0dd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-006-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "68f2bfea6af9e8f03ec535f196d88f474101de9b089acc2acf7955c1a2dcd40a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "31a05293f5890aa0538218ecbaeda116b6e5da4358ee406804bab67f87eea6d1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5c633438ed2f47e7af3a4113f3f296f8e5b4dd9aa02f31a41b900bd84c86fca2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7b1673ef60617f78ca7291ae76f38da47f3e056d7d739d4401b8454e2f62c43d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "09c26769a814adfef654c63a98236a0484e31508fd082838dac64c74842e5e33"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1b00fad87fec40e10f90cda5c8ae0c5f577341dc321537fac39ab9748cafe50a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "064b8bb997185b312423fdb49c68d563e5e9b3f206720bea6aef7d773c2725dd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "3e9d8ef7fd30196d84fe7aaabfb9de0226695941973fe8760c9ee937c7aba172"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "bf57eac2899fb8d9d34b76307377dd3ca4db9bf9f0b25b187455b93b0ddb93dc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "674e8c72911f1c636fba0317b72df897b642ead123a1e7f201aad719ea030b9e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "65cb0f7124ad7a8142a8a6c5cd6401a3711d1c89646a5534ab47c73c24fdec12"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ebabed21163e4f229b35ae35f7be09bfcf5e2d6170bb1f0088fe16670644c3cf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "466de017a4f4a1659a256b090d187b6956a2d2c80532982b57b0ae86c2e9b53c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "2c37faada228f14a2fee5d2ee92a685e635e35abf1db87422eb0339309352844"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "9407e9b845ce4fa23794b4f061301b74e567ad7944b13c188fc4a7cc89458a72"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "46cb1d5c86ae1bf0696243f5bfa739779d7c9d958af6e8e2d9519cc25e501944"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b8061178e603b189062a56585bcc1b737fab31bdeff70738126482fa262fef9f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "15f3c9559057cc98a8a3351852489eb9506cd831b5e38e9a80d96284b942aaf1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b99a880acb2fc19633024c9c17a0bc757d9a1e92e0b4a8ed011f076f1d20eab7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cafdee7276df9d227a0d4d510acfef9709e3c61f4aebf982b090f5f6b18f00e0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "53a56b0de0e446f6d899a87eaaab7b23236ad62c2e98b48e033ffd5c5329ea59"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fe0053304785ec3a179bd62f290c6ba9d988d973043be3a7032fb141981d5df6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "accffd61ca8dd809a75c13292333ac345fcc167665cd115d788541b89994d67c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "96ddd53777c6c29e11e189c1802c7e994586247e1dbe88dce17438ce09d11b8e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ce0b215a4185b4fce7fac29859c77f9125f643f92c16c70d9169f666d0bbcf7f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "cd94009aade279bbef526974874f134ccb3243f759842631d5569a9fe7ee8cb5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "e8677bba8cf13fa8db53883c72dc959733b65dcdd8853cb278e2bc33fa95a814"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0a68e7533efb66aa73443c7a9769a663c01e2ac432f749d167c9df7246707479"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0df1d7833071a0920669b4f2a52e49faeaae7bd989001b4d9254424ad3934f0e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "abcbbff9a3b18e00283340cbdd819233709a9211a416c21b7b9dc7237b54443c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "321cf3dca724ed8afeab3b5c4d053843a8dbc3e4aa8fae7a0542d774229cebf9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c481d90c592ab43612e43b22eba6c733901759cc839196c0b3599de2b5a7d689"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "725d851db53d2dbbf46eb539864d053080d8984731791faa7feacf887f0ed9a6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fc2c944e25cb8c08c3687ccc7e0f750645b1c9100f157e8f98cff8aaf25e37a1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ea7c7f4e8ca20261ece5b5dbcb42847137701c8c8d6b3e27420ff0235b8530df"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2c6b80ec3d445089953a905fe4083ba152d285dd0d211bd79480428fb098f35e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "256b7715a757451a5125ed2a9904dc63fca2735389bc0548554a7ccfb5647648"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "4c486042164a41e16dba4c64cbe33ae9ea7aabeecd03937bbd7f1b8e80825dd6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f17e95106ccf7d710a0ceb3420425778f8114285249a4af78e2b21407faef155"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "95c962a8e1e0aa4a31281c561d5128733cb0f479743f882a4efd6b7bc7816c9d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3841bf7dd87297a883d661b440a9217342a38171bcf22f544a853650104670c9"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2a483ab41c347c5cf20430675e55b50daef75506a95c13deec827d32960ffc60"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4c8c039f20db4b07d9cfceeee101f77d9cb419ecc800f6fd176c00b37748f0de"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "713a64cee7b3bb9fdea065871e519cb946665ab52d3808ce8ccaa5871983d848"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "297b509bf2fee809a4de695ca634c60d18e5757de97af77b5a6c1f3328736ace"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7431f36decd8838aea5febe2b05c01bd96f5d3580f7aed479417c39ddefda416"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "e59e5b340e2722830e8ecb4a60911c5730371141ca097b837afdc1b93df842a1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a7102e709ef98ad2ed41c91e30de80e655bbf617b1fa26a4cfcb597b6f903d0e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6973920303745db48de257deefa7a6856f7cb2a3e90817520ae41d295c225898"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "4af120a7c3053faaed637f75115b3a1a59e3368c9755ddfc892b49edf1e8b28f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4142af70fa3dc75096a45a404aab42cdcd8c540408f49d0942f5688081e522b1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "337f64284c17a826acad463e1f35ddd140e9ebc7176aa94e980369aef1c57818"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "75db0ba01719cec91785c4b7873c7e8192154be406a5645eaf4684273a12853c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "29f3b554f9bab1c8750cd65329867bd57f21fbea6ab9450705cdf90791ee4959"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "df88c3cd39ec17609dcfde33bdc7f31deb0e8849043cf0024c92852d2ce3d625"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9fab14095d02a6e314666b95b97e55d7b91c2c60997be06b8687d224d05a497b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8c13162b491e8fedf2964f44424f79f88d843454f2b6f9d28c5992402b8542d5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cf56d58cc40c0bdb21581c5bec7d258160ede3dcc3d5f80f59e0bce138a5af8f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "6064f9e59d2cb506e5f594656f30a1421a8e24e2a4f6701d9ce538d7494e681b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2c528118527b76668c93469ba27fd6e7fb7f0f1420f8f2e82ae7e997564f70e6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0de4181b2a5478c2e789d2e0c1ec3f1e3ec2841b133f9e631ae9e320c45c7776"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "61aca8c4f7248d49db1d2cca537d8e2b9b5b1580d928843d831ab70aeebcdf48"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "dd4852e4207da2b355e3ccf6010f2fd448e830c1fe659558569696e47af35991"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "050359db102e9e0cbecb03cfb32fa9d361b3c001baf6ac88890b4cafe1e141c3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "97bbfdc9d71f07697cb1974793361eb36d57157c2b7bcb9baccd7eb71f611888"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "671df2dabc86a575eb09f05d63a1d592928176593c947b7af5bd492ff29d6792"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "9944bd6369e72b6a378d0b100fb102725aef997408dc94f6e2287adf847a8a01"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "342f4eda18da7f6ff573d4294de91cf494fe5b66824163a85a49dcfcc18d37ef"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d6051694754a2a57cc53da2fccf02baa22a76b672bc73d74a59815658833fd51"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "21c29c39131dc0196ed76263fd37e7e295ebfdfa27432ee2d12603579e7adffe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4ea291e17cab9e2cbd84be6390e58e0a1fdf62854f0c648396bab4cf3128544f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1f8f86e9c05eb2c86fc0eb37939ca64d214dd5af7a73c573c320b3ee1ec56624"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b83063a8fe318fd9ae3fe106b442251ddbe8c485725ab9e9a49e46438da30dd2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "0ab699ce04fb3a04d2e36e0dd0ee39a2dce024da479e8869752b8907acb4b450"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b82d23973398b68cd0ad26454b33e42f8e655a41f456e5fd4d64ba0cd6d652ad"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2f3f0b3a5968132825383249a3ecc1895454e9a157b4ff1fa5042d9258ac2243"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "8ccfaab92c14ab08a2efcfff89935ed816b43fac319f962e0bb2c94dbfdee66b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a21af507841731496c49260c16dcee63e67f3d39f036bee3adbfd3ace0f211b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "53ee7ab55c17aec988b33f5c2583c5466c1445333da68fb095c427fe7396e421"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "956fa9abbb61daa023fa5cd13e1e1dd502e696d455285e641d06ef9b3abce0b7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "635dc972a9feff59266e27c8f032e5067306ee313a4da14b013e7f4b64397894"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6e70779e72c11cd7fcda1255845747dd8eb348b33cf2360f26cf1309187f4e47"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4daf7a2779e6feb2e3447d96dc61e949c03a768c840b6c93fbcfb8fb617ccf96"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3fe9cfb2e1ee9bce2937560fa3526d76af37b0f6260b46677d43c8b397df58aa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ecdb92efdb0b9db37263de3a2719946903408d18e29f1e0d414d100bf9023e4d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "290ede480c12505c3f56f5558991e6d40246f52a993bb463314c75b1b97077af"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c17ef13da82a8aaa6d8a09c5cbc6015dbcfd64992fafba28383d35674b46c198"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1d6326b6dd7020afdec5638293d787948b7c5aaab60bb074f4d63422c3befa66"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f79f4a3da7738b32d80d7b1ece9057ea9ed2abb35e0f049b5cd97ec5bcfbf14f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e0c6322b37ca588a263166e78e55c9bfe74bc0f4044a47b159d290b9bd0bf4eb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "caa21a81255ce76a75e70d8b0a95414a66495b8ea5ceaf04ff2ef9bd8eb432d7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fb1c4f569fbb73a49d8a71430c676ac32472c28cee51a704e3a4268c10b516a8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d6c1fb87808c4f23a5f7af66781b8a1591399bbd6b58d2a51125cee749589719"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4401cc4c66e3d1c386dc1a34748a5a31ccaa9d40dc4376ccdbf8872eda63a13b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "48431a00d4b042dac7bca4d27f12746dc66105ab76357924921d9d90347e6054"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "a6ab539e41eacf93c2fa3449a87d1f4a925391ce72fbc51046a68cada8126595"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c149129c5160f53035148ae01de703df5eb3069dfdbeaa94522243acb49a3e7c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "9085d338665c93923d6604830db7946484c1888e403dcb97e5c087e51a55cb3b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "19efe2ce88daaca55e8293c94d14297869e15af48f3131eeea61b8b0a3cc3f8f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "16c7b56966b2b41d893fd3ae0ccd667518033c98d1cbad9c891958405227dbcd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b4476d28903a138649dbd4f0c8d11e19cc3b44ec7f2d707981f53bf8dafbf17c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "59d417043f82c8fba19d6b423c32a7daed36634a7f81773c885f3b748481a616"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a625fcf5307ca595f2e0c9ae5f44eea17a16c3eb21200e472dd5a31f74d34a69"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a150e1b1b5c59a011e28ac64d6ffc80cd26ede302af03276f44a5545595fdc43"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ffa837fbf430acfe6e3aa6b9f3b3eb7f55b0294175f08d9880755cf79c1f8f79"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f17ea281f935fb814d7f8dea57ee175eb39b2ad82ceac9d8c779afb765caaa35"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "4ff94dc27520e4ba118ad508a190c3bb55274fbc00305fd4237e683898150615"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "4d16591d2d89b1e016e3be0462f29440bb77958852f49fa3680055ad1ddbe2b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e369ed64bfd95671716327b4a91c44d62f99bbddd9a6841e6ac3f27f1fc0305b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a7afffd1bacacdd7be430ebe733d71ae97400d5a18d2947eb1595a1b9ec5fa55"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "02ae69bfd00698675755fc52bb2d9cecb28e428f3ab5a34bc0c83c7e48042c85"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d18e8daf597ee890c73f3d420195a71ab02b09b52548d77f7058fe2b186fcd97"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f570bec25aed731545780f852863cc197679197bddecb070b349ad34925e4d3b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "4bddd614fbd594721aef609fc188d1ec28449cd93500409578ba4b627b1c71f8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "321bcd7c3ff34c321deaf27533f05b64b0bf7b82fa37bddc6b16d99e48fe7e48"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "3fd2c6c07700144aa28c74ef4155f439cfb0322a65fb17f2decb49d72967ab63"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5b52b89df41522dc83fceb57fa4e8002588e4a50786ed4ff18f5c23db19443f7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "54863e41c7c7f6faf29479ed565f5e8c4575c13695abaaa454349d78028275a1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "c2d64a9f8151341a5708b0266a43142930a9b1bb1740dd4ef64a809467a6af1a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7a3779c765203d2c63552e812a034a3d809fefbc251c99fc0f9260739de07890"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-013-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "963a30f522d87d9dcac5e8d15fdb61549f355a6069c973062c289bd9cdfb791b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "508d2b01a2f7399e09a5745ecaba91a62e1b6ed4b6b0fbabf7c13c1d93dc5231"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "c1bafdd7533cddeacaac25b54bd80a60b48413aac4f7d131c2f67bf2932204b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e56f2f116a963a45d1a0519125c2f78af27300e66fca912e729e280f854cb9d8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "428414736ff709e8fb15fe23efe7f50d3e343615616079b46aecfa9e2a6a89fa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "4b734b99e2f32e5d1792c5622ba99af06ce66621654e1eab99e29794d4c74583"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "17250a2cac25693232eba4a9f14c58914959abd1b1cbce1d93e91708c0eae884"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "2c3d29a982a9c028e10e2ac39b43d9d16cb25e6bb9566dca8200e47814996583"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b9c05cd889e3ec4e53ede6506a84833916408bd4e13301549ea1f375fe80f8f2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e55196a04c9765840e4b2503588b9fb05c5997211c9deb4d00bd150590f15548"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "63981622be6274b3c4df1a5675f90cdef9c0109c9053ce82e781ce574b13f6b3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3b3ece5459132d9022b7f8828d1948f7fbb9164df74ab3b52061e577fb8cf76c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a4df8b7ac6a3b21a61cd417618df8d31d621ab434660ce7e05caa86334404a41"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "93b48814cf87a1dd0ca58a9184bc5779ec8d2b6817e7edaee1ed5b1739ed4305"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f1cec9f3436f2b61e583c5923e512b7af8951e68088c2c324cf64a9027a106a2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "35f6fabd7d36b587912211a3221d2939698b0ba5e2c73917fb33ac2abb72006f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "23fa8796fb3c8e2035df84aca37331a81e75897fda17a96aed992058b552cf3c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "0b6f19cdcfb91936c707ffd226b6526f12f44363123765b915d61da3353fd2fe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5d855a77fd7b43be9c715883e585e7c1a78946796fe4f55e53f43e6e7d9d8e4e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6026aa81fe393557f7287f3e3659d46f882f04103517b877943e485e6924dbd6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "a8072a3cce5eb1a87e63ef9f127ee399f98489c9f4d1ebdfaa78583a689ccb24"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0ed4d02664465151cecc92fa99a5eba770f2c9f0f6fb446045cd165cb91be73f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5635347ed979dcb044bea8523f0e28cee274d7428498371251ce4022f9e2edfb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ac9f9de0332bb49ce361957e0b0a2e501b0a45835b1c3a06a241ef49c45b201c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2922abcaa67463114880a6cc9892ded6b97e731639d505470ba88412b7f27f19"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b92ebac8e831a9ba814bc6e25fbb2db95105ff40c52a303e5c107ffdce35cf21"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "e19fdba042da889c3791db796f96fdae0dd9f115293e266ec9ac64e460726d85"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b1c8ee880352c773afbde771d06dfaaef759b1e3d9a5a83dde6110a7ffffc32c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "778e46cdb99461aa98726662b09f940c9d3c2f65de58ed04629425beb7cb8ac8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "65378030001d6bc65f352a9cca7e022a9c7f8dfca93f5cd2e90206b3ef005fcd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "694fd2fcd5e3480bc303351e7f2128b6cf72300d57b3ad2a8c79a8d8f4c9b2a5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "72fea9839966c482bf4120e680e4ca286c86e1cf8240b4ae6f5e3906fee50edb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "5e21b5070e501b444ce4bb1d5fd5844212001d8f2e0bfcf5868ac5d15726f5c3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "47e14ec5f77ca6db0240b8660e065339a5c222b87b319b6b4499e3328f779a2e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "28732e12015bb9c8a64a07a27d6b0eeed394806977ee8d08c8351ec56237a8d6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b28b3d108be9e33d034357025b3aed09eb60a3a0a83b6193546c03fe10ca86dd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d03e1df3503a8b19a90f7077c837a5e7786305d1e7986cd18470dee9edc0143d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "eb5753b67596803c6603f5a8db1d8aa8927f9396568cdd2a9211c08f588abac0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "485bb1740ebe4b9024128b6d37c471f1dd558df4342cb74adc8af48ed6df9666"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b5f0024608e6e89cf9618e71f2718c7ebe7de8bd76dd1af98041ee9da7ee91d5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "7f89f548abcd7dd3d07f9293492c1abc4f64ed3722206d3dbfe71dd48970ea59"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "e70b395210faad2635e1080e8f4f6b410fe7b77ee56f3ba619a6cb6a5068557c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ea712cd7a134bfe3b20fb5b265118177987a1dd21322c5ddc18689308ad8bd2c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "48d677c7babe28a5f0f2783e4131a695b8805225fd8ab58e1fdcdb2c7b30449c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "dbca94f46ddc41191b3e03699442205543b13ab951fd1f5a0f5250d23adda987"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "211c780beef1d8c8fc7fad7868cf29b9f26ceeb42862ae8e69938938b2f96227"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d73f34f0b15598e54eb9617a5c2adbaa129e4b1b2e92d5879af0deac6e9ad54b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "91b859c269802a5f0f0bf97fe4e5c87ceb48ee1d1b4ad0a11d6fe35f9791d6c6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f144bd2b2facf88cd55891cc843d2e028130c2337e7563d8e177e882dd01f5be"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "c4ff243c2b9d476710c3a18fa2873c848636f3e492dec7239fd1febce5a1c582"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "216fa1fd3011775b311927b298cbc958bf92f09b07d49f247ab6626993ed8ee4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7fe4fc7185d319a1bca5e43f1cb1af5ddbee316e51bb7f382b342726c15c0291"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "09ef0ae39eab2e67dcf4e00e6d5960e4d34b80e47b3f1f937fe7bca048ffe931"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "90f66c8dd0d393cef392d2df316ae975daeba89135ca84ecb60eda9f34fcea9e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "cde045c4c249273166b22e84e605858fb13ea56ac799abd0c17a42a5925e678a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1a13290e9fc7ce98b6ba49f9d90bbab5c911a52d3228407ef7e18f872bf6e8d5"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "605fadba41be94f5c962cf56e71d42aa0ae47a46125451e5e537ecce72a8b405"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c25767c89e6c938991067f54120bad76f1e5569e47a2f97a84e79a5825cd4331"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0c6177ce71ed19e7b50796d759e106a3489d23f827df8da8a8842c5b79422a84"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "f6c501f43fe8d466801248c0fc085edee4123e0734a3d8d047fd5969722934ee"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ae05d2e8726a18a0dccfad18087466fff065311a33fc72ef90a8ba80a3a7694b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "4550b5219a3101b797d861b0bb04a5ef8301cd295a348e4d3400f450f85a76db"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "a6af94a873db31d5accd953e33e52a1cdcf98a4b51adf05c6038854c336d611a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8d3fb6229842c2c0076d713407098447179d2f3cf0b30ee579444a941c296e52"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "6fd29da01d62ad8a885fd3ab09dd11bd6f059c0a2bbb56077c18798c6f84cadb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1d40837813dca3dcf1c279fc7fa30822db6f40e9da6486b2470ef5e12a2d09ad"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ecdacc4f0b5442047c4fbc5e984fc93a17116c07d8e5771d3c6ec29d21bd0f75"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "bb493f2ae1f2c58c0c47ffb284fa7cdfd7b778c6981e85d27297a41ca5923a8f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2122ee7ecfaa1f2a33ae8d6b9422a497de321db476a52d3d6583b3bcf5954193"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f62e3cbd2184b8f8bed3cf11ea49882f4bffc66d73b42b512d9ac7776c6dca6e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b37e6f2e34b07e0243d0d91bb495e03f5a3d13679fc441bce09f3ff94bc56a00"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c5fb7c49886b7eb1f5a20d674bf405d317d06ffbb2933dc7621022e72233d2b4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b3540d87fb08836e04aaf2eddac38305f4c7559080fc0bc66dd6d79515935359"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "946161aa7a64697f07f8ba3a18fa33f26a5debab258bdcef4985633b36032f3a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "370079a5152446b6a77a04135ccfa11658a2c2b500fc9ad024ce098709904772"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4e6f62cb7300ee9e42b535c821f696c2b031e6e4906b0e56a531fa6494943e2e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "bf9f95f42e958a164e444aa83f58dcef1b5257752cc3d6e3fd78c4e2223d0626"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7e3027f63f3fa2ccafcdc0ad4d6490d6f5a56d88578c6b20ccf980b160b7e66c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "393fbfde6406386586dfc31ff9c90d9e48e81bfbafa89a83b38a0c95d92962cb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b6efa31feb52af2013d3b40b1303e911c92a2081523147fb5d794722e3802e60"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "1f5d12b8c6326a5082576decc2f5076ab7836f8eabfce6a896b2bcfece56b75a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6bea9a0e97eaabb0a22cbfd50b17f38c90ff2c01267c578c156b338c08798c36"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "203f612206b9cf5300f0c462d3201a29ec2e115d6a6eeee8f3fe99b6cd8c0a9c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "bf2423623e6368c5f4f550bcff4bca1a1e6609da4650b59cb8497f761519a98e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "287c9a1a7545f5c0c20a27ae720022d482b6e0fe909e02a0e8f5964413a6e58a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "1204d7a2fe9fa195bb0021ea420cc6cec27e87ee50074d74cad342a874b7b920"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "dc6ae0a988f2286d7a3a9bb9b3e1fd2fb8e504589cbc49769f4763d69ffe4187"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "aa51a1059fc0c6032dae8c93ebffd30d26081f126096dc858f6002d563ca46b0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b550ecac9c4ca2cbaab73f22c6a37a94d425ffb6ec77465fcfe111563a561fb3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "5a1b0ff1165cd7b8bfe11b1e50e1d532442c906705baaefc475547ce7a0b98ea"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2cb8fbbda4ecd331bd977d280a81cac66416111bd7c1b0905d030446429cd78e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "fd701734e616b0afda841fc83aa98d8a742143e3b6241824077b31bdcfa79d42"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "690b1556ae448b1e250cd41aee31d4b1cafd6bfada708988007dbcc99676f3ef"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "dbfdf83cf097d2e9dcc723edc04923f24864e6b609f5924937d0f7531e0577ae"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "b158194764aac8ad0c70f4405a99e6d71f03148169d91de824787ff607fd5ba7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "9de8e3d89feb34b023eeaa9b1ad13efefaaf8cb145e90593fd25c5a0b19ed591"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0cefdc48f6a26d23a4633e020255ba984c31787cf1a4bc7cd5646b879543eb0d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "bab7ccdd4c7be20be283de06d3e8fa5fc2422d0c5b0235030a6df893af50e062"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8118b4ead79d5398f95453652c8d1ee1fb5910bbac74560cac0fdd89a76bbaf1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "7558b72284f87a065c891bd7171553e7219834f0607fb9db6a9deb3fda1aa0ce"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "8cfff929362173d6ccaefeb863664d85d09506de3f7c2200ec14f388835d034e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b3d80f992e40cf78115d8b3a412fe4439d42e9def5806c6a4efa746a1053b526"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "91d90444af63c2400ad412b1879b8d2c27d816d425a34eed7005c0bb1fa9684a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "7d5ebc6968e65009ef92ac1452fd54f9c89bff3963066a1b02ea84d47820e3e6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "306d27c22e7dcd3ae776c9e1a6d91406c029cead254e3b72dc6352867ff3a0dc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5079d95242ee9bf9b4a9d09602031d492cca10bf6360eab4483381ac1e4c84d3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3e5e76e65a5173b36376d57b8abd31e1b295db1e6eee3d2effa79d10c85785af"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "1e71b449b4601843f1efaf600d968258e2301282ae17a006618dca9e2f731688"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c051f656638a4277a603284c9dcd8f8d4ed94788f04a97d954831fe6540c6501"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "b49f972574cde27676307c8ff567a7e41a9fb8e2f294dd069daec0d3404d134f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4a78f71d14d748fcf7a050fbf9f0bf3271aafc14f2b3c3bd24c96ee2fd4ad220"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ba943d21bcf3c33d97475f1f613e41c63c18c928e4282e3dc7e2795741c5e066"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "6b24d46975eca2de0b726a0e39b48914bc5a3f0ef824267720d1da489e625cfe"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "88a0dcf38f8e9e9e0f32d799af004dabf6fbcb5e7c3c16194d64991b01eae602"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0560157789e901faea1f405b0207c4073d18a547beadf3e7560a7f03350c1f2e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "788acaaa3ec0e64c6eaee6f41e66d932f803b9cfba671cb1eaaa86e4407858c1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d5df9e3726e0d2476b3650a07ff8b6d34659da54103cbe54e632664f0d1fb8af"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ebde41f2ad937f9f4d332d588471db38f44cc2634c2fce68fcfbc9ba797326c2"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f029359118fc98479b6e61e5aed32b71391691ac58cc9baedf9bb034b54736fb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "ba7562c7a7bdefabda15bf2a5bddd42cf6cfb0ffbd1d02b2aa4140e0a0fe6fbd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-029-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5f712469a1a931d11f6b648f5c67b3fca7427080707edc40b4de620e3dfbde57"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "5d9c10d34c158af69d94ccd91cd92b13a6fbd11fdfc71fd14c0fd5e64dcb7760"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "79bbee506aab88999b156e6bc2e155dd20019a45d7f3fc08e96879de45ed8fc0"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "aa8f5e5fba434db4ef2981ba189d6a8349127eade91d1a2e41029e740a8bfdbf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "1852bbe838837a332340ad8be7951a53a18bf4769d865f37d044015b452864e6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "7ef1edba5107b2672012ee6de57b352f21ed9e8cb4ab22642c4f54f6a041ce01"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8aad1733a8dfbd06b2e4212d21593cf7ad0ffaaaac8baf3c244d2a87053e7869"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "6b9c4554cab02b8610cd8b35126de7ac2ee02c5444819fdec22c2728ee69a6c6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "f98384309eaed8ad862e7b842845092da50fef7cb14825509b2cd2aa96fde0c7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "886005e4d1bd95076f8d7def9e54a87a4c59d43a4e0e06a3f3ed0e7a5d562edc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "5e1d26eeb1c77a6bc468d83f1846366b82e459ab4de4c5c495403fc6b6ac0e44"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "9e9bfbfb45f36f800969ed3e9ac087fb24879bf7979a878f71e311d44414cc64"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d0-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "61c8212a23985915c42eb450f503a4207930a505055c3bca556a96b07225895f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "48f9de32b21795c5ea99c39e45b89dc84afd25ce6ebce9d5bf5be31976dae363"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "69c3192327b449c97c8662ba074df99bbbdcccffb37173000995910382bb0e5b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8429ca7a494bd862cc9fe7df7a634d2b3caacfb7db777be6c011cb37f945ab17"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "aefa340733b784893be208d5e9e8ff75434167c336eb41ee5bf58b19e1bc192a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "92e8aa6cb37379f18bd9b78c44b2fce5e7957ca4449a3b9ffad2c65c079cc65a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "077d3b3a3845a43403e4ef13dacb6fa2592745e704127796fb6730c9d4a2ac86"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "becfe73e9a44cb92fef8c9864a092620a8954495b40569854a79c813c6297d0b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "7ddf651fead573fa7472c398b4b257d29d240c32be0540a0f5806a9e6c61f633"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b71fcf367306a92922e261b315c84f03d1c5ec105e72df9f59aecb779c344292"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "f46de42f1213321e366a530efc06eba1f91d4a2bbf37480bfb99dff726e512ac"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b6301fe045a1e77015a74acd48bccfab63d9ba4951ee5973353b1c0ec7b88a68"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d1-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "165732e4bae01d192e109d12a20bc4f257e4d2ab93ac7b089893df366e447403"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "56bd3ae3664ae86344d983ac72e081534a801e49e556a06c5537c1ec0d0004c4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "296e52cfc307f8a25ac3f3cb8af5bf6c14edd2ac2671b746d12b74f78fe83149"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "3ddbe746ae3c0c93453f28d737c74eb97a4a382a1cdc4bf71b798850517187dd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "73408f7215b11217bd911b90d81d00d10c34af0a72fcabb6406b2948a7bc6b0c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "eb45242362d543b8037fcf982e93fd23e021fbcc6caa6e04d6826c49fd458798"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "be9c83b9b902035dca2601d10bff48b72ef772d8ee8c9fdae418cd49768c8a7b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "4f43e437618c6218a6f744df418ce588ba7bdb638cc1ac74ab2f2a08f428aaed"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ce49132a206b11e72da308b45d5f35ac803fb627a12594ec77e4ac66d84e5369"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "6c900b65aa167edf4dd2e047178c6e760e24301abe64935df6556c78effb4222"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d664747cdf75ce94327297a72b348ee8fa1656a65270c397308be4b562094efa"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "b2d0a96547ef403810676393c660bf5439f8724c22322b5f13b79e0e49ccd9f8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d2-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e44f95e38ced82145dce2dbe425e33c12f21a3c7b7358337308b72db9ec9d9cd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d589f4c54bdb2c9090f56267e878d4ba3901e9070356faf8f5d7ba018d69e994"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "8d203b0ba84644e5ee2d3b9cd20b162dad88c68898693501efe3ee80b63dcfb1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "fa4529e96fdc400ec24583f25562b071999c1c2ed733abe8844e02079606d861"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "317fb6c9fd5d3ac2da42107bb93f8fce8207336d9997de7c9c790538a6ca835e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "11de855654b5715037fdd162276eed6b1df431fddda3407b06417c77f07dca74"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "5357d537abcbb2685a335202b5149b8de821638c0888810ffc906f1ad9a4c414"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "13b25f321212c9f5f67dc71e43bfa0b9f2a1a93c7058aa199a48863cf7ed4c64"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "ad27f2f31bf43af68703a746b8a71c169c006bce47c597df7d901278a03e9769"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "0726f9702b8ba8290e26296267ed0f0f091695ad492c55b259497cb38462b46a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "ccbe6929adf0918147b18c226076991f17a8816b923fb9f968ca76893aa7705f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "6e0aaee376685b31127019f9d0cdb7013874253db689331ff00e4539caf211c6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d3-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b17dac8fe74d33c4a2f79c33a3e5618eddb8fb66fb1280f6e36fea1c56a1b056"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "240d0e31bfbfca5870a44a7b21969bc98950d2a15421e610d369c6efa9db5259"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "7d993fe719b77c0605b593145478804a448519b0cf262f2550e6d114e5c061cb"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d4bbb3fb14d6b3df5a862ef7f4e2501fb880adf4033324c11979fc64bfaca770"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "337c0dee4dee5dd25ba04338bb991327c1e7400f4870e1eab7d687af94aca203"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "50e9be2717beedcb1f3c0ece636abb8e4a0cdfe3bee0f27c1dfc2f34d1c9fa47"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1337151c5ac915de635cfc3bcb65f8b1ede15e0b24a4900aa5ed7196e49d5c10"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "8d77180262eefe7e47da46d99c4cb4f72e3ec67a31517d8ee53d9a7ca908c992"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "d807910c7920b7f9a0830b6799ea29de0b2f41d0992fe7719475222d5d2d729b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c0f0c8c017fb005ea5dcc1bd9031ca272a9964a1268fe58d1dc88661b3b90530"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "db52a15234237bac8dc08b5a67754f87789e01a1ea2f1730b743252c0fa85876"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "68b10b95e05e3ca2f0f7bf82c58d0945527e4c6e2990712ffbf9110263648670"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d4-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "2f3941198e0727a57de7c895c2bd34303b52e21d641b1c0a5fdd3bca80330d92"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "47be6812ee37c175e77cd4359631673c7cdbcf102b19b4c6468014182001727d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "dec2e3ecae026b41c4375e3655e9555d9319b346f5d163a2418c30c1bb5fb4ec"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f09922eb42762f5ee3002d58c77fe52287b6b201b3c40dc806a4412329673680"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "cb0da1b1ea58d43b6dfe1cefec766ed991b38eadddcaf58f2a42b82ca6a4d3d4"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3e935ae426c811d372edb8cf2532a050d7acf1d13acae16c325190044630967e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "940ddfeb5a37fed80035dbf5180fb852a40ba2894f3c8d44a6d9fc26551be23e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "474d792e10ad46ec05d5beec97f3aafb69b509dccaba392c6686f387d3fbb90d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "4eb6072c274462c697ae7483a8be775a29cbe3d2a29d45337ca66698600d1a66"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "add13007d780a3719daef2a617fbce9e175ec477a22b53fffb85e6e9db38c573"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "628345c73a1734a86e5863ae092d6e8858bf1a255ad23b93c507bd3954a419cd"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "3d4794c2cac74f0be4f8fed016262457d8f04f82ed6c7b779eadcd8bf260102f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d5-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "ded52c67bbbfbc6bda7803a012035a4cf7fbe1cc6ac78eaa8aa0a8f85d69f84a"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a27143d84d4c8df383e3c6d5b95f78bb5919b06d496d262331956b7ecbecd917"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "807d8b94cf2070ebb1c8df6f734173a209e6fca20daa990390fe2c954eb0019d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "d9c341438233f74d246787f548953c80b4ba85f5facf14c6a38d4d57886e7e03"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "392ccfd24080a13f09d91cf8aebac3b40da66784b90f206df0d5dfa3943a9c6c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "8e9cfaa911387a58a7e04ebe7e3e6027df7c1b26b43cc1816cbefc74606e0349"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "996e1a80e7848b0c328936de00ebed389798fa9bbef2a970022595f09fa9e4a1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "76b52159bf54b818e6856b6f1153413fe7d5d1268f1af90489aabbd885bb6e7c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "57148658e23cb8c1a13fadfac70f21acf620dacf8ec6d500be89bd31bfe6c597"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "753936e03b7db4c3225a84452a965545c5b1d865d7421bc65095a5d887edeae7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0c92fa756f68ed0ddf37bbd4d810d7d6602081a0a6d84524ebe4e40250ff96d6"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "59a5de9a94e772caad7419208815b24e2f7e176eb6c61070a6bba745dac5716d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d6-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "8460a6082ee78be2d85f338eed72ab1bf4b77fa8f2292484a216b6501e087fbf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "d6efe8c29218994f5f96b86cdd501229e5417202d176f3ff169c89120f1f00bf"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "2321594fb9117a6888502fc274cc333bcc472414596839d1dbd7e857b22ab78c"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "df023bce5c30ea7fd07a36b9d48d3bec3aaa16c7632c6b2a5c0095a10c6d82ed"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "d55ad40cca3c8f435d62f28e581e567ae9e12cb8a70c64d90122cd4f2fb6beba"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "2b3875e78924124df6cbdee491a5ca2f4263466e34970b927732ba243d5065c1"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "c99859ea37602f62dcffb8c2b06a6d9239f3bfa8fc733f6d1394ed1168f196fc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "057b16e2f26408692a58e55237197ffb672b574a46d8132643f76d5b093cbd1e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "73a012be824d73199b9f1092bb0fab1711062b80d87185a751e0bbbf48f68477"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "b50dad3996829672ded685d743df707f756a8b1314a8d3b7c92f91fa94d2dd36"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "0720740d3974037f93031344740ebde906d51299e4c1d6459120c90922b48410"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "c3d21693baab773713e2690f2097ad554cf0a26349c12c8e293917cc9b2e01e3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d7-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "1f31d05bd0534e2d8dfb016e03da6ce5c2cae91de39bc090c51f3d033ce1cb54"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "a1acbdafed52c1c804d06673ff35316e6202df6c10b5abb60cd7765a4e6ccd90"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "519c53d3d5ccc02eb628344a6376f20ea40a4b62b107b73b8e4a31f4236172ff"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "46f8288ee95c923f3749c80954320f1c65cf91d1cd5a117d96f062394edec7f7"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "faa1d249b8487237e0a340d94558f1d37637d2ee9fb1c3dd4bdd68b797b89ad3"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "9863b5383d39b477bf330e50197ca6b5d8610c8c6c66d66a2353d2360f1f7c19"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "4ef2aa2146fc64dc9094f22e1b5164303e165310d8a2e26dce2f1f45dec05059"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "2d35fc48a99df4a6253146436e08bac304f52b7ff3d02a7da38e7df19f36e972"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "91040149d2ce5cb6a6df3e1b190be34ee9d7f87bbc78ea13bcee8981fd576817"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "a9d8a77bbbd966bfb461e52f2ead050b11806e301d847737399d0723e6546acc"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "a08e967b784cfb8af1b9c4f6d641d54277d27fea1659965f6fb28ed16423b73d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "bfd38ef6eee81f36f92547d756343c3337f77efc8057cc511bf0203f6f369241"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d8-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "184a9a9429b1e06f84729fbe8082fd9bed3b4e233960ff24a3277b69533d2334"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "e89449233b8f74282fa8a870274131d6f371513660064af5cbc600e2473ef742"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "a37886fe97e8a80232fe26e1ced53a3b2518b86b39f467ca84ed4485db21a26d"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "74a9166d034c3923a8c3a6395e72874d3ba7598625c6af03d009d814b31dc3b8"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "943fac024e8240d8f3e688cb2daa63095cfc6b1d547d9364207f9eebd1e37e6b"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "0569b0dc5234718260a9405b7ce028a82e613a90904731746f06e5add768816f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n200-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "e3c39dd8515f9ea598084046ed9659b0baf03fc4666dcbb329750839df726309"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/spec.json",
+   "sha256": "eefdd55df822933562dd10acd324a9dbea73ef7d58423f8f410306fb8b7de271"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/loop.json",
+   "sha256": "b5f25d9bd75b6ff746ecd2900a9ae285d3c6379d4bacc8428fddb96400414c32"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-fresh-seed-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "62abe353bce2908ad54445e9d299eddd15156f99b16ec5150acc436984227d0e"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-train-cv-D1-K100-luna-flex/spec.json",
+   "sha256": "3d314a84f709c4cc0c0d4dc24129ff0b9cbb4105bf461bb0637c01fa93515c06"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-train-cv-D1-K100-luna-flex/loop.json",
+   "sha256": "58be95db694ded526b8e6274463c5fbc3489d1a17b89793f316c468fa0406d3f"
+  },
+  {
+   "path": "results/raw/loops/m3-online-confirmation/loops/main-pool-035-d9-n2000-F1-train-cv-D1-K100-luna-flex/proposals.jsonl",
+   "sha256": "f34643684fd57e553c39c6513a0f7554a169793417c8887295fce37b89dd518a"
+  }
+ ],
+ "loops_runs": [
+  "m3-online-confirmation"
+ ],
+ "namespace": "main",
+ "instances": [
+  "pool-002",
+  "pool-004",
+  "pool-006",
+  "pool-013",
+  "pool-029",
+  "pool-035"
+ ],
+ "card_hashes": {
+  "pool-002": [
+   "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3"
+  ],
+  "pool-004": [
+   "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb"
+  ],
+  "pool-006": [
+   "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0"
+  ],
+  "pool-013": [
+   "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de"
+  ],
+  "pool-029": [
+   "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135"
+  ],
+  "pool-035": [
+   "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c"
+  ]
+ },
+ "n_val": [
+  200,
+  2000
+ ],
+ "draws": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "arms": [
+  "F1-fresh-seed",
+  "F1-train-cv"
+ ],
+ "models_requested": [
+  "gpt-6-luna"
+ ],
+ "reasoning_effort": [
+  "medium"
+ ],
+ "K": [
+  100
+ ],
+ "history_window": [
+  "{\"failed_lines_max\": 10, \"failure_details_max\": 5, \"valid\": 10}"
+ ],
+ "accept_precision": [
+  "full"
+ ],
+ "prereg_version_of_loops": [
+  "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_gated_counts --run-id m4-gated-counts-scm-20261129 --loops-run m3-online-confirmation --out results/gated-counts/m4-gated-counts-scm-20261129"
+}

@@ -1,0 +1,1043 @@
+[
+ {
+  "id": "C10.e6_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "ratio"
+   ]
+  },
+  "note": "C10 E6 at n = 200, 4 dp (F1J lines 88993-89000; F1S row n = 200, column E6; D:10199)"
+ },
+ {
+  "id": "C10.e6_hi_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "hi"
+   ]
+  },
+  "note": "C10 E6 95% interval, upper, 4 dp (F1J lines 88993-89000; F1S row n = 200, column E6; D:10199)"
+ },
+ {
+  "id": "C10.e6_lo_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "lo"
+   ]
+  },
+  "note": "C10 E6 95% interval, lower, 4 dp (F1J lines 88993-89000; F1S row n = 200, column E6; D:10199)"
+ },
+ {
+  "id": "C10.e6_pct",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "ratio"
+   ]
+  },
+  "note": "C10 draft sentence '<value>': E6 ratio at n = 200 as a percentage (F1J lines 88993-89000; F1S row n = 200, column E6; D:10199)"
+ },
+ {
+  "id": "C10.instances",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "instances"
+   ]
+  },
+  "note": "C10 wording limit '12 synthetic instances': the E6 block's instance count (F1J line 88995)"
+ },
+ {
+  "id": "C11.e6_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "ratio"
+   ]
+  },
+  "note": "C11 E6 at n = 2000, 4 dp (F1J lines 89713-89715; F1S row n = 2,000, column E6; D:10200)"
+ },
+ {
+  "id": "C11.e6_hi_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "hi"
+   ]
+  },
+  "note": "C11 E6 95% interval, upper, 4 dp (F1J lines 89713-89715; F1S row n = 2,000, column E6; D:10200)"
+ },
+ {
+  "id": "C11.e6_lo_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "lo"
+   ]
+  },
+  "note": "C11 E6 95% interval, lower, 4 dp (F1J lines 89713-89715; F1S row n = 2,000, column E6; D:10200)"
+ },
+ {
+  "id": "C12.e6_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "ratio"
+   ]
+  },
+  "note": "C12 E6 at n = 20000, 4 dp (F1J lines 90427-90434; F1S row n = 20,000, column E6; D:10201)"
+ },
+ {
+  "id": "C12.e6_hi_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "hi"
+   ]
+  },
+  "note": "C12 E6 95% interval, upper, 4 dp (F1J lines 90427-90434; F1S row n = 20,000, column E6; D:10201)"
+ },
+ {
+  "id": "C12.e6_lo_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "all",
+    "E6",
+    "lo"
+   ]
+  },
+  "note": "C12 E6 95% interval, lower, 4 dp (F1J lines 90427-90434; F1S row n = 20,000, column E6; D:10201)"
+ },
+ {
+  "id": "C15.e2_nats_n20000_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 20000,
+      "K": 100
+     }
+    },
+    "all",
+    "E2",
+    "mean"
+   ]
+  },
+  "note": "C15 E2 in nats at n = 20000, 4 dp (same field as C15.e2_nats_n20000); draft 06a-results.md:27"
+ },
+ {
+  "id": "C15.e2_nats_n2000_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 2000,
+      "K": 100
+     }
+    },
+    "all",
+    "E2",
+    "mean"
+   ]
+  },
+  "note": "C15 E2 in nats at n = 2000, 4 dp (same field as C15.e2_nats_n2000); draft 06a-results.md:26"
+ },
+ {
+  "id": "C15.e2_nats_n200_4dp",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "estimands",
+    {
+     "where": {
+      "experiment": "m2-f1-grid",
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "n_val": 200,
+      "K": 100
+     }
+    },
+    "all",
+    "E2",
+    "mean"
+   ]
+  },
+  "note": "C15 E2 in nats at n = 200, 4 dp (same field as C15.e2_nats_n200); draft 06a-results.md:25"
+ },
+ {
+  "id": "C90.cpu_h_per_loop",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "cpu_core_hours_per_loop"
+   ]
+  },
+  "note": "C90 'CPU h per loop' on the luna grid (F1S 'Cost, tokens, CPU and failures', row all | luna-flex | all | 360 (360, 0), line 481; its sibling F1J ops[scope=variant].cpu_core_hours_per_loop)"
+ },
+ {
+  "id": "F1S.sessions",
+  "file": "results/loops/m2-f1-grid/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "runs",
+    "m2-f1-grid",
+    "sessions"
+   ]
+  },
+  "note": "m2-f1-grid: sessions the run took (summary.json runs[m2-f1-grid].sessions; summary.md:10 prints '5 session(s)'); draft A7-limitations.md:11"
+ },
+ {
+  "id": "C23.loops",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C23 '24 loops' (OPS k300 variant row '24 (24, 2)', loops)"
+ },
+ {
+  "id": "C23.trunc",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "truncated_loops"
+   ]
+  },
+  "note": "C23 '2 of them truncated' (OPS k300 variant row '24 (24, 2)', truncated)"
+ },
+ {
+  "id": "C78.glm_fail",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/glm/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "glm-low"
+     }
+    },
+    "failure_rate"
+   ]
+  },
+  "note": "C78 glm-low failure rate; OPS glm 'variant | all | all | glm-low' row (line 102), summary.json failure_rate"
+ },
+ {
+  "id": "C78.glm_no_code",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/glm/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "glm-low"
+     }
+    },
+    "failure_kinds",
+    "reply/no_code"
+   ]
+  },
+  "note": "C78 'reply/no_code <value>'; OPS glm-low failure kinds (line 103), summary.json failure_kinds['reply/no_code']"
+ },
+ {
+  "id": "C78.glm_timeout",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/glm/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "glm-low"
+     }
+    },
+    "timeout_rate"
+   ]
+  },
+  "note": "C78 glm-low time-outs; OPS glm variant row (line 102), summary.json timeout_rate"
+ },
+ {
+  "id": "C78.luna_grid_fail",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "failure_rate"
+   ]
+  },
+  "note": "C78 luna grid failure rate; OPS f1-controls 'variant | all | all | luna-flex' row (summary.md line 28), summary.json failure_rate"
+ },
+ {
+  "id": "C78.luna_grid_timeout",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "timeout_rate"
+   ]
+  },
+  "note": "C78 luna grid time-outs; OPS f1-controls luna-flex variant row (line 28), summary.json timeout_rate"
+ },
+ {
+  "id": "C78.real_fail",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "failure_rate"
+   ]
+  },
+  "note": "C78 luna real failure rate (m3-real-greedy plus m3-real-online); OPS real luna-flex variant row (line 156), summary.json failure_rate"
+ },
+ {
+  "id": "C78.real_loops",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C78 'over <value> loops'; OPS real variant row '<value> (<value>, 0)' (line 156), summary.json loops"
+ },
+ {
+  "id": "C78.real_timeout",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "timeout_rate"
+   ]
+  },
+  "note": "C78 luna real time-outs; OPS real variant row (line 156), summary.json timeout_rate"
+ },
+ {
+  "id": "C86.k300_trunc",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "truncated_loops"
+   ]
+  },
+  "note": "C86 wording limit 'K = 300's 2 truncated loops'; the ledger names no source for it: OPS's k300 luna-flex variant truncated_loops (the sensitivity summary.json per_run.m2-k300.truncated_by_n gives 1 at n = 200 and 1 at n = 2,000)"
+ },
+ {
+  "id": "C88.headroom_grid",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "headroom_blocked"
+   ]
+  },
+  "note": "C88 wording limit, the luna grid's 'headroom (would accept)' column, first number (OPS summary.json .headroom_blocked; line 28; F1S line 481 prints the same)"
+ },
+ {
+  "id": "C88.headroom_wa_grid",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "headroom_blocked_would_accept"
+   ]
+  },
+  "note": "C88 wording limit, the same column's bracketed number (OPS summary.json .headroom_blocked_would_accept; line 28)"
+ },
+ {
+  "id": "C88.impure_grid",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "impure"
+   ]
+  },
+  "note": "C88 impure predictions on the luna grid (OPS's f1-controls luna-flex variant row, summary.md line 28 'impure (sampled rate)'; summary.json .impure)"
+ },
+ {
+  "id": "C88.impure_rate_grid",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "impure_rate_sampled"
+   ]
+  },
+  "note": "C88 the luna grid's sampled impure rate (OPS summary.json .impure_rate_sampled; line 28)"
+ },
+ {
+  "id": "C88.impure_rate_real",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "impure_rate_sampled"
+   ]
+  },
+  "note": "C88 real's sampled impure rate (OPS summary.json .impure_rate_sampled; line 156)"
+ },
+ {
+  "id": "C88.impure_real",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "impure"
+   ]
+  },
+  "note": "C88 impure predictions on real (OPS's real luna-flex variant row, m3-real-greedy and m3-real-online, summary.md line 156; summary.json .impure)"
+ },
+ {
+  "id": "C88.sampled_grid",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "purity_sampled"
+   ]
+  },
+  "note": "C88 the luna grid's purity sample size (OPS summary.json .purity_sampled; line 28 prints <value> without a comma)"
+ },
+ {
+  "id": "C88.sampled_real",
+  "file": "results/m4-ops/m4-ops-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "summaries",
+    {
+     "where": {
+      "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+     }
+    },
+    "ops",
+    {
+     "where": {
+      "scope": "variant",
+      "proposer_label": "luna-flex"
+     }
+    },
+    "purity_sampled"
+   ]
+  },
+  "note": "C88 real's purity sample size (OPS summary.json .purity_sampled; line 156 prints <value> without a comma)"
+ },
+ {
+  "id": "C39.loops",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "quality",
+    "per_instance",
+    {
+     "where": {
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "instance_id": "pool-009"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C39 '30 loops per instance': luna-flex F1 pool-009 (ES/f1-controls md line 1915, column loops; every luna-flex F1 row, lines 1908-1919, shows 30); summary.json quality.per_instance[].loops"
+ },
+ {
+  "id": "C39.p_pool003",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "quality",
+    "per_instance",
+    {
+     "where": {
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "instance_id": "pool-003"
+     }
+    },
+    "p_improve"
+   ]
+  },
+  "note": "C39 P(dT > delta) among valid labelled proposals, luna-flex F1 pool-003 (ES/f1-controls md line 1910, column 'P(dT > δ)'); summary.json quality.per_instance[].p_improve"
+ },
+ {
+  "id": "C39.p_pool006",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "quality",
+    "per_instance",
+    {
+     "where": {
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "instance_id": "pool-006"
+     }
+    },
+    "p_improve"
+   ]
+  },
+  "note": "C39 P(dT > delta) among valid labelled proposals, luna-flex F1 pool-006 (ES/f1-controls md line 1912, column 'P(dT > δ)'); summary.json quality.per_instance[].p_improve"
+ },
+ {
+  "id": "C39.p_pool009",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "quality",
+    "per_instance",
+    {
+     "where": {
+      "proposer_label": "luna-flex",
+      "arm": "F1",
+      "instance_id": "pool-009"
+     }
+    },
+    "p_improve"
+   ]
+  },
+  "note": "C39 P(dT > delta) among valid labelled proposals, luna-flex F1 pool-009 (ES/f1-controls md line 1915, column 'P(dT > δ)'); summary.json quality.per_instance[].p_improve"
+ },
+ {
+  "id": "C40.deff",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "quality",
+    "design_effects",
+    {
+     "where": {
+      "variant_id": "013b33a89bb6",
+      "arm": "F1"
+     }
+    },
+    "estimate"
+   ]
+  },
+  "note": "C40 design effect (luna-flex, F1; variant 013b33a89bb6), ES/f1-controls md line 1992 'estimate <value> on 348 df'; summary.json quality.design_effects[].estimate"
+ },
+ {
+  "id": "C40.deff_df",
+  "file": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "quality",
+    "design_effects",
+    {
+     "where": {
+      "variant_id": "013b33a89bb6",
+      "arm": "F1"
+     }
+    },
+    "df"
+   ]
+  },
+  "note": "C40 design effect's df (luna-flex, F1), ES/f1-controls md line 1992; summary.json quality.design_effects[].df"
+ },
+ {
+  "id": "C85.c5f0f3_config",
+  "file": "results/m4-sensitivity/m4-sensitivity-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_run",
+    "m2-c5-f0f3",
+    "config"
+   ]
+  },
+  "note": "C85 m2-c5-f0f3's configured loops (summary.json per_run.m2-c5-f0f3.config; summary.md line 20 'in config'; D:10869)"
+ },
+ {
+  "id": "C85.not_done",
+  "file": "results/m4-sensitivity/m4-sensitivity-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "not_done_total"
+   ]
+  },
+  "note": "C85 'loops not done: 0' (the ledger's m4-sensitivity summary.md, Conclusions; its sibling summary.json not_done_total; D:10866 quotes the console line)"
+ },
+ {
+  "id": "C85.not_started",
+  "file": "results/m4-sensitivity/m4-sensitivity-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "not_started_total"
+   ]
+  },
+  "note": "C85 '<value> of m2-c5-f0f3's 240 configured loops not started' (summary.json not_started_total, the total over all runs, all of it m2-c5-f0f3's: summary.md line 20, Conclusions line 43; D:10869)"
+ },
+ {
+  "id": "T2.controls_trunc_2000",
+  "file": "results/m4-sensitivity/m4-sensitivity-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_run",
+    "m2-controls",
+    "truncated_by_n",
+    "2000"
+   ]
+  },
+  "note": "Table 2: truncated loops in m2-controls at n = 2000 (summary.json per_run[m2-controls].truncated_by_n[2000]); draft A4-design.md:109"
+ },
+ {
+  "id": "T2.online_trunc_200",
+  "file": "results/m4-sensitivity/m4-sensitivity-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "per_run",
+    "m3-online-confirmation",
+    "truncated_by_n",
+    "200"
+   ]
+  },
+  "note": "Table 2: truncated loops in m3-online-confirmation at n = 200 (summary.json per_run[m3-online-confirmation].truncated_by_n[200]); draft A4-design.md:117"
+ },
+ {
+  "id": "C87.k300_ref_host",
+  "file": "results/m4-estimands/m4-estimands-20261129/k300/summary.json",
+  "fmt": "fixed:5",
+  "locator": {
+   "json": [
+    "ref_pairs",
+    {
+     "where": {
+      "namespace": "main",
+      "instance_id": "pool-003",
+      "draw": 0
+     }
+    },
+    "R_ref"
+   ]
+  },
+  "note": "C87 wording limit, k300's one 'matches host False' reference pair (main:pool-003:d0), host R_ref; the ledger names no file for it beyond 'in k300': ES/k300 summary.json ref_pairs (its summary.md line 156 prints the same)"
+ },
+ {
+  "id": "C87.k300_ref_sandbox",
+  "file": "results/m4-estimands/m4-estimands-20261129/k300/summary.json",
+  "fmt": "fixed:5",
+  "locator": {
+   "json": [
+    "ref_pairs",
+    {
+     "where": {
+      "namespace": "main",
+      "instance_id": "pool-003",
+      "draw": 0
+     }
+    },
+    "R_ref_sandbox"
+   ]
+  },
+  "note": "C87 wording limit, the same pair's sandbox R_ref (ES/k300 summary.json ref_pairs[...].R_ref_sandbox; summary.md line 156)"
+ },
+ {
+  "id": "F1S.infra_hashes",
+  "file": "results/loops/m2-f1-grid/summary.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 10,
+    "regex": "; ([0-9]+) infra hash\\(es\\)\\."
+   }
+  },
+  "note": "m2-f1-grid: distinct infra hashes, '3 infra hash(es)' (summary.md:10; summary.json runs[m2-f1-grid].infra_hashes lists the 3 hashes but holds no count); draft A7-limitations.md:11"
+ }
+]

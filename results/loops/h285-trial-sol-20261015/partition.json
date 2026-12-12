@@ -1,0 +1,10 @@
+{
+ "config_sha256": "d51d3e2375e5749e60b8d3e4679e98916ba563a9c968bba4fd87e0b66153d3c9",
+ "loops": [
+  "pilot-pool-000-d0-n200-F1-D1-K100-sol-flex",
+  "pilot-pool-007-d0-n2000-F1-D1-K100-sol-flex"
+ ],
+ "evaluator": "sandbox",
+ "created_utc": "2026-10-16T00:18:52.985358+00:00",
+ "git_commit": "11bb40670cbe9f8f63125c467d10de16bfad135f"
+}

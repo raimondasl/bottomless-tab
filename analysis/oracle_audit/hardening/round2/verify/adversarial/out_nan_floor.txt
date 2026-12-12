@@ -1,0 +1,26 @@
+(a) tanh child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=6.2e-16; normal rows err max 1.5e-13
+(a) tanh child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=6.2e-16; normal rows err max 1.5e-13
+(a) tanh child, coparent = 1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(a) tanh child, coparent = -1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(a) mlp child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=9.1e-16; normal rows err max 1.5e-13
+(a) mlp child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=9.1e-16; normal rows err max 1.5e-13
+(a) mlp child, coparent = 1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(a) mlp child, coparent = -1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(a) threshold child, coparent = 1e+300: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=6.2e-16; normal rows err max 4.4e-15
+(a) threshold child, coparent = 1e+307: batch of 32: returned, bad row P=[0.48710151 0.51289849] err=6.2e-16; normal rows err max 4.4e-15
+(a) threshold child, coparent = 1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(a) threshold child, coparent = -1.7e+308: batch of 32: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(b) pool-007: 10 of 92 single-feature rows kill a batch of 32
+    col 3 = 1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 3 = -1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 16 = 1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 16 = -1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(b) pool-013: 0 of 52 single-feature rows kill a batch of 32
+(b) pool-029: 2 of 92 single-feature rows kill a batch of 32
+    col 6 = 1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 6 = -1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+(b) pool-035: 8 of 96 single-feature rows kill a batch of 32
+    col 6 = 1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 6 = -1.7e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 6 = 1e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost
+    col 6 = -1e+308: RAISED FloatingPointError: NaN error estimate in the posterior -> all 32 rows lost

@@ -1,0 +1,384 @@
+{
+ "as_run_equals_recorded": true,
+ "factor": 0.303,
+ "loads": {
+  "as run": {
+   "c": null,
+   "k": 1.0
+  },
+  "at 6 (c: slots busy over the run)": {
+   "c": 3.750023138517712,
+   "k": 1.313027568955237
+  },
+  "at 6 (c: slots busy while every loop ran)": {
+   "c": 4.163213710293517,
+   "k": 1.2416511842331877
+  }
+ },
+ "readings": [
+  {
+   "exact": 0.302528158,
+   "factor": 0.303,
+   "loads": {
+    "as run": {
+     "m": 1.0,
+     "read": {
+      "against_threshold": "entirely below 0.077945",
+      "attempts": 1280,
+      "events": 50,
+      "failed": 80,
+      "failed_rate": 0.0625,
+      "hi": 0.07594127813891385,
+      "lo": 0.010449950929118403,
+      "rate": 0.0390625,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.313027568955237,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 314,
+      "failed": 344,
+      "failed_rate": 0.26875,
+      "hi": 0.3108011036582465,
+      "lo": 0.17092600964053697,
+      "rate": 0.2453125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.2416511842331877,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 224,
+      "failed": 254,
+      "failed_rate": 0.1984375,
+      "hi": 0.23455824863174354,
+      "lo": 0.10828025477707007,
+      "rate": 0.175,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    }
+   },
+   "name": "default: predict at 3 x 6-over-3 (call, median) x hot/cool"
+  },
+  {
+   "exact": 0.279209139,
+   "factor": 0.279,
+   "loads": {
+    "as run": {
+     "m": 1.086021505376344,
+     "read": {
+      "against_threshold": "contains 0.077945",
+      "attempts": 1280,
+      "events": 89,
+      "failed": 119,
+      "failed_rate": 0.09296875,
+      "hi": 0.11060259344012205,
+      "lo": 0.030719482619240096,
+      "rate": 0.06953125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.425976177037408,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 488,
+      "failed": 519,
+      "failed_rate": 0.40546875,
+      "hi": 0.46046590372198015,
+      "lo": 0.29661616640596583,
+      "rate": 0.38125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 2
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.3484598882532466,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 374,
+      "failed": 405,
+      "failed_rate": 0.31640625,
+      "hi": 0.3649615650841239,
+      "lo": 0.21221864951768488,
+      "rate": 0.2921875,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 1
+     }
+    }
+   },
+   "name": "heaviest step: predict at 3 x 6-over-3 (call, heaviest) x hot/cool"
+  },
+  {
+   "exact": 0.31779902,
+   "factor": 0.318,
+   "loads": {
+    "as run": {
+     "m": 0.9528301886792453,
+     "read": null
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.2510923062686694,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 232,
+      "failed": 262,
+      "failed_rate": 0.2046875,
+      "hi": 0.24116340498683336,
+      "lo": 0.11323575153409571,
+      "rate": 0.18125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.1830827321467166,
+     "read": {
+      "against_threshold": "contains 0.077945",
+      "attempts": 1280,
+      "events": 152,
+      "failed": 182,
+      "failed_rate": 0.1421875,
+      "hi": 0.16859331088789337,
+      "lo": 0.06735207408717955,
+      "rate": 0.11875,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    }
+   },
+   "name": "inside: predict at 3 x 6-over-3 (inner, median) x hot/cool"
+  },
+  {
+   "exact": 0.291734,
+   "factor": 0.292,
+   "loads": {
+    "as run": {
+     "m": 1.0376712328767124,
+     "read": {
+      "against_threshold": "contains 0.077945",
+      "attempts": 1280,
+      "events": 63,
+      "failed": 93,
+      "failed_rate": 0.07265625,
+      "hi": 0.09187700518236107,
+      "lo": 0.013500614749599328,
+      "rate": 0.04921875,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.3624909362788935,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 392,
+      "failed": 423,
+      "failed_rate": 0.33046875,
+      "hi": 0.3793645506909339,
+      "lo": 0.22541966426858512,
+      "rate": 0.30625,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 1
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.2884257151460816,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 277,
+      "failed": 307,
+      "failed_rate": 0.23984375,
+      "hi": 0.2841088580513511,
+      "lo": 0.13947990543735225,
+      "rate": 0.21640625,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    }
+   },
+   "name": "no hot/cool: predict at 3 x 6-over-3 (call, median)"
+  },
+  {
+   "exact": 0.269082834,
+   "factor": 0.269,
+   "loads": {
+    "as run": {
+     "m": 1.1263940520446096,
+     "read": {
+      "against_threshold": "contains 0.077945",
+      "attempts": 1280,
+      "events": 110,
+      "failed": 140,
+      "failed_rate": 0.109375,
+      "hi": 0.13247676550258564,
+      "lo": 0.04083266613290633,
+      "rate": 0.0859375,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 0
+     }
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.4789864438417726,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 559,
+      "failed": 589,
+      "failed_rate": 0.46015625,
+      "hi": 0.5253485556408942,
+      "lo": 0.3444788036142238,
+      "rate": 0.43671875,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 2
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.3985885086344083,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 448,
+      "failed": 479,
+      "failed_rate": 0.37421875,
+      "hi": 0.425940837422664,
+      "lo": 0.26888403490931406,
+      "rate": 0.35,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 2
+     }
+    }
+   },
+   "name": "training ratio: train at 3 x 6-over-3 (call, median) x hot/cool"
+  },
+  {
+   "exact": 0.206363,
+   "factor": 0.206,
+   "loads": {
+    "as run": {
+     "m": 1.470873786407767,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 545,
+      "failed": 575,
+      "failed_rate": 0.44921875,
+      "hi": 0.51430781129157,
+      "lo": 0.33204854714605825,
+      "rate": 0.42578125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 2
+     }
+    },
+    "at 6 (c: slots busy over the run)": {
+     "m": 1.9312978320069751,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 948,
+      "failed": 980,
+      "failed_rate": 0.765625,
+      "hi": 0.8089889857488715,
+      "lo": 0.6438077850338226,
+      "rate": 0.740625,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 4
+     }
+    },
+    "at 6 (c: slots busy while every loop ran)": {
+     "m": 1.8263121787507566,
+     "read": {
+      "against_threshold": "entirely above 0.077945",
+      "attempts": 1280,
+      "events": 900,
+      "failed": 932,
+      "failed_rate": 0.728125,
+      "hi": 0.7791836099407077,
+      "lo": 0.6001589050652596,
+      "rate": 0.703125,
+      "reps": 10000,
+      "reps_used": 10000,
+      "seed": 2026101567,
+      "train_timeout": 4
+     }
+    }
+   },
+   "name": "3 slots: predict at 3 x hot/cool"
+  }
+ ],
+ "recorded": {
+  "against_threshold": "entirely below 0.077945",
+  "attempts": 1280,
+  "events": 50,
+  "failed": 80,
+  "failed_rate": 0.0625,
+  "hi": 0.07594127813891385,
+  "lo": 0.010449950929118403,
+  "rate": 0.0390625,
+  "reps": 10000,
+  "reps_used": 10000,
+  "seed": 2026101567,
+  "train_timeout": 0
+ },
+ "run": "h285-trial-luna12-20261015",
+ "seed_spread": {
+  "hi_max": 0.07686655846037908,
+  "hi_mean": 0.07577404121587787,
+  "hi_min": 0.0746606334841629,
+  "hi_sd": 0.0003411960824995506,
+  "lo_max": 0.010526102878555613,
+  "lo_min": 0.010408326661329063,
+  "rule_seed_verdict": "fires (below)",
+  "seeds": 1000,
+  "seeds_with_another_verdict": 0,
+  "share_hi_at_or_above": 0.0,
+  "share_lo_above": 0.0
+ },
+ "threshold": 0.0779445727482679
+}

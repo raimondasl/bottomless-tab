@@ -1,0 +1,2 @@
+lap_mlp-0: laplace children [('mlp', 'laplace'), ('mlp', 'laplace'), ('mlp', 'laplace'), ('mlp', 'laplace'), ('mlp', 'laplace')]; rows 2000; max true roots/row 12; rows with >=2 roots 1965; finder misses a root on 0 rows, of which flagged 0; finder flag rows 0; max finite err 3.0e-11
+lap_mlp-1: laplace children [('mlp', 'laplace'), ('mlp', 'laplace'), ('mlp', 'laplace'), ('mlp', 'laplace')]; rows 2000; max true roots/row 7; rows with >=2 roots 1973; finder misses a root on 0 rows, of which flagged 0; finder flag rows 0; max finite err 5.6e-16

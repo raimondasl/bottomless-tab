@@ -1,0 +1,8 @@
+row 8: oracle P0 0.389604850083  float-generator truth 0.389602288947  |dP| 2.56e-06  err 4.91e-12
+   transition: exact -0.0028208676  oracle -0.0028210449  generator (pre > 0 first) -0.0028204336
+row 0: oracle P0 0.996267625209  float-generator truth 0.996267560610  |dP| 6.46e-08  err 8.33e-06
+   transition: exact +0.0112299136  oracle +0.0112304688  generator (pre > 0 first) +0.0112310796
+row 0: oracle P0 0.999625443847  float-generator truth 0.999625437364  |dP| 6.48e-09  err 8.26e-13
+   transition: exact +0.0011229914  oracle +0.0011230469  generator (pre > 0 first) +0.0011231080
+row 1: oracle P0 0.999312221608  float-generator truth 0.999312221465  |dP| 1.43e-10  err 1.33e-13
+   transition: exact +0.0019751398  oracle +0.0019750977  generator (pre > 0 first) +0.0019751587

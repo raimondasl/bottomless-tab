@@ -1,0 +1,489 @@
+{
+ "design_version": "3",
+ "family": "skew_interact",
+ "feature_nodes": [
+  11,
+  5,
+  6,
+  4,
+  7,
+  12,
+  10,
+  13,
+  17,
+  0,
+  9,
+  19,
+  16,
+  8,
+  2,
+  14,
+  1,
+  3,
+  20,
+  18
+ ],
+ "generator_version": "0.2.0",
+ "instance_id": "pool-008",
+ "meta": {
+  "admission": {
+   "attempt": 0,
+   "card_hash": "37cd9353638a968cf335e00c9ba664b9d1076508d216fbbccc273433f64fce5c",
+   "environment": {
+    "packages": {
+     "lightgbm": "4.7.0",
+     "numpy": "2.5.3",
+     "optuna": "5.0.0",
+     "python": "3.12.13",
+     "scikit-learn": "1.9.1",
+     "scipy": "1.18.1",
+     "threadpoolctl": "3.7.0"
+    },
+    "threadpool": [
+     {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.34.106.0"
+     },
+     {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.31.dev"
+     },
+     {
+      "architecture": null,
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+     }
+    ],
+    "threads": 1
+   },
+   "h_over_se_paired": 15.616841213049842,
+   "max_closure_plan": 0.35431794476350026,
+   "max_single_family_closure": 0.4135573192274627,
+   "measured_climb": "two_step",
+   "run_id": "admission-20261002",
+   "seed_label": "instance/pool-008/structure"
+  },
+  "attempt": 0,
+  "climb_type": "two_step",
+  "design": "free_design3",
+  "design_version": "3",
+  "family": "skew_interact",
+  "family_source": "round3/free_design3",
+  "generator_version": "0.2.0",
+  "pool_index": 8,
+  "seed_label": "instance/pool-008/structure",
+  "stats": {
+   "children_warped": 0,
+   "l_mult": 2.146,
+   "n_L": 8,
+   "n_S": 6,
+   "n_W": 1,
+   "n_children": 1,
+   "n_desc": 1,
+   "n_distract": 3,
+   "n_exp_warped": 8,
+   "n_fresh_co": 0,
+   "n_nodes": 21,
+   "n_pairs": 7,
+   "quad_share": 0.597,
+   "target_noise": "gaussian",
+   "target_r2": 0.9
+  }
+ },
+ "n_classes": 2,
+ "nodes": [
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.120744679929677,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.2835613781188024,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": -0.6994089437362825,
+    "b": -0.7713265297155321,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.124580845623508,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.2367673489249122,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": -1.7556870360322014,
+    "b": 1.2669785325818508,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": -0.6396803844893201,
+    "b": -3.3093391522484774,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.2836697567366115,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.1549453950334272,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.2465643615592443,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 0.9213553730254103,
+    "b": 0.32289941252991206,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "product",
+    "n_inputs": 15,
+    "params": {
+     "b": 0.0,
+     "pairs": [
+      [
+       2,
+       4,
+       -0.7496061334581173
+      ],
+      [
+       2,
+       10,
+       -3.380355578321772
+      ],
+      [
+       2,
+       13,
+       -0.032553472963739234
+      ],
+      [
+       4,
+       6,
+       2.581938894616972
+      ],
+      [
+       4,
+       10,
+       1.2345166115417607
+      ],
+      [
+       4,
+       12,
+       -3.369692576746544
+      ],
+      [
+       6,
+       12,
+       2.9258374197143215
+      ]
+     ],
+     "w": [
+      -1.0903340378939275,
+      0.8812519655600604,
+      -0.7922330933601582,
+      -1.7204690586521587,
+      -0.8380759628285062,
+      -1.3735659666957878,
+      -0.979226713192648,
+      -1.666945027179067,
+      -2.1323081910414268,
+      -1.9909038763292932,
+      0.6730753942901939,
+      -1.7954880135715745,
+      0.7440650883669742,
+      -0.8180766335089649,
+      1.1786823334384022
+     ]
+    },
+    "scale": 0.11611471112951482,
+    "shift": 0.04530745940186805
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.31658955603651634
+   },
+   "parents": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 3,
+    "params": {
+     "b": 0.0,
+     "w": [
+      0.9629348851899576,
+      -0.7357049088280653,
+      -1.0313257315386668
+     ]
+    },
+    "scale": 0.5085360827155372,
+    "shift": -0.004050614435509869
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.5879058909232571
+   },
+   "parents": [
+    7,
+    8,
+    15
+   ],
+   "warp": {
+    "a": -0.873089546250455,
+    "b": -2.710334201313457,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.1573204093259455,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.6542659769621837,
+    "shift": 0.003532662858823594
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.7559935968426515
+   },
+   "parents": [
+    0
+   ],
+   "warp": {
+    "a": 2.58341452961574,
+    "b": 1.4738962028850182,
+    "kind": "affine"
+   }
+  }
+ ],
+ "numpy_version": "2.5.3",
+ "schema_version": 2,
+ "target": 15,
+ "task": "classification",
+ "thresholds": [
+  0.011913237636405463
+ ]
+}

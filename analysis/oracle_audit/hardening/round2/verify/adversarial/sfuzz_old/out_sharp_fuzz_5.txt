@@ -1,0 +1,6 @@
+seed 24: {'cards': 20, 'rows': 320, 'checked': 312, 'silent': 0, 'flagged': 2, 'no_truth': 6, 'under': 0} 91s
+seed 44: {'cards': 40, 'rows': 640, 'checked': 631, 'silent': 0, 'flagged': 3, 'no_truth': 6, 'under': 0} 174s
+seed 64: {'cards': 60, 'rows': 960, 'checked': 946, 'silent': 0, 'flagged': 5, 'no_truth': 9, 'under': 0} 243s
+seed 84: {'cards': 80, 'rows': 1280, 'checked': 1255, 'silent': 0, 'flagged': 5, 'no_truth': 20, 'under': 0} 309s
+DONE 5 85 {'cards': 80, 'rows': 1280, 'checked': 1255, 'silent': 0, 'flagged': 5, 'no_truth': 20, 'under': 0} 309s
+EXIT 0 after 313 s

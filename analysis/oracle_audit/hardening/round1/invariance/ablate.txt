@@ -1,0 +1,12 @@
+pool-000 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 8179
+pool-002 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 7846
+pool-003 class: bit-identical P False max|dP| 4.440892098500626e-16 | pit: bit-identical cdf False log_norm False | err new>=old everywhere False err differ rows 14601
+pool-004 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 8091
+pool-006 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 7310
+pool-007 class: bit-identical P False max|dP| 4.440892098500626e-16 | pit: bit-identical cdf False log_norm False | err new>=old everywhere False err differ rows 13792
+pool-008 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 8322
+pool-009 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 9548
+pool-010 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 7090
+pool-013 class: bit-identical P False max|dP| 4.440892098500626e-16 | pit: bit-identical cdf False log_norm False | err new>=old everywhere False err differ rows 14308
+pool-029 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 7577
+pool-035 class: bit-identical P True max|dP| 0.0 | pit: bit-identical cdf True log_norm True | err new>=old everywhere True err differ rows 7300

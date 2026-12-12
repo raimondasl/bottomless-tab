@@ -1,0 +1,10 @@
+control W=1e+20: one row -> P=[0.55623146 0.44376854] err=5.3e-14 |dP| vs closed form=1.1e-16 warnings=[]; peak traced memory 0 MiB, 0.0 s
+tiny_sd W=1e+20: one row -> RAISED ValueError: negative dimensions are not allowed; peak 0 MiB, 0.0 s
+tiny_sd W=1e+16: one row -> RAISED MemoryError: Unable to allocate 452. PiB for an array with shape (63599999999999993,) and data type int64; peak 0 MiB, 0.0 s
+huge_amp W=1e+20: one row -> RAISED ValueError: repeats may not contain negative values.; peak 0 MiB, 0.0 s
+huge_amp W=1e+16: one row -> RAISED MemoryError: Unable to allocate 904. PiB for an array with shape (127199999999999986,) and data type int64; peak 0 MiB, 0.0 s
+tiny_sd W=3e+05: one row -> P=[0.55623146 0.44376854] err=inf |dP| vs closed form=1.1e-16 warnings=['overflow encountered in divide', 'overflow encountered in multiply', 'overflow encountered in divide', '1 of 1 rows have an estimated error above 1e-08 (max inf; inf marks rows the oracle could ']; peak traced memory 102 MiB, 0.1 s
+huge_amp W=3e+05: one row -> P=[0.55623146 0.44376854] err=inf |dP| vs closed form=0.0e+00 warnings=['overflow encountered in multiply', 'overflow encountered in multiply', 'overflow encountered in multiply', '1 of 1 rows have an estimated error above 1e-08 (max inf; inf marks rows the oracle could ']; peak traced memory 204 MiB, 0.2 s
+tiny_sd W=3e+06: one row -> P=[0.55623146 0.44376854] err=inf |dP| vs closed form=1.1e-16 warnings=['overflow encountered in divide', 'overflow encountered in multiply', 'overflow encountered in divide', '1 of 1 rows have an estimated error above 1e-08 (max inf; inf marks rows the oracle could ']; peak traced memory 1019 MiB, 0.8 s
+batch of 64 rows on the tiny_sd card: RAISED ValueError: repeats may not contain negative values.
+# exit=0 wall=3s

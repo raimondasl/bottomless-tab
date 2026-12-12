@@ -1,0 +1,62 @@
+{
+ "kind": "figure3",
+ "run_id": "m4-fig3-20261129",
+ "role": "descriptive",
+ "labels": [
+  "descriptive",
+  "exploratory; outside BH"
+ ],
+ "exploratory": true,
+ "exploratory_gates": {
+  "scm": {},
+  "real": {
+   "train_cv": "exploratory; outside BH",
+   "fresh_seed": "exploratory; outside BH",
+   "fresh_agent_recovery": "exploratory; outside BH",
+   "occam_B32": "exploratory; outside BH"
+  }
+ },
+ "statistics": "no new statistic: the ROC vertices of roc.json and the evaluator's matched_dfpr with its 95% percentile interval (summary.json)",
+ "not_shown": "The curves have no interval, and the dot plot's intervals are the evaluator's 95% percentile intervals, which enter no test. Subset gates are on their own edits. It does not show what a gated loop would have done.",
+ "encoding": "figure 3's ROC curves: greedy (dV) in the secondary ink, solid; the six gates scored on every accepted edit (post_freeze.EVERY_EDIT) in categorical slots 1-6, solid; the four gates of the shared loop sample (post_freeze.SAMPLED, on their own edits) in slots 1-4, dashed. The dot plot: one series (slot 1), a hollow dot for a gate scored on part of the stratum's edits (edit_set 'subset'). Claude's choice",
+ "thinning": "drawing only (Claude's choice): a ROC vertex is drawn unless it lies within 0.001 in both FPR and TPR of the last vertex drawn (about a quarter of a pixel at the panel size); the first and last vertices are always drawn. roc.json keeps every vertex, and every AUC is the evaluator's",
+ "panels": [
+  {
+   "side": "scm",
+   "stratum": "n=200"
+  },
+  {
+   "side": "scm",
+   "stratum": "n=2000"
+  },
+  {
+   "side": "scm",
+   "stratum": "n>=2000"
+  },
+  {
+   "side": "real",
+   "stratum": "n=200"
+  },
+  {
+   "side": "real",
+   "stratum": "n=2000"
+  }
+ ],
+ "gates": [
+  "greedy",
+  "effect_size_k1",
+  "split_validation",
+  "train_cv",
+  "fresh_seed",
+  "thresholdout",
+  "reuse_sign",
+  "bonferroni_mcnemar",
+  "llm_judge",
+  "fresh_agent_recovery",
+  "occam_B32"
+ ],
+ "evaluations": {
+  "scm": "m4-eval-scm-all-20261129",
+  "real": "m4-eval-real-all-20261129"
+ }
+}

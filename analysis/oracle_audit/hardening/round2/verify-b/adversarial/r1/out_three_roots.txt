@@ -1,0 +1,7 @@
+A=0.02 w=0.004 delta=1e-05: roots=[-0.005989, -0.005566, 0.032104] pair gap=4.23e-04; rows=81, all 3 roots in one kink cell: 58; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+A=0.02 w=0.004 delta=1e-04: roots=[-0.006474, -0.005133, 0.032014] pair gap=1.34e-03; rows=81, all 3 roots in one kink cell: 58; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+A=0.02 w=0.004 delta=1e-03: roots=[-0.00825, -0.003897, 0.031114] pair gap=4.35e-03; rows=81, all 3 roots in one kink cell: 57; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+A=0.05 w=0.01 delta=1e-05: roots=[-0.014774, -0.014105, 0.080275] pair gap=6.69e-04; rows=81, all 3 roots in one kink cell: 23; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+A=0.05 w=0.01 delta=1e-04: roots=[-0.015524, -0.013407, 0.080185] pair gap=2.12e-03; rows=81, all 3 roots in one kink cell: 22; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+A=0.05 w=0.01 delta=1e-03: roots=[-0.018113, -0.011348, 0.079285] pair gap=6.77e-03; rows=81, all 3 roots in one kink cell: 20; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 0; correct: 81
+# exit=0 wall=21s

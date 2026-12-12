@@ -1,0 +1,11 @@
+{
+ "comment": "Pass bars for the exploratory Sonnet 5.5 arm's pilot and its block's first session (plan step 8), fixed before any reply is read. Projected cost per K = 100 loop = mean recorded cost per attempt x min(150, 100 / (1 - f)) (D5, decisions 2026-10-20). $17.50: 286 + 12 x 17.50 = 496, under the $500 MVP cap (K6); the researcher was given $8-18 on 2026-11-30. Passing this bar does not mean option 1 completes under a $500 limit, which needs at most $14.40 a loop. Failures and cut replies: GLM-5.3's bars (m3-bars.json). 'logging': 'all'.",
+ "by_label": {
+  "sonnet-medium": {
+   "max_projected_cost_per_loop_usd": 17.5,
+   "max_failure_share": 0.25,
+   "max_cut_reply_share": 0.05
+  }
+ },
+ "logging": "all"
+}

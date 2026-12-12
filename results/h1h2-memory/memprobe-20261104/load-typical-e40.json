@@ -1,0 +1,51 @@
+[
+ {
+  "phase": "start",
+  "t_s": 0.02,
+  "private_mib": 10.9,
+  "peak_private_mib": 10.9,
+  "ws_mib": 17.4,
+  "peak_ws_mib": 17.4
+ },
+ {
+  "phase": "imports",
+  "t_s": 4.47,
+  "private_mib": 76.0,
+  "peak_private_mib": 84.6,
+  "ws_mib": 97.7,
+  "peak_ws_mib": 104.0
+ },
+ {
+  "phase": "load_run",
+  "t_s": 5.23,
+  "private_mib": 192.0,
+  "peak_private_mib": 194.2,
+  "ws_mib": 213.4,
+  "peak_ws_mib": 215.6,
+  "loops": 39,
+  "records": 5889,
+  "ledger_entries": 1350,
+  "proposals_jsonl_mib": 32.9,
+  "ledger_jsonl_mib": 1.2,
+  "per_run": {
+   "m2-f1-grid": {
+    "loops": 9,
+    "records": 1359,
+    "ledger": 1350
+   },
+   "m2-controls": {
+    "loops": 30,
+    "records": 4530,
+    "ledger": 0
+   }
+  }
+ },
+ {
+  "phase": "load_run+gc",
+  "t_s": 5.28,
+  "private_mib": 192.0,
+  "peak_private_mib": 194.2,
+  "ws_mib": 213.4,
+  "peak_ws_mib": 215.6
+ }
+]

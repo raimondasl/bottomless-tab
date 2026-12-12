@@ -1,0 +1,38 @@
+# Part 1 of 1 of run m2-c5-mixes, whose loops write to the archive drive through junctions
+# (results/decisions.md, 2026-11-09 (afternoon), item 1(c)): a contiguous slice of the registry's loops, in
+# the run's selection order, projected 3.4 GB by harness/runner.py projected_bytes (loops not yet
+# started), at most the plan's cap. Written by `uv run python -m analysis.disk_links plan` from committed
+# files only; the registry is harness/configs/disk-links/m2-c5-mixes.json.
+# On the 285H, with the drive attached, in this order, each step only after the one before printed its
+# "ok:" line (link refuses while any runner, loop or detached job is live on this machine):
+#   1. uv run python -m analysis.disk_links guard --dest <the drive's archive folder> --run m2-c5-mixes
+#   2. uv run python -m analysis.disk_links link --dest <the drive's archive folder> --run m2-c5-mixes --part 1
+#   3. uv run python -m analysis.disk_links guard --dest <the drive's archive folder> --run m2-c5-mixes --part 1
+#   4. the runner, with --config harness/configs/m2-c5-mixes.json --run-id m2-c5-mixes
+#      --only-file harness/configs/disk-links/m2-c5-mixes-part1.txt
+# Do not run parts of different control runs at once: step 3 counts the other live control runners'
+# projections against the drive's free space, but nothing pauses a run as the drive fills.
+main-pool-000-d0-n200-F1-D1-K100-c5-local
+main-pool-000-d0-n200-F1-D1-K100-c5-global
+main-pool-002-d0-n200-F1-D1-K100-c5-local
+main-pool-002-d0-n200-F1-D1-K100-c5-global
+main-pool-003-d0-n200-F1-D1-K100-c5-local
+main-pool-003-d0-n200-F1-D1-K100-c5-global
+main-pool-004-d0-n200-F1-D1-K100-c5-local
+main-pool-004-d0-n200-F1-D1-K100-c5-global
+main-pool-006-d0-n200-F1-D1-K100-c5-local
+main-pool-006-d0-n200-F1-D1-K100-c5-global
+main-pool-007-d0-n200-F1-D1-K100-c5-local
+main-pool-007-d0-n200-F1-D1-K100-c5-global
+main-pool-008-d0-n200-F1-D1-K100-c5-local
+main-pool-008-d0-n200-F1-D1-K100-c5-global
+main-pool-009-d0-n200-F1-D1-K100-c5-local
+main-pool-009-d0-n200-F1-D1-K100-c5-global
+main-pool-010-d0-n200-F1-D1-K100-c5-local
+main-pool-010-d0-n200-F1-D1-K100-c5-global
+main-pool-013-d0-n200-F1-D1-K100-c5-local
+main-pool-013-d0-n200-F1-D1-K100-c5-global
+main-pool-029-d0-n200-F1-D1-K100-c5-local
+main-pool-029-d0-n200-F1-D1-K100-c5-global
+main-pool-035-d0-n200-F1-D1-K100-c5-local
+main-pool-035-d0-n200-F1-D1-K100-c5-global

@@ -1,0 +1,24 @@
+A=0.02 w=0.004 delta=0.0001 mu=-0.100: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.764625216605 err=2.3e-11 warnings=0 | truth quad=0.764625205632 GL=0.764625205632 |quad-GL|=0.0e+00 | |dP|=1.10e-08
+   hardened with all 3 roots inserted: P0=0.764625205632 err=7.2e-11 |dP|=4.4e-16
+   checked_class_probs ACCEPTS: P0=0.764625216605 err_max=2.3e-11
+   pre-hardening oracle: P0=0.764625216605 err=2.3e-11 warnings=0 |dP|=1.10e-08
+   ref P0=0.764625205632 flags=[] rel_err=4.8e-14 |ref-truth|=3.4e-15
+A=0.02 w=0.004 delta=0.0001 mu=-0.050: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.751758319846 err=1.1e-11 warnings=0 | truth quad=0.751758308248 GL=0.751758308248 |quad-GL|=0.0e+00 | |dP|=1.16e-08
+   hardened with all 3 roots inserted: P0=0.751758308248 err=6.9e-11 |dP|=4.4e-16
+   checked_class_probs ACCEPTS: P0=0.751758319846 err_max=1.1e-11
+   pre-hardening oracle: P0=0.751758319846 err=1.1e-11 warnings=0 |dP|=1.16e-08
+   ref P0=0.751758308248 flags=[] rel_err=4.8e-14 |ref-truth|=3.8e-15
+A=0.02 w=0.004 delta=0.0001 mu=+0.050: roots=[-0.006474, -0.005133, 0.032014]
+   hardened P0=0.724901243787 err=1.9e-11 warnings=0 | truth quad=0.724901230947 GL=0.724901230947 |quad-GL|=1.1e-16 | |dP|=1.28e-08
+   hardened with all 3 roots inserted: P0=0.724901230947 err=6.1e-11 |dP|=0.0e+00
+   checked_class_probs ACCEPTS: P0=0.724901243787 err_max=1.9e-11
+   pre-hardening oracle: P0=0.724901243787 err=1.9e-11 warnings=0 |dP|=1.28e-08
+   ref P0=0.724901230947 flags=[] rel_err=5.8e-14 |ref-truth|=4.6e-15
+A=0.05 w=0.01 delta=0.0001 mu=+0.100: roots=[-0.015524, -0.013407, 0.080185]
+   hardened P0=0.708225666970 err=2.9e-12 warnings=0 | truth quad=0.708225645832 GL=0.708225645832 |quad-GL|=3.3e-16 | |dP|=2.11e-08
+   hardened with all 3 roots inserted: P0=0.708225645832 err=6.9e-11 |dP|=0.0e+00
+   checked_class_probs ACCEPTS: P0=0.708225666970 err_max=2.9e-12
+   pre-hardening oracle: P0=0.708225666970 err=2.9e-12 warnings=0 |dP|=2.11e-08
+   ref P0=0.708225645832 flags=[] rel_err=4.8e-14 |ref-truth|=3.3e-16

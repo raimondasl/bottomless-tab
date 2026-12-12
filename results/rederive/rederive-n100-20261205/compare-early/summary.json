@@ -1,0 +1,13 @@
+{
+ "tokens": 68,
+ "verdicts": {
+  "pass": 65,
+  "tolerance": 3
+ },
+ "by_group": {
+  "early": {
+   "pass": 65,
+   "tolerance": 3
+  }
+ }
+}

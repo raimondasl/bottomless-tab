@@ -1,0 +1,14 @@
+{
+ "config_sha256": "ecda1462c59e7e6ce5c04e6596ef7e10ae6cdeac287435148299e8376bf66647",
+ "loops": [
+  "pilot-pool-000-d0-n200-F1-D1-K100-glm",
+  "pilot-pool-000-d0-n2000-F1-D1-K100-glm",
+  "pilot-pool-003-d0-n200-F1-D1-K100-glm",
+  "pilot-pool-003-d0-n2000-F1-D1-K100-glm",
+  "pilot-pool-007-d0-n200-F1-D1-K100-glm",
+  "pilot-pool-007-d0-n2000-F1-D1-K100-glm"
+ ],
+ "evaluator": "sandbox",
+ "created_utc": "2026-10-15T11:40:43.946325+00:00",
+ "git_commit": "11bb40670cbe9f8f63125c467d10de16bfad135f"
+}

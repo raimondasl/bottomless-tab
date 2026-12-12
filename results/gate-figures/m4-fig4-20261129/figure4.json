@@ -1,0 +1,277 @@
+{
+ "format": "bottomless-gate-figure4-v1",
+ "run_id": "m4-fig4-20261129",
+ "role": "descriptive",
+ "statistic": "Kendall's tau-b per stratum between the SCM and the real matched_dfpr points of tau's six gates after B4's rounding, as post_freeze.tau computes it (post_freeze.kendall_tau_b), checked against g3.json; the ranks are for display (RANK_RULE)",
+ "gates": [
+  "effect_size_k1",
+  "split_validation",
+  "thresholdout",
+  "reuse_sign",
+  "bonferroni_mcnemar",
+  "llm_judge"
+ ],
+ "strata": {
+  "n=200": {
+   "tau_b": 0.7142857142857143,
+   "tau_b_g3": 0.7142857142857143,
+   "points": [
+    {
+     "gate": "effect_size_k1",
+     "scm": {
+      "point": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "real": {
+      "point": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "rank_scm": 4.0,
+     "rank_real": 5.0
+    },
+    {
+     "gate": "split_validation",
+     "scm": {
+      "point": -0.031433137986,
+      "ci95": [
+       -0.04933648068277021,
+       -0.011835649285052513
+      ]
+     },
+     "real": {
+      "point": -0.038560411311,
+      "ci95": [
+       -0.07338997756496352,
+       -0.012086919104991467
+      ]
+     },
+     "rank_scm": 3.0,
+     "rank_real": 4.0
+    },
+    {
+     "gate": "thresholdout",
+     "scm": {
+      "point": -0.041022908897,
+      "ci95": [
+       -0.07775836051812195,
+       -0.008405431485622677
+      ]
+     },
+     "real": {
+      "point": -0.101542416452,
+      "ci95": [
+       -0.17487469788354326,
+       -0.050713981244671844
+      ]
+     },
+     "rank_scm": 1.5,
+     "rank_real": 1.5
+    },
+    {
+     "gate": "reuse_sign",
+     "scm": {
+      "point": -0.041022908897,
+      "ci95": [
+       -0.06670024011262428,
+       -0.016426731209111745
+      ]
+     },
+     "real": {
+      "point": -0.101542416452,
+      "ci95": [
+       -0.1484472671780004,
+       -0.060318635838357365
+      ]
+     },
+     "rank_scm": 1.5,
+     "rank_real": 1.5
+    },
+    {
+     "gate": "bonferroni_mcnemar",
+     "scm": {
+      "point": 0.097538129871,
+      "ci95": [
+       0.06659606266533646,
+       0.13191507416389728
+      ]
+     },
+     "real": {
+      "point": 0.040536173338,
+      "ci95": [
+       0.007852746085068616,
+       0.08090929407780241
+      ]
+     },
+     "rank_scm": 6.0,
+     "rank_real": 6.0
+    },
+    {
+     "gate": "llm_judge",
+     "scm": {
+      "point": 0.020734167707,
+      "ci95": [
+       -0.010676777392983013,
+       0.05836592429358345
+      ]
+     },
+     "real": {
+      "point": -0.048414738646,
+      "ci95": [
+       -0.09260774427703707,
+       -0.004071323433021797
+      ]
+     },
+     "rank_scm": 5.0,
+     "rank_real": 3.0
+    }
+   ]
+  },
+  "n=2000": {
+   "tau_b": 0.6,
+   "tau_b_g3": 0.6,
+   "points": [
+    {
+     "gate": "effect_size_k1",
+     "scm": {
+      "point": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "real": {
+      "point": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "rank_scm": 2.0,
+     "rank_real": 4.0
+    },
+    {
+     "gate": "split_validation",
+     "scm": {
+      "point": -0.002373417722,
+      "ci95": [
+       -0.010382820680497739,
+       0.005587659179689735
+      ]
+     },
+     "real": {
+      "point": -0.008319467554,
+      "ci95": [
+       -0.02318169583071947,
+       0.004021638806276267
+      ]
+     },
+     "rank_scm": 1.0,
+     "rank_real": 2.0
+    },
+    {
+     "gate": "thresholdout",
+     "scm": {
+      "point": 0.056962025316,
+      "ci95": [
+       0.04131064226254203,
+       0.07568609607476896
+      ]
+     },
+     "real": {
+      "point": 0.011647254576,
+      "ci95": [
+       -0.009859987987460031,
+       0.0332159251019935
+      ]
+     },
+     "rank_scm": 5.0,
+     "rank_real": 5.0
+    },
+    {
+     "gate": "reuse_sign",
+     "scm": {
+      "point": 0.014240506329,
+      "ci95": [
+       -0.0012234476507534805,
+       0.03277522750976955
+      ]
+     },
+     "real": {
+      "point": -0.016638935108,
+      "ci95": [
+       -0.0429493305487705,
+       0.019609520454888573
+      ]
+     },
+     "rank_scm": 3.0,
+     "rank_real": 1.0
+    },
+    {
+     "gate": "bonferroni_mcnemar",
+     "scm": {
+      "point": 0.070140235811,
+      "ci95": [
+       0.05525457942511455,
+       0.08669990462068453
+      ]
+     },
+     "real": {
+      "point": 0.055113062928,
+      "ci95": [
+       0.03433363893600362,
+       0.07973480764277428
+      ]
+     },
+     "rank_scm": 6.0,
+     "rank_real": 6.0
+    },
+    {
+     "gate": "llm_judge",
+     "scm": {
+      "point": 0.035242725751,
+      "ci95": [
+       0.010574451641949298,
+       0.061608098801453244
+      ]
+     },
+     "real": {
+      "point": -0.008211622604,
+      "ci95": [
+       -0.04269128939967656,
+       0.023671298681913765
+      ]
+     },
+     "rank_scm": 4.0,
+     "rank_real": 3.0
+    }
+   ]
+  }
+ },
+ "tau_mean": 0.657142857143,
+ "tau_ci95": [
+  0.333333333333,
+  0.8
+ ],
+ "tau_ci90": [
+  0.4,
+  0.8
+ ],
+ "B": 20000,
+ "status": "not supported (bootstrap only)",
+ "rank_rule": "each side's rank of tau's six gates by matched_dfpr after B4's rounding (post_freeze.r12), 1 = the lowest (the best, as H3's 'lowest'), tied values sharing their average rank (scipy.stats.rankdata, method 'average'). Claude's choice, for display only",
+ "evaluations": {
+  "scm": "m4-eval-scm-all-20261129",
+  "real": "m4-eval-real-all-20261129"
+ },
+ "g3": {
+  "path": "results/g3/g3-confirmatory/g3.json",
+  "sha256": "a497b980081f057aed430179392829abdeffcd6e0317f893b5b6044b2d11c5e6",
+  "run_id": "g3-confirmatory"
+ }
+}

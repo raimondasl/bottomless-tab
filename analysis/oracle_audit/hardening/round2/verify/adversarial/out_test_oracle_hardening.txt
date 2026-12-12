@@ -1,0 +1,4 @@
+# Recovered from the round-2 adversarial verifier's session transcript; the script printed to the terminal only. Run on r2.
+# Command: uv run pytest -q tests/test_oracle_hardening.py -p no:cacheprovider 2>&1 | tail -3
+......................................................                   [100%]
+54 passed in 26.28s

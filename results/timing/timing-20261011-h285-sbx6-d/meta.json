@@ -1,0 +1,76 @@
+{
+ "experiment": "timing",
+ "run_id": "timing-20261011-h285-sbx6-d",
+ "milestone": "M0",
+ "seed_key": "public-test",
+ "host": "A-Zen",
+ "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+ "machine": "AMD64",
+ "python": "3.12.15",
+ "packages": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0"
+ },
+ "params": {
+  "rows": [
+   100000,
+   1000000
+  ],
+  "n_train": 3000,
+  "threads": 1,
+  "score_n_val": 2000,
+  "score_shadow_R": 30
+ },
+ "instances": {
+  "pool-000": {
+   "climb": "two_step",
+   "ref_name": "combo_quantile_poly2_C0.1",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65"
+  },
+  "pool-003": {
+   "climb": "one_step_poly2",
+   "ref_name": "combo_quantile_poly2_C0.1",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39"
+  },
+  "pool-007": {
+   "climb": "one_step_spline",
+   "ref_name": "spline_k8_C3.0",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a"
+  },
+  "pool-029": {
+   "climb": "one_step_boosting",
+   "ref_name": "combo_stack_hgb_spline_poly2",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135"
+  }
+ },
+ "summarised_utc": "2026-10-11T22:33:45.338360+00:00",
+ "n_units": 2,
+ "sessions": [
+  {
+   "session": "20261011T223004-5560",
+   "event": "start",
+   "utc": "2026-10-11T22:30:04.277003+00:00",
+   "git_commit": "3ce4ac628903f6ee652a4435fd914fa53766526d",
+   "git_dirty": false,
+   "cards": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "sandbox": true,
+   "workers": 6,
+   "repeats": 3,
+   "image": null,
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478"
+  },
+  {
+   "session": "20261011T223004-5560",
+   "event": "finish",
+   "utc": "2026-10-11T22:31:24.406031+00:00",
+   "exit_reason": "ok"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+s=1.0 q=1e+10 (bump width 1e-10) roots 0, 1; mu -5: P1=4.0701367365e-03 truth=4.0701377159e-03 |dP|=9.79e-10 err=4.6e-11 -> ok
+s=1.0 q=1e+10 (bump width 1e-10) shifted: roots -1, 0; mu -6: P1=4.0701368143e-03 truth=4.0701377159e-03 |dP|=9.02e-10 err=1.1e-05 -> flagged
+s=1.0 q=1e+10 (bump width 1e-10) roots 0, 3; mu -1: P1=5.5277910128e-04 truth=5.5277863692e-04 |dP|=4.64e-10 err=3.2e-11 -> ok
+s=1.0 q=1e+10 (bump width 1e-10) roots 0, 0.37; mu -14: P1=5.2281811125e-03 truth=5.2281808273e-03 |dP|=2.85e-10 err=8.1e-12 -> ok
+s=1.0 q=1e+10 (bump width 1e-10) roots 0, 1.7; mu -2.8: P1=2.0152393547e-03 truth=2.0152394181e-03 |dP|=6.34e-11 err=9.7e-11 -> ok
+s=1.0 q=1e+11 (bump width 1e-11) roots 0, 1; mu -5: P1=4.0701374798e-03 truth=4.0701377159e-03 |dP|=2.36e-10 err=4.8e-11 -> ok
+s=1.0 q=1e+11 (bump width 1e-11) shifted: roots -1, 0; mu -6: P1=4.0701376965e-03 truth=4.0701377159e-03 |dP|=1.94e-11 err=1.1e-04 -> flagged
+s=1.0 q=1e+11 (bump width 1e-11) roots 0, 3; mu -1: P1=5.5277864136e-04 truth=5.5277863692e-04 |dP|=4.44e-12 err=2.2e-11 -> ok
+s=1.0 q=1e+11 (bump width 1e-11) roots 0, 0.37; mu -14: P1=5.2281803627e-03 truth=5.2281808273e-03 |dP|=4.65e-10 err=3.7e-11 -> ok
+s=1.0 q=1e+11 (bump width 1e-11) roots 0, 1.7; mu -2.8: P1=2.0152301397e-03 truth=2.0152394181e-03 |dP|=9.28e-09 err=7.2e-11 -> ok
+s=1.0 q=1e+12 (bump width 1e-12) roots 0, 1; mu -5: P1=4.0701374838e-03 truth=4.0701377159e-03 |dP|=2.32e-10 err=1.1e-09 -> ok
+s=1.0 q=1e+12 (bump width 1e-12) shifted: roots -1, 0; mu -6: P1=4.0701372664e-03 truth=4.0701377159e-03 |dP|=4.49e-10 err=1.1e-03 -> flagged
+s=1.0 q=1e+12 (bump width 1e-12) roots 0, 3; mu -1: P1=5.5278806969e-04 truth=5.5277863692e-04 |dP|=9.43e-09 err=8.0e-10 -> ok
+s=1.0 q=1e+12 (bump width 1e-12) roots 0, 0.37; mu -14: P1=5.2281808156e-03 truth=5.2281808273e-03 |dP|=1.17e-11 err=1.4e-10 -> ok
+s=1.0 q=1e+12 (bump width 1e-12) roots 0, 1.7; mu -2.8: P1=2.0152481991e-03 truth=2.0152394181e-03 |dP|=8.78e-09 err=1.3e-08 -> flagged
+s=1.0 q=1e+13 (bump width 1e-13) roots 0, 1; mu -5: P1=4.0701155594e-03 truth=4.0701377159e-03 |dP|=2.22e-08 err=7.8e-09 -> SILENT
+s=1.0 q=1e+13 (bump width 1e-13) shifted: roots -1, 0; mu -6: P1=4.0701201990e-03 truth=4.0701377159e-03 |dP|=1.75e-08 err=1.1e-02 -> flagged
+s=1.0 q=1e+13 (bump width 1e-13) roots 0, 3; mu -1: P1=5.5282372800e-04 truth=5.5277863692e-04 |dP|=4.51e-08 err=3.2e-09 -> SILENT
+s=1.0 q=1e+13 (bump width 1e-13) roots 0, 0.37; mu -14: P1=5.2281907458e-03 truth=5.2281808273e-03 |dP|=9.92e-09 err=5.9e-09 -> ok
+s=1.0 q=1e+13 (bump width 1e-13) roots 0, 1.7; mu -2.8: P1=2.0152134678e-03 truth=2.0152394181e-03 |dP|=2.60e-08 err=2.9e-08 -> flagged
+s=1.0 q=1e+14 (bump width 1e-14) roots 0, 1; mu -5: P1=4.0695789092e-03 truth=4.0701377159e-03 |dP|=5.59e-07 err=1.3e-08 -> flagged
+s=1.0 q=1e+14 (bump width 1e-14) shifted: roots -1, 0; mu -6: P1=4.0706637755e-03 truth=4.0701377159e-03 |dP|=5.26e-07 err=1.1e-01 -> flagged
+s=1.0 q=1e+14 (bump width 1e-14) roots 0, 3; mu -1: P1=5.4182112189e-04 truth=5.5277863692e-04 |dP|=1.10e-05 err=inf -> flagged
+s=1.0 q=1e+14 (bump width 1e-14) roots 0, 0.37; mu -14: P1=5.2282181791e-03 truth=5.2281808273e-03 |dP|=3.74e-08 err=4.2e-08 -> flagged
+s=1.0 q=1e+14 (bump width 1e-14) roots 0, 1.7; mu -2.8: P1=2.0131286129e-03 truth=2.0152394181e-03 |dP|=2.11e-06 err=inf -> flagged
+s=0.001 q=1e+11 (bump width 1e-14) roots 0, 1; mu -5: P1=4.0705618865e-03 truth=4.0701377159e-03 |dP|=4.24e-07 err=7.1e-08 -> flagged
+s=0.001 q=1e+11 (bump width 1e-14) shifted: roots -1, 0; mu -6: P1=4.0695546043e-03 truth=4.0701377159e-03 |dP|=5.83e-07 err=1.1e-01 -> flagged
+s=0.001 q=1e+11 (bump width 1e-14) roots 0, 3; mu -1: P1=5.4954961525e-04 truth=5.5277863692e-04 |dP|=3.23e-06 err=inf -> flagged
+s=0.001 q=1e+11 (bump width 1e-14) roots 0, 0.37; mu -14: P1=5.2281575521e-03 truth=5.2281808273e-03 |dP|=2.33e-08 err=9.2e-08 -> flagged
+s=0.001 q=1e+11 (bump width 1e-14) roots 0, 1.7; mu -2.8: P1=1.9986693627e-03 truth=2.0152394181e-03 |dP|=1.66e-05 err=4.8e-15 -> SILENT
+s=0.001 q=1e+12 (bump width 1e-15) roots 0, 1; mu -5: P1=4.0915553622e-03 truth=4.0701377159e-03 |dP|=2.14e-05 err=inf -> flagged
+s=0.001 q=1e+12 (bump width 1e-15) shifted: roots -1, 0; mu -6: P1=3.9756832445e-03 truth=4.0701377159e-03 |dP|=9.45e-05 err=inf -> flagged
+s=0.001 q=1e+12 (bump width 1e-15) roots 0, 3; mu -1: P1=5.8815167405e-04 truth=5.5277863692e-04 |dP|=3.54e-05 err=inf -> flagged
+s=0.001 q=1e+12 (bump width 1e-15) roots 0, 0.37; mu -14: P1=5.2293103933e-03 truth=5.2281808273e-03 |dP|=1.13e-06 err=1.1e-07 -> flagged
+s=0.001 q=1e+12 (bump width 1e-15) roots 0, 1.7; mu -2.8: P1=1.8879763916e-03 truth=2.0152394181e-03 |dP|=1.27e-04 err=inf -> flagged
+rows=35 silent=3
+s=0.001 q=1e+11 roots (0.0, 1.7) mu=-2.8: P1=1.9986693627e-03 err=4.8e-15 | quad truth 2.0152394181e-03 GL truth 2.0152394181e-03 (|quad-GL| 1.0e-17) | |dP|=1.66e-05 | finer config: |dP|=1.66e-05 err=4.8e-15
+s=0.001 q=1e+11 roots (-1.7, 0.0) mu=-4.5: P1=2.0309734991e-03 err=inf | quad truth 2.0152394181e-03 GL truth 2.0152394181e-03 (|quad-GL| 1.0e-17) | |dP|=1.57e-05 | finer config: |dP|=1.19e-06 err=inf
+s=1.0 q=1e+13 roots (0.0, 1.0) mu=-5.0: P1=4.0701155594e-03 err=7.8e-09 | quad truth 4.0701377159e-03 GL truth 4.0701377159e-03 (|quad-GL| 2.5e-17) | |dP|=2.22e-08 | finer config: |dP|=2.50e-08 err=2.7e-09
+s=1.0 q=1e+13 roots (-1.0, 0.0) mu=-6.0: P1=4.0701201990e-03 err=1.1e-02 | quad truth 4.0701377159e-03 GL truth 4.0701377159e-03 (|quad-GL| 2.4e-17) | |dP|=1.75e-08 | finer config: |dP|=2.01e-09 err=1.1e-02
+s=1.0 q=1e+13 roots (0.0, 3.0) mu=-1.0: P1=5.5282372800e-04 err=3.2e-09 | quad truth 5.5277863692e-04 GL truth 5.5277863692e-04 (|quad-GL| 4.3e-19) | |dP|=4.51e-08 | finer config: |dP|=4.54e-08 err=2.6e-15
+s=1.0 q=1e+13 roots (-3.0, 0.0) mu=-4.0: P1=5.5275457843e-04 err=9.4e-02 | quad truth 5.5277863692e-04 GL truth 5.5277863692e-04 (|quad-GL| 5.4e-19) | |dP|=2.41e-08 | finer config: |dP|=4.54e-08 err=9.4e-02
+# exit=0 wall=4s

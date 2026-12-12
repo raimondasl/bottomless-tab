@@ -1,0 +1,54 @@
+# Recovered from the review verifier's session transcript; the script printed to the terminal only. Run in the scratch copy of 607a198.
+# Command: uv run --project <repo> --no-sync python revert_driver.py   (all 8 variants; now: uv run python $R/review/revert_driver.py)
+== A1_no_window_extension: exit 1
+        trunc = np.exp(info["log_tail"] - res["log_norm"])  # certified relative mass outside the scanned window
+    -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_far_mode_behind_a_valley_is_found[pool-029-20--20.0-100.0]
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed, 1 warning in 2.13s
+== A2_no_extension_no_trunc_in_err: exit 1
+        trunc = np.exp(info["log_tail"] - res["log_norm"])  # certified relative mass outside the scanned window
+    -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_far_mode_behind_a_valley_is_found[pool-029-20--20.0-100.0]
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed, 1 warning in 2.00s
+== B_no_resolution_rule: exit 1
+    E   assert np.float64(0.0010930489015781308) <= 1e-09
+    C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-hardening-verify\review\repo\tests\test_oracle_hardening.py:131: assert np.float64(0.0010930489015781308) <= 1e-09
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_narrow_peak_is_resolved_or_flagged[0.06-2048.0]
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed, 1 passed in 2.16s
+== C1_no_hidden_pair_bisection: exit 1
+    E   ValueError: operands could not be broadcast together with shapes (0,) (2,)
+    C:\Users\USER\bottomless\.venv\Lib\site-packages\numpy\_core\numeric.py:2443: ValueError: operands could not be broadcast together with shapes (0,) (2,)
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_close_kinks_are_found[0.001] - Va...
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed in 2.00s
+== C2_no_hidden_pair_no_node_check: exit 1
+    E   ValueError: operands could not be broadcast together with shapes (0,) (2,)
+    C:\Users\USER\bottomless\.venv\Lib\site-packages\numpy\_core\numeric.py:2443: ValueError: operands could not be broadcast together with shapes (0,) (2,)
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_close_kinks_are_found[0.001] - Va...
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed in 1.90s
+== D_no_node_check: exit 1
+         Emitted warnings: [].
+    C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-hardening-verify\review\repo\tests\test_oracle_hardening.py:175: Failed: DID NOT WARN. No warnings of type (<class 'RuntimeWarning'>,) were emitted.
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_missed_kink_is_flagged - Failed: ...
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed in 1.97s
+== E_old_offset: exit 0
+    .                                                                        [100%]
+    1 passed in 2.10s
+== F_strict_ignored: exit 1
+        warnings.warn(msg, RuntimeWarning)
+    -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+    =========================== short test summary info ===========================
+    FAILED tests/test_oracle_hardening.py::test_error_budget_is_enforced - Failed...
+    !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+    1 failed, 1 warning in 5.20s

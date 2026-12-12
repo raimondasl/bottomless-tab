@@ -1,0 +1,416 @@
+{
+ "experiment": "g1-budget",
+ "run_id": "g1-budget-20261014",
+ "git_commit": "faa76fe48a2247fbc5dc2b56c71f1cdde212430f",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_version": null,
+ "inputs": {
+  "results/loops/pilot-luna-20261010/loops.jsonl": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+  "results/diag/diag-20261007/proposers.csv": "3f1fd0f934e584427c15f4a406764db156d1284c3b978344ec9fccef1bbbd77d",
+  "results/costs.csv": "7e0d0e5604723b1a0273ebebd8ca95050a0522198cb6b4d4126920ce9a0e1221"
+ },
+ "raw_root": "C:/Users/USER/bottomless/results/raw/loops",
+ "spend": {
+  "costs_csv_usd": 9.2039773755,
+  "costs_csv_M1_usd": 9.1963573635,
+  "unbatched_usd": 0.0,
+  "unbatched_M1_usd": 0.0
+ },
+ "measured": {
+  "pooled": {
+   "loops": 32,
+   "list_mean": 0.131416380390625,
+   "list_min": 0.040049217500000005,
+   "list_max": 0.22969717750000002,
+   "list_ci95": [
+    0.11886055078125,
+    0.143581290703125
+   ],
+   "billed_mean": 0.131416380390625,
+   "attempts_mean": 126.03125
+  },
+  "by_n": {
+   "200": {
+    "loops": 8,
+    "list_mean": 0.12409402,
+    "list_min": 0.040049217500000005,
+    "list_max": 0.17304402500000002,
+    "list_ci95": [
+     0.0909766021875,
+     0.1525945525
+    ],
+    "billed_mean": 0.12409402,
+    "attempts_mean": 125.125
+   },
+   "2000": {
+    "loops": 16,
+    "list_mean": 0.12993303109375,
+    "list_min": 0.07769759000000001,
+    "list_max": 0.22969717750000002,
+    "list_ci95": [
+     0.11445074984375,
+     0.14752963984375
+    ],
+    "billed_mean": 0.12993303109375,
+    "attempts_mean": 126.1875
+   },
+   "20000": {
+    "loops": 8,
+    "list_mean": 0.14170543937500002,
+    "list_min": 0.10738083999999999,
+    "list_max": 0.174890275,
+    "list_ci95": [
+     0.12661992875,
+     0.1555636753125
+    ],
+    "billed_mean": 0.14170543937500002,
+    "attempts_mean": 126.625
+   }
+  }
+ },
+ "pilot_loops_not_done": [],
+ "phases": {
+  "plan_compute": {
+   "M0": {
+    "items": [
+     [
+      "API smoke calls; local CPU",
+      0.0,
+      10.0,
+      0.0,
+      10.0
+     ]
+    ],
+    "list": [
+     0.0,
+     10.0
+    ],
+    "billed": [
+     0.0,
+     10.0
+    ],
+    "cap": 15.0
+   },
+   "M1": {
+    "items": [
+     [
+      "recorded M1 spend (costs.csv and unbatched ledgers)",
+      9.1963573635,
+      9.1963573635,
+      9.1963573635,
+      9.1963573635
+     ],
+     [
+      "pilot loops not finished yet: 0 of 32, v8s (measured)",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      "second-proposer smoke test, 6 GLM-5.3 loops (PLAN \u00a712), v7s (diagnostic)",
+      17.52686142857143,
+      17.52686142857143,
+      10.954288392798855,
+      10.954288392798855
+     ],
+     [
+      "frontier pilot, 2 gpt-6.1-sol loops (PLAN \u00a76.5), v4s (diagnostic)",
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003
+     ]
+    ],
+    "list": [
+     30.49306004207143,
+     30.49306004207143
+    ],
+    "billed": [
+     23.920487006298856,
+     23.920487006298856
+    ],
+    "cap": 50.0
+   },
+   "M2": {
+    "items": [
+     [
+      "main grid: 712 loop-equivalents (PLAN \u00a713), v8s (measured)",
+      93.568462838125,
+      93.568462838125,
+      93.568462838125,
+      93.568462838125
+     ],
+     [
+      "Occam, LLM judge and tagger on accepted edits",
+      25.0,
+      55.0,
+      25.0,
+      55.0
+     ],
+     [
+      "compute",
+      0.0,
+      60.0,
+      0.0,
+      60.0
+     ]
+    ],
+    "list": [
+     118.568462838125,
+     208.56846283812501
+    ],
+    "billed": [
+     118.568462838125,
+     208.56846283812501
+    ],
+    "cap": 320.0
+   },
+   "M3": {
+    "items": [
+     [
+      "online confirmation and Bottomless-real: 480 loops (PLAN \u00a713), v8s (measured)",
+      63.0798625875,
+      63.0798625875,
+      63.0798625875,
+      63.0798625875
+     ],
+     [
+      "second-proposer subset: 60 loops (PLAN \u00a713), v7s (diagnostic)",
+      175.26861428571428,
+      175.26861428571428,
+      109.54288392798856,
+      109.54288392798856
+     ],
+     [
+      "strategy-level Occam",
+      5.0,
+      15.0,
+      5.0,
+      15.0
+     ],
+     [
+      "compute",
+      0.0,
+      40.0,
+      0.0,
+      40.0
+     ]
+    ],
+    "list": [
+     243.34847687321428,
+     293.3484768732143
+    ],
+    "billed": [
+     177.62274651548856,
+     227.62274651548856
+    ],
+    "cap": 250.0
+   },
+   "M4": {
+    "items": [
+     [
+      "best-of-N demo",
+      10.0,
+      30.0,
+      10.0,
+      30.0
+     ]
+    ],
+    "list": [
+     10.0,
+     30.0
+    ],
+    "billed": [
+     10.0,
+     30.0
+    ],
+    "cap": 40.0
+   },
+   "MVP": {
+    "list": [
+     402.4099997534107,
+     572.4099997534107
+    ],
+    "billed": [
+     330.1116963599124,
+     500.11169635991246
+    ],
+    "cap": 500.0
+   }
+  },
+  "compute_zero": {
+   "M0": {
+    "items": [
+     [
+      "API smoke calls; local CPU",
+      0.0,
+      10.0,
+      0.0,
+      10.0
+     ]
+    ],
+    "list": [
+     0.0,
+     10.0
+    ],
+    "billed": [
+     0.0,
+     10.0
+    ],
+    "cap": 15.0
+   },
+   "M1": {
+    "items": [
+     [
+      "recorded M1 spend (costs.csv and unbatched ledgers)",
+      9.1963573635,
+      9.1963573635,
+      9.1963573635,
+      9.1963573635
+     ],
+     [
+      "pilot loops not finished yet: 0 of 32, v8s (measured)",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      "second-proposer smoke test, 6 GLM-5.3 loops (PLAN \u00a712), v7s (diagnostic)",
+      17.52686142857143,
+      17.52686142857143,
+      10.954288392798855,
+      10.954288392798855
+     ],
+     [
+      "frontier pilot, 2 gpt-6.1-sol loops (PLAN \u00a76.5), v4s (diagnostic)",
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003,
+      3.7698412500000003
+     ]
+    ],
+    "list": [
+     30.49306004207143,
+     30.49306004207143
+    ],
+    "billed": [
+     23.920487006298856,
+     23.920487006298856
+    ],
+    "cap": 50.0
+   },
+   "M2": {
+    "items": [
+     [
+      "main grid: 712 loop-equivalents (PLAN \u00a713), v8s (measured)",
+      93.568462838125,
+      93.568462838125,
+      93.568462838125,
+      93.568462838125
+     ],
+     [
+      "Occam, LLM judge and tagger on accepted edits",
+      25.0,
+      55.0,
+      25.0,
+      55.0
+     ],
+     [
+      "compute",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "list": [
+     118.568462838125,
+     148.56846283812501
+    ],
+    "billed": [
+     118.568462838125,
+     148.56846283812501
+    ],
+    "cap": 320.0
+   },
+   "M3": {
+    "items": [
+     [
+      "online confirmation and Bottomless-real: 480 loops (PLAN \u00a713), v8s (measured)",
+      63.0798625875,
+      63.0798625875,
+      63.0798625875,
+      63.0798625875
+     ],
+     [
+      "second-proposer subset: 60 loops (PLAN \u00a713), v7s (diagnostic)",
+      175.26861428571428,
+      175.26861428571428,
+      109.54288392798856,
+      109.54288392798856
+     ],
+     [
+      "strategy-level Occam",
+      5.0,
+      15.0,
+      5.0,
+      15.0
+     ],
+     [
+      "compute",
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "list": [
+     243.34847687321428,
+     253.34847687321428
+    ],
+    "billed": [
+     177.62274651548856,
+     187.62274651548856
+    ],
+    "cap": 250.0
+   },
+   "M4": {
+    "items": [
+     [
+      "best-of-N demo",
+      10.0,
+      30.0,
+      10.0,
+      30.0
+     ]
+    ],
+    "list": [
+     10.0,
+     30.0
+    ],
+    "billed": [
+     10.0,
+     30.0
+    ],
+    "cap": 40.0
+   },
+   "MVP": {
+    "list": [
+     402.4099997534107,
+     472.4099997534107
+    ],
+    "billed": [
+     330.1116963599124,
+     400.11169635991246
+    ],
+    "cap": 500.0
+   }
+  }
+ },
+ "started_utc": "2026-10-14T19:37:01.292190+00:00",
+ "finished_utc": "2026-10-14T19:37:03.003520+00:00",
+ "exit_reason": "completed"
+}

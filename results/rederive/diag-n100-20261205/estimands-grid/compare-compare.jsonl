@@ -1,0 +1,129 @@
+{"id": "C15.e2_n200", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+2.77", "second_printed": "+2.77", "original": 2.772196850432332, "second": 2.7721968504323344, "note": null}
+{"id": "C15.e2_n2000", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+9.17", "second_printed": "+9.17", "original": 9.174264465232728, "second": 9.174264465232723, "note": null}
+{"id": "C15.e2_n20000", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+28.85", "second_printed": "+28.85", "original": 28.847533660666127, "second": 28.847533660666112, "note": null}
+{"id": "C15.e2_n20000_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+34.75", "second_printed": "+34.75", "original": 34.75119253056005, "second": 34.75119253056004, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E2_SU; seed scheme reproduced"}
+{"id": "C15.e2_n20000_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+23.06", "second_printed": "+23.06", "original": 23.057453308215234, "second": 23.05745330821524, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E2_SU; seed scheme reproduced"}
+{"id": "C15.e2_n2000_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+10.94", "second_printed": "+10.94", "original": 10.936926878497356, "second": 10.93692687849736, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU; seed scheme reproduced"}
+{"id": "C15.e2_n2000_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+7.30", "second_printed": "+7.30", "original": 7.304459824145286, "second": 7.304459824145288, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E2_SU; seed scheme reproduced"}
+{"id": "C15.e2_n200_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+3.35", "second_printed": "+3.35", "original": 3.3465236269453067, "second": 3.346523626945307, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU; seed scheme reproduced"}
+{"id": "C15.e2_n200_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+2.20", "second_printed": "+2.20", "original": 2.2047536650381194, "second": 2.2047536650381194, "note": "seed string 20261016/inference/mean/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E2_SU; seed scheme reproduced"}
+{"id": "C16.e3_n200", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.960", "second_printed": "+0.960", "original": 0.9602738181874853, "second": 0.9602738181874858, "note": "own loop count 120; zero_denominator 0"}
+{"id": "C16.e3_n2000", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.005", "second_printed": "+1.005", "original": 1.0054559922607094, "second": 1.0054559922607091, "note": "own loop count 120; zero_denominator 0"}
+{"id": "C16.e3_n20000", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.000", "second_printed": "+1.000", "original": 1.0002018630317102, "second": 1.0002018630317093, "note": "own loop count 120; zero_denominator 0"}
+{"id": "C16.e3_n20000_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.047", "second_printed": "+1.047", "original": 1.0469801343111842, "second": 1.0469801343111844, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C16.e3_n20000_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.943", "second_printed": "+0.943", "original": 0.9429455524270393, "second": 0.9429455524270391, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n20000/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C16.e3_n2000_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.056", "second_printed": "+1.056", "original": 1.055658905103641, "second": 1.0556589051036411, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C16.e3_n2000_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.956", "second_printed": "+0.956", "original": 0.9561657428863947, "second": 0.956165742886395, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n2000/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C16.e3_n200_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.007", "second_printed": "+1.007", "original": 1.007122616785993, "second": 1.0071226167859928, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C16.e3_n200_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.917", "second_printed": "+0.917", "original": 0.9173110917844053, "second": 0.9173110917844052, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C23.eb_tl_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "1"}
+{"id": "C23.eb_tl_n2000", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "1"}
+{"id": "C25.e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.76"}
+{"id": "C25.e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.23"}
+{"id": "C25.e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.30"}
+{"id": "C25.instances", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "4"}
+{"id": "C25.loops", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "8"}
+{"id": "C25.trunc_loops", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "1"}
+{"id": "C31.c2", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.03"}
+{"id": "C31.c2_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.05"}
+{"id": "C31.c2_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.01"}
+{"id": "C31.c3r", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.56"}
+{"id": "C31.c3r_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.91"}
+{"id": "C31.c3r_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.25"}
+{"id": "C31.c3t", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.66"}
+{"id": "C31.c3t_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.03"}
+{"id": "C31.c3t_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.32"}
+{"id": "C31.c5", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.34"}
+{"id": "C31.c5_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+3.06"}
+{"id": "C31.c5_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+1.68"}
+{"id": "C32.c2", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.671"}
+{"id": "C32.c2_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.732"}
+{"id": "C32.c2_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.612"}
+{"id": "C32.c3r", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.338"}
+{"id": "C32.c3r_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.379"}
+{"id": "C32.c3r_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.300"}
+{"id": "C32.c3t", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.406"}
+{"id": "C32.c3t_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.438"}
+{"id": "C32.c3t_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.374"}
+{"id": "C32.c5", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.562"}
+{"id": "C32.c5_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.599"}
+{"id": "C32.c5_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.526"}
+{"id": "C59.e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.03"}
+{"id": "C59.e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.20"}
+{"id": "C59.e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "−0.15"}
+{"id": "C59.e2", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.79"}
+{"id": "C59.e2_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+3.41"}
+{"id": "C59.e2_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.19"}
+{"id": "C59.e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.715"}
+{"id": "C59.e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.748"}
+{"id": "C59.e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.679"}
+{"id": "C60.e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.32"}
+{"id": "C60.e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.49"}
+{"id": "C60.e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.17"}
+{"id": "C60.e2", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.84"}
+{"id": "C60.e2_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+3.46"}
+{"id": "C60.e2_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+2.26"}
+{"id": "C60.e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.552"}
+{"id": "C60.e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.608"}
+{"id": "C60.e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.493"}
+{"id": "C63.cv_e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.17"}
+{"id": "C63.cv_e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.42"}
+{"id": "C63.cv_e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "−0.05"}
+{"id": "C63.cv_e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.365"}
+{"id": "C63.cv_e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.442"}
+{"id": "C63.cv_e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.263"}
+{"id": "C63.fs_e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.32"}
+{"id": "C63.fs_e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.55"}
+{"id": "C63.fs_e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.08"}
+{"id": "C63.fs_e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.631"}
+{"id": "C63.fs_e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.694"}
+{"id": "C63.fs_e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "0.565"}
+{"id": "C63.fs_loops", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "60"}
+{"id": "C70.e1_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.57"}
+{"id": "C70.e1_n2000", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.42"}
+{"id": "C70.e1_n2000_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.79"}
+{"id": "C70.e1_n2000_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.09"}
+{"id": "C70.e1_n200_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+1.05"}
+{"id": "C70.e1_n200_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.22"}
+{"id": "C70.e2_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+1.89"}
+{"id": "C70.e2_n2000", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+6.24"}
+{"id": "C70.e2_n2000_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+8.41"}
+{"id": "C70.e2_n2000_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+4.10"}
+{"id": "C70.e2_n200_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+2.58"}
+{"id": "C70.e2_n200_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+1.24"}
+{"id": "C70.e4_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.807"}
+{"id": "C70.e4_n2000", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.770"}
+{"id": "C70.e4_n2000_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.815"}
+{"id": "C70.e4_n2000_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.703"}
+{"id": "C70.e4_n200_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.844"}
+{"id": "C70.e4_n200_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.750"}
+{"id": "C75.fs_e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.46"}
+{"id": "C75.fs_e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.87"}
+{"id": "C75.fs_e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.12"}
+{"id": "C75.fs_e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.638"}
+{"id": "C75.fs_e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.703"}
+{"id": "C75.fs_e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.569"}
+{"id": "C75.tcv_e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.26"}
+{"id": "C75.tcv_e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "+0.68"}
+{"id": "C75.tcv_e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "−0.06"}
+{"id": "C75.tcv_e4", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.293"}
+{"id": "C75.tcv_e4_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.361"}
+{"id": "C75.tcv_e4_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "call real not run (not requested)", "printed": "0.215"}
+{"id": "C76.e1", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.33"}
+{"id": "C76.e1_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.58"}
+{"id": "C76.e1_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.07"}
+{"id": "C76.instances", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "4"}
+{"id": "C76.loops", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "40"}
+{"id": "C77.e1_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.48"}
+{"id": "C77.e1_n2000", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "0.00"}
+{"id": "C77.e1_n2000_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.27"}
+{"id": "C77.e1_n2000_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "−0.25"}
+{"id": "C77.e1_n200_hi", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.83"}
+{"id": "C77.e1_n200_lo", "group": "estimands", "class": "B", "verdict": "not computed", "reason": "row has no loops", "printed": "+0.13"}
+{"id": "C77.loops_n200", "group": "estimands", "class": "E", "verdict": "not computed", "reason": "row has no loops", "printed": "30"}
+{"id": "C87.e3_host", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.960", "second_printed": "+0.960", "original": 0.9602738181874853, "second": 0.9602738181874858, "note": "own loop count 120; zero_denominator 0"}
+{"id": "C87.e3_host_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.007", "second_printed": "+1.007", "original": 1.007122616785993, "second": 1.0071226167859928, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C87.e3_host_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.917", "second_printed": "+0.917", "original": 0.9173110917844053, "second": 0.9173110917844052, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_host; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C87.e3_sandbox", "group": "estimands", "class": "E", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.960", "second_printed": "+0.960", "original": 0.960275569193818, "second": 0.960275569193819, "note": "own loop count 120; zero_denominator 0"}
+{"id": "C87.e3_sandbox_hi", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+1.006", "second_printed": "+1.006", "original": 1.0064495769744304, "second": 1.0064495769744306, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}
+{"id": "C87.e3_sandbox_lo", "group": "estimands", "class": "B", "verdict": "pass", "rule": "printed", "tolerance": 0.0, "printed": "+0.917", "second_printed": "+0.917", "original": 0.9168745555414042, "second": 0.9168745555414045, "note": "seed string 20261016/inference/ratio/m4-estimands/F1/D1/K100/luna-flex/n200/K100/E3_sandbox; seed scheme reproduced; own loop count 120; zero_denominator 0; undefined replicates 0"}

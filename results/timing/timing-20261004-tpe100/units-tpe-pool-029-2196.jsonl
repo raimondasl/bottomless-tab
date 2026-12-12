@@ -1,0 +1,1 @@
+{"unit": "tpe|pool-029|lightgbm", "finished_utc": "2026-10-04T13:01:05.755184+00:00", "records": [{"instance": "pool-029", "climb": "one_step_boosting", "model": "tpe:lightgbm", "step": "tpe_trial_20000", "seconds": 2.458175343000039, "all_seconds": [2.4582], "n_trials": 100, "total_seconds": 245.8175343000039}]}

@@ -1,0 +1,8 @@
+A=0.02 w=0.004 delta=1e-05: roots=[-0.005989, -0.005566, 0.032104] pair gap=4.23e-04; rows=81, all 3 roots in one kink cell: 58; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 37; correct: 81
+A=0.02 w=0.004 delta=1e-04: roots=[-0.006474, -0.005133, 0.032014] pair gap=1.34e-03; rows=81, all 3 roots in one kink cell: 58; SILENT (|dP|>1e-9, >err, no warning): 3; flagged/warned: 55; correct: 78
+   worst silent: {'mu': np.float64(0.05), 'P0': np.float64(0.724901243787), 'truth': np.float64(0.724901230947), 'err': np.float64(1.9e-11), 'found': [0.032013998549392325], 'roots': [-0.006474455866618348, -0.00513310334980296, 0.03201399854939233], 'onecell': True} |dP|=1.28e-08
+A=0.02 w=0.004 delta=1e-03: roots=[-0.00825, -0.003897, 0.031114] pair gap=4.35e-03; rows=81, all 3 roots in one kink cell: 57; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 57; correct: 81
+A=0.05 w=0.01 delta=1e-05: roots=[-0.014774, -0.014105, 0.080275] pair gap=6.69e-04; rows=81, all 3 roots in one kink cell: 23; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 14; correct: 81
+A=0.05 w=0.01 delta=1e-04: roots=[-0.015524, -0.013407, 0.080185] pair gap=2.12e-03; rows=81, all 3 roots in one kink cell: 22; SILENT (|dP|>1e-9, >err, no warning): 1; flagged/warned: 21; correct: 80
+   worst silent: {'mu': np.float64(0.1), 'P0': np.float64(0.70822566697), 'truth': np.float64(0.708225645832), 'err': np.float64(3e-12), 'found': [0.08018501123911906], 'roots': [-0.015524144963721256, -0.013406955002885558, 0.08018501123911906], 'onecell': True} |dP|=2.11e-08
+A=0.05 w=0.01 delta=1e-03: roots=[-0.018113, -0.011348, 0.079285] pair gap=6.77e-03; rows=81, all 3 roots in one kink cell: 20; SILENT (|dP|>1e-9, >err, no warning): 0; flagged/warned: 20; correct: 81

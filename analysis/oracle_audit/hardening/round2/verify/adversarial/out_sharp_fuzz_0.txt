@@ -1,0 +1,1 @@
+seed 19: {'cards': 20, 'rows': 320, 'checked': 307, 'silent': 0, 'flagged': 2, 'no_truth': 11, 'under': 0} 398s

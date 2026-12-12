@@ -1,0 +1,36 @@
+# Recovered from the round 2-b invariance verifier's session transcript; the script printed to the terminal only. Run on r3.
+# Command: uv run python $V/prof.py pool-008 2>&1 | grep -v "^ *Ordered\|^ *List reduced"
+===== r1
+         13871 function calls in 1.006 seconds
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      200    0.334    0.002    0.334    0.002 C:\Users\USER\bottomless\bottomless\components.py:51(logpdf)
+       40    0.205    0.005    0.613    0.015 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:600(_fine)
+       80    0.123    0.002    0.598    0.007 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:208(__call__)
+       80    0.072    0.001    0.072    0.001 C:\Users\USER\bottomless\bottomless\components.py:194(raw_varying)
+       80    0.068    0.001    0.141    0.002 C:\Users\USER\bottomless\bottomless\components.py:227(varying)
+      566    0.035    0.000    0.035    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       80    0.034    0.000    0.635    0.008 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:394(_eval)
+       40    0.029    0.001    0.313    0.008 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:388(_scan)
+       40    0.028    0.001    0.993    0.025 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:350(_solve)
+       40    0.014    0.000    0.350    0.009 C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify-b\invariance\oracle_r1.py:451(_locate)
+       80    0.014    0.000    0.014    0.000 {method 'argsort' of 'numpy.ndarray' objects}
+       80    0.005    0.000    0.005    0.000 {method 'argmax' of 'numpy.ndarray' objects}
+      120    0.005    0.000    0.009    0.000 C:\Users\USER\bottomless\.venv\Lib\site-packages\numpy\lib\_shape_base_impl.py:60(take_along_axis)
+       80    0.004    0.000    0.004    0.000 {method 'cumsum' of 'numpy.ndarray' objects}
+===== r3
+         22338 function calls in 1.122 seconds
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      400    0.339    0.001    0.339    0.001 C:\Users\USER\bottomless\bottomless\components.py:51(logpdf)
+       40    0.238    0.006    0.701    0.018 C:\Users\USER\bottomless\bottomless\oracle.py:1022(_fine)
+       80    0.125    0.002    0.605    0.008 C:\Users\USER\bottomless\bottomless\oracle.py:340(__call__)
+      160    0.076    0.000    0.076    0.000 C:\Users\USER\bottomless\bottomless\components.py:194(raw_varying)
+      160    0.069    0.000    0.145    0.001 C:\Users\USER\bottomless\bottomless\components.py:227(varying)
+      805    0.056    0.000    0.056    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       40    0.036    0.001    1.110    0.028 C:\Users\USER\bottomless\bottomless\oracle.py:567(_solve)
+      120    0.034    0.000    0.034    0.000 {method 'cumsum' of 'numpy.ndarray' objects}
+       80    0.032    0.000    0.643    0.008 C:\Users\USER\bottomless\bottomless\oracle.py:641(_eval)
+       40    0.029    0.001    0.318    0.008 C:\Users\USER\bottomless\bottomless\oracle.py:635(_scan)
+       40    0.015    0.000    0.356    0.009 C:\Users\USER\bottomless\bottomless\oracle.py:750(_locate)
+       80    0.015    0.000    0.015    0.000 {method 'argsort' of 'numpy.ndarray' objects}
+       80    0.005    0.000    0.005    0.000 {method 'argmax' of 'numpy.ndarray' objects}
+      160    0.005    0.000    0.008    0.000 C:\Users\USER\bottomless\.venv\Lib\site-packages\numpy\lib\_shape_base_impl.py:60(take_along_axis)

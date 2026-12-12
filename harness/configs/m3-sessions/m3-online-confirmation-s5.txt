@@ -1,0 +1,53 @@
+# Session list 5 of 5 of run m3-online-confirmation (the M3 runbook, docs/m3-runbook.md, section 4): loops
+# 193-240 of harness/configs/m3-online-confirmation.json in its own order, start projection 88.0 GB by
+# harness/runner.py projected_bytes (loops not yet started), at most 90 GB. Written by
+# `uv run python -m analysis.m3_sessions write` from committed files only. Before the session,
+# `runner budget` must say this list fits the spend guard.
+main-pool-029-d8-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-029-d8-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-029-d8-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-029-d8-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-029-d9-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-029-d9-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-029-d9-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-029-d9-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d0-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d0-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d0-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d0-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d1-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d1-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d1-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d1-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d2-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d2-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d2-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d2-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d3-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d3-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d3-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d3-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d4-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d4-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d4-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d4-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d5-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d5-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d5-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d5-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d6-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d6-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d6-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d6-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d7-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d7-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d7-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d7-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d8-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d8-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d8-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d8-n2000-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d9-n200-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d9-n200-F1-train-cv-D1-K100-luna-flex
+main-pool-035-d9-n2000-F1-fresh-seed-D1-K100-luna-flex
+main-pool-035-d9-n2000-F1-train-cv-D1-K100-luna-flex

@@ -1,0 +1,7 @@
+# Session list 20 of 29 of run m4-sonnet-opt2-20261130 (harness/configs/m4-sonnet-opt2.json; option 2, the
+# researcher's spend answer of 2026-11-30, 21:20 UTC): loops 39-40 of the block's 58, in its fixed order, which
+# Claude chose before any block outcome. Stage B (sessions p12-p29, 36 loops): it starts only after the pause at
+# stage A's end and the researcher's answer. Run with --only-file; before the session, `runner budget` must say this
+# list fits the spend guard.
+main-pool-029-d3-n200-F1-D1-K100-sonnet-medium
+main-pool-035-d3-n200-F1-D1-K100-sonnet-medium

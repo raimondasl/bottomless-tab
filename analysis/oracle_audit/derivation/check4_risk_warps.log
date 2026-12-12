@@ -1,0 +1,46 @@
+{
+ "K2_log_loss_max_abs_identity_gap": 0.0,
+ "K2_error_max_abs_identity_gap": 2.220446049250313e-16,
+ "K2_brier_max_abs_identity_gap": 4.440892098500626e-16,
+ "K2_tie_label_full_ties": [
+  0
+ ],
+ "K2_logloss_finite_with_zeros": true,
+ "K3_log_loss_max_abs_identity_gap": 0.0,
+ "K3_error_max_abs_identity_gap": 3.3306690738754696e-16,
+ "K3_brier_max_abs_identity_gap": 6.661338147750939e-16,
+ "K3_tie_label_full_ties": [
+  0
+ ],
+ "K3_tie_label_partial": [
+  0
+ ],
+ "K3_logloss_finite_with_zeros": true,
+ "warp_roundtrip_max_abs_on_[-12,12]": {
+  "exp_0.3": 8.881784197001252e-16,
+  "exp_1.6": 1.7763568394002505e-15,
+  "sinh_0.5": 8.881784197001252e-16,
+  "sinh_1.4": 1.7763568394002505e-15,
+  "affine_-2.7": 1.7763568394002505e-15
+ },
+ "exp_inverse_at_0_-1_inf": [
+  "-inf",
+  "nan",
+  "inf"
+ ],
+ "exp_forward_overflow_z": 443.61419555836494,
+ "sinh_inverse_at_1e300": 494.1465337967106,
+ "oracle_on_bad_exp_inputs": {
+  "0.0": "ValueError: non-finite feature values (after inverting the warps)",
+  "-1.0": "ValueError: non-finite feature values (after inverting the warps)",
+  "inf": "ValueError: non-finite feature values (after inverting the warps)",
+  "nan": "ValueError: non-finite feature values (after inverting the warps)"
+ },
+ "oracle_on_x=1e-300": {
+  "P": [
+   0.0,
+   1.0
+  ],
+  "err": 0.0
+ }
+}

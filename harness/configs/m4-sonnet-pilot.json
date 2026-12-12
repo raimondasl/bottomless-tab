@@ -1,0 +1,79 @@
+{
+ "comment": "The exploratory Claude Sonnet 5.5 proposer arm's 2-loop pilot (the researcher's answers of 2026-11-30 on the approval page, items n1130-1 to n1130-6; results/decisions.md, 2026-11-30). Exploratory, not part of the pre-registered analysis, outside Holm and BH: declared by that decisions entry under the current PREREG, with no PREREG amendment (n1130-4), and outside every confirmatory reading and gate evaluation. Run id 'm4-sonnet-pilot-20261130', experiment 'm4-sonnet'. claude-sonnet-5-5 on Anthropic's Messages API (ANTHROPIC_API_KEY, allowed for this arm, n1130-5) at reasoning effort medium (n1130-2), label 'sonnet-medium', max_tokens 16,000, the default tier, no temperature sent; closed weights. Its two cells, pool-004 (two-step) and pool-013 (one-step) at n = 200, main draw 0, are kept as 2 of the arm's 12 (n1130-3), so they run in namespace 'main' with the cells of the GLM-5.3 block (results/loops/m3-second-proposer/partition.json) and of the luna F1 grid (results/loops/m2-f1-grid/partition.json). Every other key is m3-second-proposer.json's, the GLM-5.3 block's, and tests/test_m4_sonnet_configs.py checks it: the same loop prompt with the speed line, D1, F1 greedy, K = 100, a 150-attempt cap, failures do not count toward K, carry forward, a time-out is a failure, accept_predict_headroom 0.8, prefix scoring (F1 accepted_or_near_delta, 200,000 prefix rows, R = 30), store_predictions 'llm', and machine h285 at the profile's factor 0.292. 2 loops in flight (Claude's choice; Anthropic's max_concurrency is 4): a lighter load on the 285H than GLM-5.3's 8 and luna's 24, which the write-up states. Pass bars: harness/configs/m4-sonnet-bars.json, fixed before any reply is read, read with analysis.m3_ops check on operational fields only. Spend: the researcher approved the smoke calls (m4-sonnet-smoke-20261130) and this pilot together, at most $120, with M4's cap raised from $40 to $120 (\"yes on Sonnet\", chat, 2026-11-30 07:11 UTC, asked alone). Expected about $17-35. The hold: the runner's planning guard reserves about $55.54 a loop (150 attempts x the worst call x 1.1, the worst call at the 1-hour cache-write rate and the 'us' geo multiplier), $111.09 for the 2 loops, checked once at the session's start. The hard ceiling: M4's cap (harness/budget.py MILESTONE_CAPS) less M4's other spend, through the guard before each call, not the hold. M4's cap is $120 (harness/budget.py), raised from $40 by that answer. max_usd 500: the MVP cap (PLAN section 13), as M3's configs; the approved pieces (llm.APPROVED_USD) and M4's cap bind. Sonnet's returned model and token convention were pinned in harness/providers.py on 2026-11-30, from its smoke calls (m4-sonnet-smoke-20261130) and the researcher's decision; a paid run refuses any other returned model. This file is fixed from its run's first session (the run's partition.json holds its sha256): any later change moves the loops to a new run id.",
+ "milestone": "M4",
+ "loops_in_flight": 2,
+ "max_usd": 500.0,
+ "namespace": "main",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "accepted_or_near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "sonnet-medium",
+  "kind": "llm",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "default",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "m4-sonnet",
+   "instances": [
+    "pool-004",
+    "pool-013"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    0
+   ]
+  }
+ ],
+ "machine": "h285"
+}

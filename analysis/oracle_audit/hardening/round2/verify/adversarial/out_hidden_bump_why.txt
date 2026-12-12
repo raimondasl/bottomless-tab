@@ -1,0 +1,2 @@
+_resolve called for rows [0] at grid size [401]; mass interval [-9.000, 9.000], m=-19241.68
+bump cell [9.0, 9.06]: cell_ub - m = 6.96 (live if >= -40); max child variation 0.990 nat (<= cell_nats 1 -> not bisected); sum of child variations 95.0 nat; refined edges 0

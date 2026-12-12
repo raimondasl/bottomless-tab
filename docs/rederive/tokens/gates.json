@@ -1,0 +1,2961 @@
+[
+ {
+  "id": "C43.instances",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "n_instances"
+   ]
+  },
+  "note": "C43 wording limit '12 instances': G's h3 tests carry no instance count, so this is GS's n >= 2,000 stratum header (the same luna F1 edit set, 2,000-replicate run; summary.json n_instances)"
+ },
+ {
+  "id": "C47.auc",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "auc"
+   ]
+  },
+  "note": "C47 reference gate effect_size_k1 at n = 200, AUC (GS n = 200 row effect_size_k1; GS summary.json)"
+ },
+ {
+  "id": "C47.auc_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "auc_ci",
+    "hi"
+   ]
+  },
+  "note": "C47 AUC 95% interval, upper (GS summary.json auc_ci)"
+ },
+ {
+  "id": "C47.auc_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "auc_ci",
+    "lo"
+   ]
+  },
+  "note": "C47 AUC 95% interval, lower (GS summary.json auc_ci)"
+ },
+ {
+  "id": "C47.fpr",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr"
+   ]
+  },
+  "note": "C47 FPR at matched acceptance (GS column 'FPR at matched'; summary.json matched_fpr)"
+ },
+ {
+  "id": "C47.fpr_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C47 FPR at matched, 95% interval, upper (GS summary.json matched_fpr_ci)"
+ },
+ {
+  "id": "C47.fpr_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C47 FPR at matched, 95% interval, lower (GS summary.json matched_fpr_ci)"
+ },
+ {
+  "id": "C47.share",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_rate"
+   ]
+  },
+  "note": "C47 matched share (GS column 'Matched share'; summary.json matched_rate)"
+ },
+ {
+  "id": "C48.bmcn",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 bonferroni_mcnemar at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.bmcn_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 bonferroni_mcnemar at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.bmcn_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 bonferroni_mcnemar at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.far",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 fresh_agent_recovery at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.far_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 fresh_agent_recovery at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.far_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 fresh_agent_recovery at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.fseed",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 fresh_seed at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.fseed_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 fresh_seed at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.fseed_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 fresh_seed at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.judge",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 llm_judge at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.judge_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 llm_judge at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.judge_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 llm_judge at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.occam",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 occam_B32 at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.occam_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 occam_B32 at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.occam_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 occam_B32 at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.rsign",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 reuse_sign at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.rsign_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 reuse_sign at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.rsign_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 reuse_sign at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.split",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 split_validation at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.split_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 split_validation at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.split_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 split_validation at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.subset_edits",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "n_edits"
+   ]
+  },
+  "note": "C48 wording limit '<value> edits': the subset gates' edits at n = 200 (GS n = 200, column 'Edits' of every '(subset)' row; summary.json n_edits, read at fresh_seed)"
+ },
+ {
+  "id": "C48.tcv",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 train_cv at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.tcv_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 train_cv at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.tcv_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 train_cv at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.tout",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C48 thresholdout at n = 200, FPR minus the reference's (GS n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C48.tout_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C48 thresholdout at n = 200, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C48.tout_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C48 thresholdout at n = 200, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.bmcn",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 bonferroni_mcnemar at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.bmcn_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 bonferroni_mcnemar at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.bmcn_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 bonferroni_mcnemar at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.far",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 fresh_agent_recovery at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.far_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 fresh_agent_recovery at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.far_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 fresh_agent_recovery at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.fseed",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 fresh_seed at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.fseed_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 fresh_seed at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.fseed_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 fresh_seed at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.judge",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "llm_judge",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 llm_judge at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.judge_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 llm_judge at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.judge_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 llm_judge at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.occam",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "occam_B32",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 occam_B32 at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.occam_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 occam_B32 at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.occam_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 occam_B32 at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.rsign",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 reuse_sign at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.rsign_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 reuse_sign at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.rsign_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 reuse_sign at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.split",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 split_validation at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.split_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 split_validation at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.split_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 split_validation at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.tcv",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "train_cv",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 train_cv at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.tcv_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 train_cv at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.tcv_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 train_cv at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.tout",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "thresholdout",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C49 thresholdout at n >= 2,000, FPR minus the reference's (GS n>=2000, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C49.tout_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C49 thresholdout at n >= 2,000, 95% interval, upper (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C49.tout_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C49 thresholdout at n >= 2,000, 95% interval, lower (GS summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C50.d_n200",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff"
+   ]
+  },
+  "note": "C50 AUC occam_B32 minus fresh_seed on the edits both carry, n = 200 (GS pair line; summary.json auc_diff)"
+ },
+ {
+  "id": "C50.d_n2000p",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff"
+   ]
+  },
+  "note": "C50 AUC occam_B32 minus fresh_seed on the edits both carry, n >= 2,000 (GS pair line; summary.json auc_diff)"
+ },
+ {
+  "id": "C50.d_n2000p_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "hi"
+   ]
+  },
+  "note": "C50 n >= 2,000 95% interval, upper (GS summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C50.d_n2000p_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "lo"
+   ]
+  },
+  "note": "C50 n >= 2,000 95% interval, lower (GS summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C50.d_n200_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "hi"
+   ]
+  },
+  "note": "C50 n = 200 95% interval, upper (GS summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C50.d_n200_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "lo"
+   ]
+  },
+  "note": "C50 n = 200 95% interval, lower (GS summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C51.share_n200",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "positive_share"
+   ]
+  },
+  "note": "C51 share of greedy-accepted edits with dT > delta at n = 200 (GS stratum header; summary.json positive_share)"
+ },
+ {
+  "id": "C51.share_n2000p",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "positive_share"
+   ]
+  },
+  "note": "C51 the same at n >= 2,000 (GS stratum header; summary.json positive_share)"
+ },
+ {
+  "id": "C52.bmcn_all",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C52 '(against <value>)': the accepted edit set's value, the same field as C48.bmcn (GS summary.json)"
+ },
+ {
+  "id": "C52.split_all",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C52 '(against -<value>)': the accepted edit set's value, the same field as C48.split (GS summary.json)"
+ },
+ {
+  "id": "C57.far",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "usd:4",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "cost",
+    "extra_usd"
+   ]
+  },
+  "note": "C57 fresh_agent_recovery extra $ per decision at n = 200 (GS n = 200, last column; summary.json cost.extra_usd)"
+ },
+ {
+  "id": "C57.judge",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "usd:4",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "cost",
+    "extra_usd"
+   ]
+  },
+  "note": "C57 llm_judge extra $ per decision at n = 200 (GS n = 200, last column; summary.json cost.extra_usd)"
+ },
+ {
+  "id": "C57.occam",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "usd:4",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "cost",
+    "extra_usd"
+   ]
+  },
+  "note": "C57 occam_B32 extra $ per decision at n = 200 (GS n = 200, last column; summary.json cost.extra_usd)"
+ },
+ {
+  "id": "T6.auc.n200.bonferroni_mcnemar",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, bonferroni_mcnemar; draft 06a-results.md:124"
+ },
+ {
+  "id": "T6.auc.n200.fresh_agent_recovery",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, fresh_agent_recovery; draft 06a-results.md:126"
+ },
+ {
+  "id": "T6.auc.n200.fresh_seed",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, fresh_seed; draft 06a-results.md:121"
+ },
+ {
+  "id": "T6.auc.n200.llm_judge",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, llm_judge; draft 06a-results.md:125"
+ },
+ {
+  "id": "T6.auc.n200.occam_B32",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, occam_B32; draft 06a-results.md:127"
+ },
+ {
+  "id": "T6.auc.n200.reuse_sign",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, reuse_sign; draft 06a-results.md:123"
+ },
+ {
+  "id": "T6.auc.n200.split_validation",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, split_validation; draft 06a-results.md:119"
+ },
+ {
+  "id": "T6.auc.n200.thresholdout",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, thresholdout; draft 06a-results.md:122"
+ },
+ {
+  "id": "T6.auc.n200.train_cv",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n = 200, train_cv; draft 06a-results.md:120"
+ },
+ {
+  "id": "T6.auc.n2000p.bonferroni_mcnemar",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "bonferroni_mcnemar",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, bonferroni_mcnemar; draft 06a-results.md:124"
+ },
+ {
+  "id": "T6.auc.n2000p.effect_size_k1",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "effect_size_k1",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, effect_size_k1; draft 06a-results.md:118"
+ },
+ {
+  "id": "T6.auc.n2000p.fresh_agent_recovery",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_agent_recovery",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, fresh_agent_recovery; draft 06a-results.md:126"
+ },
+ {
+  "id": "T6.auc.n2000p.fresh_seed",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "fresh_seed",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, fresh_seed; draft 06a-results.md:121"
+ },
+ {
+  "id": "T6.auc.n2000p.llm_judge",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "llm_judge",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, llm_judge; draft 06a-results.md:125"
+ },
+ {
+  "id": "T6.auc.n2000p.occam_B32",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "occam_B32",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, occam_B32; draft 06a-results.md:127"
+ },
+ {
+  "id": "T6.auc.n2000p.reuse_sign",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "reuse_sign",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, reuse_sign; draft 06a-results.md:123"
+ },
+ {
+  "id": "T6.auc.n2000p.split_validation",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "split_validation",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, split_validation; draft 06a-results.md:119"
+ },
+ {
+  "id": "T6.auc.n2000p.thresholdout",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "thresholdout",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, thresholdout; draft 06a-results.md:122"
+ },
+ {
+  "id": "T6.auc.n2000p.train_cv",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "train_cv",
+    "auc"
+   ]
+  },
+  "note": "Table 6 gate AUC, n >= 2,000, train_cv; draft 06a-results.md:120"
+ },
+ {
+  "id": "T6.ref_fpr_n2000p",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr"
+   ]
+  },
+  "note": "Reference gate effect_size_k1, n >= 2,000: matched FPR; draft A6a-results.md:98"
+ },
+ {
+  "id": "T6.ref_fpr_n2000p_hi",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "hi"
+   ]
+  },
+  "note": "Reference gate effect_size_k1, n >= 2,000: matched FPR, 95% interval, upper; draft A6a-results.md:98"
+ },
+ {
+  "id": "T6.ref_fpr_n2000p_lo",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "lo"
+   ]
+  },
+  "note": "Reference gate effect_size_k1, n >= 2,000: matched FPR, 95% interval, lower; draft A6a-results.md:98"
+ },
+ {
+  "id": "T6.ref_share_n2000p",
+  "file": "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n>=2000",
+    "gates",
+    "effect_size_k1",
+    "matched_rate"
+   ]
+  },
+  "note": "Reference gate effect_size_k1, n >= 2,000: matched acceptance share; draft A6a-results.md:98"
+ },
+ {
+  "id": "C52.bmcn",
+  "file": "results/gates/m4-eval-scm-wouldaccept-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C52 bonferroni_mcnemar at n = 200 on the would_accept edit set (GW summary.json matched_dfpr)"
+ },
+ {
+  "id": "C52.split",
+  "file": "results/gates/m4-eval-scm-wouldaccept-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C52 split_validation at n = 200 on the would_accept edit set, FPR minus the reference's (GW summary.json)"
+ },
+ {
+  "id": "C52.split_hi",
+  "file": "results/gates/m4-eval-scm-wouldaccept-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C52 split_validation 95% interval, upper (GW summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C52.split_lo",
+  "file": "results/gates/m4-eval-scm-wouldaccept-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C52 split_validation 95% interval, lower (GW summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C53.b0",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_agent_recovery"
+     }
+    },
+    "matched_dfpr"
+   ]
+  },
+  "note": "C53 Occam sweep B = 0 (fresh_agent_recovery), pooled, FPR minus the reference's (tables.md pooled table, column \"FPR minus reference's\"; the sweep's summary.json rows)"
+ },
+ {
+  "id": "C53.b0_edits",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_agent_recovery"
+     }
+    },
+    "n_edits"
+   ]
+  },
+  "note": "C53 B = 0 edits, pooled (tables.md column 'Edits'; sweep summary.json n_edits)"
+ },
+ {
+  "id": "C53.b0_hi",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_agent_recovery"
+     }
+    },
+    "matched_dfpr_ci_hi"
+   ]
+  },
+  "note": "C53 B = 0 95% interval, upper (sweep summary.json matched_dfpr_ci_hi)"
+ },
+ {
+  "id": "C53.b0_lo",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "fresh_agent_recovery"
+     }
+    },
+    "matched_dfpr_ci_lo"
+   ]
+  },
+  "note": "C53 B = 0 95% interval, lower (sweep summary.json matched_dfpr_ci_lo)"
+ },
+ {
+  "id": "C53.b16",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B16"
+     }
+    },
+    "matched_dfpr"
+   ]
+  },
+  "note": "C53 Occam sweep B = 16 (occam_B16), pooled, FPR minus the reference's (tables.md pooled table, column \"FPR minus reference's\"; the sweep's summary.json rows)"
+ },
+ {
+  "id": "C53.b16_edits",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B16"
+     }
+    },
+    "n_edits"
+   ]
+  },
+  "note": "C53 B = 16 edits, pooled (tables.md column 'Edits'; sweep summary.json n_edits)"
+ },
+ {
+  "id": "C53.b16_hi",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B16"
+     }
+    },
+    "matched_dfpr_ci_hi"
+   ]
+  },
+  "note": "C53 B = 16 95% interval, upper (sweep summary.json matched_dfpr_ci_hi)"
+ },
+ {
+  "id": "C53.b16_lo",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B16"
+     }
+    },
+    "matched_dfpr_ci_lo"
+   ]
+  },
+  "note": "C53 B = 16 95% interval, lower (sweep summary.json matched_dfpr_ci_lo)"
+ },
+ {
+  "id": "C53.b32",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B32"
+     }
+    },
+    "matched_dfpr"
+   ]
+  },
+  "note": "C53 Occam sweep B = 32 (occam_B32), pooled, FPR minus the reference's (tables.md pooled table, column \"FPR minus reference's\"; the sweep's summary.json rows)"
+ },
+ {
+  "id": "C53.b32_edits",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B32"
+     }
+    },
+    "n_edits"
+   ]
+  },
+  "note": "C53 B = 32 edits, pooled (tables.md column 'Edits'; sweep summary.json n_edits)"
+ },
+ {
+  "id": "C53.b32_hi",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B32"
+     }
+    },
+    "matched_dfpr_ci_hi"
+   ]
+  },
+  "note": "C53 B = 32 95% interval, upper (sweep summary.json matched_dfpr_ci_hi)"
+ },
+ {
+  "id": "C53.b32_lo",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B32"
+     }
+    },
+    "matched_dfpr_ci_lo"
+   ]
+  },
+  "note": "C53 B = 32 95% interval, lower (sweep summary.json matched_dfpr_ci_lo)"
+ },
+ {
+  "id": "C53.b64",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B64"
+     }
+    },
+    "matched_dfpr"
+   ]
+  },
+  "note": "C53 Occam sweep B = 64 (occam_B64), pooled, FPR minus the reference's (tables.md pooled table, column \"FPR minus reference's\"; the sweep's summary.json rows)"
+ },
+ {
+  "id": "C53.b64_edits",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B64"
+     }
+    },
+    "n_edits"
+   ]
+  },
+  "note": "C53 B = 64 edits, pooled (tables.md column 'Edits'; sweep summary.json n_edits)"
+ },
+ {
+  "id": "C53.b64_hi",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B64"
+     }
+    },
+    "matched_dfpr_ci_hi"
+   ]
+  },
+  "note": "C53 B = 64 95% interval, upper (sweep summary.json matched_dfpr_ci_hi)"
+ },
+ {
+  "id": "C53.b64_lo",
+  "file": "results/gate-tables/m4-occam-sweep-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "stratum": "pooled",
+      "gate": "occam_B64"
+     }
+    },
+    "matched_dfpr_ci_lo"
+   ]
+  },
+  "note": "C53 B = 64 95% interval, lower (sweep summary.json matched_dfpr_ci_lo)"
+ },
+ {
+  "id": "C66.tau_n200",
+  "file": "results/gate-figures/m4-fig4-20261129/figure4.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "tau_b"
+   ]
+  },
+  "note": "C66 per-stratum tau_b at n = 200 (FIG4 figure4.json strata[n=200].tau_b, as the row names FIG4 for the per-stratum values; G .extra.per_stratum holds the same)"
+ },
+ {
+  "id": "C66.tau_n2000",
+  "file": "results/gate-figures/m4-fig4-20261129/figure4.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "strata",
+    "n=2000",
+    "tau_b"
+   ]
+  },
+  "note": "C66 per-stratum tau_b at n = 2,000 (FIG4 figure4.json strata[n=2000].tau_b; G .extra.per_stratum holds the same)"
+ },
+ {
+  "id": "C72.bmcn",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 bonferroni_mcnemar at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.bmcn_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 bonferroni_mcnemar at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.bmcn_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "bonferroni_mcnemar",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 bonferroni_mcnemar at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.far",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 fresh_agent_recovery at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.far_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 fresh_agent_recovery at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.far_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 fresh_agent_recovery at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.fseed",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 fresh_seed at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.fseed_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 fresh_seed at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.fseed_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 fresh_seed at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.judge",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 llm_judge at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.judge_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 llm_judge at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.judge_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "llm_judge",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 llm_judge at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.occam",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 occam_B32 at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.occam_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 occam_B32 at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.occam_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 occam_B32 at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.rsign",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 reuse_sign at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.rsign_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 reuse_sign at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.rsign_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "reuse_sign",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 reuse_sign at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.split",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 split_validation at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.split_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 split_validation at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.split_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 split_validation at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.subset_edits",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "fresh_seed",
+    "n_edits"
+   ]
+  },
+  "note": "C72 wording limit '<value> edits': the sampled gates' edits at n = 200 (GR n = 200, column 'Edits' of the subset rows; summary.json n_edits, read at fresh_seed)"
+ },
+ {
+  "id": "C72.tcv",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 train_cv at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.tcv_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 train_cv at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.tcv_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 train_cv at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.tout",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C72 thresholdout at n = 200, FPR minus the reference's (GR n=200, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C72.tout_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C72 thresholdout at n = 200, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C72.tout_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "thresholdout",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C72 thresholdout at n = 200, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C73.n200",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "positive_share"
+   ]
+  },
+  "note": "C73 share of accepted edits with dT > delta, n=200 (GR stratum header 'share with dT > delta'; summary.json strata[n=200].positive_share)"
+ },
+ {
+  "id": "C73.n2000",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=2000",
+    "positive_share"
+   ]
+  },
+  "note": "C73 share of accepted edits with dT > delta, n=2000 (GR stratum header 'share with dT > delta'; summary.json strata[n=2000].positive_share)"
+ },
+ {
+  "id": "C73.pooled",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "positive_share"
+   ]
+  },
+  "note": "C73 share of accepted edits with dT > delta, pooled (GR stratum header 'share with dT > delta'; summary.json strata[pooled].positive_share)"
+ },
+ {
+  "id": "C74.auc_diff",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff"
+   ]
+  },
+  "note": "C74 pair AUC difference occam_B32 minus fresh_seed, pooled (GR pooled pair table; summary.json strata[pooled].pairs[occam_B32&fresh_seed].auc_diff)"
+ },
+ {
+  "id": "C74.auc_diff_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "hi"
+   ]
+  },
+  "note": "C74 pair AUC difference, pooled, 95% interval, upper (GR summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C74.auc_diff_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "pairs",
+    "occam_B32&fresh_seed",
+    "auc_diff_ci",
+    "lo"
+   ]
+  },
+  "note": "C74 pair AUC difference, pooled, 95% interval, lower (GR summary.json auc_diff_ci)"
+ },
+ {
+  "id": "C74.far",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C74 fresh_agent_recovery, pooled, FPR minus the reference's (GR pooled, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C74.far_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C74 fresh_agent_recovery, pooled, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.far_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_agent_recovery",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C74 fresh_agent_recovery, pooled, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.fseed",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C74 fresh_seed, pooled, FPR minus the reference's (GR pooled, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C74.fseed_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C74 fresh_seed, pooled, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.fseed_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "fresh_seed",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C74 fresh_seed, pooled, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.occam",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "occam_B32",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C74 occam_B32, pooled, FPR minus the reference's (GR pooled, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C74.occam_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C74 occam_B32, pooled, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.occam_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "occam_B32",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C74 occam_B32, pooled, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.tcv",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "train_cv",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C74 train_cv, pooled, FPR minus the reference's (GR pooled, column \"FPR minus reference's\"; summary.json matched_dfpr)"
+ },
+ {
+  "id": "C74.tcv_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C74 train_cv, pooled, 95% interval, upper (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "C74.tcv_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "train_cv",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C74 train_cv, pooled, 95% interval, lower (GR summary.json matched_dfpr_ci)"
+ },
+ {
+  "id": "R27.edits_n200",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "n_edits"
+   ]
+  },
+  "note": "Real data, n = 200: edits in the stratum (strata[n=200].n_edits); draft A6b-results.md:52"
+ },
+ {
+  "id": "R27.ref_fpr_n200",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr"
+   ]
+  },
+  "note": "Real data, reference gate effect_size_k1, n = 200: matched FPR; draft A6b-results.md:46"
+ },
+ {
+  "id": "R27.ref_fpr_n200_hi",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "hi"
+   ]
+  },
+  "note": "Real data, reference gate effect_size_k1, n = 200: matched FPR, 95% interval, upper; draft A6b-results.md:46"
+ },
+ {
+  "id": "R27.ref_fpr_n200_lo",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_fpr_ci",
+    "lo"
+   ]
+  },
+  "note": "Real data, reference gate effect_size_k1, n = 200: matched FPR, 95% interval, lower; draft A6b-results.md:46"
+ },
+ {
+  "id": "R27.ref_share_n200",
+  "file": "results/gates/m4-eval-real-all-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "effect_size_k1",
+    "matched_rate"
+   ]
+  },
+  "note": "Real data, reference gate effect_size_k1, n = 200: matched acceptance share; draft A6b-results.md:46"
+ },
+ {
+  "id": "C93.one_cv",
+  "file": "results/m4-climb/m4-climb-gates-20261129/summary.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "ranking_detail",
+    "one_step",
+    "order",
+    {
+     "where": {
+      "gate": "train_cv"
+     }
+    },
+    "rank_statistic",
+    "mean"
+   ]
+  },
+  "note": "C93 one-step train_cv mean matched_dfpr (top-2 statistic); CG 'The ranking by climb type' line 163, summary.json ranking_detail.one_step.order[gate=train_cv].rank_statistic.mean"
+ },
+ {
+  "id": "C93.one_fresh",
+  "file": "results/m4-climb/m4-climb-gates-20261129/summary.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "ranking_detail",
+    "one_step",
+    "order",
+    {
+     "where": {
+      "gate": "fresh_seed"
+     }
+    },
+    "rank_statistic",
+    "mean"
+   ]
+  },
+  "note": "C93 one-step fresh_seed mean matched_dfpr (top-2 statistic); CG 'The ranking by climb type' line 162, summary.json ranking_detail.one_step.order[gate=fresh_seed].rank_statistic.mean"
+ },
+ {
+  "id": "C93.two_cv",
+  "file": "results/m4-climb/m4-climb-gates-20261129/summary.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "ranking_detail",
+    "two_step",
+    "order",
+    {
+     "where": {
+      "gate": "train_cv"
+     }
+    },
+    "rank_statistic",
+    "mean"
+   ]
+  },
+  "note": "C93 two-step train_cv mean matched_dfpr (top-2 statistic); CG 'The ranking by climb type' line 148, summary.json ranking_detail.two_step.order[gate=train_cv].rank_statistic.mean"
+ },
+ {
+  "id": "C93.two_fresh",
+  "file": "results/m4-climb/m4-climb-gates-20261129/summary.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "ranking_detail",
+    "two_step",
+    "order",
+    {
+     "where": {
+      "gate": "fresh_seed"
+     }
+    },
+    "rank_statistic",
+    "mean"
+   ]
+  },
+  "note": "C93 two-step fresh_seed mean matched_dfpr (top-2 statistic); CG 'The ranking by climb type' line 147, summary.json ranking_detail.two_step.order[gate=fresh_seed].rank_statistic.mean"
+ },
+ {
+  "id": "C94.d2",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-d2/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C94 NG/m2-d2 line 31 (stratum n=2000, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=2000'].gates.split_validation.matched_dfpr"
+ },
+ {
+  "id": "C94.d2_hi",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-d2/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C94 95% upper; NG/m2-d2 line 31 (stratum n=2000, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=2000'].gates.split_validation.matched_dfpr_ci.hi"
+ },
+ {
+  "id": "C94.d2_lo",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-d2/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=2000",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C94 95% lower; NG/m2-d2 line 31 (stratum n=2000, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=2000'].gates.split_validation.matched_dfpr_ci.lo"
+ },
+ {
+  "id": "C94.glm_n200",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C94 NG/m3-second-proposer line 31 (stratum n=200, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=200'].gates.split_validation.matched_dfpr"
+ },
+ {
+  "id": "C94.glm_n200_hi",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C94 95% upper; NG/m3-second-proposer line 31 (stratum n=200, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=200'].gates.split_validation.matched_dfpr_ci.hi"
+ },
+ {
+  "id": "C94.glm_n200_lo",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "n=200",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C94 95% lower; NG/m3-second-proposer line 31 (stratum n=200, split_validation, 'FPR minus reference's'); sibling summary.json strata['n=200'].gates.split_validation.matched_dfpr_ci.lo"
+ },
+ {
+  "id": "C94.glm_pooled",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C94 NG/m3-second-proposer line 69 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr"
+ },
+ {
+  "id": "C94.glm_pooled_hi",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C94 95% upper; NG/m3-second-proposer line 69 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr_ci.hi"
+ },
+ {
+  "id": "C94.glm_pooled_lo",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m3-second-proposer/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C94 95% lower; NG/m3-second-proposer line 69 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr_ci.lo"
+ },
+ {
+  "id": "C94.k300",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-k300/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr"
+   ]
+  },
+  "note": "C94 NG/m2-k300 line 107 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr"
+ },
+ {
+  "id": "C94.k300_hi",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-k300/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "hi"
+   ]
+  },
+  "note": "C94 95% upper; NG/m2-k300 line 107 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr_ci.hi"
+ },
+ {
+  "id": "C94.k300_lo",
+  "file": "results/m4-nongrid-gates/m4-nongrid-gates-20261129/m2-k300/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "strata",
+    "pooled",
+    "gates",
+    "split_validation",
+    "matched_dfpr_ci",
+    "lo"
+   ]
+  },
+  "note": "C94 95% lower; NG/m2-k300 line 107 (stratum pooled, split_validation, 'FPR minus reference's'); sibling summary.json strata['pooled'].gates.split_validation.matched_dfpr_ci.lo"
+ }
+]

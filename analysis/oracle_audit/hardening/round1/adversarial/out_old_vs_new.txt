@@ -1,0 +1,4 @@
+step laplace a=0.5 r=0 b=80 c=0.42: before: |dP|=5.4e-05 err=3.6e-12 warn=0 | after: |dP|=5.4e-05 err=3.6e-12 warn=0
+step laplace a=0.99 r=4 b=1e6 c=0.3: before: |dP|=3.4e-04 err=1.1e-16 warn=0 | after: |dP|=3.4e-04 err=1.1e-16 warn=0
+step gaussian a=0.99 r=1 b=1e6 c=0.4: before: |dP|=3.6e-05 err=1.1e-16 warn=0 | after: |dP|=3.6e-05 err=6.3e-33 warn=0
+fuzz seed 1996 row 2: before: |dP|=3.8e-15 err=1.7e-11 warn=0 | after: |dP|=1.2e-09 err=8.4e-11 warn=0

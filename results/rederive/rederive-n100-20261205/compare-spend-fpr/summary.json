@@ -1,0 +1,14 @@
+{
+ "tokens": 40,
+ "verdicts": {
+  "pass": 40
+ },
+ "by_group": {
+  "fpr": {
+   "pass": 33
+  },
+  "spend": {
+   "pass": 7
+  }
+ }
+}

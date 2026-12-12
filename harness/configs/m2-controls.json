@@ -1,0 +1,145 @@
+{
+ "comment": "The controls matched to the luna F1 grid (PREREG section 5.9; freeze list row 33): C2 (seed-swap), C3-TPE and C5 (the draft, scale 1.0, mix 0.6/0.3/0.1, at science hash 036430fb...; no retune, PREREG section 5.9) on all 360 F1 cells (12 instances x n in {200, 2,000, 20,000} x main draws 0-9), and C3-random at n = 200 (120 loops); 1,200 loops under F1's acceptance (greedy on V). C3-random at n = 2,000 and 20,000 is in m2-controls-c3r-2k-20k.json, since PREREG section 9.7's drop order cuts it second. Host-evaluated, CPU only ($0), prefix-scored (near_delta), with an end-of-loop sandbox check of its incumbents (PREREG section 5.9; at K = 10, 30 and 100, controls/sandbox_check.py); no predict headroom rule (the harness refuses it on host-run controls, the researcher's decision of 2026-10-09 (evening), item 3); K = 100, failures do not count toward K, a 150-attempt cap, carry forward, a time-out is a failure. machine h285 at the profile's factor 0.292, the grid's factor (the researcher's decision of 2026-10-17, results/decisions.md, 2026-10-17, item 1; PREREG section 5.4; harness/machines.py), 6 slots: the config's timing settings are N100 seconds, scaled by 0.292 to fit 87.6 s, predict 8.8 s + 78.8 s per 10^6 rows (floor 17.5 s) and the CV limit 438.0 s, the same limits as the LLM loops on the machine (PREREG section 5.4, A14); a host-run control renders no prompt. Controls run as an unpaid runner only when no paid session is live, at 6 loops in flight (PR #108 question 5, approved by the researcher on 2026-10-19). Its first session is m2-controls-session1.txt (--only-file): 10 loops, one per control key (C2, C3-TPE and C5 at each n, and C3-random at n = 200), which runs to its end, sandbox checks included, before the first deciding reading of analysis/m2_progress.py (per P4, approved by the researcher on 2026-10-19 with PR #108's answers; results/decisions.md, 2026-10-19). Run id 'm2-controls' (the file's name, PR #108 question 2). No paid call, so no max_usd.",
+ "milestone": "M2",
+ "loops_in_flight": 6,
+ "namespace": "main",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "accepted_or_near_delta",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": null,
+ "max_attempts": 150,
+ "groups": [
+  {
+   "experiment": "m2-controls",
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200,
+    2000,
+    20000
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "proposers": [
+    {
+     "label": "c2",
+     "kind": "c2"
+    },
+    {
+     "label": "c3t",
+     "kind": "c3-tpe"
+    },
+    {
+     "label": "c5",
+     "kind": "c5",
+     "params": {
+      "mix": "default"
+     }
+    }
+   ]
+  },
+  {
+   "experiment": "m2-controls",
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n_val": [
+    200
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "proposers": [
+    {
+     "label": "c3r",
+     "kind": "c3-random"
+    }
+   ]
+  }
+ ],
+ "machine": "h285"
+}

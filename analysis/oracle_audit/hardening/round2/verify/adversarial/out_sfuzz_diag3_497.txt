@@ -1,0 +1,8 @@
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\new\sfuzz_diag3.py:48: RuntimeWarning: invalid value encountered in divide
+  Pq = np.array([parts[cls == c].sum() for c in range(inst.n_classes)]) / parts.sum()
+roots []
+production [0.50067406 0.         0.49932594] err 9.479372842235989e-11
+quad truth [nan nan nan] |prod - quad| nan
+GL truth   [2.81228068e-12 0.00000000e+00 1.00000000e+00] |GL - quad| nan
+reference  raised RuntimeError
+EXIT 0 after 4 s

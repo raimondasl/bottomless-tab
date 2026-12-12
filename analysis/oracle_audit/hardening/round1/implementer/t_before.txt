@@ -1,0 +1,12 @@
+before_final pool-000: min 0.391s  all [0.422, 0.406, 0.469, 0.406, 0.391]  ms/row 0.078  errmax 5.6e-16
+before_final pool-002: min 0.469s  all [0.469, 0.5, 0.531, 0.5, 0.516]  ms/row 0.094  errmax 5.6e-16
+before_final pool-003: min 1.172s  all [1.188, 1.172, 1.188, 1.188, 1.203]  ms/row 0.234  errmax 6.7e-16
+before_final pool-004: min 0.281s  all [0.281, 0.281, 0.281, 0.297, 0.281]  ms/row 0.056  errmax 4.4e-16
+before_final pool-006: min 0.844s  all [0.875, 0.844, 0.844, 0.844, 0.859]  ms/row 0.169  errmax 5.6e-16
+before_final pool-007: min 3.375s  all [3.5, 3.406, 3.375, 3.484, 3.406]  ms/row 0.675  errmax 4.4e-16
+before_final pool-008: min 0.266s  all [0.297, 0.281, 0.281, 0.266, 0.281]  ms/row 0.053  errmax 4.4e-16
+before_final pool-009: min 0.703s  all [0.719, 0.719, 0.703, 0.719, 0.797]  ms/row 0.141  errmax 5.6e-16
+before_final pool-010: min 0.625s  all [0.625, 0.641, 0.641, 0.625, 0.625]  ms/row 0.125  errmax 4.4e-16
+before_final pool-013: min 1.141s  all [1.188, 1.188, 1.188, 1.141, 1.188]  ms/row 0.228  errmax 5.6e-16
+before_final pool-029: min 1.359s  all [1.391, 1.406, 1.406, 1.391, 1.359]  ms/row 0.272  errmax 4.4e-16
+before_final pool-035: min 1.391s  all [1.422, 1.406, 1.406, 1.391, 1.406]  ms/row 0.278  errmax 4.4e-16

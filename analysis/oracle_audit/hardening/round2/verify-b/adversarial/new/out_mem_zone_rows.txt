@@ -1,0 +1,2 @@
+H=8000 sharp units, 128 rows: flagged 128/128; peak traced 955 MiB (0.96 KiB per row x unit), 33.5 s CPU
+# exit=0 wall=35s

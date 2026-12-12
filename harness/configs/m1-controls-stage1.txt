@@ -1,0 +1,5 @@
+# Controls, stage 1 (design §10.5): one loop of each control, pilot draw 0
+pilot-pool-000-d0-n200-F1-D1-K100-c2
+pilot-pool-003-d0-n2000-F1-D1-K100-c3r
+pilot-pool-007-d0-n20000-F1-D1-K100-c3t
+pilot-pool-029-d0-n200-F1-D1-K100-c5

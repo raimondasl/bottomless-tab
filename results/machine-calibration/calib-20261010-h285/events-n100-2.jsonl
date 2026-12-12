@@ -1,0 +1,11 @@
+{"utc": "2026-10-08T02:08:30.246380+00:00", "event": "recheck_start", "todo": 54, "factor": 2.0, "token": "a76154c9"}
+{"utc": "2026-10-08T02:08:44.449072+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T02:08:50.687855+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T02:20:36.953883+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T02:21:25.057561+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T02:47:30.790433+00:00", "event": "recheck_not_reached", "unit": "v5/pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0018", "failed": "train/train_timeout", "train_seconds": 301.28313700004946}
+{"utc": "2026-10-08T07:00:54.691843+00:00", "event": "recheck_start", "todo": 38, "factor": 2.0, "token": "a5d1334a"}
+{"utc": "2026-10-08T07:00:59.101260+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T07:01:02.514447+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T07:15:17.620401+00:00", "event": "stream", "rebuilt": false}
+{"utc": "2026-10-08T07:25:23.741748+00:00", "event": "stream", "rebuilt": false}

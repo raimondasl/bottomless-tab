@@ -1,0 +1,1800 @@
+{
+ "experiment": "m4-sonnet-cells",
+ "run_id": "m4-sonnet-cells-20261130",
+ "subcommand": "paired",
+ "generated_by": "analysis/m4_sonnet_cells.py",
+ "reading": "R1, the Sonnet arm's shared cells",
+ "role": "exploratory",
+ "exploratory": true,
+ "label": "Exploratory, not part of the pre-registered analysis, outside Holm and BH",
+ "started_utc": "2026-12-03T14:51:14.209266+00:00",
+ "finished_utc": "2026-12-03T14:52:48.180033+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "820308dbfaf0c66ddba7238399c9fc917aefbd65",
+  "dirty_tracked": false,
+  "dirty_tracked_paths": [],
+  "rule": "git status --porcelain --untracked-files=no lists a path outside results/"
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "arm": "sonnet",
+   "path": "results/loops/joint-m4-sonnet-pilot-20261130+m4-sonnet-opt2-20261130/loops.jsonl",
+   "sha256": "6b2fe86eb84b5bddbf0ca9cd337bd7a36572c5b87a7fe4584c9bcc987b25f501",
+   "lines": 60
+  },
+  {
+   "arm": "luna",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "lines": 360
+  },
+  {
+   "arm": "glm",
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+   "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+   "lines": 60
+  }
+ ],
+ "selection": {
+  "arms": {
+   "sonnet": {
+    "proposer_label": "sonnet-medium",
+    "model_requested": "claude-sonnet-5-5"
+   },
+   "luna": {
+    "proposer_label": "luna-flex",
+    "model_requested": "gpt-6-luna"
+   },
+   "glm": {
+    "proposer_label": "glm-low",
+    "model_requested": "zai-org/GLM-5.3"
+   }
+  },
+  "cell_fields": [
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K"
+  ],
+  "selection_fields": [
+   "run_id",
+   "loop_id",
+   "proposer_label",
+   "model_requested",
+   "namespace",
+   "instance_id",
+   "draw",
+   "n_val",
+   "arm",
+   "disclosure",
+   "K",
+   "done",
+   "machine",
+   "sensitivity"
+  ],
+  "flag_fields": [
+   "machine_time_factor",
+   "accept_predict_headroom",
+   "science_hash",
+   "template_version",
+   "prereg_version",
+   "setting_id",
+   "history_window",
+   "accept_precision",
+   "feedback_digits",
+   "counting",
+   "truncated_K_rule",
+   "max_attempts",
+   "full_scoring",
+   "prefix_rows",
+   "shadow_R",
+   "eval_mode",
+   "max_tokens",
+   "card_hash",
+   "image_id",
+   "limits",
+   "host_packages"
+  ],
+  "instances": [
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ],
+  "planned": {
+   "namespace": "main",
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "n_val": [
+    200,
+    2000
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unit_rule": "a unit is the six instances at one n and one draw; balanced: the cells of the units where all six have a completed Sonnet loop (done: exit done or truncated); other: the completed loops of the other units (decisions 2026-11-30 (night))",
+  "units": [
+   {
+    "n_val": 200,
+    "draw": 0,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 200,
+    "draw": 1,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 200,
+    "draw": 2,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 200,
+    "draw": 3,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 200,
+    "draw": 4,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 2000,
+    "draw": 0,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 2000,
+    "draw": 1,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 2000,
+    "draw": 2,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 2000,
+    "draw": 3,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   },
+   {
+    "n_val": 2000,
+    "draw": 4,
+    "complete": true,
+    "completed": 6,
+    "missing_instances": []
+   }
+  ],
+  "balanced": [
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-pilot-20261130/main-pool-004-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-pilot-20261130/main-pool-013-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d0-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d0-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d0-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 1,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d1-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d1-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d1-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 2,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d2-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d2-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d2-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 3,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d3-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d3-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d3-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 4,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d4-n200-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d4-n200-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d4-n200-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 0,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d0-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d0-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d0-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 1,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d1-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d1-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d1-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 2,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d2-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d2-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d2-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 3,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d3-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d3-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d3-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-002",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-002-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-002-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-002-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-004-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-004-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-004-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-006",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-006-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-006-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-006-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-013-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-013-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-013-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-029",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-029-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-029-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-029-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   },
+   {
+    "namespace": "main",
+    "instance_id": "pool-035",
+    "draw": 4,
+    "n_val": 2000,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "machine": "h285",
+    "loops": {
+     "sonnet": "m4-sonnet-opt2-20261130/main-pool-035-d4-n2000-F1-D1-K100-sonnet-medium",
+     "luna": "m2-f1-grid/main-pool-035-d4-n2000-F1-D1-K100-luna-flex",
+     "glm": "m3-second-proposer/main-pool-035-d4-n2000-F1-D1-K100-glm-low"
+    },
+    "mixed_settings": {
+     "luna": [
+      "science_hash",
+      "prereg_version"
+     ],
+     "glm": []
+    }
+   }
+  ],
+  "other": [],
+  "planned_without_completed": [],
+  "sonnet_input_lines_not_done": [],
+  "not_done_note": "loops.jsonl holds done loops only (analysis/loop_summary.py), so this counts the input lines only; the number of started Sonnet loops that did not finish comes from the Sonnet runs' loop_summary summary.json (planned loops with done false) or their sessions, not from this module",
+  "settings_by_arm": {
+   "sonnet": {
+    "machine_time_factor": [
+     "0.292"
+    ],
+    "accept_predict_headroom": [
+     "0.8"
+    ],
+    "science_hash": [
+     "\"4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059\""
+    ],
+    "template_version": [
+     "\"66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34\""
+    ],
+    "prereg_version": [
+     "\"df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d\""
+    ],
+    "setting_id": [
+     "\"d9c37ff70ec8\""
+    ],
+    "history_window": [
+     "{\"failed_lines_max\":10,\"failure_details_max\":5,\"valid\":10}"
+    ],
+    "accept_precision": [
+     "\"full\""
+    ],
+    "feedback_digits": [
+     "4"
+    ],
+    "counting": [
+     "\"t\""
+    ],
+    "truncated_K_rule": [
+     "\"carry_forward\""
+    ],
+    "max_attempts": [
+     "150"
+    ],
+    "full_scoring": [
+     "\"accepted_or_near_delta\""
+    ],
+    "prefix_rows": [
+     "200000"
+    ],
+    "shadow_R": [
+     "30"
+    ],
+    "eval_mode": [
+     "\"sandbox\""
+    ],
+    "max_tokens": [
+     "16000"
+    ],
+    "image_id": [
+     "\"sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478\""
+    ],
+    "limits": [
+     "sha256:991fe8c237cfcf03"
+    ],
+    "host_packages": [
+     "sha256:2e4747118c08be04"
+    ]
+   },
+   "luna": {
+    "machine_time_factor": [
+     "0.292"
+    ],
+    "accept_predict_headroom": [
+     "0.8"
+    ],
+    "science_hash": [
+     "\"943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55\""
+    ],
+    "template_version": [
+     "\"66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34\""
+    ],
+    "prereg_version": [
+     "\"e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c\""
+    ],
+    "setting_id": [
+     "\"d9c37ff70ec8\""
+    ],
+    "history_window": [
+     "{\"failed_lines_max\":10,\"failure_details_max\":5,\"valid\":10}"
+    ],
+    "accept_precision": [
+     "\"full\""
+    ],
+    "feedback_digits": [
+     "4"
+    ],
+    "counting": [
+     "\"t\""
+    ],
+    "truncated_K_rule": [
+     "\"carry_forward\""
+    ],
+    "max_attempts": [
+     "150"
+    ],
+    "full_scoring": [
+     "\"accepted_or_near_delta\""
+    ],
+    "prefix_rows": [
+     "200000"
+    ],
+    "shadow_R": [
+     "30"
+    ],
+    "eval_mode": [
+     "\"sandbox\""
+    ],
+    "max_tokens": [
+     "16000"
+    ],
+    "image_id": [
+     "\"sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478\""
+    ],
+    "limits": [
+     "sha256:991fe8c237cfcf03"
+    ],
+    "host_packages": [
+     "sha256:2e4747118c08be04"
+    ]
+   },
+   "glm": {
+    "machine_time_factor": [
+     "0.292"
+    ],
+    "accept_predict_headroom": [
+     "0.8"
+    ],
+    "science_hash": [
+     "\"4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059\""
+    ],
+    "template_version": [
+     "\"66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34\""
+    ],
+    "prereg_version": [
+     "\"df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d\""
+    ],
+    "setting_id": [
+     "\"d9c37ff70ec8\""
+    ],
+    "history_window": [
+     "{\"failed_lines_max\":10,\"failure_details_max\":5,\"valid\":10}"
+    ],
+    "accept_precision": [
+     "\"full\""
+    ],
+    "feedback_digits": [
+     "4"
+    ],
+    "counting": [
+     "\"t\""
+    ],
+    "truncated_K_rule": [
+     "\"carry_forward\""
+    ],
+    "max_attempts": [
+     "150"
+    ],
+    "full_scoring": [
+     "\"accepted_or_near_delta\""
+    ],
+    "prefix_rows": [
+     "200000"
+    ],
+    "shadow_R": [
+     "30"
+    ],
+    "eval_mode": [
+     "\"sandbox\""
+    ],
+    "max_tokens": [
+     "16000"
+    ],
+    "image_id": [
+     "\"sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478\""
+    ],
+    "limits": [
+     "sha256:991fe8c237cfcf03"
+    ],
+    "host_packages": [
+     "sha256:2e4747118c08be04"
+    ]
+   }
+  },
+  "mixed_within_arm": {
+   "sonnet": [],
+   "luna": [],
+   "glm": []
+  },
+  "mixed_settings_cells": {
+   "luna": {
+    "prereg_version": 60,
+    "science_hash": 60
+   },
+   "glm": {}
+  },
+  "counts": {
+   "input_lines": {
+    "sonnet": 60,
+    "luna": 360,
+    "glm": 60
+   },
+   "other_proposer_lines_dropped": {
+    "sonnet": 0,
+    "luna": 0,
+    "glm": 0
+   },
+   "arm_lines": {
+    "sonnet": 60,
+    "luna": 360,
+    "glm": 60
+   },
+   "sonnet_completed": 60,
+   "sonnet_input_lines_not_done": 0,
+   "planned_cells": 60,
+   "planned_units": 10,
+   "complete_units": 10,
+   "balanced_cells": 60,
+   "other_cells": 0,
+   "planned_without_completed": 0,
+   "kept_lines": {
+    "balanced": {
+     "sonnet": 60,
+     "luna": 60,
+     "glm": 60
+    },
+    "other": {
+     "sonnet": 0,
+     "luna": 0,
+     "glm": 0
+    }
+   },
+   "cells_with_mixed_settings": {
+    "luna": 60,
+    "glm": 0
+   }
+  }
+ },
+ "outputs_sha256": {
+  "summary.json": "e1dafe60014d007fee6a65630652ed80272c6327a28c35894e88ab12d4fd6be0",
+  "summary.md": "766861ca3acba2175c4b0daa7560e9d0a66f5821df8457dcd048fa8eb489c572"
+ },
+ "format": "bottomless-m4-sonnet-paired-v1",
+ "B": 2000,
+ "seed": 20261016,
+ "K_reads": [
+  10,
+  30,
+  100,
+  300
+ ],
+ "filtered_sha256": {
+  "balanced-sonnet.jsonl": "6b2fe86eb84b5bddbf0ca9cd337bd7a36572c5b87a7fe4584c9bcc987b25f501",
+  "balanced-luna.jsonl": "47222a48da68a09802a46d50e9f319fefabb4644d0d1f1f3d11b037f407f3117",
+  "balanced-glm.jsonl": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27",
+  "other-sonnet.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "other-luna.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "other-glm.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "rows": 36,
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_sonnet_cells paired --run-id m4-sonnet-cells-20261130 --sonnet results/loops/joint-m4-sonnet-pilot-20261130+m4-sonnet-opt2-20261130/loops.jsonl --luna results/loops/m2-f1-grid/loops.jsonl --glm results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl"
+}

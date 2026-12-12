@@ -1,0 +1,81 @@
+# analysis/leftover_contention.py: LOCAL and unread until B6; {'git_commit': 'f739afeab0c7dff39b1d334fdd66f1e187217567', 'git_dirty': False}; run 2026-11-29 15:46:28 UTC
+# read (SHA256 only, no sizes): transcripts dc31d14fe62ceaa07686d5c0d82532964e2ecb025b5556b4b31da9aa24313c8c; inputs file fd25dd94a486ae52fda7a834585c3de1883e085a6bebc7117a351d921b469323; m2-occam meta.json 8b86a6eef7a0f3113aad349af546c15c989f2250043aedb28832a3d878828592, units.jsonl 7f132be0df68bdd19519d35c4105ff974268fab83edc8983b2cbf065333bb8cc; m2-f0f3 sessions.jsonl a86734df09593cb790631a4fda3604f2e4314e733a2321ba8bbfe49a648bb8f0, proposals files ecb6499ff205f93cb89bbacf7ba8ac0ceb7e6d0dc759d7d5ecd17e2a940e92c5; --repo ~\bottomless
+== m2-occam: ratio median/p90 per stage (time over its cell's median, a cell within one attempt third), time-out share (a band); headroom-rule share (a band); predict share of its limit, median/p90
+-- sessions with no reproduction units, skipped: 9, 10
+-- per session and 2-hour bin since the session's start (the leftover count's range at the reproduction units' times in the bin)
+  session  1 h 0-2  leftovers 0-0: fit 1.01/5.71; predict 1.03/1.45; time-outs 0; headroom under 1%; predict share of limit 0.21/0.36
+  session  1 h 2-4  leftovers 0-0: fit 1.00/1.92; predict 0.98/1.16; time-outs under 1%; headroom under 1%; predict share of limit 0.20/0.33
+  session  2 h 0-2  leftovers 0-0: fit 1.00/3.25; predict 0.99/1.20; time-outs 0; headroom under 1%; predict share of limit 0.21/0.37
+  session  2 h 2-4  leftovers 0-0: fit 0.95/3.99; predict 1.00/1.46; time-outs 0; headroom under 1%; predict share of limit 0.21/0.34
+  session  3 h 0-2  leftovers 0-0: fit 1.00/2.12; predict 1.01/1.65; time-outs under 1%; headroom under 1%; predict share of limit 0.21/0.33
+  session  3 h 2-4  leftovers 0-0: fit 1.15/2.61; predict 0.99/1.18; time-outs 0; headroom 0; predict share of limit 0.20/0.29
+  session  4 h 0-2  leftovers 0-0: fit 1.05/7.44; predict 1.00/1.40; time-outs 0; headroom 0; predict share of limit 0.21/0.48
+  session  4 h 2-4  leftovers 0-0: fit 0.72/2.29; predict 1.01/1.48; time-outs 0; headroom 0; predict share of limit 0.20/0.39
+  session  5 h 0-2  leftovers 0-0: fit 1.19/6.56; predict 1.01/1.30; time-outs under 1%; headroom under 1%; predict share of limit 0.22/0.53
+  session  5 h 2-4  leftovers 0-0: fit 0.92/1.45; predict 1.01/1.57; time-outs under 1%; headroom under 1%; predict share of limit 0.19/0.39
+  session  6 h 0-2  leftovers 0-0: fit 0.98/3.13; predict 0.98/1.29; time-outs under 1%; headroom under 1%; predict share of limit 0.20/0.35
+  session  6 h 2-4  leftovers 0-0: fit 0.99/2.55; predict 1.07/1.29; time-outs 0; headroom 0; predict share of limit 0.21/0.59
+  session  7 h 0-2  leftovers 0-0: fit 1.11/2.82; predict 0.86/1.00; time-outs 0; headroom 0; predict share of limit 0.21/0.36
+  session  8 h 0-2  leftovers 0-0: fit 0.97/3.58; predict 0.98/1.42; time-outs 0; headroom under 1%; predict share of limit 0.20/0.43
+  session 11 h 0-2  leftovers 2-5: fit 1.06/3.55; predict 0.98/1.48; time-outs under 1%; headroom under 1%; predict share of limit 0.20/0.32
+  session 11 h 2-4  leftovers 5-7: fit 0.88/1.22; predict 1.06/1.95; time-outs under 1%; headroom under 1%; predict share of limit 0.22/0.32
+  session 12 h 0-2  leftovers 8-11: fit 0.97/1.67; predict 1.01/1.48; time-outs under 1%; headroom under 1%; predict share of limit 0.21/0.39
+  session 12 h 2-4  leftovers 11-14: fit 1.00/1.91; predict 0.97/1.44; time-outs under 1%; headroom 0; predict share of limit 0.21/0.37
+  session 13 h 0-2  leftovers 15-18: fit 1.05/2.00; predict 1.00/1.64; time-outs 0; headroom 0; predict share of limit 0.21/0.33
+  session 13 h 2-4  leftovers 18-20: fit few; predict 1.10/1.42; time-outs 0; headroom under 1%; predict share of limit 0.21/0.60
+  session 14 h 0-2  leftovers 21-24: fit 0.99/2.61; predict 1.03/1.48; time-outs under 1%; headroom 1-2%; predict share of limit 0.22/0.51
+  session 14 h 2-4  leftovers 24-27: fit 1.00/2.25; predict 1.01/1.38; time-outs under 1%; headroom under 1%; predict share of limit 0.25/0.49
+  session 15 h 0-2  leftovers 0-3: fit 0.99/2.78; predict 0.99/1.36; time-outs under 1%; headroom 0; predict share of limit 0.21/0.62
+  session 15 h 2-4  leftovers 3-4: fit few; predict few; time-outs 0; headroom 0; predict share of limit 0.19/0.43
+  session 16 h 0-2  leftovers 5-8: fit 1.08/2.55; predict 1.01/1.56; time-outs 0; headroom under 1%; predict share of limit 0.20/0.33
+  session 16 h 2-4  leftovers 8-10: fit few; predict 0.97/1.10; time-outs 0; headroom 0; predict share of limit 0.23/0.37
+-- by leftover count, all sessions
+  0-0: fit 1.00/2.82; predict 1.00/1.41; time-outs under 1%; headroom under 1%; predict share of limit 0.21/0.40
+  1-9: fit 1.00/2.63; predict 1.00/1.47; time-outs under 1%; headroom under 1%; predict share of limit 0.21/0.41
+  10-19: fit 1.02/2.01; predict 1.00/1.48; time-outs under 1%; headroom 0; predict share of limit 0.21/0.33
+  20-29: fit 1.00/2.54; predict 1.02/1.43; time-outs under 1%; headroom 1-2%; predict share of limit 0.23/0.55
+-- the reset at 2026-10-30T13:35:18Z (the 285H's restart): the 3 hours of reproduction units before it (to 2026-10-30 08:37, the end of the last session before it) and after it (from 2026-10-30 13:44, the start of the first session at or after it); the leftover range is over the window's time, reproduction units or not
+  before (leftovers 21-27): fit 1.00/2.54; predict 1.02/1.50; time-outs under 1%; headroom under 1%; predict share of limit 0.23/0.47
+  after (leftovers 0-5): fit 0.99/2.78; predict 0.99/1.27; time-outs under 1%; headroom 0; predict share of limit 0.21/0.59
+  after over before, median over median within each loop and attempt third (median/p90 over those cells): fit few; predict few
+
+== m2-f0f3: ratio median/p90 per stage (time over its cell's median, a cell within one attempt third), train_timeout share (a band)
+-- per session and 2-hour bin since the session's start (the leftover count's range at the attempts' times in the bin); * marks a bin holding 2026-10-31 23:19-23:33 UTC, Claude's update, its restart and the 10 minutes after, whose attempts are in neither reset window but are in the bands below
+  session  1 h 0-2  leftovers 0-0: train 1.22/3.85; train time-outs 0
+  session  1 h 2-4  leftovers 0-0: train 1.46/2.57; train time-outs under 1%
+  session  1 h 4-6  leftovers 0-0: train 1.65/3.55; train time-outs under 1%
+  session  1 h 6-8  leftovers 0-0: train 1.11/5.02; train time-outs 0
+  session  1 h 8-10 leftovers 0-0: train 1.05/2.25; train time-outs 0
+  session  1 h10-12 leftovers 0-0: train 0.98/2.49; train time-outs 0
+  session  1 h12-14 leftovers 0-0: train 1.04/2.80; train time-outs 0
+  session  1 h14-16 leftovers 0-0: few
+  session  2 h 0-2  leftovers 0-0: train 0.74/1.46; train time-outs under 1%
+  session  2 h 2-4  leftovers 0-0: train 0.86/1.59; train time-outs under 1%
+  session  2 h 4-6  leftovers 0-0: train 0.84/2.12; train time-outs 0
+  session  2 h 6-8  leftovers 0-0: train 1.03/2.88; train time-outs 0
+  session  2 h 8-10 leftovers 0-0: train 0.99/3.37; train time-outs 0
+  session  2 h10-12 leftovers 0-0: train 1.08/3.83; train time-outs 0
+  session  2 h12-14 leftovers 0-0: few
+  session  3 h 0-2  leftovers 11-15: train 0.96/1.91; train time-outs 0
+  session  3 h 2-4  leftovers 15-19: train 0.76/2.13; train time-outs 0
+  session  3 h 4-6  leftovers 19-22: train 0.98/2.87; train time-outs under 1%
+  session  3 h 6-8  leftovers 23-26: train 1.00/4.55; train time-outs 0
+  session  3 h 8-10 leftovers 26-30: train 1.23/4.71; train time-outs under 1%
+  session  3 h10-12 leftovers 30-34: train 2.21/4.91; train time-outs 0
+  session  4 h 0-2  leftovers 35-39: train 0.82/2.27; train time-outs under 1%
+  session  4 h 2-4  leftovers 39-43: train 0.92/1.84; train time-outs 0
+  session  4 h 4-6  leftovers 43-47: train 1.13/3.47; train time-outs 0
+  session  4 h 6-8  leftovers 47-51: train 1.46/3.89; train time-outs under 1%
+  session  4 h 8-10 leftovers 0-53 *: train 0.97/1.94; train time-outs under 1%
+  session  4 h10-12 leftovers 1-4: train 1.01/1.69; train time-outs under 1%
+  session  4 h12-14 leftovers 4-8: train few; train time-outs 0
+-- by leftover count, all sessions
+  0-0: train 1.02/2.66; train time-outs under 1%
+  1-9: train 1.00/1.66; train time-outs under 1%
+  10-19: train 0.83/2.15; train time-outs 0
+  20-29: train 1.06/4.46; train time-outs under 1%
+  30-more: train 1.01/3.47; train time-outs under 1%
+-- the reset at 2026-10-31T23:23:27Z (Claude's restart): the 3 hours of attempts before it (to 2026-10-31 23:19, the start of Claude's update) and after it (from 2026-10-31 23:33, 10 minutes after the restart); the leftover range is over the window's time, attempts or not
+  before (leftovers 47-53): train 0.97/2.88; train time-outs under 1%
+  after (leftovers 0-6): train 1.00/1.65; train time-outs under 1%
+  after over before, median over median within each loop and attempt third (median/p90 over those cells): train few

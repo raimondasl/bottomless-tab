@@ -1,0 +1,12 @@
+seed 2004: {'cards': 25, 'rows': 500, 'silent': 0, 'flagged': 0, 'raised': 0, 'ref_fail': 0, 'no_truth': 0, 'brute_used': 1} 5s
+seed 2029: {'cards': 50, 'rows': 1000, 'silent': 0, 'flagged': 0, 'raised': 0, 'ref_fail': 22, 'no_truth': 4, 'brute_used': 23} 45s
+seed 2054: {'cards': 75, 'rows': 1500, 'silent': 0, 'flagged': 0, 'raised': 0, 'ref_fail': 22, 'no_truth': 4, 'brute_used': 24} 51s
+seed 2079: {'cards': 100, 'rows': 2000, 'silent': 0, 'flagged': 2, 'raised': 0, 'ref_fail': 25, 'no_truth': 4, 'brute_used': 27} 62s
+seed 2104: {'cards': 125, 'rows': 2500, 'silent': 0, 'flagged': 4, 'raised': 0, 'ref_fail': 28, 'no_truth': 4, 'brute_used': 30} 71s
+seed 2129: {'cards': 150, 'rows': 3000, 'silent': 0, 'flagged': 4, 'raised': 0, 'ref_fail': 28, 'no_truth': 4, 'brute_used': 30} 74s
+seed 2154: {'cards': 175, 'rows': 3500, 'silent': 0, 'flagged': 5, 'raised': 0, 'ref_fail': 28, 'no_truth': 4, 'brute_used': 30} 78s
+seed 2179: {'cards': 200, 'rows': 4000, 'silent': 0, 'flagged': 6, 'raised': 0, 'ref_fail': 28, 'no_truth': 4, 'brute_used': 30} 81s
+seed 2204: {'cards': 225, 'rows': 4500, 'silent': 0, 'flagged': 8, 'raised': 0, 'ref_fail': 28, 'no_truth': 4, 'brute_used': 30} 85s
+seed 2229: {'cards': 250, 'rows': 5000, 'silent': 0, 'flagged': 8, 'raised': 0, 'ref_fail': 31, 'no_truth': 6, 'brute_used': 33} 92s
+DONE 1980 2230 {'cards': 250, 'rows': 5000, 'silent': 0, 'flagged': 8, 'raised': 0, 'ref_fail': 31, 'no_truth': 6, 'brute_used': 33} 92s
+# exit=0 wall=95s

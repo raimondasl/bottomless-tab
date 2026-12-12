@@ -1,0 +1,77 @@
+{
+ "comment": "Second-proposer smoke test (design §10.6; decision 5, A10) with the second proposer from 2026-10-08 (researcher's decision): zai-org/GLM-5.3 on DeepInfra, effort high, max_tokens 16,000, tier default, no temperature sent; it replaces openai/gpt-oss-120b, and the loop prompt has the speed line. F1, D1, K = 100, pilot draw 0; pool-000, pool-003, pool-007 x n in {200, 2,000} (cells the pilot also runs). Pinned on 2026-10-08 in harness/providers.py: returned model zai-org/GLM-5.3 from its smoke calls (results/llm-smoke/glm-smoke-20261008), and reasoning tokens counted within max_tokens by the researcher's decision from DeepInfra's billing match on the diagnostic's 80 GLM-5.3 calls. Planning reservation (runner budget, 2026-10-08, at the undiscounted list price) $15.98 per loop (150 attempts x $0.0969 worst call x 1.1): $31.96 for stage 1's 2 loops, $95.89 for all 6. max_usd 50: set at the M1 cap (design, 2026-10-05), and moved from 40 to 50 when the researcher raised the M1 cap from $40 to $50 on 2026-10-08, so the $50 piece and the $50 M1 cap are the binding limits: stage 1's 2 loops fit with up to $18.04 of recorded spend before them, one loop with up to $34.02, and the 6 never fit at once. Runs after the gpt-6-luna pilot and before the two frontier loops (the M1 order the researcher approved on 2026-10-08). Staged: m1-smoke2-stage1.txt (one loop at a time with --only if recorded spend is above $18.04), then the other 4, one at a time. accept_predict_headroom 0.8 (the predict headroom rule, design §4.6): the researcher's decision of 2026-10-09, so that this smoke test keeps the primary pilot's design (the restarted gpt-6-luna pilot, m1-pilot-luna-h80.json): a valid proposal is accepted only if its predict used at most 80% of its time limit, and the prompt states the rule in one fixed line. The rule costs no call, so the reservations above are unchanged; the setting is left out of the experiment key (design §5.9), so these loops share cells with the luna pilot's and the controls'.",
+ "milestone": "M1",
+ "loops_in_flight": 6,
+ "max_usd": 50.0,
+ "experiment": "m1-smoke2",
+ "namespace": "pilot",
+ "instances": [
+  "pool-000",
+  "pool-003",
+  "pool-007"
+ ],
+ "n_val": [
+  200,
+  2000
+ ],
+ "draws": [
+  0
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "glm",
+  "kind": "llm",
+  "provider": "deepinfra",
+  "model": "zai-org/GLM-5.3",
+  "reasoning_effort": "high",
+  "max_tokens": 16000,
+  "tier": "default",
+  "temperature": null
+ }
+}

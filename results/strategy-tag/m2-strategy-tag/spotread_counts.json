@@ -1,0 +1,50 @@
+{
+ "format": "bottomless-strategy-tag-spotcount-v1",
+ "experiment": "strategy-tag",
+ "role": "exploratory (PREREG section 6.4)",
+ "what": "the researcher's spot-read of the strategy tags, counted: no note, tag or row content",
+ "run_id": "m2-strategy-tag",
+ "spot_seed": "bottomless-strategy-tag-spotread-v1",
+ "spot_attempt_seed": "bottomless-strategy-tag-spotread-attempts-v1",
+ "spot_trajectories": 50,
+ "spot_attempts": 10,
+ "rows": 500,
+ "agree": 496,
+ "disagree": 4,
+ "blank": 0,
+ "verdicts_sha256": "9f201170c83f6ce3daa2ac58f005d51537782de0029f2f06a47eea37b793cbe6",
+ "verdicts_path": "drafts/strategy-tag-spotread-m2-strategy-tag.verdicts.csv",
+ "run_meta_sha256": "ac93a4685028cc7d8f94a53392807fe5327dc927fb7dac6b9b6f94f0b548ed09",
+ "run_meta_path": "results/raw/strategy-tag/m2-strategy-tag/meta.json",
+ "git_commit": "bf530ccd11b43a0b6e2514e41fc12dbfd14008f9",
+ "git_dirty_tracked": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "code_sha256": "34e8ae38bdced144b98f5d86dbc01bef22f92be4d329d2a0e081f29802d50538",
+ "packs": [
+  {
+   "manifest": "results/raw/transfer/strategy-tag/strategy-tag-m2-d2.manifest.json",
+   "source_run": "m2-d2",
+   "zip_sha256": "00b5c87c7efe96c0ac1107c58dc3e81a6b784cdfed9a99ae1be0ff7d9d2e63fe",
+   "manifest_sha256": "c3d0106135cca4033b8c5c169867aeb7d1339fcd25769b35388a9e78d9732885",
+   "design_sha256": "1d465d20b809d319b9ef0f65d6f9f80d9d79c6237eae6778e77b8bc6fcad7651",
+   "only_file": null,
+   "loops": 40,
+   "key_fingerprint": "840f0ad0f94bf49f"
+  },
+  {
+   "manifest": "results/raw/transfer/strategy-tag/strategy-tag-m2-f1-grid.manifest.json",
+   "source_run": "m2-f1-grid",
+   "zip_sha256": "67cdde7c4fe06e12012a4184064806f24850321b5381e935d8a68439cefd752d",
+   "manifest_sha256": "b8c652c0a58cb78997a295858ab38f130bec7053b155cc9b007923f5e1556fcc",
+   "design_sha256": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353",
+   "only_file": null,
+   "loops": 360,
+   "key_fingerprint": "840f0ad0f94bf49f"
+  }
+ ],
+ "command": "spotcount --run-id m2-strategy-tag --pack results/raw/transfer/strategy-tag/strategy-tag-m2-d2.manifest.json --pack results/raw/transfer/strategy-tag/strategy-tag-m2-f1-grid.manifest.json",
+ "versions": {
+  "python": "3.12.15"
+ },
+ "utc": "2026-11-29T20:02:51.680627+00:00"
+}

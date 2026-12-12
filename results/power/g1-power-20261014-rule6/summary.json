@@ -1,0 +1,2745 @@
+{
+ "arms": [
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.5011264759724263,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25568147166236116
+    },
+    {
+     "draws": 8,
+     "half95": 0.501297809479775,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.2557688883234326
+    },
+    {
+     "draws": 5,
+     "half95": 0.5018114590115045,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25603095922666397
+    },
+    {
+     "draws": 3,
+     "half95": 0.8707423287543868,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.4442644536443992
+    },
+    {
+     "draws": 10,
+     "half95": 0.8714203778496437,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.44461040341725483
+    },
+    {
+     "draws": 8,
+     "half95": 0.8716594201651,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4447323660233751
+    },
+    {
+     "draws": 5,
+     "half95": 0.8723761541074968,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4450980533258206
+    },
+    {
+     "draws": 3,
+     "half95": 1.5132042757213073,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.7720571845489355
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.7623198476683372,
+   "msb": 1.5861207234194474,
+   "msw": 0.021460455731385025,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-random",
+   "proposer_label": "c3r",
+   "sd_between": 0.8844942814083261,
+   "sd_between_upper80": 1.5384844929186896,
+   "sd_within": 0.14649387608833697,
+   "sd_within_ci95": [
+    0.08776933584473319,
+    0.42095830299159714
+   ],
+   "sd_within_upper80": 0.22817526095025006
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.5023426657347946,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25630198804529547
+    },
+    {
+     "draws": 8,
+     "half95": 0.5036504500342697,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25696923719364245
+    },
+    {
+     "draws": 5,
+     "half95": 0.507553585177241,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25896066926778194
+    },
+    {
+     "draws": 3,
+     "half95": 0.8910004924318153,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.4546004413652055
+    },
+    {
+     "draws": 10,
+     "half95": 0.9103512937755713,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4644734806130655
+    },
+    {
+     "draws": 8,
+     "half95": 0.9121026429387041,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.46536704252386957
+    },
+    {
+     "draws": 5,
+     "half95": 0.917336628935369,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4680374926127232
+    },
+    {
+     "draws": 3,
+     "half95": 1.6048637086027346,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.8188230606591217
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.9021061904667546,
+   "msb": 1.7080892563813883,
+   "msw": 0.1643902981976119,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-random",
+   "proposer_label": "c3r",
+   "sd_between": 0.8785496452061705,
+   "sd_between_upper80": 1.5965417647944942,
+   "sd_within": 0.4054507346122484,
+   "sd_within_ci95": [
+    0.24291897139247987,
+    1.165085242786179
+   ],
+   "sd_within_upper80": 0.6315200992895689
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.36745060726444534,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.187478244581456
+    },
+    {
+     "draws": 8,
+     "half95": 0.36776450245238246,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.18763839813040542
+    },
+    {
+     "draws": 5,
+     "half95": 0.36870458461912936,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.18811804070249458
+    },
+    {
+     "draws": 3,
+     "half95": 0.6414995712532583,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.3273017138648083
+    },
+    {
+     "draws": 10,
+     "half95": 0.6451626340916993,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3291706578185415
+    },
+    {
+     "draws": 8,
+     "half95": 0.6455963966692322,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3293919693227091
+    },
+    {
+     "draws": 5,
+     "half95": 0.6468959393014974,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3300550134615381
+    },
+    {
+     "draws": 3,
+     "half95": 1.1244470624626162,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.5737080228678237
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.7450379546861634,
+   "msb": 0.8666234970467724,
+   "msw": 0.02883660556813827,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-random",
+   "proposer_label": "c3r",
+   "sd_between": 0.6472197816347374,
+   "sd_between_upper80": 1.1372088569455652,
+   "sd_within": 0.16981344342583207,
+   "sd_within_ci95": [
+    0.1017408614268966,
+    0.48796837709852264
+   ],
+   "sd_within_upper80": 0.2644972458997868
+  },
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.4300128051165548,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.21939831982038496
+    },
+    {
+     "draws": 8,
+     "half95": 0.435251028075944,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.222070931664637
+    },
+    {
+     "draws": 5,
+     "half95": 0.45060047944053533,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.22990242830726199
+    },
+    {
+     "draws": 3,
+     "half95": 0.8256158272752827,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.42124030532583
+    },
+    {
+     "draws": 10,
+     "half95": 0.9012761570731476,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.459843223744058
+    },
+    {
+     "draws": 8,
+     "half95": 0.9073558338948161,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.46294515667222624
+    },
+    {
+     "draws": 5,
+     "half95": 0.9253552308633729,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4721286912221127
+    },
+    {
+     "draws": 3,
+     "half95": 1.656738143995387,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.8452900956668216
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.7923932714656178,
+   "msb": 1.6083273107107006,
+   "msw": 0.566340456188138,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-tpe",
+   "proposer_label": "c3t",
+   "sd_between": 0.721798744291843,
+   "sd_between_upper80": 1.5492168851579837,
+   "sd_within": 0.7525559488756554,
+   "sd_within_ci95": [
+    0.4508812080239434,
+    2.1625113868507193
+   ],
+   "sd_within_upper80": 1.1721626500675046
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.352274199230183,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.17973503697459595
+    },
+    {
+     "draws": 8,
+     "half95": 0.35396396664780033,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.1805971790501371
+    },
+    {
+     "draws": 5,
+     "half95": 0.35898554902722807,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.18315925795517687
+    },
+    {
+     "draws": 3,
+     "half95": 0.6369504887348748,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.3249807107472683
+    },
+    {
+     "draws": 10,
+     "half95": 0.6625277736581774,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3380305857067334
+    },
+    {
+     "draws": 8,
+     "half95": 0.6647091361238856,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.33914354619116804
+    },
+    {
+     "draws": 5,
+     "half95": 0.6712106897099195,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3424607263216793
+    },
+    {
+     "draws": 3,
+     "half95": 1.1823258122836597,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.6032385398964956
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 1.0534150214973068,
+   "msb": 0.8946049091996636,
+   "msw": 0.1491156310117985,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-tpe",
+   "proposer_label": "c3t",
+   "sd_between": 0.6105281640464529,
+   "sd_between_upper80": 1.1554220250992397,
+   "sd_within": 0.3861549313576074,
+   "sd_within_ci95": [
+    0.23135821621641203,
+    1.1096376786297406
+   ],
+   "sd_within_upper80": 0.6014654303816519
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.4687829991083485,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.23917939452257744
+    },
+    {
+     "draws": 8,
+     "half95": 0.4691751894912558,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.2393794953336132
+    },
+    {
+     "draws": 5,
+     "half95": 0.47034979853038056,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.23997879667199998
+    },
+    {
+     "draws": 3,
+     "half95": 0.8182741165593078,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.4174944657216917
+    },
+    {
+     "draws": 10,
+     "half95": 0.8228092337835499,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.41980834355823077
+    },
+    {
+     "draws": 8,
+     "half95": 0.8233513674620022,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4200849474564292
+    },
+    {
+     "draws": 5,
+     "half95": 0.8249756309175313,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4209136685290311
+    },
+    {
+     "draws": 3,
+     "half95": 1.4338875131810593,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.7315887049412036
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.722460970594532,
+   "msb": 1.4097346347841004,
+   "msw": 0.04596481055452329,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c3-tpe",
+   "proposer_label": "c3t",
+   "sd_between": 0.8257632300573746,
+   "sd_between_upper80": 1.450419694933755,
+   "sd_within": 0.21439405438239953,
+   "sd_within_ci95": [
+    0.12845058281382274,
+    0.6160732428834162
+   ],
+   "sd_within_upper80": 0.3339349098482951
+  },
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.1368488659634456,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.06982213297942819
+    },
+    {
+     "draws": 8,
+     "half95": 0.15300168346901077,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.07806351783801567
+    },
+    {
+     "draws": 5,
+     "half95": 0.19353352224088255,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.09874340741332509
+    },
+    {
+     "draws": 3,
+     "half95": 0.43275411165558086,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.22079697130615158
+    },
+    {
+     "draws": 10,
+     "half95": 0.4102040840649049,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.20929164377536646
+    },
+    {
+     "draws": 8,
+     "half95": 0.42382293497603846,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.21624016477807742
+    },
+    {
+     "draws": 5,
+     "half95": 0.46227843243680616,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.23586067707529296
+    },
+    {
+     "draws": 3,
+     "half95": 0.9071052206549719,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.4628172904247742
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.15783134110081457,
+   "msb": 0.25712934510502145,
+   "msw": 0.5850156304556343,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c5",
+   "proposer_label": "c5",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.6194422522041017,
+   "sd_within": 0.7648631449191642,
+   "sd_within_ci95": [
+    0.4582548570234301,
+    2.1978767993812496
+   ],
+   "sd_within_upper80": 1.1913320361454602
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.44773874694039534,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.22844233387557195
+    },
+    {
+     "draws": 8,
+     "half95": 0.4527506827952425,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.23099949099395814
+    },
+    {
+     "draws": 5,
+     "half95": 0.46746418745286467,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.23850651906880052
+    },
+    {
+     "draws": 3,
+     "half95": 0.8530998908743026,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.435263044425023
+    },
+    {
+     "draws": 10,
+     "half95": 0.9260827928952685,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.47249990316153334
+    },
+    {
+     "draws": 8,
+     "half95": 0.9319756096201623,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.47550649755376484
+    },
+    {
+     "draws": 5,
+     "half95": 0.9494346369378939,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.4844143282360866
+    },
+    {
+     "draws": 3,
+     "half95": 1.6968988041527195,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.8657806049180704
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.9934770031095174,
+   "msb": 1.7036097320090289,
+   "msw": 0.5639351678157374,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c5",
+   "proposer_label": "c5",
+   "sd_between": 0.7548756732711989,
+   "sd_between_upper80": 1.594446896857582,
+   "sd_within": 0.7509561690376725,
+   "sd_within_ci95": [
+    0.44992272690768925,
+    2.157914330483999
+   ],
+   "sd_within_upper80": 1.1696708723103608
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.5093001962881746,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.25985181376059435
+    },
+    {
+     "draws": 8,
+     "half95": 0.5140344987898143,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.26226731860608304
+    },
+    {
+     "draws": 5,
+     "half95": 0.5279827591568336,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.269383908746025
+    },
+    {
+     "draws": 3,
+     "half95": 0.955936084689425,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.4877314543684103
+    },
+    {
+     "draws": 10,
+     "half95": 1.0259246158989794,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.5234405448219162
+    },
+    {
+     "draws": 8,
+     "half95": 1.0316370212871722,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.526355090922381
+    },
+    {
+     "draws": 5,
+     "half95": 1.048587536755359,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.5350034720160594
+    },
+    {
+     "draws": 3,
+     "half95": 1.8672614936427154,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.9527019416537426
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.5503006160342224,
+   "msb": 2.1048447797072423,
+   "msw": 0.605367021193934,
+   "n0": 2.0,
+   "n_groups": 4,
+   "n_loops": 8,
+   "n_val": 200,
+   "proposer_kind": "c5",
+   "proposer_label": "c5",
+   "sd_between": 0.865874632528667,
+   "sd_between_upper80": 1.7722910354375447,
+   "sd_within": 0.7780533536936487,
+   "sd_within_ci95": [
+    0.46615754821232175,
+    2.2357795981198376
+   ],
+   "sd_within_upper80": 1.211876781150988
+  },
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.2080768644797911,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.10616361633227696
+    },
+    {
+     "draws": 8,
+     "half95": 0.20920028561358547,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.1067368009125324
+    },
+    {
+     "draws": 5,
+     "half95": 0.2125349227962288,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.10843817767707833
+    },
+    {
+     "draws": 3,
+     "half95": 0.37817155859348695,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.1929482182205673
+    },
+    {
+     "draws": 10,
+     "half95": 0.4965352537189653,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.2533389682849134
+    },
+    {
+     "draws": 8,
+     "half95": 0.49864621647724194,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.25441600989125296
+    },
+    {
+     "draws": 5,
+     "half95": 0.5049261552653043,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.25762011916958544
+    },
+    {
+     "draws": 3,
+     "half95": 0.893568085348837,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.45591046182337436
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.2710685799667717,
+   "msb": 0.2656006923827542,
+   "msw": 0.05857499342144488,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.35970969107158945,
+   "sd_between_upper80": 0.8625066253823954,
+   "sd_within": 0.24202271261483885,
+   "sd_within_ci95": [
+    0.12601112605178802,
+    1.521048539307988
+   ],
+   "sd_within_upper80": 0.5123467126023611
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.28317239427643454,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.14447836618941076
+    },
+    {
+     "draws": 8,
+     "half95": 0.28482635131179246,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.1453222373260256
+    },
+    {
+     "draws": 5,
+     "half95": 0.28973157743954847,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.1478249497056651
+    },
+    {
+     "draws": 3,
+     "half95": 0.5165890912884914,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.26357070607586686
+    },
+    {
+     "draws": 10,
+     "half95": 0.6816165459797564,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.34776993422137387
+    },
+    {
+     "draws": 8,
+     "half95": 0.6846978646178279,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3493420644555907
+    },
+    {
+     "draws": 5,
+     "half95": 0.6938597235671871,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.3540165681819993
+    },
+    {
+     "draws": 3,
+     "half95": 1.2295058962476095,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.6273104536337378
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.6925949269887881,
+   "msb": 0.4993850871368911,
+   "msw": 0.11738609504651289,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.48861986252759554,
+   "sd_between_upper80": 1.1826755620168228,
+   "sd_within": 0.3426165422838087,
+   "sd_within_ci95": [
+    0.17838613504782994,
+    2.153254070880904
+   ],
+   "sd_within_upper80": 0.7252974616545746
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.2121546396911052,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.10824415211940319
+    },
+    {
+     "draws": 8,
+     "half95": 0.21369485859748685,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.10902999253204888
+    },
+    {
+     "draws": 5,
+     "half95": 0.21825030798743816,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.11135424411314124
+    },
+    {
+     "draws": 3,
+     "half95": 0.39165547868813305,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.1998278957049525
+    },
+    {
+     "draws": 10,
+     "half95": 0.5245866333641901,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.2676511596652094
+    },
+    {
+     "draws": 8,
+     "half95": 0.5273807977648547,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.2690767799432883
+    },
+    {
+     "draws": 5,
+     "half95": 0.5356758494567895,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.27330902694239906
+    },
+    {
+     "draws": 3,
+     "half95": 0.9528251498681539,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.4861442135589823
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.38704686201538546,
+   "msb": 0.29380599055375506,
+   "msw": 0.08195654567526654,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.36387621940579645,
+   "sd_between_upper80": 0.9071480298081136,
+   "sd_within": 0.2862805366686086,
+   "sd_within_ci95": [
+    0.14905432801148497,
+    1.7991972217296601
+   ],
+   "sd_within_upper80": 0.6060377154669093
+  },
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.0860565664868089,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04390721827830109
+    },
+    {
+     "draws": 8,
+     "half95": 0.09621416628736748,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04908976238660126
+    },
+    {
+     "draws": 5,
+     "half95": 0.12170236345690712,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.06209418357524926
+    },
+    {
+     "draws": 3,
+     "half95": 0.2721347577120306,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.13884681548160827
+    },
+    {
+     "draws": 10,
+     "half95": 0.2449197995890909,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.12496137761764352
+    },
+    {
+     "draws": 8,
+     "half95": 0.2559519830259327,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.13059014606638147
+    },
+    {
+     "draws": 5,
+     "half95": 0.28651098716689366,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.14618176120931597
+    },
+    {
+     "draws": 3,
+     "half95": 0.5785127374988327,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.29516498367422433
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "mean": 0.12305320148983177,
+   "msb": 0.09295574498210511,
+   "msw": 0.2313412580326053,
+   "n0": 1.2363636363636363,
+   "n_groups": 12,
+   "n_loops": 15,
+   "n_val": 2000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.3440043804710828,
+   "sd_within": 0.480979477766573,
+   "sd_within_ci95": [
+    0.27246984628497106,
+    1.793354721555607
+   ],
+   "sd_within_upper80": 0.8309340345051351
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.23457390363330463,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.119682762277059
+    },
+    {
+     "draws": 8,
+     "half95": 0.23463222046262244,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.11971251630814213
+    },
+    {
+     "draws": 5,
+     "half95": 0.23480708404897413,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.11980173406302487
+    },
+    {
+     "draws": 3,
+     "half95": 0.4072356835715733,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.2077771258981269
+    },
+    {
+     "draws": 10,
+     "half95": 0.29734917213565126,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.15171154902901463
+    },
+    {
+     "draws": 8,
+     "half95": 0.29755529492207405,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.15181671564842633
+    },
+    {
+     "draws": 5,
+     "half95": 0.29817280834338056,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.15213177930580848
+    },
+    {
+     "draws": 3,
+     "half95": 0.5183464524510801,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.26446733538969636
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "mean": 0.275304764450628,
+   "msb": 0.20169907665657558,
+   "msw": 0.003419027788886207,
+   "n0": 1.1558441558441557,
+   "n_groups": 12,
+   "n_loops": 14,
+   "n_val": 2000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.4141807096622386,
+   "sd_between_upper80": 0.5240844581875901,
+   "sd_within": 0.058472453248399,
+   "sd_within_ci95": [
+    0.03044416615793906,
+    0.3674838557188326
+   ],
+   "sd_within_upper80": 0.12378247014894289
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.08302190897235706,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04235889517727024
+    },
+    {
+     "draws": 8,
+     "half95": 0.09282131604199505,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04735868453408213
+    },
+    {
+     "draws": 5,
+     "half95": 0.1174107096428119,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.05990452404683586
+    },
+    {
+     "draws": 3,
+     "half95": 0.26253832804781746,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.1339505879284958
+    },
+    {
+     "draws": 10,
+     "half95": 0.24902925125936048,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.12705807516039655
+    },
+    {
+     "draws": 8,
+     "half95": 0.25914944865807316,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.13222153605995363
+    },
+    {
+     "draws": 5,
+     "half95": 0.2873796148141689,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.1466249467240126
+    },
+    {
+     "draws": 3,
+     "half95": 0.5744971968112549,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.2931162007785936
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "mean": 0.24347985114687382,
+   "msb": 0.10169415530377846,
+   "msw": 0.21531312007667613,
+   "n0": 1.2363636363636363,
+   "n_groups": 12,
+   "n_loops": 15,
+   "n_val": 2000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.3598105155513455,
+   "sd_within": 0.464018447991754,
+   "sd_within_ci95": [
+    0.26286160021792665,
+    1.7301147201934723
+   ],
+   "sd_within_upper80": 0.8016323749715617
+  },
+  {
+   "K": 10,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.06636370558813975,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.03385965564245476
+    },
+    {
+     "draws": 8,
+     "half95": 0.07419687846693158,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.03785624585563158
+    },
+    {
+     "draws": 5,
+     "half95": 0.0938524524920824,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04788478422684222
+    },
+    {
+     "draws": 3,
+     "half95": 0.20986046362736582,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.10707363261912892
+    },
+    {
+     "draws": 10,
+     "half95": 0.28942725916563455,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.14766968242712614
+    },
+    {
+     "draws": 8,
+     "half95": 0.2978293812532104,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.15195655818293122
+    },
+    {
+     "draws": 5,
+     "half95": 0.32172184617505617,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.16414681530515718
+    },
+    {
+     "draws": 3,
+     "half95": 0.6240689631374726,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.31840838304175434
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.05004386971509567,
+   "msb": 0.09680514273747977,
+   "msw": 0.13757715362707423,
+   "n0": 1.4444444444444444,
+   "n_groups": 4,
+   "n_loops": 6,
+   "n_val": 20000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.4472381009005989,
+   "sd_within": 0.370913943694591,
+   "sd_within_ci95": [
+    0.1931194110184485,
+    2.3310957313476215
+   ],
+   "sd_within_upper80": 0.7852012633736982
+  },
+  {
+   "K": 100,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.10321128686529303,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.05265978746518329
+    },
+    {
+     "draws": 8,
+     "half95": 0.11539372673801321,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.05887543222642059
+    },
+    {
+     "draws": 5,
+     "half95": 0.1459628016748775,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.07447218562494691
+    },
+    {
+     "draws": 3,
+     "half95": 0.3263827467313462,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.16652486949036396
+    },
+    {
+     "draws": 10,
+     "half95": 0.410508735629546,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.20944708110331953
+    },
+    {
+     "draws": 8,
+     "half95": 0.4247965184752563,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.21673690018081815
+    },
+    {
+     "draws": 5,
+     "half95": 0.4650333991771876,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.23726629817961542
+    },
+    {
+     "draws": 3,
+     "half95": 0.9163638733272677,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.4675411796111709
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.043186916863028585,
+   "msb": 0.18259822389295785,
+   "msw": 0.332766385905393,
+   "n0": 1.4444444444444444,
+   "n_groups": 4,
+   "n_loops": 6,
+   "n_val": 20000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.6142396598743151,
+   "sd_within": 0.5768590693621736,
+   "sd_within_ci95": [
+    0.30034644318360215,
+    3.62540620820272
+   ],
+   "sd_within_upper80": 1.2211740155681825
+  },
+  {
+   "K": 30,
+   "designs": [
+    {
+     "draws": 10,
+     "half95": 0.09738827985961539,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.04968881093112002
+    },
+    {
+     "draws": 8,
+     "half95": 0.10888340698893684,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.05555377948155949
+    },
+    {
+     "draws": 5,
+     "half95": 0.13772782619365462,
+     "instances": 12,
+     "sds": "point",
+     "se": 0.07027059031698243
+    },
+    {
+     "draws": 3,
+     "half95": 0.30796878176228787,
+     "instances": 4,
+     "sds": "point",
+     "se": 0.1571298167678112
+    },
+    {
+     "draws": 10,
+     "half95": 0.33256890204842604,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.16968112917976408
+    },
+    {
+     "draws": 8,
+     "half95": 0.34817819601273897,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.17764520101344933
+    },
+    {
+     "draws": 5,
+     "half95": 0.3912876191315722,
+     "instances": 12,
+     "sds": "pessimistic",
+     "se": 0.1996402088089368
+    },
+    {
+     "draws": 3,
+     "half95": 0.7933055576263143,
+     "instances": 4,
+     "sds": "pessimistic",
+     "se": 0.4047551709540621
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.037267726385530615,
+   "msb": 0.10295352180652885,
+   "msw": 0.2962773518098311,
+   "n0": 1.4444444444444444,
+   "n_groups": 4,
+   "n_loops": 6,
+   "n_val": 20000,
+   "proposer_kind": "llm",
+   "proposer_label": "luna-flex",
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.4612221793387264,
+   "sd_within": 0.5443136520516743,
+   "sd_within_ci95": [
+    0.2834014026177279,
+    3.420866894819829
+   ],
+   "sd_within_upper80": 1.1522774339657667
+  }
+ ],
+ "exclusion": {
+  "left_out": [
+   {
+    "done": true,
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 9 predict time-outs among its 13 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "done": true,
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "done": true,
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 11 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "done": true,
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 15 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "done": true,
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 10 predict time-outs among its 10 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "done": true,
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "run_id": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 14 busy attempts (the rule: at least 5), contention record contention-20261012"
+   }
+  ],
+  "loops": [
+   {
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 9 predict time-outs among its 13 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 11 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 15 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 10 predict time-outs among its 10 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "only_run": "pilot-luna-20261010",
+    "why": "affected: 8 predict time-outs among its 14 busy attempts (the rule: at least 5), contention record contention-20261012"
+   }
+  ],
+  "not_found": [],
+  "sources": [
+   {
+    "kind": "rule",
+    "loops": [
+     "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex"
+    ],
+    "path": "results/contention/contention-20261012/attempts.csv",
+    "record": {
+     "busy_share_threshold": 0.5,
+     "coverage_end_utc": "2026-10-12T18:08:34.882+00:00",
+     "csv_matches_meta": true,
+     "pilot_run": "pilot-luna-20261010",
+     "run_id": "contention-20261012"
+    },
+    "rule": "affected: at least 5 predict time-outs among the loop's busy attempts (busy: Claude's commands covered >= 50% of the container phase), counted from the contention record's attempts.csv; one of the two readings the researcher decided on 2026-10-12 (decisions.md, 2026-10-12 (night), decision 1, beside the 8 listed loops), the rule written by Claude after reading the record's per-loop table",
+    "sha256": "e5ff566a13b48bb8e5a2afcfe2f65deb11093ef1114c74be306875eec96012b8"
+   }
+  ],
+  "what": "a sensitivity reading with loops left out (decisions.md, 2026-10-12 (evening), item 2; not pre-registered)"
+ },
+ "loops": {
+  "done": 50,
+  "not_done": [],
+  "read": 50
+ },
+ "pairs": [
+  {
+   "K": 10,
+   "agent": "luna-flex",
+   "control": "c3r",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7932481332068769,
+      "z": 0.7223602499850686
+     },
+     "sds": "point",
+     "se": 0.2578398277214
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7937738065128713,
+      "z": 0.7228389469839427
+     },
+     "sds": "point",
+     "se": 0.25801069419934225
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.795348741820308,
+      "z": 0.7242731396593052
+     },
+     "sds": "point",
+     "se": 0.25852261604490673
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.8696933700953284,
+      "z": 1.2588819415615067
+     },
+     "sds": "point",
+     "se": 0.4493462963119992
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 26
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.7068587043565093,
+      "z": 1.554326860352792
+     },
+     "sds": "pessimistic",
+     "se": 0.5548026347025496
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.7079535368652214,
+      "z": 1.5553238541704615
+     },
+     "sds": "pessimistic",
+     "se": 0.5551585024488611
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.711233831610669,
+      "z": 1.5583110084203766
+     },
+     "sds": "pessimistic",
+     "se": 0.556224739602956
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 4.02229327408758,
+      "z": 2.708247484535386
+     },
+     "sds": "pessimistic",
+     "se": 0.9666839570061514
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 116
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.6410815038455997,
+   "msb": 1.3119811115084488,
+   "msw": 0.04230794967612475,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.8908118354317046,
+   "sd_between_upper80": 1.9169537271391979,
+   "sd_total": 0.8228879210392427,
+   "sd_within": 0.20568896342809634,
+   "sd_within_ci95": [
+    0.10709365917754908,
+    1.2927005651406698
+   ],
+   "sd_within_upper80": 0.43543047300144644
+  },
+  {
+   "K": 100,
+   "agent": "luna-flex",
+   "control": "c3r",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.6467859410541626,
+      "z": 0.58898651570462
+     },
+     "sds": "point",
+     "se": 0.21023330359421905
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.647501679029384,
+      "z": 0.5896382924199519
+     },
+     "sds": "point",
+     "se": 0.21046594928035345
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.649644161635837,
+      "z": 0.5915893140566868
+     },
+     "sds": "point",
+     "se": 0.21116234845612042
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.5307125184334218,
+      "z": 1.0306429802870405
+     },
+     "sds": "point",
+     "se": 0.36787850450654463
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 17
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.4065945041833319,
+      "z": 1.2808954917571895
+     },
+     "sds": "pessimistic",
+     "se": 0.45720382998734826
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.4080694428687892,
+      "z": 1.2822386239158905
+     },
+     "sds": "pessimistic",
+     "se": 0.45768324862149057
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.4124850180327688,
+      "z": 1.286259605303373
+     },
+     "sds": "pessimistic",
+     "se": 0.4591185008356605
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 3.3271409223792925,
+      "z": 2.240194938488781
+     },
+     "sds": "pessimistic",
+     "se": 0.7996169183094433
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 79
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.45410307899344476,
+   "msb": 0.8880651481594564,
+   "msw": 0.04697945584379271,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.7250369354021143,
+   "sd_between_upper80": 1.5771400185168685,
+   "sd_total": 0.6837560252031603,
+   "sd_within": 0.21674744714481117,
+   "sd_within_ci95": [
+    0.11285135014181093,
+    1.3622002014456263
+   ],
+   "sd_within_upper80": 0.4588405807446906
+  },
+  {
+   "K": 30,
+   "agent": "luna-flex",
+   "control": "c3r",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.48866490772027477,
+      "z": 0.4449958217647501
+     },
+     "sds": "point",
+     "se": 0.15883715365420184
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.48903988957348343,
+      "z": 0.44533729371266206
+     },
+     "sds": "point",
+     "se": 0.1589590389160544
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.49016311393696854,
+      "z": 0.44636014217335274
+     },
+     "sds": "point",
+     "se": 0.15932413523869263
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.1528995859917364,
+      "z": 0.7762580177330013
+     },
+     "sds": "point",
+     "se": 0.2770781387317058
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": 1,
+      "instances_at_10_draws": null
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.0541385779674053,
+      "z": 0.9599364622782551
+     },
+     "sds": "pessimistic",
+     "se": 0.34264046514523966
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.0549175924115066,
+      "z": 0.9606458608195516
+     },
+     "sds": "pessimistic",
+     "se": 0.3428936784106117
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.0572511917419287,
+      "z": 0.9627709202115906
+     },
+     "sds": "pessimistic",
+     "se": 0.3436521987576995
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 2.486363465665552,
+      "z": 1.6740916543577724
+     },
+     "sds": "pessimistic",
+     "se": 0.5975515731359302
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 45
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.3786464750268371,
+   "msb": 0.5000192543243356,
+   "msw": 0.01859264263064257,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.5485358988330281,
+   "sd_between_upper80": 1.1834262613220528,
+   "sd_total": 0.5092209230554937,
+   "sd_within": 0.13635484087718547,
+   "sd_within_ci95": [
+    0.07099427510710844,
+    0.8569539994945908
+   ],
+   "sd_within_upper80": 0.2886545387251424
+  },
+  {
+   "K": 10,
+   "agent": "luna-flex",
+   "control": "c3t",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.720459474126174,
+      "z": 0.6560762818690014
+     },
+     "sds": "point",
+     "se": 0.2341803767478853
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7226014143312522,
+      "z": 0.6580268095755568
+     },
+     "sds": "point",
+     "se": 0.2348765996198311
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7289894748208747,
+      "z": 0.6638440069681916
+     },
+     "sds": "point",
+     "se": 0.23695299456760033
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.7339864207156455,
+      "z": 1.167509189937654
+     },
+     "sds": "point",
+     "se": 0.41673163550029
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 21
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.6347569810864366,
+      "z": 1.4886684406661732
+     },
+     "sds": "pessimistic",
+     "se": 0.5313664674704697
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.6389881736395595,
+      "z": 1.4925215166236956
+     },
+     "sds": "pessimistic",
+     "se": 0.5327417873902819
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.651616714522118,
+      "z": 1.504021519670652
+     },
+     "sds": "pessimistic",
+     "se": 0.5368466073945445
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 3.921053019421494,
+      "z": 2.6400814791375464
+     },
+     "sds": "pessimistic",
+     "se": 0.942352730186018
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 107
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.8397619233089424,
+   "msb": 1.1846089142943947,
+   "msw": 0.1567527336926069,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.8015049050855007,
+   "sd_between_upper80": 1.8215258404965635,
+   "sd_total": 0.8189510510363246,
+   "sd_within": 0.3959201102401934,
+   "sd_within_ci95": [
+    0.2061390783488638,
+    2.488252853862861
+   ],
+   "sd_within_upper80": 0.8381377298978776
+  },
+  {
+   "K": 100,
+   "agent": "luna-flex",
+   "control": "c3t",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.3044085969186656,
+      "z": 0.2772054051722853
+     },
+     "sds": "point",
+     "se": 0.09894591225713255
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.3049003734803561,
+      "z": 0.2776532345779511
+     },
+     "sds": "point",
+     "se": 0.09910576083242145
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.3063709669010277,
+      "z": 0.2789924097824211
+     },
+     "sds": "point",
+     "se": 0.09958376706825246
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 0.7237763640687901,
+      "z": 0.48732535988443415
+     },
+     "sds": "point",
+     "se": 0.1739462918114182
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": 1,
+      "instances_at_10_draws": null
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.6699550185926888,
+      "z": 0.6100851101318047
+     },
+     "sds": "pessimistic",
+     "se": 0.2177642522481371
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.6709564494114406,
+      "z": 0.6109970490148524
+     },
+     "sds": "pessimistic",
+     "se": 0.21808976042013622
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.6739518137186356,
+      "z": 0.6137247353706895
+     },
+     "sds": "pessimistic",
+     "se": 0.219063382902937
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.591170761451293,
+      "z": 1.0713500778095901
+     },
+     "sds": "pessimistic",
+     "se": 0.38240852745903875
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 18
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.5859509699416663,
+   "msb": 0.2007382538056718,
+   "msw": 0.01519597333293486,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.3405347637106388,
+   "sd_between_upper80": 0.7498301678553762,
+   "sd_total": 0.3285834955826347,
+   "sd_within": 0.12327194868636927,
+   "sd_within_ci95": [
+    0.06418255913563059,
+    0.7747314930125906
+   ],
+   "sd_within_upper80": 0.2609588868052209
+  },
+  {
+   "K": 30,
+   "agent": "luna-flex",
+   "control": "c3t",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7305738590497342,
+      "z": 0.6652868041708833
+     },
+     "sds": "point",
+     "se": 0.2374679877198213
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.7315749142868856,
+      "z": 0.6661984010358316
+     },
+     "sds": "point",
+     "se": 0.23779337381161486
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.734569894751339,
+      "z": 0.6689257378506777
+     },
+     "sds": "point",
+     "se": 0.23876687152898327
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.7331769550261078,
+      "z": 1.1669641691576849
+     },
+     "sds": "point",
+     "se": 0.41653709536049865
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 22
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.5987152272803251,
+      "z": 1.4558475247391098
+     },
+     "sds": "pessimistic",
+     "se": 0.5196513442913253
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.600765377970939,
+      "z": 1.4577144656159724
+     },
+     "sds": "pessimistic",
+     "se": 0.5203177316154703
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.606900136109219,
+      "z": 1.4633009967868063
+     },
+     "sds": "pessimistic",
+     "se": 0.5223117923831798
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 3.789674542614227,
+      "z": 2.5516231283684614
+     },
+     "sds": "pessimistic",
+     "se": 0.9107783378751294
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 102
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.5096365504485877,
+   "msb": 1.1450603014827725,
+   "msw": 0.07422884976441564,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.8180890277494087,
+   "sd_between_upper80": 1.790861571819664,
+   "sd_total": 0.780797397295607,
+   "sd_within": 0.27244971969964593,
+   "sd_within_ci95": [
+    0.1418531988213963,
+    1.7122742064440817
+   ],
+   "sd_within_upper80": 0.5767587542896991
+  },
+  {
+   "K": 10,
+   "agent": "luna-flex",
+   "control": "c5",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.1191118751838207,
+      "z": 0.1084675530040429
+     },
+     "sds": "point",
+     "se": 0.03871649247103829
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.13317112491924665,
+      "z": 0.12127041093505073
+     },
+     "sds": "point",
+     "se": 0.04328635450780021
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.16844962932465052,
+      "z": 0.15339628453574003
+     },
+     "sds": "point",
+     "se": 0.054753388740058175
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 0.5094308332309941,
+      "z": 0.3430045197178144
+     },
+     "sds": "point",
+     "se": 0.12243229922124163
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": 1,
+      "instances_at_10_draws": null
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.569315505153064,
+      "z": 0.5184391534086218
+     },
+     "sds": "pessimistic",
+     "se": 0.18505207339643978
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.583108340622913,
+      "z": 0.5309994049376405
+     },
+     "sds": "pessimistic",
+     "se": 0.1895353393159676
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.6226563373105287,
+      "z": 0.5670132316051966
+     },
+     "sds": "pessimistic",
+     "se": 0.20239014253048965
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.6102019028324124,
+      "z": 1.0841639223657022
+     },
+     "sds": "pessimistic",
+     "se": 0.386982311070284
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": 16,
+      "instances_at_10_draws": null
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": 0.030493859257156343,
+   "msb": 0.1179344870653333,
+   "msw": 0.17987601471119574,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.0,
+   "sd_between_upper80": 0.5747357995788752,
+   "sd_total": 0.38588243143250833,
+   "sd_within": 0.424117925477332,
+   "sd_within_ci95": [
+    0.2208205039549259,
+    2.66546864164879
+   ],
+   "sd_within_upper80": 0.8978307140117617
+  },
+  {
+   "K": 100,
+   "agent": "luna-flex",
+   "control": "c5",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.35887871960043305,
+      "z": 0.32680785589353684
+     },
+     "sds": "point",
+     "se": 0.11665104947750297
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.36390820799924,
+      "z": 0.3313878887293805
+     },
+     "sds": "point",
+     "se": 0.11828584994911905
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.37859599740453376,
+      "z": 0.344763117465997
+     },
+     "sds": "point",
+     "se": 0.12306001446503033
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 0.9449637711455371,
+      "z": 0.6362528989790043
+     },
+     "sds": "point",
+     "se": 0.22710460308880337
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": 1,
+      "instances_at_10_draws": null
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.9921978751261267,
+      "z": 0.9035310328601089
+     },
+     "sds": "pessimistic",
+     "se": 0.32250706743401863
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.0003737796536414,
+      "z": 0.9109763052674622
+     },
+     "sds": "pessimistic",
+     "se": 0.32516458873989135
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.0245100906577964,
+      "z": 0.9329556972392952
+     },
+     "sds": "pessimistic",
+     "se": 0.3330099299523344
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 2.497334895113847,
+      "z": 1.681478819882604
+     },
+     "sds": "pessimistic",
+     "se": 0.6001883537261017
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 40
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.6950295770773754,
+   "msb": 0.4161223944545016,
+   "msw": 0.18435597791167485,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.38059691320249395,
+   "sd_between_upper80": 1.0795888308588004,
+   "sd_total": 0.5479408601145641,
+   "sd_within": 0.4293669501855899,
+   "sd_within_ci95": [
+    0.22355345206138671,
+    2.698457369355488
+   ],
+   "sd_within_upper80": 0.9089425659722196
+  },
+  {
+   "K": 30,
+   "agent": "luna-flex",
+   "control": "c5",
+   "designs": [
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 0.5842719299656052,
+      "z": 0.5320590111986339
+     },
+     "sds": "point",
+     "se": 0.1899135559963465
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 0.584725652495184,
+      "z": 0.5324721872354502
+     },
+     "sds": "point",
+     "se": 0.19006103537128932
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 0.5860847125684783,
+      "z": 0.5337097961666186
+     },
+     "sds": "point",
+     "se": 0.19050278846277732
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 1.378580545512729,
+      "z": 0.9282111074959315
+     },
+     "sds": "point",
+     "se": 0.33131639241055677
+    },
+    {
+     "sds": "point",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 14
+     }
+    },
+    {
+     "draws": 10,
+     "instances": 12,
+     "mdd": {
+      "t": 1.2606595912454388,
+      "z": 1.14800191687389
+     },
+     "sds": "pessimistic",
+     "se": 0.4097686943276837
+    },
+    {
+     "draws": 8,
+     "instances": 12,
+     "mdd": {
+      "t": 1.2616019786962753,
+      "z": 1.1488600887447988
+     },
+     "sds": "pessimistic",
+     "se": 0.410075010860681
+    },
+    {
+     "draws": 5,
+     "instances": 12,
+     "mdd": {
+      "t": 1.2644249268359418,
+      "z": 1.1514307667439019
+     },
+     "sds": "pessimistic",
+     "se": 0.41099259065889054
+    },
+    {
+     "draws": 3,
+     "instances": 4,
+     "mdd": {
+      "t": 2.973711732497132,
+      "z": 2.0022277766644443
+     },
+     "sds": "pessimistic",
+     "se": 0.7146767350568268
+    },
+    {
+     "sds": "pessimistic",
+     "solve": {
+      "draws": null,
+      "instances_at_10_draws": 64
+     }
+    }
+   ],
+   "instances": [
+    "pool-000",
+    "pool-007",
+    "pool-029"
+   ],
+   "mean": -0.7226783898142464,
+   "msb": 0.7150841370429646,
+   "msw": 0.026898439309949864,
+   "n0": 1.6,
+   "n_groups": 3,
+   "n_loops": 5,
+   "n_val": 200,
+   "sd_between": 0.6558323422057913,
+   "sd_between_upper80": 1.4152279934718208,
+   "sd_total": 0.6090905418543758,
+   "sd_within": 0.1640074367519652,
+   "sd_within_ci95": [
+    0.08539182774499413,
+    1.0307432282367075
+   ],
+   "sd_within_upper80": 0.3471933280738589
+  }
+ ],
+ "plan_reference": {
+  "mdd_paired_12x10": 0.3616830964244133,
+  "se_mean_12x10": 0.22173557826083448,
+  "se_mean_4x3": 0.4536885862938733,
+  "se_paired_12x10": 0.12909944487358055
+ }
+}

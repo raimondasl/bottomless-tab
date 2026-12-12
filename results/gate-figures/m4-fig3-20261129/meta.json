@@ -1,0 +1,129 @@
+{
+ "experiment": "gate-figures",
+ "step": "figure3",
+ "run_id": "m4-fig3-20261129",
+ "generated_by": "analysis/gate_figures.py",
+ "script_sha256": "6bbf8e7b58f60e02e7c5839a95afa7c234e38890bc2af54d5a2759dda6fa3aad",
+ "command": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "analysis.gate_figures",
+  "figure3",
+  "--run-id",
+  "m4-fig3-20261129",
+  "--scm-eval",
+  "results/gates/m4-eval-scm-all-20261129",
+  "--real-eval",
+  "results/gates/m4-eval-real-all-20261129",
+  "--scm-roc",
+  "results/raw/gate-figures/m4-gate-roc-scm-20261129",
+  "--real-roc",
+  "results/raw/gate-figures/m4-gate-roc-real-20261129",
+  "--out",
+  "results/gate-figures/m4-fig3-20261129"
+ ],
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "dirty_reasons": [],
+  "untracked_code_paths": []
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "inputs": [
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/summary.json",
+   "sha256": "868bd1461676f612cb66ea386bc6c4eb2d8a4cba0136aad6921a05b19403ee7b"
+  },
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/meta.json",
+   "sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  },
+  {
+   "path": "results/gates/m4-eval-real-all-20261129/summary.json",
+   "sha256": "ce06dd650ca5017ada53d285a4e5a4df77daff69a097655bbf877a9fa210a4bf"
+  },
+  {
+   "path": "results/gates/m4-eval-real-all-20261129/meta.json",
+   "sha256": "cd4d8f6c54cd16b469cb7de19c35b512711b03d870b9e81703b282f0b9e6bd0e"
+  },
+  {
+   "path": "results/raw/gate-figures/m4-gate-roc-scm-20261129/roc.json",
+   "sha256": "4e6c7f60acb9493d996088417a565d480df99642af5378376e74b6919f0dc7d0"
+  },
+  {
+   "path": "results/raw/gate-figures/m4-gate-roc-scm-20261129/meta.json",
+   "sha256": "09d7154cf58039d66fa141649f6bb873a013655418ad195da773bcb8f0295f40"
+  },
+  {
+   "path": "results/raw/gate-figures/m4-gate-roc-real-20261129/roc.json",
+   "sha256": "3836ed83be48a2085713b911b6a4a0ade939476275548f4e1ace9be395d0efc1"
+  },
+  {
+   "path": "results/raw/gate-figures/m4-gate-roc-real-20261129/meta.json",
+   "sha256": "dd1d2efbb0a8fffd3498112e3d90d5b1dac9386bdcd207752291782ad28daa0d"
+  }
+ ],
+ "input_runs": [
+  {
+   "run_id": "m4-eval-scm-all-20261129",
+   "side": "scm",
+   "dir": "results/gates/m4-eval-scm-all-20261129",
+   "B": 2000,
+   "ci": 0.95,
+   "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+   "input_runs": [
+    "m2-f1-grid"
+   ],
+   "summary_sha256": "868bd1461676f612cb66ea386bc6c4eb2d8a4cba0136aad6921a05b19403ee7b",
+   "meta_sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  },
+  {
+   "run_id": "m4-eval-real-all-20261129",
+   "side": "real",
+   "dir": "results/gates/m4-eval-real-all-20261129",
+   "B": 2000,
+   "ci": 0.95,
+   "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+   "input_runs": [
+    "m3-real-greedy"
+   ],
+   "summary_sha256": "ce06dd650ca5017ada53d285a4e5a4df77daff69a097655bbf877a9fa210a4bf",
+   "meta_sha256": "cd4d8f6c54cd16b469cb7de19c35b512711b03d870b9e81703b282f0b9e6bd0e"
+  },
+  {
+   "run_id": "m4-gate-roc-scm-20261129",
+   "kind": "roc",
+   "dir": "results/raw/gate-figures/m4-gate-roc-scm-20261129",
+   "roc_sha256": "4e6c7f60acb9493d996088417a565d480df99642af5378376e74b6919f0dc7d0",
+   "meta_sha256": "09d7154cf58039d66fa141649f6bb873a013655418ad195da773bcb8f0295f40"
+  },
+  {
+   "run_id": "m4-gate-roc-real-20261129",
+   "kind": "roc",
+   "dir": "results/raw/gate-figures/m4-gate-roc-real-20261129",
+   "roc_sha256": "3836ed83be48a2085713b911b6a4a0ade939476275548f4e1ace9be395d0efc1",
+   "meta_sha256": "dd1d2efbb0a8fffd3498112e3d90d5b1dac9386bdcd207752291782ad28daa0d"
+  }
+ ],
+ "outputs": {
+  "figure3.svg": "094a54594b3824141aa8903268b596b5bea5f26428d6c88aadfe80fd00eb64ca",
+  "figure3.json": "d6f3401818ab152d279e0c77d5975c6ad16a3076e38c3471968e79a5cee617f5",
+  "summary.json": "b2df444c0d5d13d7f4ec874e05ef919a011b8b1cc74b840fd6720690f78a550d",
+  "summary.md": "84ef2fe0546c8a399955db45c2522fc725b3ea8a5e617d9f08518f69a1b2f59c"
+ },
+ "started_utc": "2026-11-29T07:10:27.621778+00:00",
+ "finished_utc": "2026-11-29T07:10:28.452961+00:00",
+ "exit_reason": "done",
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "role": "descriptive"
+}

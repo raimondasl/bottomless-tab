@@ -1,0 +1,29 @@
+{
+ "experiment": "oracle-g0",
+ "run_id": "oracle-g0-20261003",
+ "milestone": "G0",
+ "seed_key": "master",
+ "params": {
+  "instances": [
+   "pool-000",
+   "pool-002",
+   "pool-003",
+   "pool-004",
+   "pool-006",
+   "pool-007",
+   "pool-008",
+   "pool-009",
+   "pool-010",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ],
+  "n_train": 200000,
+  "n_test": 200000,
+  "n_pit": 50000,
+  "admission_run": "admission-20261002"
+ },
+ "sessions_file": "sessions.jsonl",
+ "complete": true,
+ "passed": true
+}

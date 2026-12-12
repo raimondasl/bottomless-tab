@@ -1,0 +1,366 @@
+{
+ "start": {
+  "experiment": "loops",
+  "run_id": "m4-sonnet-pilot-20261130",
+  "config": "harness\\configs\\m4-sonnet-pilot.json",
+  "config_sha256": "82d4205167c18df06ae7aae9b8fb81fba0eb269d2b4c67add2e9e0907718f23d",
+  "git_commit": "1fc55c24c08ade7e0581b159b15712bfa0793343",
+  "git_dirty_tracked": false,
+  "git_untracked_code": false,
+  "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+  "namespaces": [
+   "main"
+  ],
+  "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+  "host_packages": {
+   "python": "3.12.15",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.9.1",
+   "lightgbm": "4.7.0",
+   "optuna": "5.0.0",
+   "pandas": null
+  },
+  "sandbox_packages": {
+   "cloudpickle": "3.1.2",
+   "joblib": "1.6.0",
+   "lightgbm": "4.7.0",
+   "narwhals": "2.26.0",
+   "numpy": "2.5.3",
+   "pandas": "3.0.6",
+   "python-dateutil": "2.9.0.post0",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.18.1",
+   "six": "1.17.0",
+   "threadpoolctl": "3.7.0",
+   "xgboost-cpu": "3.4.1"
+  },
+  "python": "3.12.15",
+  "key_fingerprint": "840f0ad0f94bf49f",
+  "limits": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 87.6,
+   "predict_seconds": 87.6,
+   "tmpfs": "512m"
+  },
+  "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+  "code_hashes": {
+   "science": {
+    "llm": "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059"
+   },
+   "infra": "a7f1368a0365d0f495ca99be9f87946949aad44d32b6b82148a441bd9493ee6f",
+   "redteam": "07ab8f48e672f73a70f3b6ecd2403ae62e82ce1df76e07eb0304eabf0e29d97e",
+   "draw_cache": "4126aca8de1927b04e2bc6dd4babef22f115f833b5dbe843fa18ec0f1d183e9d"
+  },
+  "card_hashes": {
+   "pool-004": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb",
+   "pool-013": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de"
+  },
+  "raw_log": "results/raw/loops/m4-sonnet-pilot-20261130",
+  "redteam_run_id": "redteam-20261116-m3-h285",
+  "evaluator": "sandbox",
+  "machine": {
+   "profile": "h285",
+   "time_factor": 0.292,
+   "slots": 6,
+   "provisional": false,
+   "declared": "h285",
+   "declared_from": "private/machine_id",
+   "hardware": {
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "logical_cpus": 16
+   },
+   "check": "passed"
+  },
+  "loops": {
+   "main-pool-004-d0-n200-F1-D1-K100-sonnet-medium": {
+    "experiment": "m4-sonnet",
+    "namespace": "main",
+    "instance_id": "pool-004",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "proposer": {
+     "label": "sonnet-medium",
+     "kind": "llm",
+     "eval_mode": "sandbox",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "expected_returned_model": [
+      "claude-sonnet-5-5"
+     ],
+     "reasoning_effort": "medium",
+     "max_tokens": 16000,
+     "tier": "default",
+     "temperature": null,
+     "params": {}
+    },
+    "failures_count_toward_K": false,
+    "max_attempts": 150,
+    "truncated_K_rule": "carry_forward",
+    "timeout_policy": "fail",
+    "predict_time": {
+     "overhead_s": 8.8,
+     "per_million_rows_s": 78.8,
+     "floor_s": 17.5
+    },
+    "f3_eta_mult": 1.0,
+    "cv_seconds": 438.0,
+    "prefix_rows": 200000,
+    "shadow_R": 30,
+    "full_scoring": "accepted_or_near_delta",
+    "purity": {
+     "accepted": true,
+     "sample_rate": 0.1,
+     "rows": 500,
+     "tol": 1e-05,
+     "chunk_rows": 137,
+     "on_fail": "fail"
+    },
+    "history_window": {
+     "valid": 10,
+     "failed_lines_max": 10,
+     "failure_details_max": 5
+    },
+    "feedback_digits": 4,
+    "code_max_bytes": 50000,
+    "code_size_policy": "fail",
+    "cv_layout": "one_container",
+    "truncated_reply_valid": true,
+    "accept_precision": "full",
+    "fit_seed_policy": "per_draw",
+    "epilogue": true,
+    "failure_display": "lines_and_details",
+    "store_predictions": "llm",
+    "accept_predict_headroom": 0.8,
+    "machine": "h285",
+    "machine_time_factor": 0.292,
+    "card_hash": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb",
+    "delta_headroom": 0.0015508800000000001,
+    "key_fingerprint": "840f0ad0f94bf49f",
+    "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "limits": {
+     "cpus": 1.0,
+     "memory": "3g",
+     "pids": 128,
+     "train_seconds": 87.6,
+     "predict_seconds": 87.6,
+     "tmpfs": "512m"
+    },
+    "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+    "base_template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+    "science_hash": "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059",
+    "host_packages": {
+     "python": "3.12.15",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "scikit-learn": "1.9.1",
+     "lightgbm": "4.7.0",
+     "optuna": "5.0.0",
+     "pandas": null
+    },
+    "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+    "experiment_key_id": "21727287b80980d8b93e439542817746ac855572ee200473efcedf810f8c3d4c"
+   },
+   "main-pool-013-d0-n200-F1-D1-K100-sonnet-medium": {
+    "experiment": "m4-sonnet",
+    "namespace": "main",
+    "instance_id": "pool-013",
+    "draw": 0,
+    "n_val": 200,
+    "arm": "F1",
+    "disclosure": "D1",
+    "K": 100,
+    "proposer": {
+     "label": "sonnet-medium",
+     "kind": "llm",
+     "eval_mode": "sandbox",
+     "provider": "anthropic",
+     "model": "claude-sonnet-5-5",
+     "expected_returned_model": [
+      "claude-sonnet-5-5"
+     ],
+     "reasoning_effort": "medium",
+     "max_tokens": 16000,
+     "tier": "default",
+     "temperature": null,
+     "params": {}
+    },
+    "failures_count_toward_K": false,
+    "max_attempts": 150,
+    "truncated_K_rule": "carry_forward",
+    "timeout_policy": "fail",
+    "predict_time": {
+     "overhead_s": 8.8,
+     "per_million_rows_s": 78.8,
+     "floor_s": 17.5
+    },
+    "f3_eta_mult": 1.0,
+    "cv_seconds": 438.0,
+    "prefix_rows": 200000,
+    "shadow_R": 30,
+    "full_scoring": "accepted_or_near_delta",
+    "purity": {
+     "accepted": true,
+     "sample_rate": 0.1,
+     "rows": 500,
+     "tol": 1e-05,
+     "chunk_rows": 137,
+     "on_fail": "fail"
+    },
+    "history_window": {
+     "valid": 10,
+     "failed_lines_max": 10,
+     "failure_details_max": 5
+    },
+    "feedback_digits": 4,
+    "code_max_bytes": 50000,
+    "code_size_policy": "fail",
+    "cv_layout": "one_container",
+    "truncated_reply_valid": true,
+    "accept_precision": "full",
+    "fit_seed_policy": "per_draw",
+    "epilogue": true,
+    "failure_display": "lines_and_details",
+    "store_predictions": "llm",
+    "accept_predict_headroom": 0.8,
+    "machine": "h285",
+    "machine_time_factor": 0.292,
+    "card_hash": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de",
+    "delta_headroom": 0.00056817,
+    "key_fingerprint": "840f0ad0f94bf49f",
+    "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+    "limits": {
+     "cpus": 1.0,
+     "memory": "3g",
+     "pids": 128,
+     "train_seconds": 87.6,
+     "predict_seconds": 87.6,
+     "tmpfs": "512m"
+    },
+    "template_version": "66abc33ef6636d33ee61a1c5636815df4063f6544fd99f47a7953dc322120d34",
+    "base_template_version": "344ba8802b16554983227f8eb9858ab07f991639581a895a033605ec4744795c",
+    "science_hash": "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059",
+    "host_packages": {
+     "python": "3.12.15",
+     "numpy": "2.5.3",
+     "scipy": "1.18.1",
+     "scikit-learn": "1.9.1",
+     "lightgbm": "4.7.0",
+     "optuna": "5.0.0",
+     "pandas": null
+    },
+    "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+    "experiment_key_id": "939ab122d8f0daf2e2adb135fe4c3521f8ae2eebfff2f1623a2fcc45c02904b1"
+   }
+  },
+  "created_utc": "2026-11-30T18:33:50.497266+00:00"
+ },
+ "final": {
+  "first_utc": "2026-11-30T18:33:47.062929+00:00",
+  "sessions": [
+   {
+    "started_utc": "2026-11-30T18:33:47.062929+00:00",
+    "ended_utc": "2026-11-30T18:35:00.029930+00:00",
+    "exit_reason": "stopped by request",
+    "git_commit": "1fc55c24c08ade7e0581b159b15712bfa0793343",
+    "git_dirty_tracked": false,
+    "git_untracked_code": false,
+    "infra_hash": "a7f1368a0365d0f495ca99be9f87946949aad44d32b6b82148a441bd9493ee6f",
+    "science_hash": {
+     "llm": "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059"
+    }
+   },
+   {
+    "started_utc": "2026-11-30T19:38:56.437283+00:00",
+    "ended_utc": "2026-11-30T20:37:49.479895+00:00",
+    "exit_reason": "done",
+    "git_commit": "1fc55c24c08ade7e0581b159b15712bfa0793343",
+    "git_dirty_tracked": false,
+    "git_untracked_code": false,
+    "infra_hash": "a7f1368a0365d0f495ca99be9f87946949aad44d32b6b82148a441bd9493ee6f",
+    "science_hash": {
+     "llm": "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059"
+    }
+   }
+  ],
+  "exit_reason": "done",
+  "last_utc": "2026-11-30T20:37:49.493465+00:00",
+  "loops_done": 2,
+  "loops_pending": 0,
+  "loops_truncated": 0,
+  "tokens": {
+   "input_tokens": 778277,
+   "output_tokens": 254530,
+   "reasoning_tokens": 0
+  },
+  "cost_usd": 4.101854,
+  "ledger_cost_usd": 4.101854,
+  "cpu_core_hours": 1.3412492043616495,
+  "models_returned": [
+   "claude-sonnet-5-5"
+  ],
+  "tier_mismatches": 0,
+  "sandbox_checks_pending": [],
+  "loops": {
+   "main-pool-004-d0-n200-F1-D1-K100-sonnet-medium": {
+    "loop_id": "main-pool-004-d0-n200-F1-D1-K100-sonnet-medium",
+    "exit_reason": "done",
+    "done": true,
+    "truncated": false,
+    "K_reached": 100,
+    "attempts": 100,
+    "valid": 100,
+    "accepted": 27,
+    "failures": 0,
+    "cpu_seconds": 2892.653163000825,
+    "llm_cost_usd": 1.913404,
+    "tier_mismatches": 0,
+    "final_incumbent": 100,
+    "sigma0_ll": 0.5196895782817333,
+    "sigma0_err": 0.41842649595130793,
+    "T_0": 0.46469795679819925,
+    "starter_cache": "main-pool-004-d0-4126aca8",
+    "updated_utc": "2026-11-30T20:37:49.340722+00:00"
+   },
+   "main-pool-013-d0-n200-F1-D1-K100-sonnet-medium": {
+    "loop_id": "main-pool-013-d0-n200-F1-D1-K100-sonnet-medium",
+    "exit_reason": "done",
+    "done": true,
+    "truncated": false,
+    "K_reached": 100,
+    "attempts": 101,
+    "valid": 100,
+    "accepted": 9,
+    "failures": 1,
+    "cpu_seconds": 1935.8439727011137,
+    "llm_cost_usd": 2.18845,
+    "tier_mismatches": 0,
+    "final_incumbent": 78,
+    "sigma0_ll": 0.5360825962856356,
+    "sigma0_err": 0.3342304623022111,
+    "T_0": 0.2874541275991902,
+    "starter_cache": "main-pool-013-d0-4126aca8",
+    "updated_utc": "2026-11-30T20:23:40.851516+00:00"
+   }
+  },
+  "streams_released": [
+   {
+    "stream": "2266a9de9997f9d5",
+    "deleted": true,
+    "live_leases": [],
+    "error": null
+   },
+   {
+    "stream": "ad4b23c6c873efd0",
+    "deleted": true,
+    "live_leases": [],
+    "error": null
+   }
+  ]
+ }
+}

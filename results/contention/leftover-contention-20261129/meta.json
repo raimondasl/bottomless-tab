@@ -1,0 +1,13 @@
+{
+ "run_id": "leftover-contention-20261129",
+ "experiment": "contention",
+ "script": "analysis/leftover_contention.py",
+ "git_commit": "f739afeab0c7dff39b1d334fdd66f1e187217567",
+ "git_dirty": false,
+ "run_utc": "2026-11-29 15:46:28 UTC",
+ "source_path": "results/raw/contention/leftover-contention-20261129/report.txt",
+ "report_sha256": "39f076f0215ef632db281c640ced88730865a3af1c26ff833548e5c81d8e6d28",
+ "role": "exploratory",
+ "approved": "chat 2026-11-30, 'Both tonight (Recommended)'",
+ "copied": "in window 5a, on the 285H"
+}

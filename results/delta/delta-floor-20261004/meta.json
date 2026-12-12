@@ -1,0 +1,11 @@
+{
+ "experiment": "delta-floor",
+ "run_id": "delta-floor-20261004",
+ "source": "results\\admission\\admission-20261002\\candidates.csv",
+ "fraction": 0.01,
+ "git_commit": "648225f59ed371e9ca161bab04e74dd1f90cfb93",
+ "git_dirty": false,
+ "n_instances": 12,
+ "finished_utc": "2026-10-04T12:47:30.533820+00:00",
+ "exit_reason": "completed"
+}

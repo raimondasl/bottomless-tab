@@ -1,0 +1,107 @@
+{
+ "experiment": "m3-instances-notes",
+ "run_id": "m3-instances-20261016",
+ "script": "analysis/m3_instances_notes.py",
+ "git_commit": "791d3e359f46fe0eced9ebfd2ba8815f6d2ce92d",
+ "git_dirty": false,
+ "started_utc": "2026-10-17T01:07:53.067166+00:00",
+ "finished_utc": "2026-10-17T01:07:53.682060+00:00",
+ "descriptive": true,
+ "inputs": {
+  "results/m3-instances/m3-instances-20261016/meta.json": "1326a4cdcb636e45ae3cf6a043c7c77cf60be6b722efed9392641530135208fd",
+  "results/loops/pilot-luna-20261010/summary.json": "45dcb7dcdeb3c2e84af215832c49f5b596cc6191ae014bbdf934477028069d5f",
+  "results/admission/admission-20261002/candidates.csv": "ae49d00570822124883c4a1fd8407fe2b0e545ea5c8f1cde5fddf323fd7af635"
+ },
+ "pilot_variant": [
+  "luna-flex",
+  "F1"
+ ],
+ "pilot_counts": {
+  "pool-000": {
+   "improving": 72,
+   "labelled": 600
+  },
+  "pool-002": {
+   "improving": 10,
+   "labelled": 100
+  },
+  "pool-003": {
+   "improving": 42,
+   "labelled": 600
+  },
+  "pool-004": {
+   "improving": 5,
+   "labelled": 100
+  },
+  "pool-006": {
+   "improving": 7,
+   "labelled": 100
+  },
+  "pool-007": {
+   "improving": 66,
+   "labelled": 589
+  },
+  "pool-008": {
+   "improving": 13,
+   "labelled": 100
+  },
+  "pool-009": {
+   "improving": 7,
+   "labelled": 100
+  },
+  "pool-010": {
+   "improving": 11,
+   "labelled": 100
+  },
+  "pool-013": {
+   "improving": 6,
+   "labelled": 100
+  },
+  "pool-029": {
+   "improving": 70,
+   "labelled": 600
+  },
+  "pool-035": {
+   "improving": 28,
+   "labelled": 100
+  }
+ },
+ "below_10pct": [
+  "pool-003",
+  "pool-004",
+  "pool-006",
+  "pool-009",
+  "pool-013"
+ ],
+ "drawn_below_10pct": [
+  "pool-004",
+  "pool-006",
+  "pool-013"
+ ],
+ "standing_6": {
+  "mean": "203/1800",
+  "mean_float": 0.11277777777777778,
+  "draws": 350,
+  "at_or_below": 161,
+  "share": 0.46
+ },
+ "standing_step5_4": {
+  "mean": "49/600",
+  "mean_float": 0.08166666666666667,
+  "draws": 210,
+  "at_or_below": 27,
+  "share": 0.12857142857142856
+ },
+ "multistep": {
+  "pass_multistep": 6,
+  "measured_two_step": 7,
+  "admitted": 12,
+  "differ": [
+   "pool-009"
+  ]
+ },
+ "seed_commits": {
+  "module": "5ce728858d8cef50bbd8410019931cf47ac7d63e",
+  "tests": "5ce728858d8cef50bbd8410019931cf47ac7d63e"
+ }
+}

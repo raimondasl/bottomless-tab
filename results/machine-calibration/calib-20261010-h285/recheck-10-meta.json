@@ -1,0 +1,140 @@
+{
+ "experiment": "proposer-diagnostic",
+ "exploratory": true,
+ "kind": "offline predict-limit recheck",
+ "run_id": "diag-20261007",
+ "factor": 10.0,
+ "variants": [
+  "v4",
+  "v5",
+  "v7",
+  "v8",
+  "v4s",
+  "v5s",
+  "v7s",
+  "v8s"
+ ],
+ "prereg_version": null,
+ "predict_time": {
+  "pilot-pool-000-d0-n200-F1-D1-K100-ds": {
+   "overhead_s": 30.0,
+   "per_million_rows_s": 270.0,
+   "floor_s": 60.0
+  },
+  "pilot-pool-003-d0-n2000-F1-D1-K100-ds": {
+   "overhead_s": 30.0,
+   "per_million_rows_s": 270.0,
+   "floor_s": 60.0
+  },
+  "pilot-pool-007-d0-n20000-F1-D1-K100-ds": {
+   "overhead_s": 30.0,
+   "per_million_rows_s": 270.0,
+   "floor_s": 60.0
+  },
+  "pilot-pool-029-d0-n200-F1-D1-K100-ds": {
+   "overhead_s": 30.0,
+   "per_million_rows_s": 270.0,
+   "floor_s": 60.0
+  }
+ },
+ "limits": {
+  "pilot-pool-000-d0-n200-F1-D1-K100-ds": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 300.0,
+   "tmpfs": "512m"
+  },
+  "pilot-pool-003-d0-n2000-F1-D1-K100-ds": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 300.0,
+   "tmpfs": "512m"
+  },
+  "pilot-pool-007-d0-n20000-F1-D1-K100-ds": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 300.0,
+   "tmpfs": "512m"
+  },
+  "pilot-pool-029-d0-n200-F1-D1-K100-ds": {
+   "cpus": 1.0,
+   "memory": "3g",
+   "pids": 128,
+   "train_seconds": 300.0,
+   "predict_seconds": 300.0,
+   "tmpfs": "512m"
+  }
+ },
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "host_packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "lightgbm": "4.7.0",
+  "optuna": "5.0.0",
+  "pandas": null
+ },
+ "sandbox_packages": {
+  "cloudpickle": "3.1.2",
+  "joblib": "1.6.0",
+  "lightgbm": "4.7.0",
+  "narwhals": "2.26.0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "python-dateutil": "2.9.0.post0",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.18.1",
+  "six": "1.17.0",
+  "threadpoolctl": "3.7.0",
+  "xgboost-cpu": "3.4.1"
+ },
+ "python": "3.12.15",
+ "key_fingerprint": "840f0ad0f94bf49f",
+ "science_hash_now": {
+  "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+ },
+ "records": "results/diag/diag-20261007/recheck-10.jsonl",
+ "raw_log": "results/raw/diag/diag-20261007/recheck-10",
+ "created_utc": "2026-10-11T03:58:22.284538+00:00",
+ "sessions": [
+  {
+   "started_utc": "2026-10-11T03:58:22.284538+00:00",
+   "git_commit": "2614af9e8a09703821aad2611a909a8880f49998",
+   "git_dirty_tracked": false,
+   "git_untracked_code": false,
+   "redteam_run_id": "redteam-20261006b-loops",
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "diag_sha256": "0165315e04f497226fcedd89800f911be8e936a997dc4b6d854fb04d3c0f4af1",
+   "variants": [
+    "v4",
+    "v5",
+    "v7",
+    "v8",
+    "v4s",
+    "v5s",
+    "v7s",
+    "v8s"
+   ],
+   "workers": 3,
+   "items": 70,
+   "todo": 70,
+   "token": "d8a716ab",
+   "ended_utc": "2026-10-11T04:47:14.948637+00:00",
+   "exit_reason": "completed",
+   "done": 70,
+   "not_reached": {}
+  }
+ ],
+ "exit_reason": "completed",
+ "items_done": 70,
+ "last_utc": "2026-10-11T04:47:14.951822+00:00"
+}

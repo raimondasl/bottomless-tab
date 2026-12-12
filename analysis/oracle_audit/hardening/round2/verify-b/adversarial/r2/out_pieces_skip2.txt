@@ -1,0 +1,5 @@
+H=5 (2e6 // (6416 x H) = 62): P=[3.26884268e-05 9.99967312e-01] err=5.0e-09 | truth=[3.26884268e-05 9.99967312e-01] |dP|=2.32e-15 checked_class_probs accepts -> ok
+H=311 (2e6 // (6416 x H) = 1): P=[3.27136455e-05 9.99967286e-01] err=5.0e-09 | truth=[3.27136455e-05 9.99967286e-01] |dP|=2.33e-15 checked_class_probs accepts -> ok
+H=312 (2e6 // (6416 x H) = 0): P=[3.26897808e-05 9.99967310e-01] err=5.0e-09 | truth=[3.26897808e-05 9.99967310e-01] |dP|=2.33e-15 checked_class_probs accepts -> ok
+H=400 (2e6 // (6416 x H) = 0): P=[3.28070448e-05 9.99967193e-01] err=5.0e-09 | truth=[3.28070448e-05 9.99967193e-01] |dP|=2.33e-15 checked_class_probs accepts -> ok
+# exit=0 wall=13s

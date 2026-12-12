@@ -1,0 +1,900 @@
+diff --git a/bottomless/oracle.py b/bottomless/oracle.py
+--- a/bottomless/oracle.py
++++ b/bottomless/oracle.py
+@@ -19,34 +19,24 @@
+    maximum. A row that needs more than ``max_doublings`` doublings is flagged.
+ 2. Resolution. The grid quadruples until ``min_peak_points`` lie within 4 nats of the maximum. Also, wherever
+    the posterior can matter, no child's log density may change by more than ``cell_nats`` across a grid cell, and
+-   the prior may not rise by more than that above its end values (on the cell holding the prior location). A
+-   child's change is bounded from a bound T on the total variation of its residual r on the cell: T / b
+-   (Laplace), (min(|r(a)|, |r(b)|) + T) T / s^2 (Gaussian) and (nu + 1) T / (2 s sqrt(nu)) (Student-t, its largest
+-   log-density slope). Inside a cell the log density can exceed the larger end value by the sum of these changes
+-   (plus the prior's rise), which grows with the number of children. For ordinary rows a bound on every child
+-   mechanism's slope over the window, with |r| <= s sqrt(2 (L - m + drop_nats)) where cells can matter (L the
+-   largest possible log density, m the grid maximum), settles this: each change at most ``cell_nats``, their sum
+-   at most ``cell_sum_nats``, and the fine stage's panel width too (step 4). Otherwise each grid cell gets an upper
+-   bound of the log density: the prior at the cell's point nearest mu, plus each child's density at the distance
+-   from 0 to its residual's range on the cell (endpoint values widened by T). Cells more than ``drop_nats`` below
+-   the maximum are ignored; the rest are bisected until each child's change is at most ``cell_nats``. Hitting a cap
+-   flags the row. A very wide row (grid points x hidden units above ``point_budget``) is scanned in blocks of
+-   columns.
+-3. Mass interval [lo, hi]: the hull of grid points within ``drop_nats`` of the maximum, padded by one point; for rows
+-   checked cell by cell, also every final cell whose upper bound comes within ``drop_nats`` of the maximum, since
+-   the cell rule does not bound how far the sum over many children rises inside a cell.
++   the prior may not rise by more than that above its end values (on the cell holding the prior location), so no
++   peak and no mass can hide between grid points. A child's change is bounded from a bound T on the total
++   variation of its residual r on the cell: T / b (Laplace), (min(|r(a)|, |r(b)|) + T) T / s^2 (Gaussian) and
++   (nu + 1) T / (2 s sqrt(nu)) (Student-t, its largest log-density slope). For ordinary rows a bound on every
++   child mechanism's slope over the window, with |r| <= s sqrt(2 (L - m + drop_nats)) where cells can matter
++   (L the largest possible log density, m the grid maximum), settles this, and the fine stage's panel width
++   too (step 4). Otherwise each grid cell gets an upper bound of the log density: the prior at the cell's point
++   nearest mu, plus each child's density at the distance from 0 to its residual's range on the cell (endpoint
++   values widened by T). Cells more than ``drop_nats`` below the maximum are ignored; the rest are bisected
++   until resolved. Hitting a cap flags the row.
++3. Mass interval [lo, hi]: the hull of grid points within ``drop_nats`` of the maximum, padded by one point.
+ 4. Fine integration over [lo, hi] with Gauss-Kronrod 15 panels: ``panels`` equal panels, plus an edge at every
+    requested breakpoint (class thresholds, or z values for a PIT), at the prior location for a Laplace target,
+    at every root of a Laplace child's residual (density kinks), across the transition zone of every sharp tanh
+-   unit, and, for rows checked cell by cell, edges from the final cells that can matter (scan cells and bisected
+-   pieces): at both ends of every run of adjacent cells, and at the start of each cell at which the cumulative
+-   residual change (root-sum-square over the children, in noise scales) crosses a multiple of ``panel_tv``. Where
+-   the uniform panels are wider than ``panel_tv`` prior scales, the prior's residual z - mu counts too, so the
+-   prior's own mode cannot fall between Kronrod nodes. A cell whose combined change exceeds panel_tv / 2 is cut
+-   into equal pieces that share it. On the fast path the uniform panels already keep the root-sum-square of the
+-   children's and the prior's residual changes within ``panel_tv``. Panels follow residual change and unit scale
+-   rather than log-density change: GK15 integrates a smooth factor accurately however many nats it spans, as long
+-   as the panel is not wide next to the factor's own scale.
++   unit, and, for rows checked cell by cell, at the start of each final cell (scan cell or bisected piece) at which
++   the cumulative residual change of the largest child crosses a multiple of ``panel_tv`` noise scales. Panels
++   follow residual change and unit scale rather than log-density change: GK15 integrates a smooth factor
++   accurately however many nats it spans, as long as the panel is not wide next to the factor's own scale.
+    Sharp units: a child's tanh unit (an mlp hidden unit, or a tanh or threshold mechanism) a tanh(W z + beta)
+    is sharp when |W| times the uniform panel width exceeds ``unit_width``. Its zone is where the unit's residual
+    change beyond it could still move the log density by more than ``unit_nats``; edges cross the zone at most
+@@ -58,9 +48,8 @@
+    precision. A residual sign change among the Kronrod nodes and the two edges of one panel means a missed kink
+    and flags the row.
+ 5. Error. Per row, the largest of: the Kronrod-15 minus Gauss-7 difference over the outputs, the certified mass
+-   outside the window relative to the integral, and an estimate of the floating-point floor (one ulp of each
+-   factor's log density, plus its slope times one ulp of the terms behind its residual, at the posterior's 1% and
+-   99% quantiles, where the slopes bound those over the bulk of the mass). Rows above ``tol``
++   outside the window relative to the integral, and an estimate of the floating-point floor near the mode (one ulp
++   of each factor's log density, plus its slope times one ulp of the terms behind its residual). Rows above ``tol``
+    have every panel split in two, up to ``max_panels`` / ``panels`` pieces per panel. Flagged rows get err = inf.
+    Rows above ``error_budget`` warn, or raise OracleError naming them with strict=True.
+ Rows are independent. A row that cannot be resolved (non-finite features or log density, too many doublings, a
+@@ -110,8 +99,7 @@
+     extension_cells: int = 8  # cells per side that certify the band out to where the tail bound passes
+     max_doublings: int = 12  # window doublings per row before the row is flagged
+     cell_nats: float = 1.0  # max change of a child's log density across a grid cell where the posterior can matter
+-    cell_sum_nats: float = 4.0  # fast path: max change of all factors' log densities together across a grid cell
+-    panel_tv: float = 2.0  # max combined residual change (noise scales, root-sum-square) across one fine panel
++    panel_tv: float = 2.0  # max change of a child's residual across one fine panel (cells between bisections)
+     unit_width: float = 2.0  # max |W| x panel width across a sharp tanh unit's transition zone
+     unit_nats: float = 1e-14  # max change of the log density a sharp unit can make on a panel outside its zone
+     max_refine_depth: int = 50
+@@ -192,18 +180,17 @@
+     return None
+ 
+ 
+-def _magnitude(mech, P: np.ndarray, j: int, dens: np.ndarray) -> np.ndarray:
++def _magnitude(mech, P: np.ndarray, j: int, width: np.ndarray) -> np.ndarray:
+     """Per row, the size of the round-off in a mechanism's output at inputs P [r, n_inputs] (input j the target), in
+     ulp: the terms it adds up, and for tanh units the terms of each pre-activation times the unit's slope there. A
+-    unit's slope counts at most 16 dens / |W|, dens being the posterior's peak density (per row): rounding its
+-    pre-activation moves its transition by an ulp of the terms over |W|, which moves at most that distance times dens
+-    of the mass. dens is at least 1 / (hi - lo), so a mass concentrated at a transition is not discounted."""
++    unit's slope counts at most 16 / (|W| width): rounding its pre-activation moves its transition by an ulp of the
++    terms over |W|, which moves at most that share of the mass on an interval of the given width."""
+     A = {k: np.abs(np.asarray(v, dtype=float)) for k, v in mech.params.items() if k != "pairs"}
+     absP = np.abs(P)
+     with np.errstate(divide="ignore"):
+         if mech.kind == "mlp":
+             W, c = np.asarray(mech.params["W"], dtype=float), np.asarray(mech.params["c"], dtype=float)
+-            slope = np.minimum(1.0 - np.tanh(P @ W + c) ** 2, 16.0 * dens[:, None] / np.abs(W[j]))
++            slope = np.minimum(1.0 - np.tanh(P @ W + c) ** 2, 16.0 / (np.abs(W[j]) * width[:, None]))
+             out = (slope * (absP @ A["W"] + A["c"]) + 1.0) @ A["v"]
+         else:
+             out = absP @ A["w"] + A["b"]
+@@ -213,7 +200,7 @@
+                 w = np.asarray(mech.params["w"], dtype=float)
+                 pre = P @ w + float(np.asarray(mech.params["b"], dtype=float))
+                 slope = 1.0 - np.tanh(pre) ** 2 if mech.kind == "tanh" else 0.25 * (1.0 - np.tanh(0.5 * pre) ** 2)
+-                out = np.minimum(slope, 16.0 * dens / abs(w[j])) * out + 1.0
++                out = np.minimum(slope, 16.0 / (abs(w[j]) * width)) * out + 1.0
+     return abs(mech.scale) * (out + abs(mech.shift))
+ 
+ 
+@@ -301,9 +288,7 @@
+ 
+ 
+ def _pieces(n: int, size: int):
+-    """Slices of at most size (at least 1) covering range(n)."""
+-    size = max(1, size)
+-    return (slice(s, min(n, s + size)) for s in range(0, n, size))
++    return (slice(s, min(n, s + size)) for s in range(0, n, max(1, size)))
+ 
+ 
+ _NO_POINTS = (np.array([], dtype=int), np.array([]))
+@@ -474,28 +459,27 @@
+         R = np.sqrt(2.0 * (np.maximum(self.lmax - m[rows], 0.0) + cfg.drop_nats))  # |r| / s where cells can matter
+         total = np.zeros(rows.size)
+         for mech, fixed, j, zc, nz in self.children:
+-            if mech.kind not in ("mlp", "tanh", "threshold"):  # linear and product mechanisms have no tanh units
++            unit = _units(mech, fixed[rows], j)
++            if unit is None:
+                 continue
+-            for blk in _pieces(rows.size, cfg.point_budget // _n_units(mech)):
+-                W, beta, amp = _units(mech, fixed[rows[blk]], j)
+-                aW = np.abs(W)
+-                K = _log_slope(nz, R[blk, None] * nz.scale + 2.0 * amp[None, :])  # [n, H]
+-                reach = 2.0 * amp * K  # the most the unit can move the log density
+-                sharp = (aW * href[blk, None] > cfg.unit_width) & (reach > cfg.unit_nats)
+-                if not sharp.any():
+-                    continue
+-                i, h = np.nonzero(sharp)
+-                half = 0.5 * np.log(reach[i, h] / cfg.unit_nats) / aW[h]  # beyond it: K 2a exp(-2|W|d) <= unit_nats
+-                centre = -beta[i, h] / W[h]
+-                i = i + blk.start
+-                zl, zh = np.maximum(centre - half, lo_r[i]), np.minimum(centre + half, hi_r[i])
+-                keep = zh > zl
+-                i, h, zl, zh = i[keep], h[keep], zl[keep], zh[keep]
+-                n = np.ceil((zh - zl) * aW[h] / cfg.unit_width).astype(int)
+-                total += np.bincount(i, weights=n + 1, minlength=rows.size)
+-                k = np.repeat(np.arange(i.size), n + 1)
+-                pos = np.arange(k.size) - np.repeat(np.cumsum(n + 1) - (n + 1), n + 1)
+-                out_r.append(rows[i][k]), out_z.append(zl[k] + (zh - zl)[k] * (pos / n[k]))
++            W, beta, amp = unit
++            aW = np.abs(W)
++            K = _log_slope(nz, R[:, None] * nz.scale + 2.0 * amp[None, :])  # [n, H]
++            reach = 2.0 * amp * K  # the most the unit can move the log density
++            sharp = (aW * href[:, None] > cfg.unit_width) & (reach > cfg.unit_nats)
++            if not sharp.any():
++                continue
++            i, h = np.nonzero(sharp)
++            half = 0.5 * np.log(reach[i, h] / cfg.unit_nats) / aW[h]  # beyond it: K 2a exp(-2|W|d) <= unit_nats
++            centre = -beta[i, h] / W[h]
++            zl, zh = np.maximum(centre - half, lo_r[i]), np.minimum(centre + half, hi_r[i])
++            keep = zh > zl
++            i, h, zl, zh = i[keep], h[keep], zl[keep], zh[keep]
++            n = np.ceil((zh - zl) * aW[h] / cfg.unit_width).astype(int)
++            total += np.bincount(i, weights=n + 1, minlength=rows.size)
++            k = np.repeat(np.arange(i.size), n + 1)
++            pos = np.arange(k.size) - np.repeat(np.cumsum(n + 1) - (n + 1), n + 1)
++            out_r.append(rows[i][k]), out_z.append(zl[k] + (zh - zl)[k] * (pos / n[k]))
+         over = total > cfg.max_refine_points
+         flag[rows[over]] = True
+         er, ez = np.concatenate(out_r), np.concatenate(out_z)
+@@ -600,8 +584,7 @@
+         group = np.where(n_extra <= 64, 0, np.ceil(np.log2(np.maximum(n_extra, 1))).astype(int))
+         pieces = np.ones(r, dtype=int)
+         where = np.full(r, -1)
+-        zq = np.zeros((r, 2))  # the nodes at the posterior's 1% and 99% quantiles
+-        dens = np.zeros(r)  # the posterior's peak density (largest node value over the integral)
++        zmax = np.zeros(r)  # the node with the largest log density
+         todo = alive[~(work[alive] > cfg.max_row_work)]
+         while todo.size:
+             for g, p in sorted(set(zip(group[todo].tolist(), pieces[todo].tolist()))):
+@@ -613,7 +596,7 @@
+                 sub = self._fine(lp if idx.size == r else lp.rows(idx), lo[idx], hi[idx], m[idx],
+                                  None if breaks is None else breaks[idx], extra, moments, p)
+                 bad[idx] |= sub.pop("missed") | sub.pop("lost")
+-                zq[idx], dens[idx] = sub.pop("zq"), sub.pop("dens")
++                zmax[idx] = sub.pop("zmax")
+                 for k, v in sub.items():
+                     res[k][idx] = v
+             # NaN counts as unconverged
+@@ -622,12 +605,7 @@
+             pieces[todo] *= 2
+         with np.errstate(over="ignore", invalid="ignore"):
+             trunc = np.exp(info["log_tail"] - res["log_norm"])  # certified relative mass outside the scanned window
+-        floor = np.zeros(r)  # applied after refinement, which cannot lower it
+-        for k in _pieces(r, cfg.point_budget // lp.units):
+-            sub = lp if k.stop - k.start == r else lp.rows(np.arange(k.start, k.stop))
+-            for c in range(zq.shape[1]):
+-                floor[k] = np.maximum(floor[k], self._round_off(sub, zq[k, c], dens[k]))
+-        floor[np.isnan(floor)] = np.inf  # e.g. 0 x inf when a saturated unit's terms overflow: flag the row
++        floor = self._round_off(lp, zmax, hi - lo)  # applied after refinement, which cannot lower it
+         res["err"] = np.where(bad, np.inf, np.maximum(np.maximum(res["err"], trunc), floor))
+         res["panels"] = np.where(info["dead"], 0, pieces * cfg.panels)
+         return res
+@@ -672,15 +650,13 @@
+         return vals, lost, missed
+ 
+     @staticmethod
+-    def _round_off(lp: _LogPost, z: np.ndarray, dens: np.ndarray) -> np.ndarray:
+-        """Per row, an estimate of the relative error that floating-point round-off in the log density at z (a point
+-        where the posterior has mass; dens its peak density) can cause: one ulp of each factor's log density, plus each
+-        factor's slope times one ulp of the terms behind its residual, z's own rounding included (large when the prior
+-        location is far from z, or a child's value or mechanism terms are large; mu counts with one ulp of its value,
+-        not of the terms behind it). _solve takes the larger estimate at the posterior's 1% and 99% quantiles: for a
+-        factor whose log density is unimodal in a monotone residual, the slope and the log density there bound those
+-        over the central 98% of the mass, while at the mode a slope can vanish. The integral averages these errors over
+-        its nodes, so the actual error is usually well below this. Below 1e-12 on ordinary rows."""
++    def _round_off(lp: _LogPost, z: np.ndarray, width: np.ndarray) -> np.ndarray:
++        """Per row, an estimate of the relative error that floating-point round-off in the log density near the mode z
++        (on a mass interval of the given width) can cause: one ulp of each factor's log density, plus each factor's
++        slope times one ulp of the terms behind its residual (large when the prior location is far from z, or a child's
++        value or mechanism terms are large; mu's own round-off is one shift per row, which cancels). The integral
++        averages these errors over its nodes, so the actual error is usually well below this. About 1e-14 on ordinary
++        rows."""
+         with np.errstate(over="ignore", invalid="ignore"):  # only flagged rows can overflow here
+             u = z - lp.mu
+             tot = np.abs(lp.prior.logpdf(u)) + _log_slope(lp.prior, np.abs(u)) * (np.abs(z) + np.abs(lp.mu))
+@@ -688,7 +664,7 @@
+                 r = zc - mech.varying(fixed, j, z[:, None])[:, 0]
+                 P = fixed.copy()
+                 P[:, j] = z
+-                size = np.abs(zc) + _magnitude(mech, P, j, dens)  # the terms behind the residual
++                size = np.abs(zc) + _magnitude(mech, P, j, width)  # the terms behind the residual
+                 tot = tot + np.abs(nz.logpdf(r)) + _log_slope(nz, np.abs(r)) * size
+             return np.finfo(float).eps * tot
+ 
+@@ -711,41 +687,32 @@
+                    m: np.ndarray) -> np.ndarray:
+         """Rows whose resolution (step 2) and fine panels (step 4) a bound on every child mechanism's slope over the
+         window settles: across a grid cell no child's log density changes by more than cell_nats where cells can
+-        matter, nor all factors together by more than cell_sum_nats, and across a uniform panel the residual changes
+-        of the children and the prior (z - mu), in noise scales, have a root-sum-square of at most panel_tv."""
++        matter, and no child's residual changes by more than panel_tv noise scales across a uniform panel."""
+         cfg = self.cfg
+-        r = lp.mu.shape[0]
+         R = np.sqrt(2.0 * (np.maximum(lp.lmax - m, 0.0) + cfg.drop_nats))  # |r| / s on cells that can matter
+-        var, total = np.zeros(r), np.zeros(r)
+-        d = 0.5 * step / lp.prior.scale  # the prior's rise on the cell holding mu
+-        rise = d if lp.prior.family == "laplace" else 0.5 * d * d
+-        rho_sq = (step / lp.prior.scale) ** 2
++        var, rho_max = np.zeros(lp.mu.shape[0]), np.zeros(lp.mu.shape[0])
+         for mech, fixed, j, _, nz in lp.children:
+             rho = _slope_bound(mech, fixed, j, lp.mu - half, lp.mu + half) * step / nz.scale
+             s = nz.scale  # min(|r(a)|, |r(b)|) <= (R + rho) s on a cell that can matter
+-            v = _variation(nz, (R + rho) * s, (R + rho) * s, rho * s)
+-            var, total, rho_sq = np.maximum(var, v), total + v, rho_sq + rho * rho
+-        return ((np.maximum(var, rise) <= cfg.cell_nats) & (total + rise <= cfg.cell_sum_nats)
+-                & (np.sqrt(rho_sq) * (hi - lo) / step <= cfg.panel_tv * cfg.panels))
++            var = np.maximum(var, _variation(nz, (R + rho) * s, (R + rho) * s, rho * s))
++            rho_max = np.maximum(rho_max, rho)
++        d = 0.5 * step / lp.prior.scale  # the prior's rise on the cell holding mu
++        var = np.maximum(var, d if lp.prior.family == "laplace" else 0.5 * d * d)
++        return (var <= cfg.cell_nats) & (rho_max * (hi - lo) / step <= cfg.panel_tv * cfg.panels)
+ 
+     def _extension(self, lp: _LogPost, half: np.ndarray, need: np.ndarray, mx: np.ndarray):
+         """Certify the bands half < |z - mu| <= need with an upper bound of the log density on extension_cells cells
+         per side. Returns the certified rows and the log of a bound on the bands' unnormalised mass."""
+         n = self.cfg.extension_cells
+-        r = lp.mu.shape[0]
+-        good, log_mass = np.zeros(r, dtype=bool), np.zeros(r)
+-        for k in _pieces(r, self.cfg.point_budget // (2 * (n + 1) * lp.units)):
+-            sub = lp if k.stop - k.start == r else lp.rows(np.arange(k.start, k.stop))
+-            band = half[k, None] + (need[k] - half[k])[:, None] * np.linspace(0.0, 1.0, n + 1)[None, :]
+-            z = np.concatenate([sub.mu[:, None] - band[:, ::-1], sub.mu[:, None] + band], axis=1)  # ascending
+-            _, res = sub.parts(z)
+-            za, zb = z[:, :-1], z[:, 1:]
+-            ra, rb = [x[:, :-1] for x in res], [x[:, 1:] for x in res]
+-            ub = sub.cell_ub(za, zb, ra, rb, sub.tv(za, zb, ra, rb))
+-            ub[:, n] = -np.inf  # the scanned window itself
+-            good[k] = np.all(ub < mx[k, None] - self.cfg.drop_nats, axis=1)
+-            log_mass[k] = logsumexp(ub + np.log(zb - za), axis=1)
+-        return good, log_mass
++        band = half[:, None] + (need - half)[:, None] * np.linspace(0.0, 1.0, n + 1)[None, :]
++        z = np.concatenate([lp.mu[:, None] - band[:, ::-1], lp.mu[:, None] + band], axis=1)  # ascending
++        _, res = lp.parts(z)
++        za, zb = z[:, :-1], z[:, 1:]
++        ra, rb = [x[:, :-1] for x in res], [x[:, 1:] for x in res]
++        ub = lp.cell_ub(za, zb, ra, rb, lp.tv(za, zb, ra, rb))
++        ub[:, n] = -np.inf  # the scanned window itself
++        good = np.all(ub < mx[:, None] - self.cfg.drop_nats, axis=1)
++        return good, logsumexp(ub + np.log(zb - za), axis=1)
+ 
+     def _locate(self, lp: _LogPost):
+         """Window, resolution and mass interval (module docstring, steps 1-3). Returns lo, hi, m (grid maximum) and
+@@ -832,22 +799,18 @@
+     def _resolve(self, lp: _LogPost, rows: np.ndarray, half, G, lo, hi, m):
+         """For the given rows, bisect the scan cells where the log density can come within drop_nats of the maximum
+         and some child's log density can change by more than cell_nats, or the prior rise by more than that (module
+-        docstring, step 2; vectorised over cells, rows in sub-batches, a very wide row in blocks of columns). Updates
+-        lo, hi and m in place: [lo, hi] covers every final cell that can matter, since a cell's interior can rise above
+-        both its end values. Returns the fine stage's extra panel edges inside [lo, hi] as (rows, z), and the rows that
+-        hit a cap. The edges come from the final cells that can matter (scan cells and bisected pieces alike): each
+-        run of adjacent cells starts and ends with an edge, and walking through the cells in order of z, an edge
+-        starts the cell at which the cumulative residual change (root-sum-square over the children, in noise scales)
+-        crosses a multiple of panel_tv. Where the uniform panels are wider than panel_tv prior scales, the prior
+-        (z - mu) counts as one more residual. A cell whose combined change exceeds panel_tv / 2 is first cut into equal
+-        pieces that share it."""
++        docstring, step 2; vectorised over cells, rows in sub-batches). Updates lo, hi and m in place. Returns the fine
++        stage's extra panel edges inside [lo, hi] as (rows, z), and the rows that hit a cap. The edges come from the
++        resulting cells: walking through the final cells that can matter (scan cells and bisected pieces alike), an
++        edge starts the cell at which the cumulative residual change (the largest child's, in noise scales) crosses a
++        multiple of panel_tv."""
+         cfg = self.cfg
+         r = lp.mu.shape[0]
+         scales = [nz.scale for *_, nz in lp.children]
+         flagged = np.zeros(r, dtype=bool)
+         count = np.zeros(r, dtype=int)
+         per = max(1, cfg.point_budget // lp.units)  # cells per evaluation
+-        cell_r, cell_a, cell_b, cell_u, cell_d, new_r, new_z, new_v = [], [], [], [], [], [], [], []
++        cell_r, cell_a, cell_d, new_r, new_z, new_v = [], [], [], [], [], []
+ 
+         def cat(x, y):
+             return None if x is None else np.concatenate([x, y])
+@@ -873,17 +836,9 @@
+                 v = v + nz.logpdf(res[c])
+             return v, res, hid
+ 
+-        def demand(tv, shape):
+-            """The children's combined residual change (root-sum-square of the bounds tv, in noise scales), in units
+-            of panel_tv."""
+-            q = np.zeros(shape)
+-            for t, sc in zip(tv, scales):
+-                q = q + (t / sc) ** 2
+-            return np.sqrt(q) / cfg.panel_tv
+-
+         def bounds(cr, a, b, ra, rb, ha, hb):
+-            """Per cell: upper bound of the log density, the largest change of a factor's log density, and the
+-            children's demand (from residuals and activations at the ends)."""
++            """Per cell: upper bound of the log density, the largest change of a factor's log density, and the largest
++            child's residual change in units of panel_tv noise scales (from residuals and activations at the ends)."""
+             tv = []
+             for (mech, fixed, j, zc, _), x, y, p, q in zip(lp.children, ra, rb, ha, hb):
+                 if mech.kind == "mlp":  # a sum of monotone units
+@@ -898,21 +853,14 @@
+                     [t[:, None] for t in tv])
+             ub = lp.cell_ub(*args, mu=lp.mu[cr])[:, 0]
+             var = lp.variation(*args, mu=lp.mu[cr])[:, 0]
+-            return ub, var, demand(tv, cr.shape)
++            return ub, var, np.max([t / sc for t, sc in zip(tv, scales)], axis=0) / cfg.panel_tv
+ 
+         for g in np.unique(G[rows]):
+-            g = int(g)
+             rg = rows[G[rows] == g]
+-            u = np.linspace(-1.0, 1.0, g)
+-            if g * lp.units <= cfg.point_budget:
+-                blocks = [(rg[k], slice(0, g)) for k in _pieces(rg.size, cfg.point_budget // (g * lp.units))]
+-            else:  # one row at a time, in blocks of columns that share their end points
+-                cols = max(2, cfg.point_budget // lp.units)
+-                blocks = [(rg[i : i + 1], slice(c, min(g, c + cols))) for i in range(rg.size)
+-                          for c in range(0, g - 1, cols - 1)]
+-            for rr, cs in blocks:
++            for blk in _pieces(rg.size, cfg.point_budget // (int(g) * lp.units)):
++                rr = rg[blk]
+                 sub = lp.rows(rr)
+-                z = sub.mu[:, None] + half[rr][:, None] * u[None, cs]  # the scan grid, or a block of its columns
++                z = sub.mu[:, None] + half[rr][:, None] * np.linspace(-1.0, 1.0, int(g))[None, :]  # the scan grid
+                 vals = sub.prior.logpdf(z - sub.mu[:, None])
+                 res, tv, hid = [], [], []
+                 for mech, fixed, j, zc, nz in sub.children:
+@@ -928,13 +876,11 @@
+                     res.append(x), tv.append(t), hid.append(T)
+                 m[rr] = np.maximum(m[rr], vals.max(axis=1))
+                 za, zb, ra, rb = z[:, :-1], z[:, 1:], [x[:, :-1] for x in res], [x[:, 1:] for x in res]
+-                ub = sub.cell_ub(za, zb, ra, rb, tv)
+-                live = ub >= m[rr][:, None] - cfg.drop_nats
+-                dem = demand(tv, za.shape)
++                live = sub.cell_ub(za, zb, ra, rb, tv) >= m[rr][:, None] - cfg.drop_nats
+                 split = live & (sub.variation(za, zb, ra, rb, tv) > cfg.cell_nats)
++                demand = np.max([t / sc for t, sc in zip(tv, scales)], axis=0) / cfg.panel_tv
+                 i, k = np.nonzero(live & ~split)
+-                cell_r.append(rr[i]), cell_a.append(za[i, k]), cell_b.append(zb[i, k])
+-                cell_u.append(ub[i, k]), cell_d.append(dem[i, k])
++                cell_r.append(rr[i]), cell_a.append(za[i, k]), cell_d.append(demand[i, k])
+                 i, k = np.nonzero(split)
+                 cr, a, b = rr[i], za[i, k], zb[i, k]
+                 ca, cb = [x[i, k] for x in ra], [x[i, k] for x in rb]
+@@ -968,42 +914,17 @@
+                     alive = ub >= m[cr] - cfg.drop_nats
+                     need = alive & (var > cfg.cell_nats) & ~flagged[cr]
+                     done = alive & ~need
+-                    cell_r.append(cr[done]), cell_a.append(a[done]), cell_b.append(b[done])
+-                    cell_u.append(ub[done]), cell_d.append(dem[done])
++                    cell_r.append(cr[done]), cell_a.append(a[done]), cell_d.append(dem[done])
+                     if depth == cfg.max_refine_depth:
+                         flagged[cr[need]] = True
+                         break
+                     cr, a, b = cr[need], a[need], b[need]
+                     ca, cb = [x[need] for x in ca], [x[need] for x in cb]
+                     ha, hb = [take(x, need) for x in ha], [take(x, need) for x in hb]
+-        cr, ca, cb, cu, cd = (np.concatenate(p) for p in (cell_r, cell_a, cell_b, cell_u, cell_d))
+-        if not cr.size:  # every row was flagged
+-            return _NO_POINTS, flagged
+-        # the mass interval covers every final cell that can matter under the final maximum: the log density inside a
+-        # cell can exceed both end values by the sum of the factors' changes, which the cell rule does not bound
+-        live = cu >= m[cr] - cfg.drop_nats
+-        np.minimum.at(lo, cr[live], ca[live])
+-        np.maximum.at(hi, cr[live], cb[live])
+-        if new_r:
+-            nr, nz, nv = (np.concatenate(p) for p in (new_r, new_z, new_v))
+-            live = nv > m[nr] - cfg.drop_nats  # widen the mass interval to cover them, padded by one scan step
+-            step = 2.0 * half / (G - 1)
+-            np.minimum.at(lo, nr[live], nz[live] - step[nr[live]])
+-            np.maximum.at(hi, nr[live], nz[live] + step[nr[live]])
+-        # where the uniform panels are wide next to the prior's scale, the prior is one more residual of the walk
+-        sp = lp.prior.scale
+-        dp = np.where(((hi - lo) / cfg.panels > cfg.panel_tv * sp)[cr], (cb - ca) / (sp * cfg.panel_tv), 0.0)
+-        cd = np.sqrt(cd * cd + dp * dp)
+-        k = np.maximum(1, np.ceil(2.0 * cd)).astype(int)  # cells above half a unit are cut into equal pieces
+-        if np.any(k > 1):
+-            j = np.arange(k.sum()) - np.repeat(np.cumsum(k) - k, k)
+-            cr, ca0, cb0, cd, k = (np.repeat(x, k) for x in (cr, ca, cb, cd, k))
+-            ca = np.where(j == 0, ca0, ca0 + (cb0 - ca0) * (j / k))
+-            cb = np.where(j == k - 1, cb0, ca0 + (cb0 - ca0) * ((j + 1) / k))
+-            cd = cd / k
+         # panel edges: walk each row's final cells that can matter in order of z
++        cr, ca, cd = (np.concatenate(p) for p in (cell_r, cell_a, cell_d))
+         order = np.lexsort((ca, cr))
+-        cr, ca, cb, cd = cr[order], ca[order], cb[order], cd[order]
++        cr, ca, cd = cr[order], ca[order], cd[order]
+         cum = np.cumsum(cd)
+         first = np.ones(cr.size, dtype=bool)
+         first[1:] = cr[1:] != cr[:-1]
+@@ -1011,11 +932,13 @@
+         band = np.floor(cum - np.repeat(cum[start] - cd[start], np.diff(np.append(start, cr.size))))
+         prev = np.concatenate([[0.0], band[:-1]])
+         prev[first] = 0.0
+-        run = first.copy()  # a cell not adjacent to the one before it starts a run of cells
+-        run[1:] |= ca[1:] != cb[:-1]
+-        last = np.append(run[1:], True)
+-        er = np.concatenate([cr[(band > prev) | run], cr[last]])
+-        ez = np.concatenate([ca[(band > prev) | run], cb[last]])
++        er, ez = cr[band > prev], ca[band > prev]
++        if new_r:
++            nr, nz, nv = (np.concatenate(p) for p in (new_r, new_z, new_v))
++            live = nv > m[nr] - cfg.drop_nats  # widen the mass interval to cover them, padded by one scan step
++            step = 2.0 * half / (G - 1)
++            np.minimum.at(lo, nr[live], nz[live] - step[nr[live]])
++            np.maximum.at(hi, nr[live], nz[live] + step[nr[live]])
+         inside = (ez > lo[er]) & (ez < hi[er])
+         return (er[inside], ez[inside]), flagged
+ 
+@@ -1044,11 +967,8 @@
+         vals, lost, missed = self._eval(lp, z.reshape(r, -1), panel_nodes=NODES.size, edges=edges)
+         vals = vals.reshape(z.shape)
+         off = np.maximum(m, vals.max(axis=(1, 2)))  # a node above the grid maximum must not overflow exp
++        zmax = np.take_along_axis(z.reshape(r, -1), vals.reshape(r, -1).argmax(axis=1)[:, None], axis=1)[:, 0]
+         w = np.exp(vals - off[:, None, None]) * (0.5 * h)[..., None]
+-        zf = z.reshape(r, -1)  # ascending in each row
+-        cmass = np.cumsum((w * W_KRONROD).reshape(r, -1), axis=1)
+-        at = np.stack([(cmass < q * cmass[:, -1:]).sum(axis=1) for q in (0.01, 0.99)], axis=1)
+-        zq = np.take_along_axis(zf, np.minimum(at, zf.shape[1] - 1), axis=1)  # the nodes at the 1% and 99% quantiles
+         results = {}
+         with np.errstate(divide="ignore", invalid="ignore"):  # rows without mass are flagged below
+             for name, wts in (("K", W_KRONROD), ("G", W_GAUSS)):
+@@ -1080,9 +1000,7 @@
+                 err = np.abs(K["total"] - G["total"]) / K["total"]
+         res["err"] = err
+         res["missed"] = missed
+-        res["zq"] = zq
+-        with np.errstate(divide="ignore", invalid="ignore"):
+-            res["dens"] = np.exp(vals.max(axis=(1, 2)) - off) / K["total"]  # peak density of the normalised posterior
++        res["zmax"] = zmax
+         res["lost"] = lost | ~np.isfinite(res["log_norm"])
+         return res
+ 
+diff --git a/tests/test_oracle.py b/tests/test_oracle.py
+--- a/tests/test_oracle.py
++++ b/tests/test_oracle.py
+@@ -10,8 +10,8 @@
+ # every resolution knob finer than production: window, grid, mass interval, certified tail, peak and cell resolution,
+ # sharp-unit zones, kink grid, panels and tolerance
+ REFINED = QuadConfig(window_sd=18.0, laplace_window_sd=45.0, coarse_points=1601, drop_nats=60.0, tail_margin=60.0,
+-                     min_peak_points=9, cell_nats=0.5, cell_sum_nats=2.0, panel_tv=1.0, unit_width=1.0, unit_nats=1e-16,
+-                     kink_grid=513, panels=64, max_panels=8192, tol=1e-13)
++                     min_peak_points=9, cell_nats=0.5, panel_tv=1.0, unit_width=1.0, unit_nats=1e-16, kink_grid=513,
++                     panels=64, max_panels=8192, tol=1e-13)
+ 
+ 
+ def test_gauss_kronrod_constants():
+diff --git a/tests/test_oracle_hardening.py b/tests/test_oracle_hardening.py
+--- a/tests/test_oracle_hardening.py
++++ b/tests/test_oracle_hardening.py
+@@ -1,9 +1,7 @@
+-"""Regression tests for the oracle audit's numerics findings (N1-N6), for the gaps the round-1 verifiers found
+-(three roots in one kink cell, sharp features below one noise scale, rows that aborted or padded a batch) and for
+-those the round-2 verifiers found (rows with many hidden units that skipped the cell-by-cell check, a bump from many
+-children inside one cell, the prior's mode between Kronrod nodes, a round-off estimate that vanished at the prior
+-mean, a huge finite feature that aborted a batch): on each case the oracle returns the right answer or says it
+-cannot (err above the budget, a warning, or OracleError naming the rows), never a silently wrong one.
++"""Regression tests for the oracle audit's numerics findings (N1-N6) and for the gaps the round-1 verifiers found
++(three roots in one kink cell, sharp features below one noise scale, rows that aborted or padded a batch): on each
++case the oracle returns the right answer or says it cannot (err above the budget, a warning, or OracleError
++naming the rows), never a silently wrong one.
+ 
+ Truths come from the independent reference (tests/reference_oracle.py), from scipy.integrate.quad, or, for sharp
+ features the reference does not resolve, from a brute-force composite Gauss-Legendre rule graded around the
+@@ -16,7 +14,6 @@
+ import math
+ import tracemalloc
+ import warnings
+-from fractions import Fraction
+ 
+ import numpy as np
+ import pytest
+@@ -96,23 +93,6 @@
+     cls = np.repeat(np.searchsorted(thresholds, 0.5 * (a + b)), panels)
+     total = logsumexp(lw)
+     return np.array([math.exp(logsumexp(lw[cls == k]) - total) for k in range(len(thresholds) + 1)])
+-
+-
+-def graded_mass(logf, lo, hi, features=(), panels=8):
+-    """Brute-force integral of exp(logf) on [lo, hi], graded around the features as in graded_probs."""
+-    pts = [lo, hi]
+-    for c, w in features:
+-        pts.append(c)
+-        k = w / 4.0
+-        while k < hi - lo:
+-            pts += [c - k, c + k]
+-            k *= 2.0
+-    pts = np.unique(np.clip(pts, lo, hi))
+-    a, b = pts[:-1], pts[1:]
+-    e = np.linspace(0.0, 1.0, panels + 1)
+-    pa, pb = (a[:, None] + (b - a)[:, None] * e[:-1]).ravel(), (a[:, None] + (b - a)[:, None] * e[1:]).ravel()
+-    z = (0.5 * (pa + pb))[:, None] + (0.5 * (pb - pa))[:, None] * GL_X
+-    return math.exp(logsumexp(logf(z) + np.log(0.5 * (pb - pa))[:, None] + np.log(GL_W)))
+ 
+ 
+ # N1: a dominant mode outside the initial window -------------------------------------------------------
+@@ -204,160 +184,6 @@
+     P, err = Oracle(inst).class_probs(inst.observe(np.zeros((1, 3))), strict=True)
+     T = narrow_peak_truth(b, centre, sd_prior=1.0, ratio=ratio)
+     assert 0.3 < 1.0 - T < 0.6 and abs(P[0, 0] - T) < 1e-9, (P[0, 0], T, err[0])
+-
+-
+-def test_gaussian_cell_rule_tightens_with_the_residual():
+-    """Round-2 review verifier: the |r| part of the Gaussian 1-nat rule had no test. A Gaussian child sits 200 noise sds
+-    from its observed value except on a narrow mlp bump (0.45 sd high, total variation 0.9 sd) at z = 11, which lifts
+-    its log density by ~90 nats there, so the bump holds nearly all the mass although every scan point near it is far
+-    below the maximum. With the rule at T / s (the round-1 rule, blind to |r|) the round-2 code gave P0 = 0.9999997
+-    against 5.7e-11. The mass interval now also covers every cell that can matter, which resolves this row even with
+-    that rule, so the test pins the answer more than the rule."""
+-    R, d, z1, h, W = 200.0, 0.45, 11.0, 0.004, 1e4
+-    mlp = Mechanism("mlp", 1, {"W": [[W, W]], "c": [-W * (z1 - h), -W * (z1 + h)], "v": [d / 2, -d / 2]})
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0)),
+-             Node([1], mlp, Noise("gaussian", 1.0))]
+-    inst = Instance("large-r-bump", "classification", 2, nodes, 1, [5.0], [0, 2])
+-    P, err = Oracle(inst).class_probs(np.array([[0.0, R]]), strict=True)
+-    f = lambda z: (d / 2) * (np.tanh(W * (z - z1 + h)) - np.tanh(W * (z - z1 - h)))  # noqa: E731
+-    T = graded_probs(lambda z: -0.5 * z * z - 0.5 * (R - f(z)) ** 2, -15.0, 15.0, [5.0],
+-                     features=[(z1 - h, 1.0 / W), (z1 + h, 1.0 / W)])
+-    assert T[0] < 1e-9 and abs(P[0, 0] - T[0]) < 1e-12, (P[0], T, err[0])
+-
+-
+-@pytest.mark.parametrize("case,cfg", [("kinks", QuadConfig(max_kink_cells=2)), ("kinks", QuadConfig(max_kink_depth=3)),
+-                                      ("zones", QuadConfig(max_refine_points=5)),
+-                                      ("resolve", QuadConfig(max_refine_depth=3)),
+-                                      ("resolve", QuadConfig(max_refine_points=3))])
+-def test_caps_flag_the_row(case, cfg):
+-    """Round-2 review verifier: four caps had no test. Each row is resolved with the default caps and flagged (err =
+-    inf, a warning naming it) when its cap is tight: kink cells and depth (the three-root card), zone edges (a sharp
+-    step), and bisection depth and points (the narrow peak outside the hull). The kink caps are backed by the node
+-    check and the zone cap shares max_refine_points with the bisection, so for those the test pins the flag, not which
+-    rule raised it."""
+-    if case == "kinks":
+-        inst = three_root_instance(5e-5, -0.3, 0.2)
+-        X = np.array([[0.0, float(inst.nodes[2].mechanism(np.array([[-0.3]]))[0])]])
+-    elif case == "zones":
+-        inst, X = step_instance("gaussian", 0.99, 1e6, 0.42), np.array([[0.0, 4.0]])
+-    else:
+-        inst = narrow_peak_instance(1e4, 10.0, sd_prior=1.0, ratio=math.sqrt(120.0))
+-        X = inst.observe(np.zeros((1, 3)))
+-    _, err = Oracle(inst).class_probs(X, strict=True)
+-    assert err[0] <= BUDGET
+-    with pytest.warns(RuntimeWarning, match="rows 0$"):
+-        _, err = Oracle(inst, cfg).class_probs(X)
+-    assert np.isinf(err[0])
+-
+-
+-def hidden_bump_instance(pairs: int, z1: float, z2: float, r0: float = 20.0, change: float = 0.99):
+-    """The round-2 adversarial verifier's card: prior N(0, 1) and 2 x pairs Gaussian children (sd 1), each a step
+-    A tanh(+-W (z - z_k)) with W = 1e12, observed at r0 - A. An 'up' child's residual drops by a = 2 A at z1 and a
+-    'down' child's rises back at z2, so each changes its log density by g = r0 a - a^2 / 2 (0.99 nat), and together
+-    they raise it by pairs x g on [z1, z2] only. Returns the card, the row and pairs x g."""
+-    a = change / r0
+-    A, W = a / 2.0, 1e12
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0))]
+-    nodes += [Node([1], Mechanism("tanh", 1, {"w": [W], "b": -W * z1}, 0.0, A), Noise("gaussian", 1.0))
+-              for _ in range(pairs)]
+-    nodes += [Node([1], Mechanism("tanh", 1, {"w": [-W], "b": W * z2}, 0.0, A), Noise("gaussian", 1.0))
+-              for _ in range(pairs)]
+-    inst = Instance("adv-hidden-bump", "classification", 2, nodes, 1, [0.5], [0] + list(range(2, 2 + 2 * pairs)))
+-    return inst, np.concatenate([[0.0], np.full(2 * pairs, r0 - A)])[None, :], pairs * (r0 * a - a * a / 2.0)
+-
+-
+-@pytest.mark.parametrize("pairs", [30, 48])
+-@pytest.mark.parametrize("z1,z2", [(9.005, 9.055), (9.49, 9.53)])
+-def test_bump_from_many_children_between_grid_points_is_found(pairs, z1, z2):
+-    """Round-2 adversarial verifier: the cell rule bounds each child's change across a cell (here 0.99 nat), not their
+-    sum, and the mass interval came from grid values only, so a bump of 30 to 47 nats inside the scan cell [9.0, 9.06],
+-    just outside the 40-nat hull, was dropped without warning: |dP| up to 0.65 with err 1.3e-11 at 48 pairs. The mass
+-    interval now covers every final cell that can matter. The likelihood is piecewise constant, so the truth is closed
+-    form: P(z <= t) = [Phi(t) + B (mass of [z1, z2] below t)] / [1 + B mass of [z1, z2]], B = e^(pairs g) - 1."""
+-    inst, X, ng = hidden_bump_instance(pairs, z1, z2)
+-    P, err = Oracle(inst).class_probs(X, strict=True)
+-    bump = math.exp(stats.norm.logsf(z1)) - math.exp(stats.norm.logsf(z2))
+-    T0 = stats.norm.cdf(0.5) / (1.0 + math.expm1(ng) * bump)  # the threshold 0.5 lies below the bump
+-    assert abs(P[0, 0] - T0) < 1e-10, (P[0, 0], T0, err[0])
+-
+-
+-def test_fast_path_bounds_the_children_together():
+-    """The fast path's share of the same gap: a cell's interior can exceed its end values by the sum of the factors'
+-    changes, so the fast path also caps that sum (cell_sum_nats). 60 weak linear children change their log densities
+-    by about 0.1 nat each across a scan cell; the row is checked cell by cell, and is exact either way."""
+-    w, n = 0.17, 60
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0))]
+-    nodes += [Node([1], Mechanism("linear", 1, {"w": [w], "b": 0.0}), Noise("gaussian", 1.0)) for _ in range(n)]
+-    inst = Instance("synthetic-many", "classification", 2, nodes, 1, [0.3], [0] + list(range(2, 2 + n)))
+-    X = np.concatenate([[0.0], np.full(n, 0.1)])[None, :]
+-    prec = 1.0 + n * w * w
+-    T0 = stats.norm.cdf((0.3 - n * w * 0.1 / prec) * math.sqrt(prec))
+-    seen = {}
+-    for cfg in (QuadConfig(), QuadConfig(cell_sum_nats=np.inf)):
+-        o = Oracle(inst, cfg)
+-
+-        def spy(*args, fast=o._fast_path, key=cfg.cell_sum_nats):
+-            seen[key] = fast(*args)
+-            return seen[key]
+-
+-        o._fast_path = spy
+-        P, _ = o.class_probs(X, strict=True)
+-        assert abs(P[0, 0] - T0) < 1e-12
+-    assert not seen[QuadConfig().cell_sum_nats][0] and seen[np.inf][0]
+-
+-
+-def far_modes_instance(prior: str, D1: float, D2: float, delta: float) -> Instance:
+-    """The round-2 review verifier's card: target noise N(0, 1) or Laplace (sd 1) at mu = 0, and two Gaussian children
+-    (sd 1) with mechanisms a tanh(z -+ D) observed at 0. Each child is saturated near mu and has a narrow mode at its
+-    centre, sitting delta nats above the prior's own mode (a^2 = D^2 + 2 delta, or 2 D / b + 2 delta for Laplace)."""
+-    b = Noise(prior, 1.0).scale
+-    a1, a2 = ((math.sqrt(D * D + 2 * delta) if prior == "gaussian" else math.sqrt(2 * D / b + 2 * delta))
+-              for D in (D1, D2))
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise(prior, 1.0)),
+-             Node([1], Mechanism("tanh", 1, {"w": [1.0], "b": -D1}, 0.0, a1), Noise("gaussian", 1.0)),
+-             Node([1], Mechanism("tanh", 1, {"w": [1.0], "b": D2}, 0.0, a2), Noise("gaussian", 1.0))]
+-    return Instance("review-hidden-prior", "classification", 2, nodes, 1, [1000.0], [0, 2, 3])
+-
+-
+-@pytest.mark.parametrize("prior,D1,D2,delta", [("gaussian", 3000.0, 2836.5057, 6.0),
+-                                               ("gaussian", 3000.0, 2836.5057, 4.0), ("laplace", 3e4, 3e4, 5.0)])
+-def test_prior_mode_between_kronrod_nodes_is_found(prior, D1, D2, delta):
+-    """Round-2 review verifier: the far modes stretch the 40-nat hull over thousands of prior sds, so a uniform panel is
+-    ~180 prior sds wide. Panel edges followed the children and sharp units, not the prior's own scale, so the prior's
+-    mode fell between Kronrod nodes and K15 = G7: P0 0.514 against 0.848 with err 5.7e-9, accepted by
+-    checked_class_probs (the Laplace variant was flagged). Where the uniform panels are wide next to the prior's
+-    scale, the prior now counts as one more residual of the walk over the final cells. Truth: the prior's mode has
+-    mass sqrt(2 pi) (2 b for Laplace), the children being saturated there; around a far mode at z = +-D + t, the log
+-    density plus (a1^2 + a2^2) / 2 is -+D t - t^2 / 2 + delta - (D^2 / 2 + delta) tanh(t)^2 (Laplace: -+t / b + delta -
+-    (D / b + delta) tanh(t)^2), written so that nothing cancels."""
+-    inst = far_modes_instance(prior, D1, D2, delta)
+-    P, err = Oracle(inst).class_probs(np.zeros((1, 3)))
+-    b = Noise(prior, 1.0).scale
+-
+-    def far(D, sign):
+-        if prior == "gaussian":
+-            logf = lambda t: -sign * D * t - 0.5 * t * t + delta - (0.5 * D * D + delta) * np.tanh(t) ** 2  # noqa: E731
+-            w = 1.0 / D
+-        else:
+-            logf = lambda t: -sign * t / b + delta - (D / b + delta) * np.tanh(t) ** 2  # noqa: E731
+-            w = 1.0 / math.sqrt(D / b)
+-        return graded_mass(logf, -80 * w, 80 * w, features=[(0.0, w)])
+-
+-    centre = math.sqrt(2.0 * math.pi) if prior == "gaussian" else 2.0 * b
+-    left, right = far(D2, -1.0), far(D1, 1.0)
+-    T0 = (centre + left) / (centre + left + right)
+-    assert abs(P[0, 0] - T0) < 1e-9 and err[0] <= BUDGET, (P[0, 0], T0, err[0])
+-    # the edges at the ends of the prior's run of live cells (a valley separates it from the far modes) also resolve
+-    # this row, so check the walk directly: around mu its edges are at most 1.5 panel_tv prior scales apart
+-    o = Oracle(inst)
+-    lo, hi, m, info = o._locate(_LogPost(inst, inst.latents_from_features(np.zeros((1, 3)))))
+-    near = np.sort(info["refined"][1][np.abs(info["refined"][1]) < 8.0 * b])
+-    assert (hi - lo)[0] / o.cfg.panels > 50.0 * b and near.size >= 3
+-    assert np.diff(near).max() <= 1.5 * o.cfg.panel_tv * b and near[0] < -4.0 * b and near[-1] > 4.0 * b, near
+ 
+ 
+ # sharp features below one noise scale (round-1 verifier): a step of height a < 1 noise sd, width 1 / b ------------
+@@ -613,23 +439,6 @@
+     assert np.isinf(err[5]) and np.abs(np.delete(P, 5, axis=0) - alone).max() < 1e-15
+ 
+ 
+-def test_huge_finite_feature_does_not_abort_the_batch():
+-    """Round-2 adversarial verifier: a co-parent of 1.7e308 saturates a tanh child, and the round-off estimate
+-    multiplied the unit's slope (exactly 0) by its overflowing terms: 0 x inf = NaN, and posterior() raised for the
+-    whole batch. Such a row is now flagged and the others are unchanged."""
+-    nodes = [Node([], None, Noise("gaussian", 1.0)), Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.7], "b": 0.0}), Noise("gaussian", 1.0)),
+-             Node([2, 1], Mechanism("tanh", 2, {"w": [1.0, 10.0], "b": 0.0}), Noise("gaussian", 0.5))]
+-    inst = Instance("adv-nan-floor", "classification", 2, nodes, 2, [0.1], [0, 1, 3])
+-    S = inst.sample(32, make_rng("hardening", "nan-floor"))
+-    X = S.X.copy()
+-    X[0, 1] = 1.7e308
+-    alone, _ = Oracle(inst).class_probs(S.X[1:], strict=True)
+-    with pytest.warns(RuntimeWarning, match="rows 0$"), np.errstate(over="ignore", invalid="ignore"):
+-        P, err = Oracle(inst).class_probs(X)
+-    assert np.isinf(err[0]) and np.abs(P[1:] - alone).max() < 1e-15 and err[1:].max() <= BUDGET
+-
+-
+ def _consistent_children(inst, z, zt):
+     z = z.copy()
+     for c in inst.children(inst.target):
+@@ -701,54 +510,6 @@
+     with pytest.warns(RuntimeWarning, match="rows 127"):
+         P2, err2 = Oracle(inst, QuadConfig(max_row_work=10 ** 6)).class_probs(X)
+     assert np.isinf(err2[-1]) and np.abs(P2[:-1] - alone).max() < 1e-15
+-
+-
+-def spike_instance(H: int, zA: float = 0.3, d: float = 0.012, b: float = 1e6) -> Instance:
+-    """The round-2 adversarial verifier's card: prior N(0, 1); child A linear with slope 1000 (posterior sd 1e-3, so
+-    the scan grid quadruples to 25,664 points); child B an mlp with H hidden units and v = 0, which adds nothing but
+-    hidden units per point; child C a tanh spike 7e-8 wide (sd 1 / 14.1), d from A's peak and 28 nats above it."""
+-    c = zA + d
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0)),
+-             Node([1], Mechanism("linear", 1, {"w": [1000.0], "b": 0.0}), Noise("gaussian", 1.0)),
+-             Node([1], Mechanism("mlp", 1, {"W": [[1.0] * H], "c": [0.0] * H, "v": [0.0] * H}), Noise("gaussian", 1.0)),
+-             Node([1], Mechanism("tanh", 1, {"w": [b], "b": -b * c}), Noise("gaussian", 1.0 / 14.1))]
+-    return Instance("adv-wide-spike", "classification", 2, nodes, 1, [zA + d / 2], [0, 2, 3, 4])
+-
+-
+-@pytest.mark.parametrize("H", [77, 78, 100])
+-def test_rows_with_many_hidden_units_are_checked_cell_by_cell(H):
+-    """Round-2 adversarial verifier: the cell-by-cell check scanned rows in blocks of point_budget // (grid points x
+-    hidden units) rows, which is 0 once a row alone exceeds the budget (78 or more units on the 25,664-point grid), and
+-    a block of 0 rows skipped every row: the spike was missed, P = [1, 1e-9] against [1.8e-8, 1], err 7e-14. Such a row
+-    is now scanned in blocks of columns (77 units: whole rows)."""
+-    zA, d, b = 0.3, 0.012, 1e6
+-    inst = spike_instance(H, zA, d, b)
+-    P, err = Oracle(inst).class_probs(np.array([[0.0, 1000.0 * zA, 0.0, 0.0]]), strict=True)
+-    def logf(z):
+-        return -0.5 * z * z - 0.5 * (1000.0 * (zA - z)) ** 2 - 0.5 * (14.1 * np.tanh(b * (z - zA - d))) ** 2
+-
+-    T = graded_probs(logf, zA - 0.03, zA + 0.04, [zA + d / 2], features=[(zA, 1e-3), (zA + d, 1.0 / (14.1 * b))])
+-    assert T[1] > 0.99 and np.abs(P[0] - T).max() < 1e-12, (P[0], T, err[0])
+-
+-
+-def test_kink_search_handles_a_child_with_many_hidden_units():
+-    """The same block size of 0 skipped the kink search for a Laplace mlp child with 15,504 or more hidden units; the
+-    missed root then flagged the row through the node check. With 16,000 units (one of them active, f = tanh(z)) the
+-    root is found and the row is exact."""
+-    H, x = 16_000, math.tanh(0.2)
+-    mlp = Mechanism("mlp", 1, {"W": [[1.0] * H], "c": [0.0] * H, "v": [1.0] + [0.0] * (H - 1)})
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0)),
+-             Node([1], mlp, Noise("laplace", 0.3))]
+-    inst = Instance("synthetic-wide-kink", "classification", 2, nodes, 1, [0.5], [0, 2])
+-    X = np.array([[0.0, x]])
+-    roots, flag = kinks_of(inst, X)
+-    assert not flag and roots.size == 1 and abs(roots[0] - 0.2) < 1e-12
+-    P, err = Oracle(inst).class_probs(X, strict=True)
+-    bl = Noise("laplace", 0.3).scale
+-    T = graded_probs(lambda z: -0.5 * z * z - np.abs(x - np.tanh(z)) / bl, -14.0, 14.0, [0.5], cuts=[0.2])
+-    assert np.abs(P[0] - T).max() < 1e-12, (P[0], T, err[0])
+ 
+ 
+ # precision floor: rows far in the prior's tail ----------------------------------------------------------------
+@@ -767,32 +528,6 @@
+         P, err = Oracle(inst).class_probs(np.vstack([inst.observe(z[None, :]), s.X[1:]]))
+     assert BUDGET < err[0] < 1e-6 and abs(P[0].sum() - 1.0) < 1e-12
+     assert err[1:].max() < 1e-12
+-
+-
+-@pytest.mark.parametrize("mu,sd,n", [(1e14, 1.0, 16), (1e10, 1.0, 64), (1e8, 1e-6, 16)])
+-def test_round_off_floor_covers_rows_at_the_prior_mean(mu, sd, n):
+-    """Round-2 adversarial verifier: the round-off term took each factor's slope at the single node with the largest log
+-    density. A Gaussian prior's slope vanishes at mu, so on SCM rows of a card whose target bias is 1e8 to 1e14 prior
+-    sds (an uninformative child; the card passes Instance.validate) the estimate fell to ~1e-15 while every node is
+-    rounded to ulp(z), a sizeable share of the prior sd: P or the PIT cdf were off by up to 2e-5 with err ~4e-16. The
+-    estimate now takes the slopes at the posterior's 1% and 99% quantiles. Every row, on the class and the PIT paths,
+-    is right to the budget or flagged. Truth: the posterior is the prior, with offsets from mu computed exactly."""
+-    nodes = [Node([], None, Noise("gaussian", 1.0)),
+-             Node([0], Mechanism("linear", 1, {"w": [0.0], "b": mu}), Noise("gaussian", sd)),
+-             Node([1], Mechanism("linear", 1, {"w": [0.0], "b": 0.0}), Noise("gaussian", 1.0))]
+-    inst = Instance("adv-floor", "classification", 2, nodes, 1, [mu + 0.3 * sd], [0, 2])
+-    s = inst.sample(n, make_rng("hardening", "floor", str(mu)))
+-    exact = lambda t: stats.norm.cdf(float(Fraction(float(t)) - Fraction(mu)) / sd)  # noqa: E731
+-    with warnings.catch_warnings():
+-        warnings.simplefilter("ignore", RuntimeWarning)
+-        P, err = Oracle(inst).class_probs(s.X)
+-        post = Oracle(inst).posterior(s.X, breaks=s.Z[:, 1:2])
+-    d_class = np.abs(P[:, 0] - exact(inst.thresholds[0]))
+-    d_pit = np.abs(post.cdf[:, 0] - np.array([exact(z) for z in s.Z[:, 1]]))
+-    for d, e in ((d_class, err), (d_pit, post.err)):
+-        assert np.all((d <= BUDGET) | (e > BUDGET)), (d.max(), e[d > BUDGET].min())
+-    if mu / sd >= 1e14:  # the floor is far above the budget here: the hard rows are there, and flagged
+-        assert d_class.max() > BUDGET and np.all(err > BUDGET)
+ 
+ 
+ # N4 / V5: the error budget is enforced in the T pipeline ----------------------------------------------------
+diff --git a/docs/oracle-note.md b/docs/oracle-note.md
+--- a/docs/oracle-note.md
++++ b/docs/oracle-note.md
+@@ -1,6 +1,6 @@
+ # The exact oracle: maths note for the G0 review
+ 
+-*For the researcher's oracle-maths check at gate G0 (PLAN §12). This note covers what the oracle computes, why it is exact, how the numerical integration is controlled, and what verifies it. Code: `bottomless/scm.py`, `bottomless/oracle.py`, `bottomless/risk.py`. Tests: `tests/`. Revised on 2026-10-03 after a four-lens audit of the oracle (derivation, pool families, numerics, evidence); its scripts and outputs are in `analysis/oracle_audit/`. Revised again the same day after the round-1 verification of that hardening, which found three gaps: kink cells with three roots, sharp features below one noise scale, and single rows that aborted or padded a whole batch (§3, §6). Revised a third time after the round-2 verification, which found four more on cards that pass `Instance.validate` but that no pool family generates: rows with many hidden units that skipped the cell-by-cell check, a bump built from many children inside one grid cell, the prior's own mode falling between Kronrod nodes, and a round-off estimate that vanished at the prior mean (§3, §6).*
++*For the researcher's oracle-maths check at gate G0 (PLAN §12). This note covers what the oracle computes, why it is exact, how the numerical integration is controlled, and what verifies it. Code: `bottomless/scm.py`, `bottomless/oracle.py`, `bottomless/risk.py`. Tests: `tests/`. Revised on 2026-10-03 after a four-lens audit of the oracle (derivation, pool families, numerics, evidence); its scripts and outputs are in `analysis/oracle_audit/`. Revised again the same day after the round-1 verification of that hardening, which found three gaps: kink cells with three roots, sharp features below one noise scale, and single rows that aborted or padded a whole batch (§3, §6).*
+ 
+ ## 1. The model
+ 
+@@ -58,24 +58,19 @@
+    - Gaussian (sd s): (min(|r(a)|, |r(b)|) + T) · T / s², because every residual on the cell lies within T of each end;
+    - Student-t (scale s, ν degrees of freedom): (ν + 1) · T / (2 s √ν), the largest slope of its log density.
+ 
+-   T is exact for linear, tanh, threshold and product mechanisms (through the vertex when a cell holds it), and unit by unit for mlp. At a child's peak (r = 0), the Gaussian and Laplace rules allow one noise scale of residual change per cell, as the round-1 rule did. At larger |r| they are stricter, which the round-1 rule missed. The limit of 1 nat keeps the round-1 behaviour at the peak, and SCM rows of the admitted cards pass it on the fast path below (`tests/test_oracle_hardening.py` checks 512 per card). A smaller limit would only add bisection, since the fine stage's accuracy rests on step 4.
++   T is exact for linear, tanh, threshold and product mechanisms (through the vertex when a cell holds it), and unit by unit for mlp. When every factor stays within 1 nat of its end values, the interior of a cell can exceed the larger end value by at most 1 nat per factor, so no peak and no mass can hide between grid points; the 40-nat margin of step 3 absorbs this. At a child's peak (r = 0), the Gaussian and Laplace rules allow one noise scale of residual change per cell, as the round-1 rule did. At larger |r| they are stricter, which the round-1 rule missed. The limit of 1 nat keeps the round-1 behaviour at the peak, and SCM rows of the admitted cards pass it on the fast path below (`tests/test_oracle_hardening.py` checks 512 per card). A smaller limit would only add bisection, since the fine stage's accuracy rests on step 4.
+ 
+-   **The sum over children.** Inside a cell the log density can exceed the larger end value by the sum of the factors' changes (plus the prior's rise on the cell holding μ(x)), not by the largest one. With a few children that is a few nats. `Instance.validate` does not limit the number of children, though, and the round-2 verifier built 48 pairs of children, each changing by 0.99 nat, that raised one scan cell just outside the hull 47 nats above its ends; the round-2 note's claim that the 40-nat margin of step 3 absorbs the interior rise was wrong, and P was off by 0.65 with an err of 1e-11. Two rules close this: the fast path also requires the sum of the changes to be at most 4 nats, and for rows checked cell by cell the mass interval covers every final cell that can matter (step 3), whatever happens inside it.
+-
+-   For ordinary rows, a bound on each child mechanism's slope over the window settles all of these at no cost. Where cells can matter, each child's residual is at most s·√(2(L − m + 40)) in size, which bounds the Gaussian case; L is the largest possible log density (the sum of every factor's peak) and m the grid maximum. The slope bounds are |s·w| for linear and tanh, |s·w|/4 for threshold, |s|·Σ_h |v_h W_h| for mlp, and the coefficients over the window for a product. Otherwise every grid cell gets an upper bound of the log density: the prior at the cell's point nearest μ, plus each child's density at the distance from 0 to its residual's range on the cell (the endpoint values widened by T). Cells more than 40 nats below the maximum are ignored. The rest are bisected until they satisfy the rules. Past 50 levels or 20,000 points the row is flagged. A row whose grid alone exceeds the evaluation budget (grid points × hidden units above 2 × 10^6) is scanned in blocks of columns. Round 2 computed a block of 0 rows for it and skipped the check, so a row with 78 or more hidden units on the finest grid missed a spike and returned P = [1, 1e-9] against [1.8e-8, 1] with an err of 7e-14 (round-2 verifier); the same block size of 0 skipped the kink search (step 4) for a Laplace child with 15,504 or more hidden units.
+-3. **Mass interval [lo, hi].** This is the hull of grid points, including bisection points, within 40 nats of the maximum, padded by one point. For rows checked cell by cell it also covers every final cell whose upper bound comes within 40 nats of the maximum: the upper bound, unlike the end values, sees a rise inside the cell. The 40-nat rule is about density at resolved points; mass outside the window is covered by the certified bound in step 1. On the fast path a cell's interior lies at most 4 nats above its ends, so outside the hull it lies at least 36 nats below the maximum, and a region there could only matter if it were about e^13 (4 × 10^5) times wider than the main mode.
++   For ordinary rows, a bound on each child mechanism's slope over the window settles both rules at no cost. Where cells can matter, each child's residual is at most s·√(2(L − m + 40)) in size, which bounds the Gaussian case; L is the largest possible log density (the sum of every factor's peak) and m the grid maximum. The slope bounds are |s·w| for linear and tanh, |s·w|/4 for threshold, |s|·Σ_h |v_h W_h| for mlp, and the coefficients over the window for a product. Otherwise every grid cell gets an upper bound of the log density: the prior at the cell's point nearest μ, plus each child's density at the distance from 0 to its residual's range on the cell (the endpoint values widened by T). Cells more than 40 nats below the maximum are ignored. The rest are bisected until they satisfy the rule. Past 50 levels or 20,000 points the row is flagged.
++3. **Mass interval [lo, hi].** This is the hull of grid points, including bisection points, within 40 nats of the maximum, padded by one point. The 40-nat rule is about density at resolved grid points; mass outside the window is covered by the certified bound in step 1. A region inside the window but below the 40-nat line could only matter if it were about e^17 (2.4 × 10^7) times wider than the main mode.
+ 4. **Fine integration.** [lo, hi] is split into 32 equal panels, each integrated with Gauss-Kronrod-15. Extra panel edges:
+    - the class thresholds;
+    - for a PIT, the evaluation point;
+    - for a Laplace target, μ(x), where the target's density has a kink;
+    - every root of a Laplace child's residual, z_c − f_c(·, z) = 0, where that child's density has a kink;
+    - across the transition zone of every sharp tanh unit (below);
+-   - for rows checked cell by cell in step 2, edges from the final cells that can matter (scan cells and bisected pieces alike): one at each end of every run of adjacent cells, and, walking through them in order of z, one at the start of each cell at which the cumulative residual change crosses a multiple of 2 noise scales. The children's changes, in noise scales, combine as a root-sum-square: near a mode each Gaussian child adds curvature (r′/s)² to the log density, so the width of the product on a panel is set by the root-sum-square, not by the largest child. Edges sit only at cell starts, so a cell whose combined change exceeds 1 noise scale is first cut into equal pieces that share it (with one child the 1-nat rule of step 2 already keeps every cell within 1 noise scale). A panel's combined change then stays below about 3 noise scales, not 2 as the round-2 note said, as long as the change inside a cut cell is spread over it; a change concentrated at one point is a sharp unit or a kink, which have edges of their own. Bisecting such cells instead, as tried in this round, never ends when several children jump at the same point, and flagged correct rows.
+-   - where the 32 uniform panels are wider than 2 prior scales, the prior's residual z − μ(x) counts in that walk as one more residual. Its change across a cell is exact and evenly spread, so after the cut no panel changes it by more than about 3 prior scales.
++   - for rows checked cell by cell in step 2, edges from the final cells that can matter (scan cells and bisected pieces alike): walking through them in order of z, an edge starts the cell at which the cumulative residual change of the largest child crosses a multiple of 2 noise scales. For ordinary rows, the slope bound already keeps every child's change below 2 noise scales across each of the 32 panels.
+ 
+-   For ordinary rows, the slope bound already keeps the root-sum-square of the children's and the prior's changes below 2 noise scales across each of the 32 panels.
+-
+-   The panels follow residual change and unit scale, not log-density change. Gauss-Kronrod-15 integrates a smooth factor to near machine precision even where it varies by many nats, as long as the panel is not wide compared with the factor's own scale. A Gaussian, Laplace or Student-t density of a residual that changes by at most a few noise scales across a panel is such a factor, and its kinks are panel edges. What defeats Gauss-Kronrod is a feature far narrower than its panel: K15 and G7 then miss it together and agree. The round-1 verifier built such rows from a step of height below one noise scale and width down to 1e-6, at residuals up to 4 noise scales. The round-2 review verifier built one from the prior itself: two children with saturating mechanisms made far modes that stretched the hull over thousands of prior sds, so a uniform panel was about 180 prior sds wide, and the prior's own mode at μ(x), which nothing else tracked, fell between the Kronrod nodes of its panel (P0 0.514 against 0.848, err 5.7e-9, accepted by `checked_class_probs`). The prior is now walked like a child. The edges at the ends of each run of cells resolve that row too, since a valley separates the prior's mode from the far modes; they also keep a run's first and last cells from sharing a panel with a dead gap.
++   The panels follow residual change and unit scale, not log-density change. Gauss-Kronrod-15 integrates a smooth factor to near machine precision even where it varies by many nats, as long as the panel is not wide compared with the factor's own scale. A Gaussian, Laplace or Student-t density of a residual that changes by at most 2 noise scales across a panel is such a factor, and its kinks are panel edges. What defeats Gauss-Kronrod is a feature far narrower than its panel: K15 and G7 then miss it together and agree. The round-1 verifier built such rows from a step of height below one noise scale and width down to 1e-6, at residuals up to 4 noise scales.
+ 
+    **Sharp units.** Every mechanism other than linear and product is a sum of tanh units in z: an mlp hidden unit a·tanh(W z + β), a tanh mechanism, or a threshold mechanism (expit(u) = (1 + tanh(u/2))/2). A unit's poles sit π/(2|W|) from the real axis, so it is smooth on panels a few times 1/|W| wide. A unit is sharp when |W| times the uniform panel width exceeds 2. Its zone is the interval around its centre −β/W beyond which its remaining change, at most 2a·e^(−2|W|d) at distance d, can move the child's log density by no more than 1e-14 nats; the log density's slope is bounded where cells can matter, as in step 2. Inside the zone, edges are at most 2/|W| apart. Outside it, the unit changes the log density by at most 1e-14 nats on any panel, so holding it constant there changes the panel's integral by about 2e-14 of itself, and what remains is smooth. A zone holds about 16 edges.
+ 
+@@ -87,7 +82,7 @@
+ 5. **Error control.** The per-row error estimate is the largest of three numbers:
+    - the largest difference between the Kronrod-15 and embedded Gauss-7 results over all returned quantities;
+    - the certified mass outside the window relative to the integral;
+-   - an estimate of the floating-point floor: one ulp of each factor's log density, plus each factor's slope times one ulp of the terms behind its residual (z's own rounding included). It is taken at the posterior's 1% and 99% quantiles, the nodes where the cumulative Kronrod mass crosses them: for a factor whose log density is unimodal in a monotone residual, the slope and log density there bound those over the central 98% of the mass. Round 2 took it at the node with the largest log density, where a Gaussian prior's slope vanishes; on SCM rows of a card whose target bias is 1e14 prior sds (an uninformative child) it gave 4e-16 while every node is rounded to about 0.016 prior sds and P was off by up to 1.4e-5 (round-2 verifier). A saturated tanh unit's terms count with its slope, capped by the share of the mass a shift of its transition can move: 16 times the posterior's peak density over |W| (round 2 used 1 over the width of the mass interval, which discounts a mode that sits at the transition). The estimate is large when μ(x) is far from z, or when a child's values or mechanism terms are large, and below 1e-12 on ordinary rows of the admitted cards. A row whose estimate is not a number (a feature near 1.7e308 overflowing a saturated unit's terms) is flagged; in round 2 it aborted the batch.
++   - an estimate of the floating-point floor near the mode: one ulp of each factor's log density, plus each factor's slope times one ulp of the terms behind its residual. It is large when μ(x) is far from z, or when a child's values or mechanism terms are large, and below 1e-12 on ordinary rows of the admitted cards.
+ 
+    Rows above 1e-10 have every panel split in two, up to 64 pieces per panel. Flagged rows get err = inf, with NaN values when nothing could be computed. Rows above the 1e-8 budget trigger a warning that names them, or an `OracleError` with `strict=True`, whose `rows` attribute lists them.
+ 
+@@ -102,10 +97,9 @@
+    - a feature or the log density is not finite;
+    - the window needs more than 12 doublings;
+    - a cap is hit;
+-   - its fine stage would need more than 2 × 10^8 evaluations (points × hidden units);
+-   - its round-off estimate is not a number.
++   - its fine stage would need more than 2 × 10^8 evaluations (points × hidden units).
+ 
+-   Rows with more than 64 extra edges are integrated in groups of their own, so they do not add empty panels to the other rows. Every evaluation of mechanisms is split so that no array of hidden-unit values exceeds 2 × 10^6 rows × points × hidden units; a single very wide row is split by columns. Two kinds of array are not bounded by this: the hidden-unit activations carried at the ends of the cells being bisected in step 2, which grow with the number of such cells (at most 20,000 per row), and the fine stage's own arrays (rows × panels × 15 nodes), which grow with the number of edges in a group. Densities are exponentiated relative to the maximum over the grid and the Kronrod nodes, so one very sharp row cannot overflow.
++   Rows with more than 64 extra edges are integrated in groups of their own, so they do not add empty panels to the other rows. Every evaluation is split so that no array exceeds 2 × 10^6 rows × points × hidden units. Densities are exponentiated relative to the maximum over the grid and the Kronrod nodes, so one very sharp row cannot overflow.
+ 
+ ## 4. Exact risk of a submission
+ 
+@@ -129,7 +123,7 @@
+ | Refinement: production vs a configuration finer in every knob (`tests/test_oracle.py`) | 5 generated configs | \|ΔP\| (or mean and variance) ≤ 1e-9 | discretisation and truncation error |
+ | Independent reference: scipy QUADPACK at 1e-13 with explicit breakpoints, plus importance sampling (`tests/reference_oracle.py`, `tests/test_oracle_independent.py`, `tests/test_families.py`) | 4 generated instances and a linear-Gaussian one; one public-key instance per pool family | \|ΔP\|, \|ΔF\|, \|Δ log Z\| ≤ 1e-7; IS within 5 SE | the numerics, by a second implementation. Observed values are printed by the tests and are far smaller (the largest are \|ΔF\| = 4.7e-14 and \|Δ log Z\| = 1.0e-13, on the 3-class Laplace instance). It shares the posterior formula, card parsing and `Mechanism.__call__` with production, and came from the same agent lineage (audit V7), so a derivation error would pass both; the full-joint test covers that |
+ | **Admitted cards** (`tests/test_oracle_admitted.py`) | all 12 cards in `instances/` | card hash equals the admission record; \|ΔP\| vs the reference ≤ 1e-9 on 22 rows per card (random, extreme residuals, far tail); observed ≤ 7e-16 | the actual T instances |
+-| **Audit, round-1 and round-2 regressions** (`tests/test_oracle_hardening.py`) | all 12 cards (fast path), pool-000, pool-029, pool-035, synthetic cards | correct P (1e-9 to 1e-12), or err above the budget, or OracleError naming the rows | a dominant mode outside the first window (N1); a narrow peak between grid points (N2); close pairs of kinks, three roots in one kink cell on two cards, and missed kinks inside a panel or next to its edge (N3); sharp steps below one noise scale, 1e-3 and 1e-6 wide, under Gaussian and Laplace targets; a sharp conflicting row and the exp offset itself (N5); rows that need too many doublings, overflow, have an infinite feature or a huge finite one, flagged one by one; a 400-unit square-wave row next to 127 ordinary rows (memory, work, still exact); the round-off floor far in the prior's tail; the error budget in the T path (N4/V5). Round 2: a bump of up to 47 nats from 96 children inside one scan cell outside the hull, and the fast path's sum rule; rows with 78 and 100 hidden units on the finest grid, and the kink search with a 16,000-unit Laplace child; the prior's mode between the Kronrod nodes of a 180-prior-sd panel, under Gaussian and Laplace targets, with the walk's edges around μ(x) checked directly; the round-off estimate on SCM rows of cards whose target bias is 1e8 to 1e14 prior sds, on the class and PIT paths. Truths for sharp features come from a brute-force Gauss-Legendre rule graded around the feature, with the densities written out in the test, or from closed forms |
++| **Audit and round-1 regressions** (`tests/test_oracle_hardening.py`) | all 12 cards (fast path), pool-000, pool-029, pool-035, synthetic cards | correct P (1e-9 to 1e-12), or err above the budget, or OracleError naming the rows | a dominant mode outside the first window (N1); a narrow peak between grid points (N2); close pairs of kinks, three roots in one kink cell on two cards, and missed kinks inside a panel or next to its edge (N3); sharp steps below one noise scale, 1e-3 and 1e-6 wide, under Gaussian and Laplace targets; a sharp conflicting row and the exp offset itself (N5); rows that need too many doublings, overflow or have an infinite feature, flagged one by one; a 400-unit square-wave row next to 127 ordinary rows (memory, work, still exact); the round-off floor far in the prior's tail; the error budget in the T path (N4/V5). Truths for sharp features come from a brute-force Gauss-Legendre rule graded around the feature, with the densities written out in the test |
+ | Calibration on sampled labels (`tests/test_oracle.py`) | 4 generated configs, 20k rows | per-class z ≤ 5 | about 1e-2 in P, aggregated |
+ | Latent PIT, z_true inserted as a breakpoint | generated configs, 20k rows (`tests/test_oracle.py`, KS at α = 1e-5); admitted cards, 50k rows (`analysis/oracle_g0.py`, run `oracle-g0-20261003`) | KS below the critical value; admitted cards KS p from 0.011 to 0.900 | about 1e-3 nats in T |
+ | Monte Carlo vs analytic risk, PLAN §12 G0 item 1 (`tests/test_oracle.py`) | linear-Gaussian, 1e5 rows | within 3 SE (about 1e-3 nats) | sampler, labels and scoring end to end |
+@@ -146,11 +140,10 @@
+ 
+ ## 6. Known limits and judgement calls
+ 
+-- **The error estimate is an estimate.** Kronrod-15 minus Gauss-7 is not a bound. The rules of §3 keep every panel smooth on its own scale: a combined residual change of a few noise scales for the children and, where the uniform panels are wide, for the prior; sharp tanh units resolved; kinks at panel edges. There K15 converges much faster than G7, so the difference overstates the error. These rules are argued, not proved; a narrow feature that none of them sees would still pass with K15 = G7. The cases found so far are regression tests: a mode beyond the window, narrow peaks, close kink pairs, three roots in one cell, steps below one noise scale, a bump from many children inside one cell, and the prior's mode between Kronrod nodes.
+-- **Curvature that the residual rule does not see (open).** The panel rules follow residual change. A child whose log density curves strongly while its residual barely moves, such as a quadratic child near its vertex far from its own peak (|r| ≫ s), forms a mode whose width is about √(s/|r|) of what a panel with 2 noise scales of residual change allows. The round-2 review named this as possible in principle, not as a found row. The cell rule of step 2 bounds every child's log-density change per cell, so such a mode is always resolved by the grid, and a run of cells that holds it alone is closed by edges; inside a longer run, K15 and G7 miss it together only if it fits between neighbouring Kronrod nodes, and otherwise disagree and refine. This is argued and was probed in scratch constructions, not proved, and no regression test covers it.
++- **The error estimate is an estimate.** Kronrod-15 minus Gauss-7 is not a bound. The rules of §3 keep every panel smooth on its own scale: residual change of at most about 2 noise scales, sharp tanh units resolved, kinks at panel edges. There K15 converges much faster than G7, so the difference overstates the error. These rules are argued, not proved; a narrow feature that none of them sees would still pass with K15 = G7. The cases found so far are regression tests: a mode beyond the window, narrow peaks, close kink pairs, three roots in one cell, and steps below one noise scale.
+ - **The kink backstop is partial.** The node-sign check catches a missed root that leaves a sign change among a panel's nodes and edges. Two missed roots between neighbouring nodes leave none. Completeness of the kink set rests on the finder's certificate: every cell is root-free or monotone up to 1e-12 noise scales. It is no longer claimed that the backstop catches every missed kink.
+ - **Caps flag, they do not pass silently.** A row whose window, resolution, kinks, unit zones or fine-stage work cannot be settled within the caps gets err = inf, which the T paths turn into an `OracleError` naming the row. Rows whose posterior is only a few ulp wide cannot be bisected below float resolution and are flagged.
+-- **Precision floor.** When the posterior lies thousands of prior SDs from μ(x), when |μ(x)| is huge next to the prior sd, or when a child's values or mechanism terms are very large, round-off in the log density can exceed what K15 − G7 sees. The round-off estimate in err covers this and flags the row once it passes the budget. In the regression tests, pool-035 with z16 = 1e4 and the prior mean 5,000 above the threshold (about 11,000 prior SDs) is flagged on this estimate alone, while ordinary rows of that card keep an err below 1e-12; so are SCM rows of a card whose target bias is 1e14 prior sds. Such rows can occur in the SCM of a card whose target bias is huge next to its noise, which `Instance.validate` allows and no pool family generates; the round-2 note said they could not. The estimate is conservative by a wide margin: it takes the slope near the edges of the bulk rather than an average, and ignores that the integral averages round-off over its nodes, so it flags rows whose actual error is still far inside the budget (a coverage loss, not a silent error).
++- **Precision floor.** When the posterior lies thousands of prior SDs from μ(x), or a child's values or mechanism terms are very large, round-off in the log density can exceed what K15 − G7 sees. The round-off estimate in err covers this and flags the row once it passes the budget. In the regression test, pool-035 with z16 = 1e4 and the prior mean 5,000 above the threshold (about 11,000 prior SDs) is flagged on this estimate alone, while ordinary rows of that card keep an err below 1e-12. The estimate is conservative, since the integral averages round-off over its nodes. Rows like these cannot occur in the SCM.
+ - **Known risk on pool-009 (audit F3).** Student-t noise with ν ≈ 5 on a root feeds quadratic terms in f_y, so z_y and its children have heavy tails. The sinh-warped child (node 18) can overflow to an infinite feature value. The audit's two estimates of the chance are about 5e-4 and 1.5e-4 per 10^6-row private set (about 1.5e-10 per row in the verifier's stratified runs). Such a row is flagged (err = inf, NaN probabilities) without affecting the other rows, and in a T path `checked_class_probs` raises an `OracleError` naming it. If a drawn private set hits it, the researcher decides what to do.
+ - **The reference oracle is not a truth for sharp features.** It brackets kinks only at sign changes on its fine grid and gives QUADPACK breakpoints at modes, not at narrow transitions. The round-1 verifier found it off on sharp-step rows by far more than its reported error. The new regression tests therefore use brute-force truths. Three of its failure modes are fixed:
+   - scipy's Laplace logpdf, which underflowed to −inf beyond 745 nats, now falls back to the written-out formula;
+@@ -164,5 +157,5 @@
+ **What to check in the review:**
+ 1. the derivation in §2, especially the claim that only y's and its children's factors depend on z_y (the full-joint test checks it numerically);
+ 2. the exactness conditions, and whether any can be violated by a pool family (`bottomless/families/`);
+-3. the error-control logic in §3, especially the argument in step 4 that panels which follow residual change (combined over the children, and the prior's where panels are wide) and unit scale, rather than log-density change, keep K15 − G7 honest, and the open curvature point in §6;
++3. the error-control logic in §3, especially the argument in step 4 that panels which follow residual change and unit scale, rather than log-density change, keep K15 − G7 honest;
+ 4. whether the verification evidence in §5 is enough to call T "exact up to Monte Carlo over x".

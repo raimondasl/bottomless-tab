@@ -1,0 +1,83 @@
+{
+ "command": [
+  "uv",
+  "run",
+  "python",
+  "-m",
+  "analysis.h1h2",
+  "interim",
+  "--synthetic",
+  "--run-id",
+  "dry-mem-b20000"
+ ],
+ "cwd": ".",
+ "started_utc": "2026-11-04T15:00:58.579061+00:00",
+ "finished_utc": "2026-11-04T15:02:31.367294+00:00",
+ "exit_code": 0,
+ "wall_s": 92.752,
+ "resumed_threads": 1,
+ "priority": "below_normal",
+ "interval_s": 0.5,
+ "n_samples": 186,
+ "peak_job_commit_mib": 1153.74609375,
+ "peak_process_commit_mib": 1111.69921875,
+ "sampled_peak_ws_sum_mib": 1046.34765625,
+ "sampled_peak_ws_t_s": 91.24392349994741,
+ "sampled_peak_private_sum_mib": 1135.2265625,
+ "sampled_peak_private_t_s": 91.24392349994741,
+ "per_process": [
+  {
+   "pid": 14616,
+   "image": "uv.exe",
+   "peak_ws_mib": 21.00390625,
+   "peak_pagefile_mib": 41.43359375
+  },
+  {
+   "pid": 18456,
+   "image": "python.exe",
+   "peak_ws_mib": 4.3984375,
+   "peak_pagefile_mib": 0.8046875
+  },
+  {
+   "pid": 3172,
+   "image": "python.exe",
+   "peak_ws_mib": 1063.8203125,
+   "peak_pagefile_mib": 1111.69921875
+  },
+  {
+   "pid": 16912,
+   "image": "git.exe",
+   "peak_ws_mib": 9.26171875,
+   "peak_pagefile_mib": 34.125
+  },
+  {
+   "pid": 6380,
+   "image": "git.exe",
+   "peak_ws_mib": 9.31640625,
+   "peak_pagefile_mib": 34.17578125
+  }
+ ],
+ "job_extended": {
+  "peak_job_commit_bytes": 1209790464,
+  "peak_process_commit_bytes": 1165701120,
+  "limit_flags": 8224,
+  "priority_class": 16384
+ },
+ "job_accounting": {
+  "total_user_s": 51.40625,
+  "total_kernel_s": 7.75,
+  "total_processes": 10,
+  "active_processes": 0,
+  "total_page_faults": 513685
+ },
+ "stderr_bytes": 0,
+ "stdout_bytes": 512,
+ "memory_at_start": {
+  "load_pct": 72,
+  "total_phys_mib": 16128.88671875,
+  "avail_phys_mib": 4502.27734375,
+  "commit_limit_mib": 22016.88671875,
+  "commit_avail_mib": 7003.18359375
+ },
+ "min_avail_phys_mib_sampled": 3532.21484375
+}

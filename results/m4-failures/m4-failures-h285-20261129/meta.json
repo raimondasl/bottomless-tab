@@ -1,0 +1,137 @@
+{
+ "experiment": "m4-failures",
+ "run_id": "m4-failures-h285-20261129",
+ "reading": "R28",
+ "script": "analysis/m4_failures.py",
+ "command": "uv run python -m analysis.m4_failures --run-id m4-failures-h285-20261129 --gate-run m2-judge --gate-run m2-occam --gate-run m3-real-judge --gate-run m3-real-occam --raw-root results/raw --out results/m4-failures/m4-failures-h285-20261129",
+ "started_utc": "2026-11-29T06:54:18.359159+00:00",
+ "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "path": "results/raw/gates/m2-judge/meta.json",
+   "sha256": "608f12746421b11dc4ceab20d8e346f1f567bcdd6d70db62267349437b82b263"
+  },
+  {
+   "path": "results/raw/gates/m2-judge/units.jsonl",
+   "sha256": "8ef5c37a7e692a7bbcb17d18ade3bb791d274c718f022ce9007aedf636dd047c"
+  },
+  {
+   "path": "results/raw/gates/m2-judge/decisions.jsonl",
+   "sha256": "5e2f3977e50c5767d3436509826b83f2052767b19f04a63da54f77560410389c"
+  },
+  {
+   "path": "results/raw/gates/m2-judge/results.jsonl",
+   "sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2"
+  },
+  {
+   "path": "results/raw/gates/m2-judge/decisions.meta.json",
+   "sha256": "fe71f78ebf8fa6139f784cad30451dcf8d44cbc1d0d9bd3dc6d1c3b09dd2d286"
+  },
+  {
+   "path": "results/raw/gates/m2-occam/meta.json",
+   "sha256": "8b86a6eef7a0f3113aad349af546c15c989f2250043aedb28832a3d878828592"
+  },
+  {
+   "path": "results/raw/gates/m2-occam/units.jsonl",
+   "sha256": "7f132be0df68bdd19519d35c4105ff974268fab83edc8983b2cbf065333bb8cc"
+  },
+  {
+   "path": "results/raw/gates/m2-occam/decisions.jsonl",
+   "sha256": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd"
+  },
+  {
+   "path": "results/raw/gates/m2-occam/results.jsonl",
+   "sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb"
+  },
+  {
+   "path": "results/raw/gates/m2-occam/decisions.meta.json",
+   "sha256": "09450674b2d61a89434e323d650a77ca863a7be8ae68e4b4fb2253508a98a462"
+  },
+  {
+   "path": "results/raw/gates/m3-real-judge/meta.json",
+   "sha256": "7f8eb9927a51e6859608c77297841d3f8aa8d1f10db3adc0dbf687abb917071b"
+  },
+  {
+   "path": "results/raw/gates/m3-real-judge/units.jsonl",
+   "sha256": "1c77dab14756172b01d4850c762523020f172fbeb7b410d05fdcd2bc7d74b9f8"
+  },
+  {
+   "path": "results/raw/gates/m3-real-judge/decisions.jsonl",
+   "sha256": "b3e8f3520dea249cd1159bbc939fd18e4fd4855fee08df0668866f3251a92d8e"
+  },
+  {
+   "path": "results/raw/gates/m3-real-judge/results.jsonl",
+   "sha256": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758"
+  },
+  {
+   "path": "results/raw/gates/m3-real-judge/decisions.meta.json",
+   "sha256": "aed5befe6060deee6dada34210894f81d787febeeffb091e97b9bffde5e72cc8"
+  },
+  {
+   "path": "results/raw/gates/m3-real-occam/meta.json",
+   "sha256": "96532c45d9df075678ecce484be57b3ad325637a818d41e39211fbacdb8f2d49"
+  },
+  {
+   "path": "results/raw/gates/m3-real-occam/units.jsonl",
+   "sha256": "812ee2f3dbd072afe217cba5640fda16dc2ab415e51190c3f9fd953a4b4964da"
+  },
+  {
+   "path": "results/raw/gates/m3-real-occam/decisions.jsonl",
+   "sha256": "3021cb47ef6331723376810f70fe0d8dfffb1281cdc28f0280cc83e1a2b3228a"
+  },
+  {
+   "path": "results/raw/gates/m3-real-occam/results.jsonl",
+   "sha256": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71"
+  },
+  {
+   "path": "results/raw/gates/m3-real-occam/decisions.meta.json",
+   "sha256": "43be3fab102e497ff7e231d6349f000158b0fb4c0674f07d0846ccfc45ade433"
+  }
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3"
+ },
+ "scripts_sha256": {
+  "analysis/m4_failures.py": "23b384916ea4eb5a238663333129ec019bbd2ea25333c5dc2095aa8600a61ef9",
+  "analysis/replay_ops.py": "581325242c4b6b8cf96b2ac6d4534f3d1a75c7d18acb3e81af52a22a0301ec37",
+  "analysis/timeout_sensitivity.py": "6554a853baabf126a83c9fbb6dad3b69ed6fc3accce93eff9d7b10523992e544",
+  "analysis/b1_check.py": "59a65c0d1655bdb622c6a44161b5234f3488f349e9bbeefb94678cfea1e172fc",
+  "gates/common.py": "92e70320a337b9eee37d98c6f826b4883ca8cfa27f416e80a3a36aa2a20c8feb",
+  "gates/replay.py": "ab939e997dbfe96fb77eb34894ae9f701159d9fb65ab55435da7e46360fada41",
+  "gates/occam.py": "43265c3714e53d14f89b5f397c4834d0115eecf77c9398a9e0f9ea2ce19842b2",
+  "gates/judge.py": "c32b4fa9f58d3870aa02c7294e493adad5f1d84784deac011ba6c5aa534375bd"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "exit_reason": "written",
+ "raw_root": "results/raw",
+ "gate_runs": [
+  "m2-judge",
+  "m2-occam",
+  "m3-real-judge",
+  "m3-real-occam"
+ ],
+ "recorded_results_sha256": {
+  "m2-judge": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+  "m2-occam": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+  "m3-real-judge": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758",
+  "m3-real-occam": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71"
+ },
+ "raw_logs": [
+  "results/raw/gates/m2-judge",
+  "results/raw/gates/m2-occam",
+  "results/raw/gates/m3-real-judge",
+  "results/raw/gates/m3-real-occam"
+ ],
+ "machine": "h285",
+ "finished_utc": "2026-11-29T06:54:22.628440+00:00",
+ "outputs_sha256": {
+  "summary.json": "d69b43869279dc3a6620956055d1adc85bb7f87e83150185f488ff5619925b0e",
+  "summary.md": "e7b5e560b7106ce3684aeb413f843fe6ad8ddec8bc83684fa87c992cc5a13b09"
+ }
+}

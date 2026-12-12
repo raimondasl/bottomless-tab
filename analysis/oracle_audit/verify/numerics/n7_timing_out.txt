@@ -1,0 +1,4 @@
+pool-007: 5000 rows in 10.82s = 2.164 ms/row -> 1e6 rows ~ 36.1 min; max err 6.7e-16
+pool-009: 5000 rows in 2.61s = 0.522 ms/row -> 1e6 rows ~ 8.7 min; max err 5.6e-16
+pool-035: 5000 rows in 4.44s = 0.887 ms/row -> 1e6 rows ~ 14.8 min; max err 4.4e-16
+pool-000: 5000 rows in 1.50s = 0.301 ms/row -> 1e6 rows ~ 5.0 min; max err 4.4e-16

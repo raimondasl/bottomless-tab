@@ -1,0 +1,8215 @@
+{
+ "experiment": "compute-g1",
+ "run_id": "g1-compute-20261011-draft3",
+ "milestone": "M1",
+ "git_commit": "c2fab76d72b36027d4ed0235ead2867bfc3b8264",
+ "git_dirty": false,
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "untracked_code": [],
+ "prereg_version": null,
+ "raw_root": "~\\bottomless\\results\\raw",
+ "calib_dir": "results/machine-calibration/calib-20261010-h285",
+ "measured_run": "measured-20261008",
+ "pilot": {
+  "run": "pilot-luna-20261010",
+  "done": 10,
+  "in progress": 6,
+  "not started": 16,
+  "configured": 32,
+  "attempts": 1393,
+  "skipped_lines": 0
+ },
+ "controls": {
+  "run": "pilot-controls-20261010",
+  "done": 24,
+  "in progress": 0,
+  "not started": 96,
+  "configured": 120,
+  "attempts": 2526
+ },
+ "inputs": {
+  "analysis/compute_items.json": {
+   "sha256": "5cdc57c771729077e84f7e563caea38413531b39bc80b9d751a56cc9abb5f579",
+   "bytes": 56474
+  },
+  "analysis/compute_items_m3.json": {
+   "sha256": "d2cb9e8101dc4ef7bd9b14322834ba1997acc0acc81b4db36a864b98e5d1c63e",
+   "bytes": 13870
+  },
+  "analysis/compute_measured.py": {
+   "sha256": "d2f415a141fd4dc0f2985d7154781135f8c54e03803cd2b8ca82d011ad953ff8",
+   "bytes": 137578
+  },
+  "analysis/compute_projection.py": {
+   "sha256": "f935d10ddcd2e3029d75cbec874fee6eff9efd03bfe6a411658658f3191e25fb",
+   "bytes": 31809
+  },
+  "harness/configs/m1-controls.json": {
+   "sha256": "256dfaea087088ac0f66d8866446b419647cdf596067d9bbb985414089a6bf3e",
+   "bytes": 2178
+  },
+  "harness/configs/m1-dryrun.json": {
+   "sha256": "17ce90142c0d90f5e17e892699bbce9127c0f8e6895cc64f17fe9a9d09c830f6",
+   "bytes": 1909
+  },
+  "harness/configs/m1-frontier.json": {
+   "sha256": "72ddc2dd54fdfdb94626b2c5f0e771668a930c7b0ca14a43f83c0bb43691c324",
+   "bytes": 3226
+  },
+  "harness/configs/m1-pilot-luna-h80.json": {
+   "sha256": "83bf783f809f97ffa5705bf7ae4d6b2058a1a6f629758b5ecb25a8dac5ed07dc",
+   "bytes": 3079
+  },
+  "harness/configs/m1-pilot.json": {
+   "sha256": "e02bf8f244f754fdaf5dbfa20a7b31612cccf2e552e0e00c71730246e8025045",
+   "bytes": 2275
+  },
+  "harness/configs/m1-shakedown.json": {
+   "sha256": "9afb353d1b05469a7faf18a33dfc274664d7b17e330e3417c7d8b93a8f22ae5f",
+   "bytes": 1887
+  },
+  "harness/configs/m1-smoke2.json": {
+   "sha256": "6cb7abb3c84697fd8e6dd5075cd11daf5b19c010ebe3692a2750c8155b272157",
+   "bytes": 3451
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/proposals.jsonl": {
+   "sha256": "a95baa225415baa538a9ded594c8476c880f8aba285bb53249337e2bb2cee94a",
+   "bytes": 53722
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c2/sandbox_check.json": {
+   "sha256": "78b24f36c3e8cf8975c098e47dc1146230e2910abe6d3293279040102945e01a",
+   "bytes": 2707
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/proposals.jsonl": {
+   "sha256": "efd35f9096ca18dd1de9830f5018a75791fb6bdbca74c8020d8e2049d982c23f",
+   "bytes": 54588
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3r/sandbox_check.json": {
+   "sha256": "a182f2b111144e0a8290a1022a12638d8f0240f0ae29e3a318fc35cde09aab6b",
+   "bytes": 1562
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/proposals.jsonl": {
+   "sha256": "433eec8a106ec39bd968aec52205a163dfa80a6579dbd9d56bda532b189c3e4a",
+   "bytes": 60418
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c3t/sandbox_check.json": {
+   "sha256": "f26b2a083ae88db7abb851bc5958d606a99fc29264dd01cc546409da25c663d3",
+   "bytes": 2672
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/proposals.jsonl": {
+   "sha256": "b20df10c957fdeaca7d94a2dd4ce492b377f2ba42c745a3dc232c1e79ac02a63",
+   "bytes": 53297
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-c5/sandbox_check.json": {
+   "sha256": "5aa5e10ecd9d379fed4bdaba5d8c49986660fb551afe25262c731e52653f1b0e",
+   "bytes": 1601
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "b6d92ff3850260c9d0b347e38f55008a01d84eac64e0834f9a22d92083f56723",
+   "bytes": 67081
+  },
+  "raw:loops/dryrun-20261006/loops/pilot-pool-000-d0-n20000-F1-D1-K12-fake/proposals.jsonl": {
+   "sha256": "250c21e897b48e8d40cc9b2e9fe2c21d5e11c804864d9540d937fd280acfbdb7",
+   "bytes": 67601
+  },
+  "raw:loops/pilot-controls-20261010/events.jsonl": {
+   "sha256": "db24308ea48650cb237d32346921843a98947093f48f30c1cf4c775329540907",
+   "bytes": 10043
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "7271de61874f3ac554caaa30088b64a6e7ec2238ecf9fd180c19dfc71ff89305",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "55269c5c73f9ddad27269354999ff332d5ad0616f284883fd33f9b4d8fdcbb05",
+   "bytes": 453624
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "f5c57657b74dbba340bdd1b4239c9fb7bab1c9ffb7cf378da0c89676fc122454",
+   "bytes": 3933
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "1fa675e4f0d76e32b3e008b9a6c9dde9dfea95b4742ec1b3abd0dbef996b0ac6",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "3cc34fccbeb33f9d8a04388367eb2f7e41bb7d5a8c3774ed2abc3364a065964a",
+   "bytes": 441447
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "8b96ce8a251548747450c38f07b0718ae74d76e4a79f5d1673c20ab6f52a8c11",
+   "bytes": 3900
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "461a10ba83e4669c8b4a076af75a0235e7dcf2c23ff53109650e51ec1f91fd97",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "a1df7d871964cbaa8991d6e40ab533d6a2e5b347bdf5120330c0feebe4dfd592",
+   "bytes": 423013
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "ebd198290a2ba454ac77a39cdfdbf0788df930957b0ce69157a479e08e964107",
+   "bytes": 4067
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "c09a6d74c211bb6b0b67ba9cbc37d71e5bb696cc550556bf0076ad22c6831521",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "63e8b98290f6ed0aa7478e2c0c8513e2263bc6af003b32e192ab94e0847e27d8",
+   "bytes": 450073
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b86e5285d8cd1163ce0c6798faf85a39554eba2ccfff207b8ac258a51d02e6e3",
+   "bytes": 2746
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "739b9ae302eb2579633fb131cec15026ffcb4fda37ee8af0eac29418d5a81117",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "01eb1a3ef9ae531b24cdb6dddc0ca2963ba155ec4e5c0451606ae17bf8f0dcf7",
+   "bytes": 429726
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "79d46942220c3bf904afffb8c5f84e29c7654f454d35fe02158b0ca88fc8e0ed",
+   "bytes": 2734
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "e8309ff8bd1dee85ded76084a43fb4e4845af5f1a3e8ad5c5d4b46bcae9ea280",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "c615cd2a1ad11ed8c7ffab3978a446b4bf8ec80bd4db1b95c6f7d6043dac57dc",
+   "bytes": 423815
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "933bb4961881ecab74517ac95e62f933999a7943c01709db72f86f38938b94af",
+   "bytes": 4073
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "ba697530ddec1e7a19ebea8e73bb9b1267e158aeaca00a7765ab6d303aeeb336",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "f07074fc7f0230192b3084e16c369b8df84657c3f27b216e201a57d7c24556d6",
+   "bytes": 447008
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "db61dfb6aa868ca65c25496425d3f42ca730b3aac442f04276694a109ce49a4d",
+   "bytes": 2738
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "992036d86c1d33826125e949218f0d8b8aae8137258012a8331bddf3ceb932af",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "fb969788014b9a553441a83ddc40c305fed905632b068ef13822769e86baabde",
+   "bytes": 488197
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "108d43ced31feb0300eb522397c8ead01bc952e1da282de2b8284840d3d8593a",
+   "bytes": 2759
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "edd2989f0f97065630bb8b1b203352d7d97317f499b824540ab547a70a4e5b00",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "82e926e99ad67a24ff41e09544d4bdcd21c6ecd6999a55c18dd03a72bf4d705d",
+   "bytes": 424310
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "2e95c26577134b079c7f220cf5567d01918eedd49ca227b70c288ecdcd1a194e",
+   "bytes": 3981
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "48a5bacf46843f780b7de61a3dd0254c0b5d0726d2537c25aec23c2f3767b4d9",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "fe9ad3d50b75bcb8db961540c1da77a01b0f99b00c53c0ca8fc3abc6a6cffc30",
+   "bytes": 462814
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b85ef6212faf95c238bfaec64210dd1ab885d820e9d0c85b18599e3406c4c7e5",
+   "bytes": 2732
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "16c862c1f1accf87cb25723e049f554b97e25d7aa9058b7f3e69e95629b4efea",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "12bc6ee1662068c18f855d8f86f1fb424757168d52f63d281924baa9defc0fa6",
+   "bytes": 464246
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "7dffe298bd6eb7b217542e2da4bf65f032e4968998440290477425f6065e5f66",
+   "bytes": 3923
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "fc91a851ec46167224f576a8d67792fccf1c7560f3ebfd8b471223894570b591",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "438fcd47a9a905d172ac4d48c685bc25c727b53e489386ac70602c4c40922ea7",
+   "bytes": 422161
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "59514a7a0d730ce4ea2eb40870353264bba4472344bde1477421cc088f97a5ef",
+   "bytes": 4026
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "dc491f2b0d84491d7320da7c2820a0c466b1fe69f16b50500ed976473dc0b3c7",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "2d7a22a7830594953032845b84c8cb0301c2dbfa83228b51b9be608bb060a657",
+   "bytes": 435264
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "757c056a7251b949b935e5dfa33ea5d17504da96a4624041b89c84edf723948c",
+   "bytes": 2704
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "e3216db956ae8695125fb9088f64a6dd974303b65d9da1d9661ae7432930090e",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "be9143ab98ccaeb8a2ba9d995468f7159acf1da7a990402d5ef2af3ef7c50dc1",
+   "bytes": 428798
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "58aa6246b33c8fb378d8fe25cf1741f01623de1844d98b983a4beb0236ab803d",
+   "bytes": 3875
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "418c3a92122d879953c5b4060c2b03320b9e4a8e74e91a7cb3c1e399820e05df",
+   "bytes": 780
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "d4cf96fff6ac68a846b347d3e5bd4ee99fc07e91205c2d5e7151c0403884aa11",
+   "bytes": 423910
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "d495099fd6f56a67a5fd13aec2c54856654eff07924ab3fb8c34402f81084dc7",
+   "bytes": 4085
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "c150e8f792490574436df60d2e6412eb679bad093ce23377a4879a4fd3e34c45",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "f42c46063c1b0dfcac53fac97fe1ee2322edfb7d6a037e673eab06bc775c0281",
+   "bytes": 447415
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "55b2cd29889d5d5b03f3aa805e7fca17a581d27632f5d31e75b4c839e6a772b0",
+   "bytes": 2753
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "f6488b326af922bfa5eaf99a8896785dc19a4aa7c8644c7de807e8d99a0a4cf6",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "cfc56aa909895d0834b296bae91a1a00e2f18748650319a202f6495ee4b1c9ef",
+   "bytes": 428694
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "5da9b63c9d7d6030a851b21899ada5c689bde4508e655e02a08386a286f9eb1a",
+   "bytes": 3854
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "932725dae70f35fcff2b29e6c48b6d5f7568dc99406bcf70b162fcbea2d64fc5",
+   "bytes": 783
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "26c1212d47f1eeac30322615774d3a5d45a024b092a21bcb2babfab5b0592c45",
+   "bytes": 424544
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "b6d196a968df1795780b151c4a3f380d6941902ab52292c11f571ef1dc84fc37",
+   "bytes": 3947
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "a1c4dad2f481b87cfefaa0dba70cb645c8b8605ba80e77b0c0d05e8f42e4071e",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "61e92df69ed151c3719e517e0f37709f32909be4c297d45f59ac2f69516d23cc",
+   "bytes": 454460
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "b1a60fe727cc1868bf76a6076da6f2c805dbb042fb056040516421e8b79e12d1",
+   "bytes": 3941
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "ca28e25ed4e7b27dbac0ad28ff7686fc78515311978871bb6a8efdb99d463c74",
+   "bytes": 784
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "61b467b0969a5c174196a438d218b78f8feeaccf17011c22ae44571c947e60be",
+   "bytes": 429188
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "e49ceb4e584a326a955b49fbfefe8fae23c92fb0729c42334cdf96110a992d54",
+   "bytes": 3865
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "0c411525af4eb23c563a793a09797d33d1448824a36c4950be1360041227566a",
+   "bytes": 781
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "4011d92f6708cb94a278609af4355cdee733a99d66a487bb9fda53ccd5bcaf74",
+   "bytes": 424519
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "d2703f19f2cd8a4d7114d5ea52ee7904db72a271b3c8281cee214be77a4f57ca",
+   "bytes": 2752
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/loop.json": {
+   "sha256": "7a4518a028d2bd3ca3b56c5844b310eeac5d476a2da198eb5338d51beb36f677",
+   "bytes": 788
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/proposals.jsonl": {
+   "sha256": "86d478020adebcad5473459b3d0257cf0db906065894affb2437e2c554c01a78",
+   "bytes": 477704
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3r/sandbox_check.json": {
+   "sha256": "72ec503cb9d3412c5b1310ed1273f6ea6f19c17ba951f1c0da49de47b7358df4",
+   "bytes": 3927
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/loop.json": {
+   "sha256": "1f3aea480d02a838ed601d60080ba74845abc854263ddbf6b756bc4445a3cf79",
+   "bytes": 785
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/proposals.jsonl": {
+   "sha256": "adc1e7dac60c98712ad88f418922362f70ced95556aaa3beadff1d6f70fe02f8",
+   "bytes": 520201
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c3t/sandbox_check.json": {
+   "sha256": "215897c0b1484c58f067a7226538929207ed6e9241dd02263c02160876e9ca69",
+   "bytes": 3839
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/loop.json": {
+   "sha256": "be5b353e4b7c17a542771c2c83e7b014173f2789c99433652d2161098c322787",
+   "bytes": 782
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/proposals.jsonl": {
+   "sha256": "6ec5088d9101d325d8ea25c73ea38e5429a6c1ac309ffdda8e0f801b6dea9ab8",
+   "bytes": 425568
+  },
+  "raw:loops/pilot-controls-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-c5/sandbox_check.json": {
+   "sha256": "4f4d95b816738c40912a210c1db06c2be0475a119f4c5cb5e0f4061e5848181c",
+   "bytes": 3975
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "5f7ea1a0028ed2c078b0fa7d86bcabf5ae6e0530e7c360c2e849eeadb12a2145",
+   "bytes": 444598
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-003-d0-n2000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "b3eaf26f3a915a0a8aea0a98df89449e65273c57a3d46e0285599f77207c996c",
+   "bytes": 539000
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-007-d0-n20000-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "12ee20cb0ad178d21595a86fb5cecfe87adbdb939aaa6b2aabfccf99cbe70d27",
+   "bytes": 503435
+  },
+  "raw:loops/pilot-f1-20261006/loops/pilot-pool-029-d0-n200-F1-D1-K100-ds/proposals.jsonl": {
+   "sha256": "50bb795e84461726ce825a5a6c9afa204b695dd3ec95879854aaad088fd64554",
+   "bytes": 491008
+  },
+  "raw:loops/pilot-luna-20261010/events.jsonl": {
+   "sha256": "3911b92013ac0b89f38315d42d82531a3406b1df78b91d9bd2626de2edad8e96",
+   "bytes": 12385
+  },
+  "raw:loops/pilot-luna-20261010/ledger.jsonl": {
+   "sha256": "077ea8ce0cfd055bde6887495519ec178cd0775467169a672b5811a5e649b442",
+   "bytes": 1364639
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "efe81022bbb15d789908075336082bb4c25b6159b4da9aca3ccf760ce22ba12b",
+   "bytes": 541
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a966cab93f01bd63d5d12a85710470bcc22cf5b7d12ccdf16914ee1dd448e132",
+   "bytes": 526957
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "08b100cd97a87440f184df289652923144fe71c4a6f74f8798c65281d3db0e50",
+   "bytes": 548
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "136f135d9cdbd81068cafd1ccd4961229238d878001db280c91bb074751dad07",
+   "bytes": 514631
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "c840f9870442a8354c6aef294284e75711ac7f267b796148c21452e35971e92c",
+   "bytes": 550
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "ed8486fabf7eb4bc8cb1e828b6936a3b13475ded5c8d4cbb466049114bce1c05",
+   "bytes": 519432
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e56c3b5b266632bb8e448a4c90b1f80148e5190f11ca0f000f23a5860e846bbf",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "46af469c9010a0f7452ce1d9815e9d11441226a35bfb4567087858dcdb546bcd",
+   "bytes": 249683
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "2fa1b44aeed82ed715be2aacb8b183cf8f154b36e68645e43c18473bd0c831d4",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "8ccb91a3494a0242bad372da083d99e7c6076f8f02555fe5c3b330ae316cd9de",
+   "bytes": 245479
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "6e58752d9f03446d6021933b852ed5d0ae7d6a03f53591dc53083235996de92a",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "f6ea819319501d5eae58a656a1f41fdda1a034d08a400141d6c11233aa7ef47d",
+   "bytes": 209313
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "12caa18f675a5b2a2accf145521cc6f44db53e2a040e70691ca55437a18a30dd",
+   "bytes": 548
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "fb5b1d4c21334ffdaa98689e1e21200c417f7a3136eceeb149958516fb9f6961",
+   "bytes": 499257
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "d22d719b98c507238447871cd6158587ce3de7e401e9720df00029599c84312b",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "eab4335ab4b40f30bfa81c30fc5e01ab087937f22b6f870e9e32318ffe70cb39",
+   "bytes": 178357
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "d3292bbccf323abc107bb52d0f0dc2d5fce6dff9cd5e8b1d49b4c4b7c90193a9",
+   "bytes": 541
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "1961aacff49d480bf5dcd6003045f58549ba8eb1ee4586a6967ae41398da18d7",
+   "bytes": 495176
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "13ef263d6625982fd1c4ddbabed34315c189e535b0dc43f4e3a5052479379e88",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "0ff6b17aaaa053e4a6688fdd2dd87381c26a50b478a89570ddb1456ec03584de",
+   "bytes": 157183
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "719fdcd54eea30fc53d0bc5dd306f1db491507d34c6bbe138d3a4cb2fc02293f",
+   "bytes": 521
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "1fa11215deb4a6683588a6c55f8fa3ad79dd9f218c4c0acd844a8d30cf2ddf29",
+   "bytes": 144125
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e4fd5f98bbba9ffcb63e79a5f9b9ef09460d3673ed42ccb527a14381e415e0a9",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "55244cbd43793b5bddd3523b561c57a6f7561e2f69d94578cccbfee07c6e3366",
+   "bytes": 4057
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8beb2357d0529cc8efc52fea9ce1dbc42e4a9e3a14607e541e65893a76ca69f9",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-003-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "9d94652b96713edd3306f6b35a91d1e7e9853a3f22a7dd20bdc5e0ad41cc5c43",
+   "bytes": 4093
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8cad5a01a7f07e02b92cff7274fc605873e8b09ca9e7300734088a026fe536a3",
+   "bytes": 539
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "8b1dec30d10dbd578577ea756b745591fbcd7580631d699e0f439c3438b1206f",
+   "bytes": 499156
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "6d725c1866aac0a34155d498b847ce8cd3ff16cd220cdbb9ae827c9a990963ca",
+   "bytes": 540
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "9ab1d4c2de77f73985c18b259cda333451f9623058d876c89e8f798b8bd1d8d8",
+   "bytes": 533848
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "45563eba64b44b14b90426cc2360c8f5d1e50b1a3aac698cfe96a3029012aa0f",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "784b75ba9bb613deafe7a40f7f7f9afe791b06b6b30f177d167398205c4dfd8e",
+   "bytes": 4038
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "8f07d4c8e427b239eb954015f569a624b581080ae8fa92e8adbff1697132b9c9",
+   "bytes": 525
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "a0f8711ab716be9ababaeecfef0a9267e76873d1f3b408a6ed61528ac8700c13",
+   "bytes": 4075
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "32b0c59c3d47135662f42d7d0f4d5b75f083df921ca264460db91d4067cd04fd",
+   "bytes": 545
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "3a451bb10471297dd8a83a1e1b56d595d8e4c8661555c685f409d61ea7a32b15",
+   "bytes": 517200
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "e7d5d544806088cb81676471bba58678479c74ecb7264782c85e40ef7af6a648",
+   "bytes": 522
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "31520744ba2b1ff82348a8815cf1a082a7f92fee4304c08796c8b2edf69b43ae",
+   "bytes": 4047
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "dc176302f8e249fac78341ff6b934d93e65706aa26de0335d16963d2ae3a521c",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "28138a01cc227c29450855aacc076ae9d0427ed1d82e63be5c32ed48d6563061",
+   "bytes": 4078
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "7e6e43c8cdeb0f6e8483501d07848cec7f02497bc4dc9ba113a16d6255209402",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-007-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "38e419916b06ed04b96d36a445ed1464502d7ff75e8cd5c5ecdeb511aaa7cd93",
+   "bytes": 4118
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "75fd65de79c7c7f963da61b9c84401545759c7ec115f6870ca7ce0fd32f3f294",
+   "bytes": 550
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "cb6c9c2c2e5bd5f127c9fbe49f707a5a3a4649efeda58e56a680a3b1a55926b8",
+   "bytes": 519591
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "46efc884bf52f8b15c1868628bfdb449103136c57f44a4f5192198a62866ec60",
+   "bytes": 546
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "e94b3787888962f5424eb0c5b570b1bde26c90286b278eb995b6ba5361265204",
+   "bytes": 488015
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "26caebeac723231baef6288bafc11cc6a878196c228694afc97419d48553e262",
+   "bytes": 523
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "f434c96ce82b6e695425abfcd03bf63dce5a30b249619997056ee2bc1cd7a4ca",
+   "bytes": 4072
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "7a65fa7f8494ae27683472ac74036f63e4657034b8c1dad2b00a59dd16a974c2",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d0-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "b16985aa298e8dc1f8845889777c2deb27fb6ff2bcdb008d184c492ba26ca5c7",
+   "bytes": 4099
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "9dbbda00503eabfa273fdd84b2f9ad1b25b3f0db6108a0ff9a7f25b6d5c73f26",
+   "bytes": 524
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "c790d1a8e335d9b3330ad48f082aa73394ef0dc78bfdc763d2de73ad60c933eb",
+   "bytes": 4039
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "daf13c65e31af401abee90b614bc5d4a25aa1ea963ee693a9389d2b085ce6847",
+   "bytes": 525
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "bdcc73935b9912e65eb8e1ddcc083faa5d8970e45b888d50cf993384a584ea55",
+   "bytes": 4071
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/loop.json": {
+   "sha256": "01669f6f4bc34bea44283bbe63ca504cb4e09ffb0a3e2a5a296c7af666e98d41",
+   "bytes": 526
+  },
+  "raw:loops/pilot-luna-20261010/loops/pilot-pool-029-d1-n20000-F1-D1-K100-luna-flex/proposals.jsonl": {
+   "sha256": "ddfb13bf98825ffea81528763eb5e2e143704aa476db65855ffd2a9206a9b14d",
+   "bytes": 4115
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds-flex/proposals.jsonl": {
+   "sha256": "3a3066ca7da42baf3cda62d044add7e1960c8bd72f5b06a36d918bc2cab7a6e9",
+   "bytes": 34229
+  },
+  "raw:loops/shakedown-20261006/loops/pilot-pool-000-d0-n200-F1-D1-K5-ds/proposals.jsonl": {
+   "sha256": "14fb370301fe5d63a0fbd3f8dee46eb90e5fc97cd1b6c19c9920bf4e1fa8e3c0",
+   "bytes": 39257
+  },
+  "results/compute-measured/measured-20261008/summary.md": {
+   "sha256": "500b660e7a53779855eb99d38d250b536bd20760a2a0e9265e4276f7fdac71fc",
+   "bytes": 64968
+  },
+  "results/compute-projection/projection-20261004/meta.json": {
+   "sha256": "21846b4b93cb993795f6591357b34dc8c7451ed2bdf295bb1937b3b43fb28e01",
+   "bytes": 10861
+  },
+  "results/diag/diag-20261007-probe/meta.json": {
+   "sha256": "3273f45ba4c092831245b40f9030d40bf168f59b305eafdd69d4f0cd6ea73be1",
+   "bytes": 9033
+  },
+  "results/diag/diag-20261007-probe/units.jsonl": {
+   "sha256": "5b1800afaf75903e3b625b5dd6cfe3515cb782acf924d2c098c957776a1986a4",
+   "bytes": 13872
+  },
+  "results/diag/diag-20261007-probe2/meta.json": {
+   "sha256": "4ed0007085f50536bb0bda221a1a38ae85006320ff15d1dec13a9e1ffef08b89",
+   "bytes": 9769
+  },
+  "results/diag/diag-20261007-probe2/units.jsonl": {
+   "sha256": "0ceade13eaa79b8e10fc61fb78738d7f181da4b90b6c7cea2f129ba392e365f0",
+   "bytes": 27116
+  },
+  "results/diag/diag-20261007-probe3/meta.json": {
+   "sha256": "feade0449af45740c67793c9691a3ffd2ca05b6c56a0b1c268b6e440c8634318",
+   "bytes": 10125
+  },
+  "results/diag/diag-20261007-probe3/units.jsonl": {
+   "sha256": "e61aed0f8029a77445eaabaadf1dcb936be55f8d64bbd39ca24a1e06534c6582",
+   "bytes": 27171
+  },
+  "results/diag/diag-20261007/meta.json": {
+   "sha256": "8b431accd630d9d1bc57870e890cde846feeac869aeaba2a202bef0fe539a298",
+   "bytes": 15003
+  },
+  "results/diag/diag-20261007/recheck-2-meta.json": {
+   "sha256": "3819cd5d4a74f37c72a5442ac56aa0d8b1eceeb7915d69ccda0bf29b89a68c01",
+   "bytes": 3725
+  },
+  "results/diag/diag-20261007/recheck-2.jsonl": {
+   "sha256": "08ce8dc4e974443f6deed4b1bf54b45d830b9d1aedc48cf5831dfed587523229",
+   "bytes": 83020
+  },
+  "results/diag/diag-20261007/sample.json": {
+   "sha256": "0ed0d14a3d92fab5e8ea3bd7bee64960087938fed578dd4f4e9be06f1a2246b8",
+   "bytes": 48354
+  },
+  "results/diag/diag-20261007/summary.md": {
+   "sha256": "8a7ef667d549288e9a4ca621c7f605b24fa8534afe50f442d013f0b8c7f53ed5",
+   "bytes": 38497
+  },
+  "results/diag/diag-20261007/units.jsonl": {
+   "sha256": "810b5e3edc76009a89988ed870baf4f885996aa4fed6934fbf9fbfeeac08fbdf",
+   "bytes": 767713
+  },
+  "results/loops/dryrun-20261006/sessions.jsonl": {
+   "sha256": "bd40e915ee0f35cbec01be193ad3b2c3ef9ae53130a38348dd4de7fd0bde1a1a",
+   "bytes": 2492
+  },
+  "results/loops/pilot-controls-20261010/meta.json": {
+   "sha256": "e7c432b9c1e6fdb626ca348a0d8e71c6ba43493ba6807c988aba347888df6823",
+   "bytes": 316191
+  },
+  "results/loops/pilot-controls-20261010/sessions.jsonl": {
+   "sha256": "f581fe474f2bbffaa976021fdd333ebfbded500c59779c513c3fb1257c94784e",
+   "bytes": 1968
+  },
+  "results/loops/pilot-f1-20261006/sessions.jsonl": {
+   "sha256": "65dff7a3ba43a7dc834163034c7f478a46be09ea48ffbe45fcec0981549e43a9",
+   "bytes": 3193
+  },
+  "results/loops/pilot-luna-20261010/meta.json": {
+   "sha256": "5c00245417c9faa91e0a7eb99a8f7c356df00c6cdad1540e243327ef5706b5c2",
+   "bytes": 105732
+  },
+  "results/loops/pilot-luna-20261010/sessions.jsonl": {
+   "sha256": "41e45ab9619ca49baa12587a7a684c0946d5453ea5dd2b536ff90d2394bff978",
+   "bytes": 4192
+  },
+  "results/loops/shakedown-20261006/sessions.jsonl": {
+   "sha256": "987adca740c7695c0ea193237310eed4efa6ac2b494bac99535d8676683ee1c6",
+   "bytes": 1477
+  },
+  "results/machine-calibration/calib-20261010-h285/events-10.jsonl": {
+   "sha256": "40244f85f6b5deff63136f04eeac370571d1d0fd33a919b14908463e721389b0",
+   "bytes": 439
+  },
+  "results/machine-calibration/calib-20261010-h285/events-9.5.jsonl": {
+   "sha256": "13102d2b7efff6ad4a4143480ad1994df39ad08ffd210723346fc603e311ca7f",
+   "bytes": 442
+  },
+  "results/machine-calibration/calib-20261010-h285/events-9.jsonl": {
+   "sha256": "26a7dd5e43e5fd7e143f62f73337c556d0bb2e1c857e9bbaaa367b0ec295a0ea",
+   "bytes": 442
+  },
+  "results/machine-calibration/calib-20261010-h285/events-n100-2.jsonl": {
+   "sha256": "50d56c38f383f08ad5c845a9ca301b6be2386c8d08021d85fede629925fbb185",
+   "bytes": 1088
+  },
+  "results/machine-calibration/calib-20261010-h285/machine.json": {
+   "sha256": "0b47adcf12418626a3ac5672c414352451cf3f1a27c9fb098ba99332fccb07ad",
+   "bytes": 13092
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-10-meta.json": {
+   "sha256": "cbc38e6ab2dc85e85033eb9fdbd8752875e4f4389a6ccfbb6de9cf5573892381",
+   "bytes": 3249
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-10.jsonl": {
+   "sha256": "c35e95c69b69d95d882a2ade4455fc64a18b9239d53d6a6b4e028b42db476555",
+   "bytes": 109923
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9-meta.json": {
+   "sha256": "78c03e5b48c36421fae5b16ae275b58288ed50790a53c29c265dbff7593b0fd9",
+   "bytes": 3150
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.5-meta.json": {
+   "sha256": "dcdf1afd1271389a447385fc32f1bc03ed3d3f69cc09d8fd0e4fa1da0308e758",
+   "bytes": 3154
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.5.jsonl": {
+   "sha256": "968e00f55e70a6e502fd5aaf0b2b6fc099c36f2ea192ff2115d1c1941109c427",
+   "bytes": 33048
+  },
+  "results/machine-calibration/calib-20261010-h285/recheck-9.jsonl": {
+   "sha256": "46f7cd4be59f5c0a43a94da6001d4b7a0d43d715c1083273556e7eec4229f03c",
+   "bytes": 32986
+  },
+  "results/machine-calibration/calib-20261010-h285/redteam-20261010-h285/meta.json": {
+   "sha256": "01181f4590f9ebb6aedd29c723324786e83ba46151b2b338d6fd8c6c15edf597",
+   "bytes": 2750
+  },
+  "results/machine-calibration/calib-20261010-h285/redteam-20261010-h285/report.json": {
+   "sha256": "100a0a6c8edf2c887e380a3189c60d673261d0da9085fddfb867a2341f804434",
+   "bytes": 12337
+  },
+  "results/machine-calibration/calib-20261010-h285/summary.md": {
+   "sha256": "0264b2bdb65d34d6738bffcbeea6db1ea7b5b5948d28c55d805215e9ca5a55ab",
+   "bytes": 44036
+  },
+  "results/machine-calibration/calib-20261010-h285/typeperf-r1.json": {
+   "sha256": "c3907e66c0a48e78a001465e37a5ccbe434d06aeb51254d8aed41a5a9797a1a3",
+   "bytes": 11068
+  },
+  "results/machine-calibration/calib-20261010-h285/typeperf-r3.json": {
+   "sha256": "190abe9bbafd45067277c4745cfbc9b2054f6601f1365bcedfd6a998c314855f",
+   "bytes": 10961
+  },
+  "results/real-check/real-check-20261004b/datasets.jsonl": {
+   "sha256": "99dda7e95712c5a6fbcc92cc63b6df552acf77ede16b0864710c0e5632e39770",
+   "bytes": 14955
+  },
+  "results/redteam/redteam-20261006b-loops/meta.json": {
+   "sha256": "6b170cf073626c23de1989e07a0e412c6b426cbc4ddefb922b51992012dbd1e1",
+   "bytes": 2752
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w0.jsonl": {
+   "sha256": "e6bf6be91e5616e09c7562746b9186205ee4eb39bbfd2f218bb3a7120efc7603",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w1.jsonl": {
+   "sha256": "ba3316f474714b8e932fc98a6d2caaaaa00f109eea425251db92360037d8c1df",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-main-w2.jsonl": {
+   "sha256": "09c0d31724f702061418308740dd1882dee2e1e297382912f5f06b4006159e7f",
+   "bytes": 1132
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w0.jsonl": {
+   "sha256": "b66903ddb30c63c6cc19e5f184b2015a14aeb653235e1fc2ead8966860ce1f3b",
+   "bytes": 580
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w1.jsonl": {
+   "sha256": "8244beb7fc9a6cd1710efbfb30ee3d7a6a887278692b01e106fa3f0a9f3affb5",
+   "bytes": 580
+  },
+  "results/ref-hpo/ref-hpo-20261004/sessions-pilot-w2.jsonl": {
+   "sha256": "1f324497a92ad4ffe699c37d125eb8f05e21c889833ce864edd7de386ae12759",
+   "bytes": 565
+  },
+  "results/timing/timing-20261003/sessions.jsonl": {
+   "sha256": "22fd9d5286a290b458d434dde32011321952d5b74edb326e42a43f60193206e9",
+   "bytes": 2216
+  },
+  "results/timing/timing-20261003/units-imports.jsonl": {
+   "sha256": "b802ecd4fa629f2df71a902e3d4a3b5c4251a0bb081115e1d79a33ec6e3f7b04",
+   "bytes": 3208
+  },
+  "results/timing/timing-20261003/units-pool-000.jsonl": {
+   "sha256": "dd4ace49085302293339239eafaeeaccfeeb5c0d271cc8e62bf78003e7834a31",
+   "bytes": 3221
+  },
+  "results/timing/timing-20261003/units-pool-003.jsonl": {
+   "sha256": "570721bd055a762b38ff5901c84ddd5293c08733d62335b5c25b537c38d07bdf",
+   "bytes": 3309
+  },
+  "results/timing/timing-20261003/units-pool-007.jsonl": {
+   "sha256": "78e2dce672ebbfd66d548342a90ae96e69b8b426794c9fe954256ab59aa3ed44",
+   "bytes": 3281
+  },
+  "results/timing/timing-20261003/units-pool-029.jsonl": {
+   "sha256": "c1d9872717360b9f43b4d5c1fed666cc76c53dbf13c45a62ce9fe842b349bb61",
+   "bytes": 3364
+  },
+  "results/timing/timing-20261003/units-sandbox.jsonl": {
+   "sha256": "08b58a077d96edc8d436c49c2d7cf2e059a61e9d23ce61ab1ccc06da538ee403",
+   "bytes": 1908
+  },
+  "results/timing/timing-20261004-bytecode3-a/sessions.jsonl": {
+   "sha256": "d731fc3485e6188ef20e34ae7fef787810a401e50a3863d37b02a9034097627f",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-a/units-sandbox.jsonl": {
+   "sha256": "77e87a0505ede87020bb5c59e855ac284a0e4aeabc6f3af6d0552b07155f829f",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261004-bytecode3-b/sessions.jsonl": {
+   "sha256": "9918857bc96bd49762972fe27ac25e5590ba7a64fff4be000c97de153f6a5717",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-b/units-sandbox.jsonl": {
+   "sha256": "d8c0b4411bc78491848df4333c6a3d639166fe517220786271eaaa0cb5f7c40f",
+   "bytes": 1918
+  },
+  "results/timing/timing-20261004-bytecode3-c/sessions.jsonl": {
+   "sha256": "dbb783cf5a1c59948003d35dfc6572e4b044e9ad9d6e1423299ed33d7dad2d84",
+   "bytes": 532
+  },
+  "results/timing/timing-20261004-bytecode3-c/units-sandbox.jsonl": {
+   "sha256": "caa107b4ae316fa9004a646a93857d5cabe61a6815ac55d4c88678bf360e6fb1",
+   "bytes": 1913
+  },
+  "results/timing/timing-20261004-sbx3-a/sessions.jsonl": {
+   "sha256": "1598ff28bceda0d2e610e996c9830c4f5a67f97057c9735c47c2f45495570f3d",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "8b17f34359bd637a4e9ba50b99a9022a9e4a92c41d79dab96bebd5739fd3e7dd",
+   "bytes": 1932
+  },
+  "results/timing/timing-20261004-sbx3-b/sessions.jsonl": {
+   "sha256": "8027f1dfe07b380c048aaabc7356437c4d81931acc13783cca790ac481a70b7e",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "ddbe7438bff97cabcaef351c93ea38e5ad680e2f806dbccfc982d6a27301261b",
+   "bytes": 1930
+  },
+  "results/timing/timing-20261004-sbx3-c/sessions.jsonl": {
+   "sha256": "cf9f8cce2672d015ae75ed3199dc3fb0fbf3e79da1f1dc3301ad73fcb7abc83a",
+   "bytes": 487
+  },
+  "results/timing/timing-20261004-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "f20f0f6ac3c80814f5e38627d90d407b849b5744fdc2a2633be135f62732ecb1",
+   "bytes": 1929
+  },
+  "results/timing/timing-20261004-solo/sessions.jsonl": {
+   "sha256": "37de491f1ea6ef7b872180c64d1f0252fb9aee0369786fed0bbf746ccc0de7d0",
+   "bytes": 363
+  },
+  "results/timing/timing-20261004-solo/units-pool-000.jsonl": {
+   "sha256": "aa41b7902a3d2f0802679912c22f6e46f71bd7a26d4599c04f4c46890936d2de",
+   "bytes": 3229
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-16692.jsonl": {
+   "sha256": "70e6546c695bdc5f849f1c891995d0e13b7712725d0dcc05b7316521e32d1a04",
+   "bytes": 920
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-17508.jsonl": {
+   "sha256": "47ccc971e27225f7db1a4605aca214e310775e5c1d040b91c7233ee54da0d092",
+   "bytes": 961
+  },
+  "results/timing/timing-20261004-tpe/units-tpe-pool-000-19432.jsonl": {
+   "sha256": "ba84a4ff95786a4a322e47757a0f4514a56b24f470cb57b68cf2b352f6f7378c",
+   "bytes": 1247
+  },
+  "results/timing/timing-20261009-n100-sbx3-a/sessions.jsonl": {
+   "sha256": "2da51e0e92842149a74197abedf0aefa87831eab32776ff5a7a62c8d917b0524",
+   "bytes": 500
+  },
+  "results/timing/timing-20261009-n100-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "62bd8767cc0ff3fbe863bbf50a9adabe004f87ce09549afdf25a502144746732",
+   "bytes": 1929
+  },
+  "results/timing/timing-20261009-n100-sbx3-b/sessions.jsonl": {
+   "sha256": "696f869f6df9d196e527fff9ec6517d450191fd4077c353068ef511bdb9ff941",
+   "bytes": 502
+  },
+  "results/timing/timing-20261009-n100-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "ab8fedbc0cfc03c4c6a82bfe7b3a9a270ae48377b29ba718f8e0f0e937b09de5",
+   "bytes": 1936
+  },
+  "results/timing/timing-20261009-n100-sbx3-c/sessions.jsonl": {
+   "sha256": "8b6624fb194425aa116d4aa305ae3af361f3c90450586f65ed64167db4335f34",
+   "bytes": 500
+  },
+  "results/timing/timing-20261009-n100-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "6cac1e84d1a4d974352dbd2030307ae53ae1f716f10e449bace4d299d77fa339",
+   "bytes": 1931
+  },
+  "results/timing/timing-20261010-h285-sbx1/sessions.jsonl": {
+   "sha256": "67e53ae2abb37a3c4780b384c93d74158834ee6b6a7ec680520d6184d4142132",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx1/units-sandbox.jsonl": {
+   "sha256": "11a0ea17f5f7675a9f98f3b6f4b11dc29d733733c88540ca8a39e3d7cd6d4c78",
+   "bytes": 1912
+  },
+  "results/timing/timing-20261010-h285-sbx3-a/sessions.jsonl": {
+   "sha256": "4bb02e189305f7a3245560756b8a45d9f6c478f1f4ce2abb0a86bdfc3ec7a2ab",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-a/units-sandbox.jsonl": {
+   "sha256": "8a877d45eb2ba4cb40379d55f829942f74b3d4c139d3bab3f22effe61bf3bd0d",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx3-b/sessions.jsonl": {
+   "sha256": "7a7153a018e6431a725e012a027b4c38fb360cd19d385af6d9aa71486ce6faff",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-b/units-sandbox.jsonl": {
+   "sha256": "b64d43f7d0cb7f5b7570a8ba32a054cff8aed48126424c825f65ba947a173769",
+   "bytes": 1912
+  },
+  "results/timing/timing-20261010-h285-sbx3-c/sessions.jsonl": {
+   "sha256": "eac8185f8896cea324a5ca62aa198f385675f1eb3055aea734f4865b1a4b7cf2",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx3-c/units-sandbox.jsonl": {
+   "sha256": "3eed6e60e30a151a740d1a00216bd3ff6df96c630d2eb336d9b44a95afb6c4e5",
+   "bytes": 1920
+  },
+  "results/timing/timing-20261010-h285-sbx8-a/sessions.jsonl": {
+   "sha256": "e612a765e4aedf53b80658cfb59be02ad6361d3c3a42af8593ae81e46babb11c",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-a/units-sandbox.jsonl": {
+   "sha256": "522422e451b9c9320b5b896e08014e1f87091303f9ffe4ca77c7c408edb405d0",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx8-b/sessions.jsonl": {
+   "sha256": "58518be1ca5013af4724b60f7cd2d39d223d3fffef8ef8d9d6603f3ae0b1b476",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-b/units-sandbox.jsonl": {
+   "sha256": "dfd75bd02f5af481017f575c30f1ff8b54457655aa3f60555ab364d2e0287e0a",
+   "bytes": 1910
+  },
+  "results/timing/timing-20261010-h285-sbx8-c/sessions.jsonl": {
+   "sha256": "474cea991c0f42759f10205e0e803f2024fe449900a14fd22bf2a2aa156ec48d",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-c/units-sandbox.jsonl": {
+   "sha256": "a8e96669c2b85fc1d13c9577fb5a525672133efa6566db1f3508c0bc25ebcb00",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-sbx8-d/sessions.jsonl": {
+   "sha256": "e85f8a3dd98f5ab65cdef23043806d92f9a7632bbe39169fba81d4090b3609e7",
+   "bytes": 500
+  },
+  "results/timing/timing-20261010-h285-sbx8-d/units-sandbox.jsonl": {
+   "sha256": "7e84d35964fca0fa9f157a3986f8e820b4bc154aa720c042c2435d99552de937",
+   "bytes": 1910
+  },
+  "results/timing/timing-20261010-h285-sbx8-e/sessions.jsonl": {
+   "sha256": "0267232bc54452b8c4b2c32bf426e2df9d0f5a1481e724df2ed11fb517eca2a7",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-e/units-sandbox.jsonl": {
+   "sha256": "73b5aa11302017d9416176dd76308cb1f8f6a0a5b45c06a782cf2cd65a72e0be",
+   "bytes": 1916
+  },
+  "results/timing/timing-20261010-h285-sbx8-f/sessions.jsonl": {
+   "sha256": "5d77b29b8a5ad4319897f0e2b6ae00eab4738fd8d3f0fc9323c3e3afc7f3282b",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-f/units-sandbox.jsonl": {
+   "sha256": "d8bb5167fe3d0d9b4f6bd3586e4c86bbc1c1b33db360bcf4c0370f41c8658ece",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-sbx8-g/sessions.jsonl": {
+   "sha256": "b35ce55311884768db123373a30ae1ce16381cbd5ed88259a6562f381175b42c",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-g/units-sandbox.jsonl": {
+   "sha256": "57b04eca1031598b5106515edea7b54a284a4874d1c3077ada56f342de160fc4",
+   "bytes": 1908
+  },
+  "results/timing/timing-20261010-h285-sbx8-h/sessions.jsonl": {
+   "sha256": "2b3af0c1fdee789725d34ba685257bd7e8fa2780b49b9b07a5731cc3482510f4",
+   "bytes": 502
+  },
+  "results/timing/timing-20261010-h285-sbx8-h/units-sandbox.jsonl": {
+   "sha256": "222ec67439825fa1de93be7f6927614f362794a4418e8254104c01f2bae5b3a1",
+   "bytes": 1914
+  },
+  "results/timing/timing-20261010-h285-solo/sessions.jsonl": {
+   "sha256": "792105aa123d97f7895047fb49f5280ec94030b1ac17b4b7d04a341845f100bb",
+   "bytes": 365
+  },
+  "results/timing/timing-20261010-h285-solo/units-pool-000.jsonl": {
+   "sha256": "14702fed7a0745bc42f3566d7f694c585e41bd991d7802cc39f8d442f44851ca",
+   "bytes": 3218
+  },
+  "results/timing/timing-20261010-h285/sessions.jsonl": {
+   "sha256": "5b05c4a3e06ba3093dac98f471fee2b9c35b2c888c58542e3a6954fd8b7404ba",
+   "bytes": 1105
+  },
+  "results/timing/timing-20261010-h285/units-pool-000.jsonl": {
+   "sha256": "fbf10d3e7af8e491d15bea78fbfbcb5046abd4db14e39c6d781b6a307effa2b2",
+   "bytes": 3215
+  },
+  "results/timing/timing-20261010-h285/units-pool-003.jsonl": {
+   "sha256": "414e5e05561a6c83393172c3dde8591fa24122f5d57341f564705bc8d07f978f",
+   "bytes": 3302
+  },
+  "results/timing/timing-20261010-h285/units-pool-007.jsonl": {
+   "sha256": "45b2972ed2cdfc654bd17762e218de86e2932d39fbdb63ad94ae79e665392b81",
+   "bytes": 3272
+  },
+  "results/timing/timing-20261010-h285/units-pool-029.jsonl": {
+   "sha256": "0456055542bd2ee12f0a53bedefc81385398d995ec15904abd3272a1f1d7f0cf",
+   "bytes": 3360
+  }
+ },
+ "ratios": {
+  "predict": {
+   "n": 40,
+   "median": 0.19944560000887185,
+   "q1": 0.178143194463324,
+   "q3": 0.2262233835026159,
+   "min": 0.15607913612059052,
+   "max": 0.3184834368990996,
+   "values": [
+    0.16576077743368034,
+    0.16307625408773144,
+    0.18775600676945423,
+    0.16413086670684948,
+    0.22399586128942234,
+    0.18509616499985765,
+    0.2329539300278356,
+    0.2463998444783525,
+    0.20446287637631624,
+    0.21759429998627827,
+    0.2961650646019927,
+    0.19700519054308743,
+    0.18810441007072415,
+    0.17810489197302048,
+    0.2353266358819099,
+    0.20671994620743353,
+    0.3184834368990996,
+    0.2329059501421966,
+    0.15607913612059052,
+    0.17577451629701416,
+    0.1907700035965927,
+    0.24086031829666416,
+    0.2406911948360496,
+    0.2153380687018213,
+    0.2379245640526504,
+    0.2018860094746563,
+    0.18864019355283135,
+    0.1707759713546541,
+    0.22089252671151496,
+    0.21364017022819817,
+    0.1736663737406415,
+    0.16400684860303222,
+    0.1810767842757404,
+    0.1781559619600918,
+    0.22193754943615662,
+    0.19360444657837245,
+    0.22332354643645938,
+    0.17233379315647698,
+    0.19171278779848294,
+    0.2389874452001533
+   ]
+  },
+  "train": {
+   "n": 54,
+   "median": 0.17666731060761073,
+   "q1": 0.15343915033342034,
+   "q3": 0.19072716404185866,
+   "min": 0.06557056188152871,
+   "max": 0.23034818619126313,
+   "values": [
+    0.06940598406163061,
+    0.06557056188152871,
+    0.15035374981522207,
+    0.15142279467982303,
+    0.1886256035379138,
+    0.20549261870965807,
+    0.1909697908795625,
+    0.20005716353046074,
+    0.192351844455327,
+    0.16291962728773027,
+    0.16091129180753377,
+    0.14449314200292854,
+    0.2076862201141314,
+    0.13772841251766424,
+    0.16851426516001503,
+    0.18414220022896924,
+    0.1529349421457461,
+    0.18327375666583776,
+    0.1869572163594108,
+    0.1872749314613467,
+    0.20995796382423682,
+    0.23034818619126313,
+    0.2127571541359562,
+    0.17492153373160768,
+    0.16960215558475383,
+    0.1456529083550174,
+    0.15239777295993323,
+    0.1549517748964431,
+    0.19254771759441613,
+    0.18999928352874712,
+    0.20000396878181328,
+    0.18762843068045643,
+    0.18428768968322481,
+    0.16687362993477683,
+    0.14396249573549086,
+    0.1778865816464063,
+    0.17335526760019862,
+    0.17892483088819203,
+    0.18930324916507618,
+    0.15780818111577466,
+    0.16473507912685062,
+    0.22876383456450397,
+    0.1702743593377648,
+    0.1993258605449835,
+    0.14496578523835182,
+    0.18480005091869403,
+    0.15071157555543063,
+    0.1814791827550455,
+    0.14457004600437814,
+    0.17544803956881516,
+    0.17009886443078864,
+    0.19917634591574568,
+    0.13429687357972733,
+    0.20246655817124334
+   ]
+  },
+  "score": {
+   "n": 40,
+   "median": 0.32146944867655347,
+   "q1": 0.29836481584703334,
+   "q3": 0.36632864288205097,
+   "min": 0.2677866783921375,
+   "max": 0.569542207788494,
+   "values": [
+    0.31676961154122457,
+    0.31423782987783677,
+    0.35416763296591275,
+    0.3230952949747658,
+    0.40493269510209334,
+    0.2934805576457332,
+    0.302382812009388,
+    0.3860744122075503,
+    0.3179222920540291,
+    0.36052928146458424,
+    0.4052621157272834,
+    0.2677866783921375,
+    0.38076994495589556,
+    0.2901880308245647,
+    0.3370222653918788,
+    0.27396164325241384,
+    0.2905116514149716,
+    0.2985097149202937,
+    0.30736473445448714,
+    0.4337044023172794,
+    0.28916947968787526,
+    0.3186220859643472,
+    0.34711899459226675,
+    0.34687866026571396,
+    0.34187162896659395,
+    0.3060687195278408,
+    0.2925944470185128,
+    0.3977164050760238,
+    0.569542207788494,
+    0.2979301186272522,
+    0.2912294456340585,
+    0.3198436023783411,
+    0.38625307200592557,
+    0.2713750584463623,
+    0.36463108138732275,
+    0.4010331363343731,
+    0.3365936941218701,
+    0.3142401243490875,
+    0.3589436358404678,
+    0.3714213273662357
+   ]
+  },
+  "host": {
+   "n": 60,
+   "median": 0.29782207498964386,
+   "q1": 0.23442340345945373,
+   "q3": 0.3424474705206275,
+   "min": 0.1201648281977893,
+   "max": 0.4953915504894234,
+   "values": [
+    0.2706495135012401,
+    0.3468508250746573,
+    0.3394136074873962,
+    0.23969655761090716,
+    0.34044887002955004,
+    0.32318340691586706,
+    0.34796560235464885,
+    0.20096769934866854,
+    0.35550836417367265,
+    0.40453676056884025,
+    0.25934729377300936,
+    0.31313739295503634,
+    0.22207278769046226,
+    0.29965933562256086,
+    0.34171197512959633,
+    0.19288258977298603,
+    0.35290529039282376,
+    0.3510194057180127,
+    0.19005258870016717,
+    0.4790846866280184,
+    0.41997042176322286,
+    0.3362355797783548,
+    0.29783612520761815,
+    0.4756277155063485,
+    0.3619288412778412,
+    0.31048028999800215,
+    0.3352878572647001,
+    0.18974246305140957,
+    0.3179486894507905,
+    0.23290841231757317,
+    0.22124924387459252,
+    0.2978080247716696,
+    0.2832705331345689,
+    0.20837518986570622,
+    0.31514013112530903,
+    0.23784681572732502,
+    0.23480041903837195,
+    0.12200403818134915,
+    0.29097384367224566,
+    0.4953915504894234,
+    0.36679946768199817,
+    0.26635715571327784,
+    0.235863932888289,
+    0.3707948230160904,
+    0.34465395669372095,
+    0.200259924052069,
+    0.25904952498428896,
+    0.3091098988732952,
+    0.23161453621473904,
+    0.2332923567226991,
+    0.2750035030124412,
+    0.23627284170779825,
+    0.20086913048867297,
+    0.35920939150043174,
+    0.3083085008119142,
+    0.17595182851212587,
+    0.26144867152948587,
+    0.1201648281977893,
+    0.30715856371585215,
+    0.2562044132845577
+   ]
+  },
+  "startup": {
+   "n": 6,
+   "median": 0.12213844361630755,
+   "q1": 0.11062459677918773,
+   "q3": 0.1389991882040236,
+   "min": 0.1055407532904572,
+   "max": 0.17801240976965718,
+   "values": [
+    0.11724738612430641,
+    0.17801240976965718,
+    0.1055407532904572,
+    0.12702950110830868,
+    0.14298908390259524,
+    0.10841700033081483
+   ]
+  },
+  "slow8": {
+   "n": 6,
+   "median": 1.7616253310483636,
+   "q1": 1.7464788938831475,
+   "q3": 1.8033152190991797,
+   "min": 1.6878155630321767,
+   "max": 1.867334601667339,
+   "values": [
+    1.813513904720311,
+    1.7727191622357859,
+    1.6878155630321767,
+    1.7505314998609414,
+    1.7451280252238828,
+    1.867334601667339
+   ]
+  }
+ },
+ "ratio_readings": {
+  "median": {
+   "train": 0.17666731060761073,
+   "predict": 0.19944560000887185,
+   "score": 0.32146944867655347,
+   "startup": 0.12213844361630755,
+   "host": 0.29782207498964386,
+   "purity": 0.19944560000887185,
+   "slowdown": 1.0
+  },
+  "q1": {
+   "train": 0.15343915033342034,
+   "predict": 0.178143194463324,
+   "score": 0.29836481584703334,
+   "startup": 0.11062459677918773,
+   "host": 0.23442340345945373,
+   "purity": 0.178143194463324,
+   "slowdown": 1.0
+  },
+  "q3": {
+   "train": 0.19072716404185866,
+   "predict": 0.2262233835026159,
+   "score": 0.36632864288205097,
+   "startup": 0.1389991882040236,
+   "host": 0.3424474705206275,
+   "purity": 0.2262233835026159,
+   "slowdown": 1.0
+  }
+ },
+ "needed_n100": {
+  "luna-pilot | full | descope 0": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "M3": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "M3 core": [
+    2576.0442258136827,
+    4341.865068017324
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 1": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    6439.395107116816,
+    18691.989886712498
+   ],
+   "M3": [
+    2826.118841271778,
+    7505.175423316972
+   ],
+   "M3 core": [
+    2576.0442258136827,
+    4336.45218210413
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 2": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    6084.963736134007,
+    18299.515378631408
+   ],
+   "M3": [
+    2826.118841271778,
+    7496.1539467949815
+   ],
+   "M3 core": [
+    2576.0442258136827,
+    4327.430705582139
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 3": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5648.8081805209395,
+    17727.402278572914
+   ],
+   "M3": [
+    2826.118841271778,
+    7485.328174968592
+   ],
+   "M3 core": [
+    2576.0442258136827,
+    4316.60493375575
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 4": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5648.8081805209395,
+    17727.402278572914
+   ],
+   "M3": [
+    2141.7759618058544,
+    6147.932358769302
+   ],
+   "M3 core": [
+    1891.7013463477592,
+    2979.2091175564588
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | full | descope 5": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5648.8081805209395,
+    17727.402278572914
+   ],
+   "M3": [
+    2010.1675337205481,
+    6016.323930683995
+   ],
+   "M3 core": [
+    1760.0929182624527,
+    2847.6006894711522
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3168.723241212843
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 0": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "M3": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "M3 core": [
+    2391.33490094402,
+    3458.8396900759703
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 1": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5376.655950673909,
+    17148.14131651247
+   ],
+   "M3": [
+    2641.409516402115,
+    6597.019963143452
+   ],
+   "M3 core": [
+    2391.33490094402,
+    3453.426804162776
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 2": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    5147.874990851935,
+    16893.882260708302
+   ],
+   "M3": [
+    2641.409516402115,
+    6587.99848662146
+   ],
+   "M3 core": [
+    2391.33490094402,
+    3444.405327640785
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 3": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    4711.719435238867,
+    16321.769160649805
+   ],
+   "M3": [
+    2641.409516402115,
+    6577.172714795071
+   ],
+   "M3 core": [
+    2391.33490094402,
+    3433.579555814396
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 4": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    4711.719435238867,
+    16321.769160649805
+   ],
+   "M3": [
+    1957.0666369361918,
+    5616.728132078284
+   ],
+   "M3 core": [
+    1706.9920214780961,
+    2473.1349730976085
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "luna-pilot | prefix | descope 5": {
+   "M1-remaining": [
+    370.65701974284616,
+    401.1589226906759
+   ],
+   "M2": [
+    4711.719435238867,
+    16321.769160649805
+   ],
+   "M3": [
+    1887.0279838074396,
+    5528.160674318426
+   ],
+   "M3 core": [
+    1636.953368349344,
+    2384.5675153377506
+   ],
+   "M3 implied": [
+    250.0746154580955,
+    3143.593158980676
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "v8s | full | descope 0": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    5720.761119549947,
+    16844.36711517195
+   ],
+   "M3": [
+    2266.4916110793915,
+    6558.656422945896
+   ],
+   "M3 core": [
+    2070.2498381694404,
+    3922.702181921619
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2635.9542410242775
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  },
+  "v8s | prefix | descope 0": {
+   "M1-remaining": [
+    343.3369999056259,
+    373.83890285345564
+   ],
+   "M2": [
+    4249.401929383102,
+    15246.346885564006
+   ],
+   "M3": [
+    2081.782286209728,
+    5722.332711347389
+   ],
+   "M3 core": [
+    1885.540513299777,
+    3109.191399375439
+   ],
+   "M3 implied": [
+    196.2417729099512,
+    2613.1413119719496
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    5.022145159337433,
+    149.02975406529762
+   ]
+  }
+ },
+ "needed_285h_3": {
+  "full | median | descope 0": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1306.8932687249041,
+    3669.3260700275423
+   ],
+   "M3": [
+    526.0398028268496,
+    1382.8947325786896
+   ],
+   "M3 core": [
+    481.12129066494225,
+    813.4432382961697
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 1": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1224.319870669575,
+    3524.4354547332296
+   ],
+   "M3": [
+    526.0398028268496,
+    1381.8438115385673
+   ],
+   "M3 core": [
+    481.12129066494225,
+    812.3923172560474
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 2": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1155.4094315984707,
+    3447.859634360042
+   ],
+   "M3": [
+    526.0398028268496,
+    1380.0922764716966
+   ],
+   "M3 core": [
+    481.12129066494225,
+    810.6407821891767
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 3": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1074.1998046588524,
+    3342.5549762807236
+   ],
+   "M3": [
+    526.0398028268496,
+    1377.9904343914518
+   ],
+   "M3 core": [
+    481.12129066494225,
+    808.5389401089319
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 4": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1074.1998046588524,
+    3342.5549762807236
+   ],
+   "M3": [
+    396.85886427889926,
+    1124.6632921167593
+   ],
+   "M3 core": [
+    351.94035211699196,
+    555.2117978342394
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | median | descope 5": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1074.1998046588524,
+    3342.5549762807236
+   ],
+   "M3": [
+    371.25652359986844,
+    1099.0609514377286
+   ],
+   "M3 core": [
+    326.33801143796114,
+    529.6094571552087
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    569.4514942825199
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "full | q1 | descope 0": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    1153.1026726593864,
+    3209.408938663389
+   ],
+   "M3": [
+    463.9080731382397,
+    1217.2720367520303
+   ],
+   "M3 core": [
+    425.02885929590366,
+    718.6462533254197
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 1": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    1079.7947659064896,
+    3080.8153514213227
+   ],
+   "M3": [
+    463.9080731382397,
+    1216.3389715393807
+   ],
+   "M3 core": [
+    425.02885929590366,
+    717.71318811277
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 2": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    1018.6267024779228,
+    3012.9209808009045
+   ],
+   "M3": [
+    463.9080731382397,
+    1214.7838628516313
+   ],
+   "M3 core": [
+    425.02885929590366,
+    716.1580794250207
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 3": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    947.2965307185782,
+    2920.100665829154
+   ],
+   "M3": [
+    463.9080731382397,
+    1212.9177324263321
+   ],
+   "M3 core": [
+    425.02885929590366,
+    714.2919489997214
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 4": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    947.2965307185782,
+    2920.100665829154
+   ],
+   "M3": [
+    349.5833163063765,
+    988.7578935154386
+   ],
+   "M3 core": [
+    310.7041024640405,
+    490.1321100888281
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q1 | descope 5": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    947.2965307185782,
+    2920.100665829154
+   ],
+   "M3": [
+    326.842251307425,
+    966.0168285164871
+   ],
+   "M3 core": [
+    287.963037465089,
+    467.39104508987657
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    498.62578342661044
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "full | q3 | descope 0": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1454.0749075679678,
+    4081.2802671286154
+   ],
+   "M3": [
+    583.7540208162516,
+    1530.8740803735861
+   ],
+   "M3 core": [
+    534.913758491004,
+    904.5884812112616
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 1": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1361.3922371009269,
+    3918.6404120996162
+   ],
+   "M3": [
+    583.7540208162516,
+    1529.694732720683
+   ],
+   "M3 core": [
+    534.913758491004,
+    903.4091335583587
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 2": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1284.0425292215523,
+    3832.665370008951
+   ],
+   "M3": [
+    583.7540208162516,
+    1527.7291532991783
+   ],
+   "M3 core": [
+    534.913758491004,
+    901.4435541368539
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 3": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1194.5439655041823,
+    3715.8013046967712
+   ],
+   "M3": [
+    583.7540208162516,
+    1525.3704579933726
+   ],
+   "M3 core": [
+    534.913758491004,
+    899.0848588310481
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 4": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1194.5439655041823,
+    3715.8013046967712
+   ],
+   "M3": [
+    439.6677933702512,
+    1242.8401025366784
+   ],
+   "M3 core": [
+    390.8275310450035,
+    616.5545033743539
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "full | q3 | descope 5": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1194.5439655041823,
+    3715.8013046967712
+   ],
+   "M3": [
+    410.91477410815975,
+    1214.087083274587
+   ],
+   "M3 core": [
+    362.07451178291205,
+    587.8014841122624
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    626.2855991623246
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | median | descope 0": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1064.0231885888047,
+    3308.8928016225723
+   ],
+   "M3": [
+    488.3589933277861,
+    1197.223577007245
+   ],
+   "M3 core": [
+    443.4404811658788,
+    632.902398359084
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 1": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    1007.004908411629,
+    3208.7236426150284
+   ],
+   "M3": [
+    488.3589933277861,
+    1196.1726559671226
+   ],
+   "M3 core": [
+    443.4404811658788,
+    631.8514773189617
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 2": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    963.746047512319,
+    3160.3645582308145
+   ],
+   "M3": [
+    488.3589933277861,
+    1194.4211209002517
+   ],
+   "M3 core": [
+    443.4404811658788,
+    630.099942252091
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 3": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    882.5364205727006,
+    3055.0599001514965
+   ],
+   "M3": [
+    488.3589933277861,
+    1192.319278820007
+   ],
+   "M3 core": [
+    443.4404811658788,
+    627.9981001718462
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 4": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    882.5364205727006,
+    3055.0599001514965
+   ],
+   "M3": [
+    359.1780547798358,
+    1015.946871060698
+   ],
+   "M3 core": [
+    314.2595426179285,
+    451.625692412537
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | median | descope 5": {
+   "M1-remaining": [
+    81.80960062165306,
+    86.9016243599865
+   ],
+   "M2": [
+    882.5364205727006,
+    3055.0599001514965
+   ],
+   "M3": [
+    346.1359839338262,
+    999.221654017107
+   ],
+   "M3 core": [
+    301.2174717719189,
+    434.900475368946
+   ],
+   "M3 implied": [
+    44.91851216190737,
+    564.321178648161
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.2879250172670331,
+    44.261458532888014
+   ]
+  },
+  "prefix | q1 | descope 0": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    936.2649379157174,
+    2887.6098008695917
+   ],
+   "M3": [
+    430.262238473369,
+    1051.497144006868
+   ],
+   "M3 core": [
+    391.383024631033,
+    557.4520663567187
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 1": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    885.7728200876869,
+    2798.9438442460414
+   ],
+   "M3": [
+    430.262238473369,
+    1050.5640787942182
+   ],
+   "M3 core": [
+    391.383024631033,
+    556.519001144069
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 2": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    847.5082855414263,
+    2756.2433553961596
+   ],
+   "M3": [
+    430.262238473369,
+    1049.008970106469
+   ],
+   "M3 core": [
+    391.383024631033,
+    554.9638924563196
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 3": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    776.1781137820815,
+    2663.4230404244095
+   ],
+   "M3": [
+    430.262238473369,
+    1047.1428396811696
+   ],
+   "M3 core": [
+    391.383024631033,
+    553.0977620310204
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 4": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    776.1781137820815,
+    2663.4230404244095
+   ],
+   "M3": [
+    315.9374816415058,
+    891.6935874171953
+   ],
+   "M3 core": [
+    277.0582677991698,
+    397.64850976704605
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q1 | descope 5": {
+   "M1-remaining": [
+    73.37649820461289,
+    77.72476774665876
+   ],
+   "M2": [
+    776.1781137820815,
+    2663.4230404244095
+   ],
+   "M3": [
+    304.41169486417783,
+    876.8768603098648
+   ],
+   "M3 core": [
+    265.5324810218418,
+    382.83178265971554
+   ],
+   "M3 implied": [
+    38.87921384233608,
+    494.0450776501492
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.0317450384621205,
+    35.02003376377877
+   ]
+  },
+  "prefix | q3 | descope 0": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1178.6278805310758,
+    3672.501076937543
+   ],
+   "M3": [
+    541.0180537919816,
+    1320.297248508787
+   ],
+   "M3 core": [
+    492.1777914667341,
+    699.8301827632013
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 1": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1114.9280759408816,
+    3560.5812371930265
+   ],
+   "M3": [
+    541.0180537919816,
+    1319.117900855884
+   ],
+   "M3 core": [
+    492.1777914667341,
+    698.6508351102983
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 2": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    1066.6710351452011,
+    3506.608128894424
+   ],
+   "M3": [
+    541.0180537919816,
+    1317.1523214343792
+   ],
+   "M3 core": [
+    492.1777914667341,
+    696.6852556887935
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 3": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    977.1724714278313,
+    3389.7440635822454
+   ],
+   "M3": [
+    541.0180537919816,
+    1314.7936261285736
+   ],
+   "M3 core": [
+    492.1777914667341,
+    694.3265603829877
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 4": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    977.1724714278313,
+    3389.7440635822454
+   ],
+   "M3": [
+    396.9318263459812,
+    1119.5412719229612
+   ],
+   "M3 core": [
+    348.09156402073353,
+    499.07420617737534
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  },
+  "prefix | q3 | descope 5": {
+   "M1-remaining": [
+    90.67126493347702,
+    96.49272560463729
+   ],
+   "M2": [
+    977.1724714278313,
+    3389.7440635822454
+   ],
+   "M3": [
+    382.42412942531314,
+    1100.8556846428353
+   ],
+   "M3 core": [
+    333.58386710006545,
+    480.3886188972495
+   ],
+   "M3 implied": [
+    48.84026232524764,
+    620.4670657455858
+   ],
+   "not counted": [
+    0.0,
+    0.0
+   ],
+   "G1-to-M2": [
+    1.4791398056158747,
+    50.87990911144923
+   ]
+  }
+ },
+ "scenarios": {
+  "N100, 3 slots | full | M2": {
+   "needed": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "capacity": [
+    1008.0,
+    1008.0
+   ],
+   "capacity_iqr": [
+    1008.0,
+    1008.0
+   ],
+   "multiple": [
+    6.809834079658915,
+    19.28263468827023
+   ],
+   "multiple_iqr": [
+    6.809834079658915,
+    19.28263468827023
+   ],
+   "multiple_util": [
+    7.0278434914626295,
+    19.899947209726886
+   ],
+   "days": [
+    95.33767711522482,
+    269.95688563578324
+   ],
+   "days_util": [
+    98.38980888047682,
+    278.5992609361764
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | full | M3": {
+   "needed": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "capacity": [
+    648.0,
+    648.0
+   ],
+   "capacity_iqr": [
+    648.0,
+    648.0
+   ],
+   "multiple": [
+    4.36129450813546,
+    11.59041405745396
+   ],
+   "multiple_iqr": [
+    4.36129450813546,
+    11.59041405745396
+   ],
+   "multiple_util": [
+    4.5009165957368955,
+    11.9614685239313
+   ],
+   "days": [
+    39.25165057321914,
+    104.31372651708564
+   ],
+   "days_util": [
+    40.50824936163206,
+    107.6532167153817
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | prefix | M2": {
+   "needed": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "capacity": [
+    1008.0,
+    1008.0
+   ],
+   "capacity_iqr": [
+    1008.0,
+    1008.0
+   ],
+   "multiple": [
+    5.631575823229832,
+    17.53412019346285
+   ],
+   "multiple_iqr": [
+    5.631575823229832,
+    17.53412019346285
+   ],
+   "multiple_util": [
+    5.811864581867523,
+    18.095455930157325
+   ],
+   "days": [
+    78.84206152521764,
+    245.47768270847993
+   ],
+   "days_util": [
+    81.36610414614533,
+    253.33638302220257
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "N100, 3 slots | prefix | M3": {
+   "needed": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "capacity": [
+    648.0,
+    648.0
+   ],
+   "capacity_iqr": [
+    648.0,
+    648.0
+   ],
+   "multiple": [
+    4.076249253706968,
+    10.18893958187754
+   ],
+   "multiple_iqr": [
+    4.076249253706968,
+    10.18893958187754
+   ],
+   "multiple_util": [
+    4.206745928335272,
+    10.515127371354485
+   ],
+   "days": [
+    36.68624328336271,
+    91.70045623689786
+   ],
+   "days_util": [
+    37.860713355017445,
+    94.63614634219036
+   ],
+   "rho": [
+    [
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | full | M2": {
+   "needed": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "capacity": [
+    5294.408824268745,
+    5339.506644541825
+   ],
+   "capacity_iqr": [
+    4758.508119700244,
+    6104.672637966221
+   ],
+   "multiple": [
+    1.2965210999255001,
+    3.640204434551133
+   ],
+   "multiple_iqr": [
+    1.1439510641462165,
+    4.048889153897436
+   ],
+   "multiple_util": [
+    1.3380278090581286,
+    3.7567416098095223
+   ],
+   "days": [
+    18.151295398957004,
+    50.96286208371586
+   ],
+   "days_util": [
+    18.7323893268138,
+    52.59438253733332
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.19038952854934155
+     ]
+    ],
+    [
+     [
+      3,
+      0.1887814862128512
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | full | M3": {
+   "needed": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "capacity": [
+    3481.343045341586,
+    3519.3287744367144
+   ],
+   "capacity_iqr": [
+    3137.151854788781,
+    3998.1705628982368
+   ],
+   "multiple": [
+    0.8117898191772371,
+    2.134096809535015
+   ],
+   "multiple_iqr": [
+    0.7159075202750612,
+    2.362460000576522
+   ],
+   "multiple_util": [
+    0.8377783849656032,
+    2.2024175916181834
+   ],
+   "days": [
+    7.306108372595133,
+    19.206871285815133
+   ],
+   "days_util": [
+    7.540005464690426,
+    19.82175832456365
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18613506096938484
+     ]
+    ],
+    [
+     [
+      3,
+      0.1841260199123384
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | prefix | M2": {
+   "needed": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "capacity": [
+    5377.741311111123,
+    5384.214408975221
+   ],
+   "capacity_iqr": [
+    4851.1322194375025,
+    6169.73536205809
+   ],
+   "multiple": [
+    1.0555785601079413,
+    3.2826317476414406
+   ],
+   "multiple_iqr": [
+    0.9288342638052752,
+    3.643354242993594
+   ],
+   "multiple_util": [
+    1.0893717565808383,
+    3.387721623268389
+   ],
+   "days": [
+    14.778099841511175,
+    45.956844466980165
+   ],
+   "days_util": [
+    15.251204592131733,
+    47.42810272575744
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18743928755318504
+     ]
+    ],
+    [
+     [
+      3,
+      0.18721394124270266
+     ]
+    ]
+   ]
+  },
+  "285H alone, 3 slots | prefix | M3": {
+   "needed": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "capacity": [
+    3504.867095750859,
+    3573.5818842488566
+   ],
+   "capacity_iqr": [
+    3163.726893459056,
+    4068.8427073471557
+   ],
+   "multiple": [
+    0.753640421802139,
+    1.8475672484679706
+   ],
+   "multiple_iqr": [
+    0.6639849359156929,
+    2.037495753871585
+   ],
+   "multiple_util": [
+    0.7777673980465906,
+    1.9067150991196393
+   ],
+   "days": [
+    6.782763796219251,
+    16.628105236211734
+   ],
+   "days_util": [
+    6.999906582419315,
+    17.16043589207675
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1848857552360846
+     ]
+    ],
+    [
+     [
+      3,
+      0.18133067073575826
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | full | M2": {
+   "needed": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "capacity": [
+    8014.430357323076,
+    8082.697344600092
+   ],
+   "capacity_iqr": [
+    7036.681580387317,
+    9321.112949943148
+   ],
+   "multiple": [
+    0.8564941544502929,
+    2.404753628287448
+   ],
+   "multiple_iqr": [
+    0.7492073959374503,
+    2.7380337868758176
+   ],
+   "multiple_util": [
+    0.8839138807814784,
+    2.4817391932664488
+   ],
+   "days": [
+    11.9909181623041,
+    33.66655079602427
+   ],
+   "days_util": [
+    12.374794330940697,
+    34.744348705730275
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3353950162588757
+     ]
+    ],
+    [
+     [
+      8,
+      0.3325622481455161
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | full | M3": {
+   "needed": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "capacity": [
+    5269.895528080005,
+    5327.396561813851
+   ],
+   "capacity_iqr": [
+    4639.088158761137,
+    6104.733475491967
+   ],
+   "multiple": [
+    0.5362760658561718,
+    1.4098046244698914
+   ],
+   "multiple_iqr": [
+    0.4688690152997309,
+    1.5975975275822623
+   ],
+   "multiple_util": [
+    0.5534443592850727,
+    1.4549379821029207
+   ],
+   "days": [
+    4.826484592705546,
+    12.688241620229023
+   ],
+   "days_util": [
+    4.9809992335656545,
+    13.094441838926286
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3279002383998999
+     ]
+    ],
+    [
+     [
+      8,
+      0.3243610607826907
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | prefix | M2": {
+   "needed": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "capacity": [
+    8140.575208328802,
+    8150.3738834500255
+   ],
+   "capacity_iqr": [
+    7173.6502016707,
+    9420.456032866156
+   ],
+   "multiple": [
+    0.6973252238991401,
+    2.1685377146807707
+   ],
+   "multiple_iqr": [
+    0.6083210391192767,
+    2.4637935581099697
+   ],
+   "multiple_util": [
+    0.7196493304955462,
+    2.2379610847837035
+   ],
+   "days": [
+    9.762553134587963,
+    30.359528005530784
+   ],
+   "days_util": [
+    10.075090626937648,
+    31.33145518697184
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.330197796987349
+     ]
+    ],
+    [
+     [
+      8,
+      0.329800821218545
+     ]
+    ]
+   ]
+  },
+  "285H alone, 8 slots | prefix | M3": {
+   "needed": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "capacity": [
+    5305.5051438057635,
+    5409.522401485416
+   ],
+   "capacity_iqr": [
+    4678.386207730524,
+    6212.641479719124
+   ],
+   "multiple": [
+    0.497862021580733,
+    1.2205204746436886
+   ],
+   "multiple_iqr": [
+    0.4348633786624169,
+    1.3778426631774696
+   ],
+   "multiple_util": [
+    0.5138005312734185,
+    1.2595941066380805
+   ],
+   "days": [
+    4.480758194226597,
+    10.984684271793197
+   ],
+   "days_util": [
+    4.624204781460766,
+    11.336346959742725
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.32569942977389427
+     ]
+    ],
+    [
+     [
+      8,
+      0.319436702864102
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | full | M2": {
+   "needed": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "capacity": [
+    6302.408824268745,
+    6347.506644541825
+   ],
+   "capacity_iqr": [
+    5766.508119700244,
+    7112.672637966221
+   ],
+   "multiple": [
+    1.0891570102313441,
+    3.062130826202449
+   ],
+   "multiple_iqr": [
+    0.9794226020993767,
+    3.3462559486491834
+   ],
+   "multiple_util": [
+    1.1240251841669888,
+    3.160161605290073
+   ],
+   "days": [
+    15.248198143238819,
+    42.86983156683428
+   ],
+   "days_util": [
+    15.736352578337842,
+    44.24226247406102
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.19038952854934155
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.1887814862128512
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | full | M3": {
+   "needed": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "capacity": [
+    4129.343045341586,
+    4167.328774436714
+   ],
+   "capacity_iqr": [
+    3785.151854788781,
+    4646.170562898236
+   ],
+   "multiple": [
+    0.6843991429726316,
+    1.8022548053567842
+   ],
+   "multiple_iqr": [
+    0.6149614529886982,
+    1.962455153466776
+   ],
+   "multiple_util": [
+    0.7063094351843183,
+    1.859952027556349
+   ],
+   "days": [
+    6.159592286753684,
+    16.220293248211057
+   ],
+   "days_util": [
+    6.356784916658864,
+    16.739568248007142
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18613506096938484
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.1841260199123384
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | prefix | M2": {
+   "needed": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "capacity": [
+    6385.741311111123,
+    6392.214408975221
+   ],
+   "capacity_iqr": [
+    5859.1322194375025,
+    7177.73536205809
+   ],
+   "multiple": [
+    0.8889537100318168,
+    2.7649875339278642
+   ],
+   "multiple_iqr": [
+    0.7973282941824846,
+    3.0165547547086007
+   ],
+   "multiple_util": [
+    0.9174125936371678,
+    2.853505594553859
+   ],
+   "days": [
+    12.445351940445434,
+    38.7098254749901
+   ],
+   "days_util": [
+    12.843776310920349,
+    39.94907832375403
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.18743928755318504
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.18721394124270266
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 3 slots + N100 3 slots | prefix | M3": {
+   "needed": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "capacity": [
+    4152.867095750858,
+    4221.581884248857
+   ],
+   "capacity_iqr": [
+    3811.726893459056,
+    4716.842707347156
+   ],
+   "multiple": [
+    0.6360447988101424,
+    1.5639712861406245
+   ],
+   "multiple_iqr": [
+    0.5709777178149218,
+    1.697953701503598
+   ],
+   "multiple_util": [
+    0.6564070794248202,
+    1.6140401213252982
+   ],
+   "days": [
+    5.72440318929128,
+    14.07574157526562
+   ],
+   "days_util": [
+    5.90766371482338,
+    14.526361091927685
+   ],
+   "rho": [
+    [
+     [
+      3,
+      0.1848857552360846
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      3,
+      0.18133067073575826
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | full | M2": {
+   "needed": [
+    6864.312752296187,
+    19436.895765776393
+   ],
+   "capacity": [
+    9022.430357323075,
+    9090.697344600092
+   ],
+   "capacity_iqr": [
+    8044.681580387317,
+    10329.112949943148
+   ],
+   "multiple": [
+    0.7608052908632043,
+    2.1381083352557084
+   ],
+   "multiple_iqr": [
+    0.6749503986793302,
+    2.397588671572668
+   ],
+   "multiple_util": [
+    0.7851616425772167,
+    2.206557541960178
+   ],
+   "days": [
+    10.65127407208486,
+    29.933516693579918
+   ],
+   "days_util": [
+    10.992262996081033,
+    30.89180558744249
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3353950162588757
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.3325622481455161
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | full | M3": {
+   "needed": [
+    2826.118841271778,
+    7510.5883092301665
+   ],
+   "capacity": [
+    5917.895528080005,
+    5975.396561813851
+   ],
+   "capacity_iqr": [
+    5287.088158761137,
+    6752.733475491967
+   ],
+   "multiple": [
+    0.4775547029956916,
+    1.2569188055613003
+   ],
+   "multiple_iqr": [
+    0.4233554105446291,
+    1.4040643445334284
+   ],
+   "multiple_util": [
+    0.492843096029403,
+    1.2971576904269313
+   ],
+   "days": [
+    4.297992326961223,
+    11.312269250051704
+   ],
+   "days_util": [
+    4.435587864264626,
+    11.674419213842384
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.3279002383998999
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.3243610607826907
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | prefix | M2": {
+   "needed": [
+    5676.628429815671,
+    17674.393155010555
+   ],
+   "capacity": [
+    9148.575208328803,
+    9158.373883450025
+   ],
+   "capacity_iqr": [
+    8181.6502016707,
+    10428.456032866156
+   ],
+   "multiple": [
+    0.6204931697613094,
+    1.9298614994251015
+   ],
+   "multiple_iqr": [
+    0.549016455277831,
+    2.160247959684396
+   ],
+   "multiple_util": [
+    0.6403575819313428,
+    1.9916439107776809
+   ],
+   "days": [
+    8.686904376658333,
+    27.01806099195142
+   ],
+   "days_util": [
+    8.965006147038803,
+    27.88301475088753
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.330197796987349
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.329800821218545
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  },
+  "285H 8 slots + N100 3 slots | prefix | M3": {
+   "needed": [
+    2641.409516402115,
+    6602.432849056646
+   ],
+   "capacity": [
+    5953.5051438057635,
+    6057.522401485416
+   ],
+   "capacity_iqr": [
+    5326.386207730524,
+    6860.641479719124
+   ],
+   "multiple": [
+    0.4436730048264644,
+    1.089955993796673
+   ],
+   "multiple_iqr": [
+    0.39294330849064474,
+    1.2137131443319322
+   ],
+   "multiple_util": [
+    0.4578767122419391,
+    1.1248497463198543
+   ],
+   "days": [
+    3.9930570434381796,
+    9.809603944170059
+   ],
+   "days_util": [
+    4.120890410177452,
+    10.123647716878692
+   ],
+   "rho": [
+    [
+     [
+      8,
+      0.32569942977389427
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    [
+     [
+      8,
+      0.319436702864102
+     ],
+     [
+      3,
+      1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "per_attempt_grid_s": {
+  "N100 | full": 274.7327043282145,
+  "N100 | prefix": 193.8726417417787,
+  "median | full": 53.36146712608616,
+  "median | prefix": 36.82310476631917,
+  "q1 | full": 47.381582812956815,
+  "q1 | prefix": 32.61601661355489,
+  "q3 | full": 59.89227628727056,
+  "q3 | prefix": 41.13559747321642
+ },
+ "loops_in_flight": {
+  "N100 3 | full": 3.7811878332176643,
+  "N100 3 | prefix": 4.107004289414074,
+  "285H 3 | full": 7.021962992529291,
+  "285H 3 | prefix": 8.828347375110274,
+  "285H 8 | full": 14.088260913211364,
+  "285H 8 | prefix": 16.82268175475846
+ },
+ "latency": {
+  "mean": 71.53928200272898,
+  "median": 65.49294749996625,
+  "n": 1393,
+  "api_diff": 0,
+  "tries_diff": 0,
+  "no_call": 0,
+  "failed_rows": 10,
+  "attempts_with_failed": 9,
+  "tries_counts_failed": 9,
+  "uncommitted": 6
+ },
+ "utilisation": 0.9689791879872467,
+ "sessions": [
+  {
+   "run": "pilot-luna-20261010",
+   "session": 1,
+   "start": "2026-10-09T22:59:42.829124+00:00",
+   "end": "2026-10-10T13:46:30.678975+00:00",
+   "end_recorded": true,
+   "wall_h": 14.779958291944444,
+   "eligible_slot_h": 44.33987487583333,
+   "in_flight": 4,
+   "attempts": 445,
+   "attempts_per_h": 30.108339361318727,
+   "slot_h": 36.08926407677875,
+   "util3": 0.8139234532763323,
+   "util_eligible": 0.8139234532763323,
+   "api_mean": 77.55186323685352,
+   "slot_s_mean": 291.9580914076483,
+   "model_busy": 3,
+   "exit": "done",
+   "variants": null,
+   "other_slot_h": 0.0,
+   "util_machine": 0.8139234532763323,
+   "live": false,
+   "recorded_cpu_h": 36.08926407677875,
+   "loops_cfg": 6,
+   "slot_wait_mean": 40.35165393258225
+  },
+  {
+   "run": "pilot-luna-20261010",
+   "session": 2,
+   "start": "2026-10-10T13:54:29.381046+00:00",
+   "end": "2026-10-10T19:02:40.303299+00:00",
+   "end_recorded": true,
+   "wall_h": 5.1363672925,
+   "eligible_slot_h": 15.409101877500001,
+   "in_flight": 6,
+   "attempts": 212,
+   "attempts_per_h": 41.27430690354977,
+   "slot_h": 14.582970906999286,
+   "util3": 0.9463868188380913,
+   "util_eligible": 0.9463868188380913,
+   "api_mean": 65.71269823442859,
+   "slot_s_mean": 247.63535502451617,
+   "model_busy": 3,
+   "exit": "stopped by request",
+   "variants": null,
+   "other_slot_h": 0.003166686444439822,
+   "util_machine": 0.9465923263666685,
+   "live": false,
+   "recorded_cpu_h": 14.582970906999286,
+   "loops_cfg": 6,
+   "slot_wait_mean": 183.9756509434
+  },
+  {
+   "run": "pilot-luna-20261010",
+   "session": 3,
+   "start": "2026-10-11T03:47:45.014196+00:00",
+   "end": "2026-10-11T22:48:55.955059+00:00",
+   "end_recorded": false,
+   "wall_h": 19.019705795277776,
+   "eligible_slot_h": 57.05911738583333,
+   "in_flight": 6,
+   "attempts": 736,
+   "attempts_per_h": 38.69670792608866,
+   "slot_h": 55.63405866322276,
+   "util3": 0.9750248726601511,
+   "util_eligible": 0.9750248726601511,
+   "api_mean": 69.58226720611792,
+   "slot_s_mean": 272.12311302663306,
+   "model_busy": 3,
+   "exit": "live: no exit record yet",
+   "variants": null,
+   "other_slot_h": 0.0,
+   "util_machine": 0.9750248726601511,
+   "live": true,
+   "recorded_cpu_h": null,
+   "loops_cfg": 6,
+   "slot_wait_mean": 207.60787635869596
+  },
+  {
+   "run": "pilot-controls-20261010",
+   "session": 1,
+   "start": "2026-10-10T18:10:28.559453+00:00",
+   "end": "2026-10-11T03:41:50.314487+00:00",
+   "end_recorded": true,
+   "wall_h": 9.522709731666668,
+   "eligible_slot_h": 28.568129195,
+   "in_flight": 3,
+   "attempts": 2526,
+   "attempts_per_h": 265.2606318136612,
+   "slot_h": 19.12316814139107,
+   "util3": 0.6693881846746202,
+   "util_eligible": 0.6693881846746202,
+   "api_mean": NaN,
+   "slot_s_mean": 27.25392134164998,
+   "model_busy": NaN,
+   "exit": "done",
+   "variants": null,
+   "other_slot_h": 2.542827208305502,
+   "util_machine": 0.7583974155888569,
+   "live": false,
+   "recorded_cpu_h": 19.12316814139107,
+   "loops_cfg": 3,
+   "slot_wait_mean": 0.03941567696096163
+  }
+ ],
+ "sensitivities": {
+  "done loops only (1,127 attempts of 10 loops; the base uses every committed attempt, 1,393)": {
+   "full": {
+    "M1-remaining": [
+     366.9999521199786,
+     397.5018550678084
+    ],
+    "M2": [
+     6929.765960921968,
+     19928.018181965752
+    ],
+    "M3": [
+     2846.2096686091513,
+     7672.271369618569
+    ],
+    "M3 core": [
+     2577.3999524959663,
+     4337.862452859448
+    ],
+    "M3 implied": [
+     268.8097161131853,
+     3334.408916759121
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   },
+   "prefix": {
+    "M1-remaining": [
+     366.9999521199786,
+     397.5018550678084
+    ],
+    "M2": [
+     5762.118641184677,
+     18195.237145436236
+    ],
+    "M3": [
+     2661.5003437394885,
+     6777.446172143475
+    ],
+    "M3 core": [
+     2392.6906276263035,
+     3467.737329142378
+    ],
+    "M3 implied": [
+     268.8097161131853,
+     3309.708843001097
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   }
+  },
+  "n-balanced: each n's attempts as its own model (its own cost and failure rate), averaged 1/3 each (the F1 grid's n mix), for every item": {
+   "full": {
+    "M2": [
+     7101.034672074889,
+     19994.692046183198
+    ],
+    "M3": [
+     2936.009197530269,
+     7796.190750886232
+    ]
+   },
+   "prefix": {
+    "M2": [
+     5932.937851654074,
+     18261.279446897464
+    ],
+    "M3": [
+     2751.2998726606056,
+     6900.558321126432
+    ]
+   }
+  },
+  "luna's per-attempt cost at its 95% bounds, loops resampled (259-289 s vs 275 s; failure rate fixed)": {
+   "full": {
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M3": [
+     2669.7957055042675,
+     7900.387462969514
+    ],
+    "M2": [
+     6485.945458375449,
+     20376.473033025548
+    ],
+    "M3 implied": [
+     236.72535881107024,
+     3331.8047290365766
+    ],
+    "M3 core": [
+     2433.0703466931973,
+     4568.582733932937
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M1-remaining": [
+     351.46863713871033,
+     419.2116999102983
+    ]
+   },
+   "prefix": {
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M3": [
+     2495.337993717062,
+     6944.811163365559
+    ],
+    "M2": [
+     5364.1791946976655,
+     18521.938433281877
+    ],
+    "M3 implied": [
+     236.72535881107024,
+     3305.3624379958237
+    ],
+    "M3 core": [
+     2258.612634905992,
+     3639.4487253697353
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M1-remaining": [
+     351.46863713871033,
+     419.2116999102983
+    ]
+   }
+  },
+  "luna's failure rate at its Wilson 95% bounds (0.120-0.156 vs 0.137; per-attempt cost fixed)": {
+   "full": {
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M3": [
+     2783.9601701990373,
+     7598.710200260619
+    ],
+    "M2": [
+     6745.622201694236,
+     19625.750893858447
+    ],
+    "M3 implied": [
+     249.78952830390904,
+     3171.0564853568794
+    ],
+    "M3 core": [
+     2534.170641895128,
+     4427.65371490374
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M1-remaining": [
+     365.1676606970136,
+     407.5527559896094
+    ]
+   },
+   "prefix": {
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "M3": [
+     2599.2508453293744,
+     6672.95474991977
+    ],
+    "M2": [
+     5580.9744682221,
+     17823.429627695805
+    ],
+    "M3 implied": [
+     249.78952830390904,
+     3145.3586615064114
+    ],
+    "M3 core": [
+     2349.461317025465,
+     3527.5960884133588
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ],
+    "M1-remaining": [
+     365.1676606970136,
+     407.5527559896094
+    ]
+   }
+  },
+  "C3 and C5 at pilot-controls-20261010's measured host cost, C2 at the dry run's (compute_measured's controls = \"measured\" costing; the base keeps compute_projection's)": {
+   "full": {
+    "M1-remaining": [
+     444.7892934703508,
+     444.7892934703508
+    ],
+    "M2": [
+     7038.031558878459,
+     20104.036843774044
+    ],
+    "M3": [
+     2826.118841271778,
+     7510.5883092301665
+    ],
+    "M3 core": [
+     2576.0442258136827,
+     4341.865068017324
+    ],
+    "M3 implied": [
+     250.0746154580955,
+     3168.723241212843
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   },
+   "prefix": {
+    "M1-remaining": [
+     444.7892934703508,
+     444.7892934703508
+    ],
+    "M2": [
+     5850.347236397943,
+     18341.5342330082
+    ],
+    "M3": [
+     2641.409516402115,
+     6602.432849056646
+    ],
+    "M3 core": [
+     2391.33490094402,
+     3458.8396900759703
+    ],
+    "M3 implied": [
+     250.0746154580955,
+     3143.593158980676
+    ],
+    "not counted": [
+     0.0,
+     0.0
+    ],
+    "G1-to-M2": [
+     5.022145159337433,
+     149.02975406529762
+    ]
+   }
+  }
+ },
+ "checks": [
+  {
+   "what": "compute_measured.py's `measured-20261008/summary.md`",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "machine_calibration.py's `calib-20261010-h285/summary.md`",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "every ratio 1: the converted projection equals the N100's",
+   "identical": true,
+   "diff": null
+  },
+  {
+   "what": "every ratio 0.37: every M2 and M3 total scales by 0.37 (both rules, both readings)",
+   "identical": true,
+   "diff": "largest relative deviation 2.8e-16"
+  },
+  {
+   "what": "the ratios' statistics against the calibration summary's printed cells (predict, train, host scoring, host steps; every start-up and 8-at-once step value)",
+   "identical": true,
+   "diff": null
+  }
+ ],
+ "memory": {
+  "docker_memtotal_bytes": 20974219264,
+  "wslconfig_memory": "20GB",
+  "container_memory": "3g",
+  "container_gib": 3.0
+ },
+ "gate_design": {
+  "what": "a gate-design scenario (section 11), not the G1 gate design",
+  "attribution": {
+   "occam_scope": "the researcher's decision of 2026-10-11 (decisions.md 2026-10-11 (night), item 3; PLAN \u00a78.3)",
+   "fresh_seed_and_train_cv": "Claude's proposal (decisions.md 2026-10-11 (night), item 4; not decided): every accepted F1 edit, parents' results reused",
+   "k_and_cv_layout": "k and folds: PLAN \u00a78.2 / \u00a78.3; CV layout: compute_measured's low reading (cv_layout one_container); replay containers: compute_projection's rules; replay rows: compute_items.json's low reading",
+   "power_topup": "0 here as a placeholder; the proposal is: as G1's power estimate says"
+  },
+  "occam_costing": {
+   "main_low": "(0.5 x A - subsample) x 2 B x 3 at the item's low reading (validation rows)",
+   "subsample_high": "500 edits x 4 B x 3 at the item's high reading (T rows): the Occam projection may deploy any of the subsample's reproductions"
+  },
+  "a_readings": {
+   "nbal": "n-balanced mean",
+   "lo": "95% interval, low end",
+   "hi": "95% interval, high end",
+   "pooled": "pooled mean (sensitivity)"
+  },
+  "bootstrap": {
+   "reps": 2000,
+   "seed": 20261011,
+   "method": "loops resampled within each n, then n-balanced"
+  },
+  "accept_rule": "edits accepted under the pilot's 80% predict-headroom rule; the done loops are the earliest finishers",
+  "accepted_per_loop": {
+   "pilot-pool-000-d0-n200-F1-D1-K100-luna-flex": {
+    "n_val": 200,
+    "attempts": 119,
+    "accepted": 22,
+    "blocked": 3,
+    "blocked_would_accept": 1,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-000-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 114,
+    "accepted": 39,
+    "blocked": 26,
+    "blocked_would_accept": 12,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-000-d0-n20000-F1-D1-K100-luna-flex": {
+    "n_val": 20000,
+    "attempts": 114,
+    "accepted": 31,
+    "blocked": 31,
+    "blocked_would_accept": 10,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-002-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 110,
+    "accepted": 20,
+    "blocked": 24,
+    "blocked_would_accept": 3,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-003-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 108,
+    "accepted": 23,
+    "blocked": 18,
+    "blocked_would_accept": 5,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-004-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 109,
+    "accepted": 23,
+    "blocked": 6,
+    "blocked_would_accept": 3,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-006-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 120,
+    "accepted": 14,
+    "blocked": 21,
+    "blocked_would_accept": 4,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex": {
+    "n_val": 20000,
+    "attempts": 112,
+    "accepted": 28,
+    "blocked": 43,
+    "blocked_would_accept": 18,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-008-d0-n2000-F1-D1-K100-luna-flex": {
+    "n_val": 2000,
+    "attempts": 115,
+    "accepted": 41,
+    "blocked": 23,
+    "blocked_would_accept": 10,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   },
+   "pilot-pool-029-d0-n200-F1-D1-K100-luna-flex": {
+    "n_val": 200,
+    "attempts": 106,
+    "accepted": 50,
+    "blocked": 16,
+    "blocked_would_accept": 5,
+    "path_ok": true,
+    "loop_json_ok": true,
+    "f1_k100": true
+   }
+  },
+  "summary": {
+   "loops": 10,
+   "nbal": 30.722222222222225,
+   "pooled": 29.1,
+   "min": 14,
+   "max": 50,
+   "ci": [
+    24.222222222222225,
+    37.11111111111111
+   ],
+   "A": {
+    "nbal": 11060.000000000002,
+    "lo": 8720.000000000002,
+    "hi": 13359.999999999998,
+    "pooled": 10476.0
+   },
+   "by_n": {
+    "200": [
+     36.0,
+     2
+    ],
+    "2000": [
+     26.666666666666668,
+     6
+    ],
+    "20000": [
+     29.5,
+     2
+    ]
+   },
+   "blocked": 211,
+   "blocked_would_accept": 71,
+   "excluded": [],
+   "path_ok": 10,
+   "loop_json_ok": 10
+  },
+  "counts": {
+   "nbal": {
+    "m2-gate-occam-reproductions": [
+     [
+      "main: B \u2208 {0, 32}, k = 3, half the accepted edits, less the 500-edit subsample",
+      30180.000000000007,
+      0
+     ],
+     [
+      "subsample: B \u2208 {0, 16, 32, 64}, k = 3, 500 edits (B = 16 and 64 and the projection exploratory)",
+      6000,
+      1
+     ]
+    ],
+    "m2-gate-fresh-seed": [
+     [
+      "every accepted edit and starter, k = 3",
+      11180.000000000002,
+      0
+     ]
+    ],
+    "m2-gate-train-cv": [
+     [
+      "every accepted edit and starter, one container",
+      11180.000000000002,
+      0
+     ]
+    ],
+    "m2-power-topup-draws": []
+   },
+   "lo": {
+    "m2-gate-occam-reproductions": [
+     [
+      "main: B \u2208 {0, 32}, k = 3, half the accepted edits, less the 500-edit subsample",
+      23160.000000000007,
+      0
+     ],
+     [
+      "subsample: B \u2208 {0, 16, 32, 64}, k = 3, 500 edits (B = 16 and 64 and the projection exploratory)",
+      6000,
+      1
+     ]
+    ],
+    "m2-gate-fresh-seed": [
+     [
+      "every accepted edit and starter, k = 3",
+      8840.000000000002,
+      0
+     ]
+    ],
+    "m2-gate-train-cv": [
+     [
+      "every accepted edit and starter, one container",
+      8840.000000000002,
+      0
+     ]
+    ],
+    "m2-power-topup-draws": []
+   },
+   "hi": {
+    "m2-gate-occam-reproductions": [
+     [
+      "main: B \u2208 {0, 32}, k = 3, half the accepted edits, less the 500-edit subsample",
+      37079.99999999999,
+      0
+     ],
+     [
+      "subsample: B \u2208 {0, 16, 32, 64}, k = 3, 500 edits (B = 16 and 64 and the projection exploratory)",
+      6000,
+      1
+     ]
+    ],
+    "m2-gate-fresh-seed": [
+     [
+      "every accepted edit and starter, k = 3",
+      13479.999999999998,
+      0
+     ]
+    ],
+    "m2-gate-train-cv": [
+     [
+      "every accepted edit and starter, one container",
+      13479.999999999998,
+      0
+     ]
+    ],
+    "m2-power-topup-draws": []
+   },
+   "pooled": {
+    "m2-gate-occam-reproductions": [
+     [
+      "main: B \u2208 {0, 32}, k = 3, half the accepted edits, less the 500-edit subsample",
+      28428.0,
+      0
+     ],
+     [
+      "subsample: B \u2208 {0, 16, 32, 64}, k = 3, 500 edits (B = 16 and 64 and the projection exploratory)",
+      6000,
+      1
+     ]
+    ],
+    "m2-gate-fresh-seed": [
+     [
+      "every accepted edit and starter, k = 3",
+      10596.0,
+      0
+     ]
+    ],
+    "m2-gate-train-cv": [
+     [
+      "every accepted edit and starter, one container",
+      10596.0,
+      0
+     ]
+    ],
+    "m2-power-topup-draws": []
+   }
+  },
+  "m2": {
+   "nbal | full | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 813.2874871895964,
+     "m2-gate-fresh-seed": 663.3889501886789,
+     "m2-gate-train-cv": 735.3396645856105,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     6186.842824608269,
+     8785.27538325743
+    ],
+    "total": [
+     8398.858926572155,
+     10997.291485221316
+    ]
+   },
+   "nbal | full | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 141.78821068199574,
+     "m2-gate-fresh-seed": 113.33734790794213,
+     "m2-gate-train-cv": 132.99680878564408,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1188.6205578495599,
+     1750.5379770470863
+    ],
+    "total": [
+     1576.7429252251418,
+     2138.6603444226685
+    ]
+   },
+   "nbal | full | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 123.8764047987383,
+     "m2-gate-fresh-seed": 98.75980918789243,
+     "m2-gate-train-cv": 115.26492762968039,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.2570775966915,
+     1522.4080331899306
+    ],
+    "total": [
+     1388.1582192130027,
+     1860.3091748062418
+    ]
+   },
+   "nbal | full | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 154.48139900162204,
+     "m2-gate-fresh-seed": 122.86737601990299,
+     "m2-gate-train-cv": 143.2011758334291,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1326.1931567620356,
+     1966.8294426227371
+    ],
+    "total": [
+     1746.7431076169896,
+     2387.3793934776913
+    ]
+   },
+   "nbal | prefix | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 813.2874871895964,
+     "m2-gate-fresh-seed": 663.3889501886789,
+     "m2-gate-train-cv": 735.3396645856105,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     4999.158502127753,
+     7491.317145132624
+    ],
+    "total": [
+     7211.174604091639,
+     9703.33324709651
+    ]
+   },
+   "nbal | prefix | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 141.78821068199574,
+     "m2-gate-fresh-seed": 113.33734790794213,
+     "m2-gate-train-cv": 132.99680878564408,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     945.7504777134604,
+     1485.9364006851922
+    ],
+    "total": [
+     1333.8728450890424,
+     1874.0587680607741
+    ]
+   },
+   "nbal | prefix | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 123.8764047987383,
+     "m2-gate-fresh-seed": 98.75980918789243,
+     "m2-gate-train-cv": 115.26492762968039,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     833.4193428530224,
+     1286.1681038643812
+    ],
+    "total": [
+     1171.3204844693335,
+     1624.0692454806924
+    ]
+   },
+   "nbal | prefix | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 154.48139900162204,
+     "m2-gate-fresh-seed": 122.86737601990299,
+     "m2-gate-train-cv": 143.2011758334291,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.7461297251436,
+     1666.7359994698404
+    ],
+    "total": [
+     1471.2960805800976,
+     2087.2859503247946
+    ]
+   },
+   "lo | full | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 670.8194628516195,
+     "m2-gate-fresh-seed": 524.540100149188,
+     "m2-gate-train-cv": 581.431362695599,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     6186.842824608269,
+     8785.27538325743
+    ],
+    "total": [
+     7963.633750304676,
+     10562.066308953838
+    ]
+   },
+   "lo | full | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 117.39714519157944,
+     "m2-gate-fresh-seed": 89.61557741558215,
+     "m2-gate-train-cv": 105.16026741190461,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1188.6205578495599,
+     1750.5379770470863
+    ],
+    "total": [
+     1500.793547868626,
+     2062.7109670661525
+    ]
+   },
+   "lo | full | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 102.62681706954609,
+     "m2-gate-fresh-seed": 78.08915145089169,
+     "m2-gate-train-cv": 91.13971021881706,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.2570775966915,
+     1522.4080331899306
+    ],
+    "total": [
+     1322.1127563359464,
+     1794.2637119291853
+    ]
+   },
+   "lo | full | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 128.04610561567335,
+     "m2-gate-fresh-seed": 97.15094848085353,
+     "m2-gate-train-cv": 113.22883670550209,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1326.1931567620356,
+     1966.8294426227371
+    ],
+    "total": [
+     1664.6190475640647,
+     2305.255333424766
+    ]
+   },
+   "lo | prefix | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 670.8194628516195,
+     "m2-gate-fresh-seed": 524.540100149188,
+     "m2-gate-train-cv": 581.431362695599,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     4999.158502127753,
+     7491.317145132624
+    ],
+    "total": [
+     6775.94942782416,
+     9268.10807082903
+    ]
+   },
+   "lo | prefix | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 117.39714519157944,
+     "m2-gate-fresh-seed": 89.61557741558215,
+     "m2-gate-train-cv": 105.16026741190461,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     945.7504777134604,
+     1485.9364006851922
+    ],
+    "total": [
+     1257.9234677325267,
+     1798.1093907042584
+    ]
+   },
+   "lo | prefix | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 102.62681706954609,
+     "m2-gate-fresh-seed": 78.08915145089169,
+     "m2-gate-train-cv": 91.13971021881706,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     833.4193428530224,
+     1286.1681038643812
+    ],
+    "total": [
+     1105.2750215922772,
+     1558.023782603636
+    ]
+   },
+   "lo | prefix | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 128.04610561567335,
+     "m2-gate-fresh-seed": 97.15094848085353,
+     "m2-gate-train-cv": 113.22883670550209,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.7461297251436,
+     1666.7359994698404
+    ],
+    "total": [
+     1389.1720205271727,
+     2005.1618902718694
+    ]
+   },
+   "hi | full | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 953.3201606841887,
+     "m2-gate-fresh-seed": 799.86431561211,
+     "m2-gate-train-cv": 886.6170553322028,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     6186.842824608269,
+     8785.27538325743
+    ],
+    "total": [
+     8826.644356236771,
+     11425.076914885933
+    ]
+   },
+   "hi | full | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 165.7623348819775,
+     "m2-gate-fresh-seed": 136.65361805000532,
+     "m2-gate-train-cv": 160.35751184530247,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1188.6205578495599,
+     1750.5379770470863
+    ],
+    "total": [
+     1651.394022626845,
+     2213.3114418243717
+    ]
+   },
+   "hi | full | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 144.76275171204682,
+     "m2-gate-fresh-seed": 119.07712234819228,
+     "m2-gate-train-cv": 138.9777481617255,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.2570775966915,
+     1522.4080331899306
+    ],
+    "total": [
+     1453.074699818656,
+     1925.2256554118953
+    ]
+   },
+   "hi | full | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 180.46480703054596,
+     "m2-gate-fresh-seed": 148.14420650700285,
+     "m2-gate-train-cv": 172.66116728395562,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1326.1931567620356,
+     1966.8294426227371
+    ],
+    "total": [
+     1827.4633375835401,
+     2468.0996234442414
+    ]
+   },
+   "hi | prefix | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 953.3201606841887,
+     "m2-gate-fresh-seed": 799.86431561211,
+     "m2-gate-train-cv": 886.6170553322028,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     4999.158502127753,
+     7491.317145132624
+    ],
+    "total": [
+     7638.960033756255,
+     10131.118676761125
+    ]
+   },
+   "hi | prefix | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 165.7623348819775,
+     "m2-gate-fresh-seed": 136.65361805000532,
+     "m2-gate-train-cv": 160.35751184530247,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     945.7504777134604,
+     1485.9364006851922
+    ],
+    "total": [
+     1408.5239424907459,
+     1948.7098654624774
+    ]
+   },
+   "hi | prefix | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 144.76275171204682,
+     "m2-gate-fresh-seed": 119.07712234819228,
+     "m2-gate-train-cv": 138.9777481617255,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     833.4193428530224,
+     1286.1681038643812
+    ],
+    "total": [
+     1236.236965074987,
+     1688.985726086346
+    ]
+   },
+   "hi | prefix | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 180.46480703054596,
+     "m2-gate-fresh-seed": 148.14420650700285,
+     "m2-gate-train-cv": 172.66116728395562,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.7461297251436,
+     1666.7359994698404
+    ],
+    "total": [
+     1552.0163105466481,
+     2168.0061802913447
+    ]
+   },
+   "pooled | full | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 777.7313648761867,
+     "m2-gate-fresh-seed": 628.7360747942076,
+     "m2-gate-train-cv": 696.9283618916929,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     6186.842824608269,
+     8785.27538325743
+    ],
+    "total": [
+     8290.238626170358,
+     10888.67118481952
+    ]
+   },
+   "pooled | full | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 135.7008678416525,
+     "m2-gate-fresh-seed": 107.41704279360953,
+     "m2-gate-train-cv": 126.0495694000612,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1188.6205578495599,
+     1750.5379770470863
+    ],
+    "total": [
+     1557.7880378848831,
+     2119.7054570824093
+    ]
+   },
+   "pooled | full | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 118.57308888683733,
+     "m2-gate-fresh-seed": 93.60097836805974,
+     "m2-gate-train-cv": 109.243933198935,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.2570775966915,
+     1522.4080331899306
+    ],
+    "total": [
+     1371.6750780505236,
+     1843.8260336437627
+    ]
+   },
+   "pooled | full | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 147.88387278906046,
+     "m2-gate-fresh-seed": 116.44925906143935,
+     "m2-gate-train-cv": 135.72089974338235,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1326.1931567620356,
+     1966.8294426227371
+    ],
+    "total": [
+     1726.2471883559178,
+     2366.883474216619
+    ]
+   },
+   "pooled | prefix | N100": {
+    "items": {
+     "m2-gate-occam-reproductions": 777.7313648761867,
+     "m2-gate-fresh-seed": 628.7360747942076,
+     "m2-gate-train-cv": 696.9283618916929,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     4999.158502127753,
+     7491.317145132624
+    ],
+    "total": [
+     7102.554303689841,
+     9594.712946694712
+    ]
+   },
+   "pooled | prefix | median": {
+    "items": {
+     "m2-gate-occam-reproductions": 135.7008678416525,
+     "m2-gate-fresh-seed": 107.41704279360953,
+     "m2-gate-train-cv": 126.0495694000612,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     945.7504777134604,
+     1485.9364006851922
+    ],
+    "total": [
+     1314.9179577487837,
+     1855.1038807205155
+    ]
+   },
+   "pooled | prefix | q1": {
+    "items": {
+     "m2-gate-occam-reproductions": 118.57308888683733,
+     "m2-gate-fresh-seed": 93.60097836805974,
+     "m2-gate-train-cv": 109.243933198935,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     833.4193428530224,
+     1286.1681038643812
+    ],
+    "total": [
+     1154.8373433068546,
+     1607.5861043182133
+    ]
+   },
+   "pooled | prefix | q3": {
+    "items": {
+     "m2-gate-occam-reproductions": 147.88387278906046,
+     "m2-gate-fresh-seed": 116.44925906143935,
+     "m2-gate-train-cv": 135.72089974338235,
+     "m2-power-topup-draws": 0.0
+    },
+    "others": [
+     1050.7461297251436,
+     1666.7359994698404
+    ],
+    "total": [
+     1450.8001613190258,
+     2066.7900310637224
+    ]
+   }
+  },
+  "scenarios": {
+   "N100, 3 slots | full | A nbal": {
+    "needed": [
+     8398.858926572155,
+     10997.291485221316
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     8.332201316043804,
+     10.910011394068766
+    ],
+    "multiple_iqr": [
+     8.332201316043804,
+     10.910011394068766
+    ],
+    "multiple_util": [
+     8.598947654749287,
+     11.259283511270171
+    ],
+    "days": [
+     116.65081842461326,
+     152.74015951696273
+    ],
+    "days_util": [
+     120.38526716649004,
+     157.6299691577824
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | full | A lo": {
+    "needed": [
+     7963.633750304676,
+     10562.066308953838
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     7.9004303078419404,
+     10.478240385866902
+    ],
+    "multiple_iqr": [
+     7.9004303078419404,
+     10.478240385866902
+    ],
+    "multiple_util": [
+     8.153353968574526,
+     10.81368982509541
+    ],
+    "days": [
+     110.60602430978717,
+     146.69536540213664
+    ],
+    "days_util": [
+     114.14695556004338,
+     151.39165755133575
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | full | A hi": {
+    "needed": [
+     8826.644356236771,
+     11425.076914885933
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     8.756591623250765,
+     11.334401701275727
+    ],
+    "multiple_iqr": [
+     8.756591623250765,
+     11.334401701275727
+    ],
+    "multiple_util": [
+     9.036924354835591,
+     11.697260211356475
+    ],
+    "days": [
+     122.59228272551071,
+     158.68162381786018
+    ],
+    "days_util": [
+     126.51694096769829,
+     163.76164295899065
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | full | A pooled": {
+    "needed": [
+     8290.238626170358,
+     10888.67118481952
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     8.224443081518212,
+     10.802253159543174
+    ],
+    "multiple_iqr": [
+     8.224443081518212,
+     10.802253159543174
+    ],
+    "multiple_util": [
+     8.48773965785781,
+     11.148075514378693
+    ],
+    "days": [
+     115.14220314125497,
+     151.23154423360444
+    ],
+    "days_util": [
+     118.82835521000935,
+     156.0730572013017
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | prefix | A nbal": {
+    "needed": [
+     7211.174604091639,
+     9703.33324709651
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     7.153943059614721,
+     9.626322665770347
+    ],
+    "multiple_iqr": [
+     7.153943059614721,
+     9.626322665770347
+    ],
+    "multiple_util": [
+     7.382968745154182,
+     9.934498888222814
+    ],
+    "days": [
+     100.15520283460609,
+     134.76851732078487
+    ],
+    "days_util": [
+     103.36156243215855,
+     139.0829844351194
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | prefix | A lo": {
+    "needed": [
+     6775.94942782416,
+     9268.10807082903
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     6.722172051412858,
+     9.194551657568482
+    ],
+    "multiple_iqr": [
+     6.722172051412858,
+     9.194551657568482
+    ],
+    "multiple_util": [
+     6.937375058979422,
+     9.488905202048052
+    ],
+    "days": [
+     94.11040871978,
+     128.72372320595875
+    ],
+    "days_util": [
+     97.1232508257119,
+     132.84467282867274
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | prefix | A hi": {
+    "needed": [
+     7638.960033756255,
+     10131.118676761125
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     7.578333366821682,
+     10.050712972977307
+    ],
+    "multiple_iqr": [
+     7.578333366821682,
+     10.050712972977307
+    ],
+    "multiple_util": [
+     7.820945445240486,
+     10.372475588309117
+    ],
+    "days": [
+     106.09666713550354,
+     140.7099816216823
+    ],
+    "days_util": [
+     109.49323623336682,
+     145.21465823632764
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "N100, 3 slots | prefix | A pooled": {
+    "needed": [
+     7102.554303689841,
+     9594.712946694712
+    ],
+    "capacity": [
+     1008.0,
+     1008.0
+    ],
+    "capacity_iqr": [
+     1008.0,
+     1008.0
+    ],
+    "multiple": [
+     7.046184825089128,
+     9.518564431244753
+    ],
+    "multiple_iqr": [
+     7.046184825089128,
+     9.518564431244753
+    ],
+    "multiple_util": [
+     7.271760748262704,
+     9.823290891331334
+    ],
+    "days": [
+     98.64658755124779,
+     133.25990203742654
+    ],
+    "days_util": [
+     101.80465047567785,
+     137.5260724786387
+    ],
+    "rho": [
+     [
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | full | A nbal": {
+    "needed": [
+     8398.858926572155,
+     10997.291485221316
+    ],
+    "capacity": [
+     5369.3279116986505,
+     5183.2773941930245
+    ],
+    "capacity_iqr": [
+     4643.279508647845,
+     6098.764305688758
+    ],
+    "multiple": [
+     1.5642290924852598,
+     2.1216868496256636
+    ],
+    "multiple_iqr": [
+     1.3771410904890902,
+     2.3684319379739005
+    ],
+    "multiple_util": [
+     1.614306181058914,
+     2.189610340375637
+    ],
+    "days": [
+     21.899207294793637,
+     29.703615894759285
+    ],
+    "days_util": [
+     22.600286534824797,
+     30.654544765258912
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18773299313751676
+      ]
+     ],
+     [
+      [
+       3,
+       0.1944715521359693
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | full | A lo": {
+    "needed": [
+     7963.633750304676,
+     10562.066308953838
+    ],
+    "capacity": [
+     5348.732230164011,
+     5161.44191280873
+    ],
+    "capacity_iqr": [
+     4618.387683592764,
+     6071.602275855646
+    ],
+    "multiple": [
+     1.4888824879649067,
+     2.04634024510531
+    ],
+    "multiple_iqr": [
+     1.3116197979523276,
+     2.286959656175363
+    ],
+    "multiple_util": [
+     1.5365474371617802,
+     2.1118515964785027
+    ],
+    "days": [
+     20.844354831508692,
+     28.64876343147434
+    ],
+    "days_util": [
+     21.51166412026492,
+     29.565922350699037
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18845587264874003
+      ]
+     ],
+     [
+      [
+       3,
+       0.19529426408898035
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | full | A hi": {
+    "needed": [
+     8826.644356236771,
+     11425.076914885933
+    ],
+    "capacity": [
+     5387.725393927457,
+     5203.2792640841835
+    ],
+    "capacity_iqr": [
+     4666.131553528515,
+     6123.0558292681335
+    ],
+    "multiple": [
+     1.638287720859965,
+     2.1957454780003687
+    ],
+    "multiple_iqr": [
+     1.4415423609312064,
+     2.4485115311946837
+    ],
+    "multiple_util": [
+     1.6907357156586604,
+     2.266039874975383
+    ],
+    "days": [
+     22.936028092039514,
+     30.740436692005165
+    ],
+    "days_util": [
+     23.670300019221248,
+     31.724558249655367
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18709194071697194
+      ]
+     ],
+     [
+      [
+       3,
+       0.19372398613269812
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | full | A pooled": {
+    "needed": [
+     8290.238626170358,
+     10888.67118481952
+    ],
+    "capacity": [
+     5364.375853422268,
+     5177.974382065933
+    ],
+    "capacity_iqr": [
+     4637.228944247368,
+     6092.230345874899
+    ],
+    "multiple": [
+     1.5454246407588128,
+     2.1028823978992155
+    ],
+    "multiple_iqr": [
+     1.3607887679072654,
+     2.348098684738709
+    ],
+    "multiple_util": [
+     1.5948997253170654,
+     2.170203884633787
+    ],
+    "days": [
+     21.635944970623378,
+     29.440353570589014
+    ],
+    "days_util": [
+     22.328596154438912,
+     30.38285438487302
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.1879062965651324
+      ]
+     ],
+     [
+      [
+       3,
+       0.19467071978788417
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | prefix | A nbal": {
+    "needed": [
+     7211.174604091639,
+     9703.33324709651
+    ],
+    "capacity": [
+     5449.442971784271,
+     5219.131907583858
+    ],
+    "capacity_iqr": [
+     4685.970272329628,
+     6205.700401643304
+    ],
+    "multiple": [
+     1.3232865526677007,
+     1.8591852857745774
+    ],
+    "multiple_iqr": [
+     1.1620242901481483,
+     2.0707201888142803
+    ],
+    "multiple_util": [
+     1.3656501285816236,
+     1.9187050752209214
+    ],
+    "days": [
+     18.526011737347815,
+     26.028594000844084
+    ],
+    "days_util": [
+     19.119101800142733,
+     26.861871053092898
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18497303398148196
+      ]
+     ],
+     [
+      [
+       3,
+       0.193135566958039
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | prefix | A lo": {
+    "needed": [
+     6775.94942782416,
+     9268.10807082903
+    ],
+    "capacity": [
+     5429.707926157441,
+     5195.5976559004675
+    ],
+    "capacity_iqr": [
+     4659.101582131602,
+     6179.59954745663
+    ],
+    "multiple": [
+     1.2479399481473479,
+     1.7838386812542244
+    ],
+    "multiple_iqr": [
+     1.0965029976113863,
+     1.9892479070157438
+    ],
+    "multiple_util": [
+     1.28789138468449,
+     1.8409463313237875
+    ],
+    "days": [
+     17.47115927406287,
+     24.973741537559146
+    ],
+    "days_util": [
+     18.030479385582858,
+     25.77324863853303
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18564534477885872
+      ]
+     ],
+     [
+      [
+       3,
+       0.19401040395328686
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | prefix | A hi": {
+    "needed": [
+     7638.960033756255,
+     10131.118676761125
+    ],
+    "capacity": [
+     5466.7666496388965,
+     5240.476177171511
+    ],
+    "capacity_iqr": [
+     4710.395993798719,
+     6228.637333748743
+    ],
+    "multiple": [
+     1.3973451810424067,
+     1.9332439141492832
+    ],
+    "multiple_iqr": [
+     1.226425560590265,
+     2.1507997820350644
+    ],
+    "multiple_util": [
+     1.4420796631813706,
+     1.9951346098206681
+    ],
+    "days": [
+     19.562832534593692,
+     27.065414798089964
+    ],
+    "days_util": [
+     20.189115284539184,
+     27.931884537489353
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18438687154619682
+      ]
+     ],
+     [
+      [
+       3,
+       0.19234893279183968
+      ]
+     ]
+    ]
+   },
+   "285H alone, 3 slots | prefix | A pooled": {
+    "needed": [
+     7102.554303689841,
+     9594.712946694712
+    ],
+    "capacity": [
+     5444.731130128169,
+     5213.438854169129
+    ],
+    "capacity_iqr": [
+     4679.4645343294105,
+     6199.465907136868
+    ],
+    "multiple": [
+     1.3044821009412537,
+     1.8403808340481307
+    ],
+    "multiple_iqr": [
+     1.145671967566324,
+     2.05038693557909
+    ],
+    "multiple_util": [
+     1.3462436728397749,
+     1.8992986194790729
+    ],
+    "days": [
+     18.262749413177552,
+     25.765331676673828
+    ],
+    "days_util": [
+     18.84741141975685,
+     26.590180672707017
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.1851331086712948
+      ]
+     ],
+     [
+      [
+       3,
+       0.19334647018904108
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | full | A nbal": {
+    "needed": [
+     8398.858926572155,
+     10997.291485221316
+    ],
+    "capacity": [
+     8127.839394775735,
+     7846.20475623822
+    ],
+    "capacity_iqr": [
+     6866.286358916706,
+     9312.091625497096
+    ],
+    "multiple": [
+     1.03334459733181,
+     1.4016064870697882
+    ],
+    "multiple_iqr": [
+     0.9019304431644065,
+     1.6016360096808369
+    ],
+    "multiple_util": [
+     1.0664259977329982,
+     1.4464773902741817
+    ],
+    "days": [
+     14.46682436264534,
+     19.622490818977035
+    ],
+    "days_util": [
+     14.929963968261976,
+     20.25068346383854
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3307151961845781
+      ]
+     ],
+     [
+      [
+       8,
+       0.34258601241101605
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | full | A lo": {
+    "needed": [
+     7963.633750304676,
+     10562.066308953838
+    ],
+    "capacity": [
+     8096.662607942735,
+     7813.151217933643
+    ],
+    "capacity_iqr": [
+     6829.477375415728,
+     9270.618419145363
+    ],
+    "multiple": [
+     0.9835699146574838,
+     1.3518318043954618
+    ],
+    "multiple_iqr": [
+     0.8590186102211318,
+     1.546540932542572
+    ],
+    "multiple_util": [
+     1.0150578328731135,
+     1.3951092254142965
+    ],
+    "days": [
+     13.769978805204774,
+     18.925645261536467
+    ],
+    "days_util": [
+     14.210809660223589,
+     19.531529155800154
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3319886390428449
+      ]
+     ],
+     [
+      [
+       8,
+       0.34403532262759656
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | full | A hi": {
+    "needed": [
+     8826.644356236771,
+     11425.076914885933
+    ],
+    "capacity": [
+     8155.688649521041,
+     7876.482658564939
+    ],
+    "capacity_iqr": [
+     6900.079001324999,
+     9349.181908373426
+    ],
+    "multiple": [
+     1.082268430729652,
+     1.45053032046763
+    ],
+    "multiple_iqr": [
+     0.9441087405018129,
+     1.6557892906287035
+    ],
+    "multiple_util": [
+     1.1169160743046798,
+     1.496967466845863
+    ],
+    "days": [
+     15.15175803021513,
+     20.30742448654682
+    ],
+    "days_util": [
+     15.636825040265519,
+     20.957544535842082
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3295859020020165
+      ]
+     ],
+     [
+      [
+       8,
+       0.3412690812030229
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | full | A pooled": {
+    "needed": [
+     8290.238626170358,
+     10888.67118481952
+    ],
+    "capacity": [
+     8120.343198788838,
+     7838.177302600375
+    ],
+    "capacity_iqr": [
+     6857.339038875048,
+     9302.115041813215
+    ],
+    "multiple": [
+     1.0209221978951406,
+     1.3891840876331185
+    ],
+    "multiple_iqr": [
+     0.8912208233187345,
+     1.5878857853010306
+    ],
+    "multiple_util": [
+     1.053605908725232,
+     1.433657301266415
+    ],
+    "days": [
+     14.29291077053197,
+     19.44857722686366
+    ],
+    "days_util": [
+     14.750482722153249,
+     20.071202217729816
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3310204918926234
+      ]
+     ],
+     [
+      [
+       8,
+       0.3429368711917547
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | prefix | A nbal": {
+    "needed": [
+     7211.174604091639,
+     9703.33324709651
+    ],
+    "capacity": [
+     8249.113854482319,
+     7900.47965455158
+    ],
+    "capacity_iqr": [
+     6929.415663920641,
+     9475.370393734267
+    ],
+    "multiple": [
+     0.8741756667806573,
+     1.2281954604498324
+    ],
+    "multiple_iqr": [
+     0.7610440863462328,
+     1.4003104616192696
+    ],
+    "multiple_util": [
+     0.9021614474470662,
+     1.2675147987450865
+    ],
+    "days": [
+     12.238459334929203,
+     17.194736446297654
+    ],
+    "days_util": [
+     12.630260264258926,
+     17.745207182431212
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32585318222264836
+      ]
+     ],
+     [
+      [
+       8,
+       0.34023250707966884
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | prefix | A lo": {
+    "needed": [
+     6775.94942782416,
+     9268.10807082903
+    ],
+    "capacity": [
+     8219.239858343255,
+     7864.854596610517
+    ],
+    "capacity_iqr": [
+     6889.683375428196,
+     9435.51747706009
+    ],
+    "multiple": [
+     0.824400984106331,
+     1.1784207777755062
+    ],
+    "multiple_iqr": [
+     0.7181322534029585,
+     1.345215384481005
+    ],
+    "multiple_util": [
+     0.8507932825871812,
+     1.2161466338852018
+    ],
+    "days": [
+     11.541613777488633,
+     16.497890888857086
+    ],
+    "days_util": [
+     11.911105956220537,
+     17.026052874392825
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3270375419536446
+      ]
+     ],
+     [
+      [
+       8,
+       0.3417736420910357
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | prefix | A hi": {
+    "needed": [
+     7638.960033756255,
+     10131.118676761125
+    ],
+    "capacity": [
+     8275.33763400274,
+     7932.789619236221
+    ],
+    "capacity_iqr": [
+     6965.53539305122,
+     9510.39237567484
+    ],
+    "multiple": [
+     0.9230995001784993,
+     1.2771192938476745
+    ],
+    "multiple_iqr": [
+     0.8032223836836393,
+     1.454463742567136
+    ],
+    "multiple_util": [
+     0.9526515240187478,
+     1.3180048753167684
+    ],
+    "days": [
+     12.923393002498992,
+     17.87967011386744
+    ],
+    "days_util": [
+     13.33712133626247,
+     18.452068254434753
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32482058362854105
+      ]
+     ],
+     [
+      [
+       8,
+       0.338846752406224
+      ]
+     ]
+    ]
+   },
+   "285H alone, 8 slots | prefix | A pooled": {
+    "needed": [
+     7102.554303689841,
+     9594.712946694712
+    ],
+    "capacity": [
+     8241.981287266415,
+     7891.861774514866
+    ],
+    "capacity_iqr": [
+     6919.795252312342,
+     9465.851058148788
+    ],
+    "multiple": [
+     0.8617532673439879,
+     1.2157730610131632
+    ],
+    "multiple_iqr": [
+     0.7503344665005609,
+     1.3865602372394632
+    ],
+    "multiple_util": [
+     0.8893413584393002,
+     1.2546947097373207
+    ],
+    "days": [
+     12.064545742815831,
+     17.020822854184285
+    ],
+    "days_util": [
+     12.4507790181502,
+     17.56572593632249
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32613517385108237
+      ]
+     ],
+     [
+      [
+       8,
+       0.3406040395538021
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | full | A nbal": {
+    "needed": [
+     8398.858926572155,
+     10997.291485221316
+    ],
+    "capacity": [
+     6377.3279116986505,
+     6191.2773941930245
+    ],
+    "capacity_iqr": [
+     5651.279508647845,
+     7106.764305688758
+    ],
+    "multiple": [
+     1.316987152434985,
+     1.7762556553411724
+    ],
+    "multiple_iqr": [
+     1.1818119421589812,
+     1.945982581182325
+    ],
+    "multiple_util": [
+     1.359149059920076,
+     1.8331205431055664
+    ],
+    "days": [
+     18.437820134089787,
+     24.86757917477641
+    ],
+    "days_util": [
+     19.028086838881062,
+     25.663687603477925
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18773299313751676
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.1944715521359693
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | full | A lo": {
+    "needed": [
+     7963.633750304676,
+     10562.066308953838
+    ],
+    "capacity": [
+     6356.732230164011,
+     6169.44191280873
+    ],
+    "capacity_iqr": [
+     5626.387683592764,
+     7079.602275855646
+    ],
+    "multiple": [
+     1.2527873539356567,
+     1.7119970425566904
+    ],
+    "multiple_iqr": [
+     1.1248702172809821,
+     1.87723756394429
+    ],
+    "multiple_util": [
+     1.2928939748829211,
+     1.7668047609080568
+    ],
+    "days": [
+     17.539022955099192,
+     23.967958595793668
+    ],
+    "days_util": [
+     18.100515648360894,
+     24.735266652712795
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18845587264874003
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19529426408898035
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | full | A hi": {
+    "needed": [
+     8826.644356236771,
+     11425.076914885933
+    ],
+    "capacity": [
+     6395.725393927457,
+     6211.2792640841835
+    ],
+    "capacity_iqr": [
+     5674.131553528515,
+     7131.0558292681335
+    ],
+    "multiple": [
+     1.3800849493346599,
+     1.8394080235531791
+    ],
+    "multiple_iqr": [
+     1.2377752422031811,
+     2.013537544398514
+    ],
+    "multiple_util": [
+     1.4242668639781189,
+     1.898294665516994
+    ],
+    "days": [
+     19.32118929068524,
+     25.75171232974451
+    ],
+    "days_util": [
+     19.93973609569366,
+     26.57612531723792
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18709194071697194
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19372398613269812
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | full | A pooled": {
+    "needed": [
+     8290.238626170358,
+     10888.67118481952
+    ],
+    "capacity": [
+     6372.375853422268,
+     6185.974382065933
+    ],
+    "capacity_iqr": [
+     5645.228944247368,
+     7100.230345874899
+    ],
+    "multiple": [
+     1.3009651057726148,
+     1.7602192495958937
+    ],
+    "multiple_iqr": [
+     1.167601362537038,
+     1.9288272083128446
+    ],
+    "multiple_util": [
+     1.3426140849061636,
+     1.8165707493183652
+    ],
+    "days": [
+     18.21351148081661,
+     24.643069494342512
+    ],
+    "days_util": [
+     18.796597188686295,
+     25.43199049045711
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.1879062965651324
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19467071978788417
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | prefix | A nbal": {
+    "needed": [
+     7211.174604091639,
+     9703.33324709651
+    ],
+    "capacity": [
+     6457.442971784271,
+     6227.131907583858
+    ],
+    "capacity_iqr": [
+     5693.970272329628,
+     7213.700401643304
+    ],
+    "multiple": [
+     1.1167229250960156,
+     1.5582347364890534
+    ],
+    "multiple_iqr": [
+     0.999649861040654,
+     1.7041418874718668
+    ],
+    "multiple_util": [
+     1.152473591734886,
+     1.608119922292451
+    ],
+    "days": [
+     15.63412095134422,
+     21.815286310846748
+    ],
+    "days_util": [
+     16.13463028428841,
+     22.513678912094313
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18497303398148196
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.193135566958039
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | prefix | A lo": {
+    "needed": [
+     6775.94942782416,
+     9268.10807082903
+    ],
+    "capacity": [
+     6437.707926157441,
+     6203.5976559004675
+    ],
+    "capacity_iqr": [
+     5667.101582131602,
+     7187.59954745663
+    ],
+    "multiple": [
+     1.0525406721687993,
+     1.4939892276885163
+    ],
+    "multiple_iqr": [
+     0.9427277331027527,
+     1.635422964721758
+    ],
+    "multiple_util": [
+     1.0862366139722006,
+     1.541817663588642
+    ],
+    "days": [
+     14.73556941036319,
+     20.915849187639232
+    ],
+    "days_util": [
+     15.20731259561081,
+     21.585447290240992
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18564534477885872
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19401040395328686
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | prefix | A hi": {
+    "needed": [
+     7638.960033756255,
+     10131.118676761125
+    ],
+    "capacity": [
+     6474.7666496388965,
+     6248.476177171511
+    ],
+    "capacity_iqr": [
+     5718.395993798719,
+     7236.637333748743
+    ],
+    "multiple": [
+     1.1798046859622788,
+     1.6213742982288466
+    ],
+    "multiple_iqr": [
+     1.055595255289531,
+     1.7716714071127213
+    ],
+    "multiple_util": [
+     1.217574846383395,
+     1.673280828246423
+    ],
+    "days": [
+     16.517265603471902,
+     22.699240175203855
+    ],
+    "days_util": [
+     17.04604784936753,
+     23.425931595449924
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.18438687154619682
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19234893279183968
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 3 slots + N100 3 slots | prefix | A pooled": {
+    "needed": [
+     7102.554303689841,
+     9594.712946694712
+    ],
+    "capacity": [
+     6452.731130128169,
+     6221.438854169129
+    ],
+    "capacity_iqr": [
+     5687.4645343294105,
+     7207.465907136868
+    ],
+    "multiple": [
+     1.1007051371670533,
+     1.5422015986326176
+    ],
+    "multiple_iqr": [
+     0.9854440375023983,
+     1.6869930157421178
+    ],
+    "multiple_util": [
+     1.1359430117930875,
+     1.5915735010119902
+    ],
+    "days": [
+     15.409871920338745,
+     21.590822380856647
+    ],
+    "days_util": [
+     15.903202165103224,
+     22.282029014167865
+    ],
+    "rho": [
+     [
+      [
+       3,
+       0.1851331086712948
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       3,
+       0.19334647018904108
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | full | A nbal": {
+    "needed": [
+     8398.858926572155,
+     10997.291485221316
+    ],
+    "capacity": [
+     9135.839394775736,
+     8854.204756238221
+    ],
+    "capacity_iqr": [
+     7874.286358916706,
+     10320.091625497096
+    ],
+    "multiple": [
+     0.9193308423717454,
+     1.2420416952152802
+    ],
+    "multiple_iqr": [
+     0.813835693650404,
+     1.396608020581849
+    ],
+    "multiple_util": [
+     0.9487622167421054,
+     1.2818043056169617
+    ],
+    "days": [
+     12.870631793204437,
+     17.388583733013924
+    ],
+    "days_util": [
+     13.282671034389475,
+     17.945260278637463
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3307151961845781
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.34258601241101605
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | full | A lo": {
+    "needed": [
+     7963.633750304676,
+     10562.066308953838
+    ],
+    "capacity": [
+     9104.662607942735,
+     8821.151217933642
+    ],
+    "capacity_iqr": [
+     7837.477375415728,
+     10278.618419145363
+    ],
+    "multiple": [
+     0.874676426049808,
+     1.1973569036523108
+    ],
+    "multiple_iqr": [
+     0.7747766699337039,
+     1.3476359551715564
+    ],
+    "multiple_util": [
+     0.902678237978131,
+     1.2356889791817387
+    ],
+    "days": [
+     12.245469964697314,
+     16.76299665113235
+    ],
+    "days_util": [
+     12.637495331693836,
+     17.29964570854434
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3319886390428449
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.34403532262759656
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | full | A hi": {
+    "needed": [
+     8826.644356236771,
+     11425.076914885933
+    ],
+    "capacity": [
+     9163.688649521042,
+     8884.482658564939
+    ],
+    "capacity_iqr": [
+     7908.079001324999,
+     10357.181908373426
+    ],
+    "multiple": [
+     0.9632195826184157,
+     1.2859586037766393
+    ],
+    "multiple_iqr": [
+     0.8522245176654406,
+     1.4447347975370075
+    ],
+    "multiple_util": [
+     0.9940560071462475,
+     1.3271271661136694
+    ],
+    "days": [
+     13.485074156657822,
+     18.00342045287295
+    ],
+    "days_util": [
+     13.916784100047469,
+     18.579780325591372
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3295859020020165
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.3412690812030229
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | full | A pooled": {
+    "needed": [
+     8290.238626170358,
+     10888.67118481952
+    ],
+    "capacity": [
+     9128.343198788838,
+     8846.177302600376
+    ],
+    "capacity_iqr": [
+     7865.339038875048,
+     10310.115041813215
+    ],
+    "multiple": [
+     0.908186561967819,
+     1.2308900005450651
+    ],
+    "multiple_iqr": [
+     0.804087887724711,
+     1.3843867544681059
+    ],
+    "multiple_util": [
+     0.9372611643541019,
+     1.2702956016030198
+    ],
+    "days": [
+     12.714611867549465,
+     17.232460007630912
+    ],
+    "days_util": [
+     13.121656300957426,
+     17.78413842244228
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3310204918926234
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.3429368711917547
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | prefix | A nbal": {
+    "needed": [
+     7211.174604091639,
+     9703.33324709651
+    ],
+    "capacity": [
+     9257.113854482319,
+     8908.47965455158
+    ],
+    "capacity_iqr": [
+     7937.415663920641,
+     10483.370393734267
+    ],
+    "multiple": [
+     0.7789873515058875,
+     1.0892243820906993
+    ],
+    "multiple_iqr": [
+     0.6878679597547784,
+     1.2224801696102185
+    ],
+    "multiple_util": [
+     0.8039257820634845,
+     1.1240947128629508
+    ],
+    "days": [
+     10.905822921082425,
+     15.24914134926979
+    ],
+    "days_util": [
+     11.254960948888783,
+     15.73732598008131
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32585318222264836
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.34023250707966884
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | prefix | A lo": {
+    "needed": [
+     6775.94942782416,
+     9268.10807082903
+    ],
+    "capacity": [
+     9227.239858343255,
+     8872.854596610516
+    ],
+    "capacity_iqr": [
+     7897.683375428196,
+     10443.51747706009
+    ],
+    "multiple": [
+     0.7343419626940073,
+     1.0445463711723062
+    ],
+    "multiple_iqr": [
+     0.6488186995146035,
+     1.173522364756302
+    ],
+    "multiple_util": [
+     0.7578511198154572,
+     1.0779863841472457
+    ],
+    "days": [
+     10.280787477716101,
+     14.623649196412284
+    ],
+    "days_util": [
+     10.6099156774164,
+     15.091809378061436
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.3270375419536446
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.3417736420910357
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | prefix | A hi": {
+    "needed": [
+     7638.960033756255,
+     10131.118676761125
+    ],
+    "capacity": [
+     9283.33763400274,
+     8940.78961923622
+    ],
+    "capacity_iqr": [
+     7973.53539305122,
+     10518.39237567484
+    ],
+    "multiple": [
+     0.8228678450492303,
+     1.1331346679899388
+    ],
+    "multiple_iqr": [
+     0.7262478676325433,
+     1.2705930528119556
+    ],
+    "multiple_util": [
+     0.8492110617550854,
+     1.1694107386802333
+    ],
+    "days": [
+     11.520149830689224,
+     15.863885351859139
+    ],
+    "days_util": [
+     11.888954864571197,
+     16.371750341523263
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32482058362854105
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.338846752406224
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   },
+   "285H 8 slots + N100 3 slots | prefix | A pooled": {
+    "needed": [
+     7102.554303689841,
+     9594.712946694712
+    ],
+    "capacity": [
+     9249.981287266415,
+     8899.861774514866
+    ],
+    "capacity_iqr": [
+     7927.795252312342,
+     10473.851058148788
+    ],
+    "multiple": [
+     0.767845261856612,
+     1.0780743779829909
+    ],
+    "multiple_iqr": [
+     0.678122522867457,
+     1.210262455238885
+    ],
+    "multiple_util": [
+     0.792426990564753,
+     1.1125877535330306
+    ],
+    "days": [
+     10.749833665992567,
+     15.093041291761873
+    ],
+    "days_util": [
+     11.093977867906542,
+     15.576228549462428
+    ],
+    "rho": [
+     [
+      [
+       8,
+       0.32613517385108237
+      ],
+      [
+       3,
+       1.0
+      ]
+     ],
+     [
+      [
+       8,
+       0.3406040395538021
+      ],
+      [
+       3,
+       1.0
+      ]
+     ]
+    ]
+   }
+  },
+  "split": {
+   "N100 3 + 285H 3 | full | A nbal": {
+    "n100_hours": 1398.7286147742893,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3876275940221123,
+    "n100_multiple_util": 1.4320509782098392,
+    "h285_needed": [
+     7000.130311797866,
+     9598.562870447027
+    ],
+    "h285_hours": [
+     1330.4087685315556,
+     1892.3261877290822
+    ],
+    "h285": {
+     "needed": [
+      7000.130311797866,
+      9598.562870447027
+     ],
+     "capacity": [
+      5303.731846326062,
+      5112.940589286919
+     ],
+     "capacity_iqr": [
+      4561.0248076617845,
+      6009.650061163876
+     ],
+     "multiple": [
+      1.319849968781305,
+      1.8773077259217088
+     ],
+     "multiple_iqr": [
+      1.1648149626938786,
+      2.1044750412940076
+     ],
+     "multiple_util": [
+      1.3621035262097665,
+      1.9374076855264895
+     ],
+     "days": [
+      18.477899562938273,
+      26.282308162903924
+     ],
+     "days_util": [
+      19.069449366936734,
+      27.12370759737085
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.19005485744876974
+       ]
+      ],
+      [
+       [
+        3,
+        0.1971468242975578
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | full | A lo": {
+    "n100_hours": 1105.9714628447869,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.097193911552368,
+    "n100_multiple_util": 1.1323193781194079,
+    "h285_needed": [
+     6857.662287459889,
+     9456.09484610905
+    ],
+    "h285_hours": [
+     1306.0177030411394,
+     1867.9351222386658
+    ],
+    "h285": {
+     "needed": [
+      6857.662287459889,
+      9456.09484610905
+     ],
+     "capacity": [
+      5292.825334345276,
+      5102.823696282559
+     ],
+     "capacity_iqr": [
+      4550.028574677482,
+      5995.854064524649
+     ],
+     "multiple": [
+      1.2956524831757334,
+      1.853110240316137
+     ],
+     "multiple_iqr": [
+      1.1437340224863468,
+      2.07824955182382
+     ],
+     "multiple_util": [
+      1.3371313844903616,
+      1.9124355438070841
+     ],
+     "days": [
+      18.13913476446027,
+      25.943543364425917
+     ],
+     "days_util": [
+      18.719839382865064,
+      26.774097613299176
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.19044648865683567
+       ]
+      ],
+      [
+       [
+        3,
+        0.19753768893374363
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | full | A hi": {
+    "n100_hours": 1686.4813709443129,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.6730965981590404,
+    "n100_multiple_util": 1.7266589612047076,
+    "h285_needed": [
+     7140.162985292458,
+     9738.59554394162
+    ],
+    "h285_hours": [
+     1354.3828927315371,
+     1916.3003119290638
+    ],
+    "h285": {
+     "needed": [
+      7140.162985292458,
+      9738.59554394162
+     ],
+     "capacity": [
+      5314.069106897253,
+      5122.633570106382
+     ],
+     "capacity_iqr": [
+      4571.569224794503,
+      6022.732102561077
+     ],
+     "multiple": [
+      1.3436338221543027,
+      1.901091579294706
+     ],
+     "multiple_iqr": [
+      1.1855355449491451,
+      2.130252231798892
+     ],
+     "multiple_util": [
+      1.386648793711746,
+      1.9619529530284685
+     ],
+     "days": [
+      18.81087351016024,
+      26.615282110125886
+     ],
+     "days_util": [
+      19.413083111964443,
+      27.46734134239856
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.18968515081817314
+       ]
+      ],
+      [
+       [
+        3,
+        0.196773785632898
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | full | A pooled": {
+    "n100_hours": 1325.6644366859005,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3151432903629965,
+    "n100_multiple_util": 1.3572461686146202,
+    "h285_needed": [
+     6964.574189484458,
+     9563.00674813362
+    ],
+    "h285_hours": [
+     1324.3214256912124,
+     1886.2388448887386
+    ],
+    "h285": {
+     "needed": [
+      6964.574189484458,
+      9563.00674813362
+     ],
+     "capacity": [
+      5301.047500108354,
+      5110.44019066805
+     ],
+     "capacity_iqr": [
+      4558.306193027204,
+      6006.253931759096
+     ],
+     "multiple": [
+      1.3138109381857266,
+      1.8712686953261297
+     ],
+     "multiple_iqr": [
+      1.1595537365908022,
+      2.0979298764005927
+     ],
+     "multiple_util": [
+      1.355871162635351,
+      1.9311753219520733
+     ],
+     "days": [
+      18.393353134600172,
+      26.197761734565816
+     ],
+     "days_util": [
+      18.982196276894918,
+      27.036454507329026
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.1901510974914668
+       ]
+      ],
+      [
+       [
+        3,
+        0.1972432828468797
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | prefix | A nbal": {
+    "n100_hours": 1398.7286147742893,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3876275940221123,
+    "n100_multiple_util": 1.4320509782098392,
+    "h285_needed": [
+     5812.44598931735,
+     8304.604632322222
+    ],
+    "h285_hours": [
+     1087.5386883954561,
+     1627.724611367188
+    ],
+    "h285": {
+     "needed": [
+      5812.44598931735,
+      8304.604632322222
+     ],
+     "capacity": [
+      5387.344486913031,
+      5142.787306232129
+     ],
+     "capacity_iqr": [
+      4596.398802474964,
+      6120.308767278909
+     ],
+     "multiple": [
+      1.0789074289637461,
+      1.614806162070623
+     ],
+     "multiple_iqr": [
+      0.9496981623529371,
+      1.8067632921343872
+     ],
+     "multiple_util": [
+      1.1134474737324764,
+      1.6665024203717742
+     ],
+     "days": [
+      15.104704005492446,
+      22.607286268988723
+     ],
+     "days_util": [
+      15.588264632254667,
+      23.33103388520484
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.18710516887283515
+       ]
+      ],
+      [
+       [
+        3,
+        0.19600266158751814
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | prefix | A lo": {
+    "n100_hours": 1105.9714628447869,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.097193911552368,
+    "n100_multiple_util": 1.1323193781194079,
+    "h285_needed": [
+     5669.977964979373,
+     8162.136607984243
+    ],
+    "h285_hours": [
+     1063.14762290504,
+     1603.3335458767717
+    ],
+    "h285": {
+     "needed": [
+      5669.977964979373,
+      8162.136607984243
+     ],
+     "capacity": [
+      5375.864711132125,
+      5131.454850431014
+     ],
+     "capacity_iqr": [
+      4584.084985879728,
+      6105.829000112549
+     ],
+     "multiple": [
+      1.0547099433581744,
+      1.590608676465051
+     ],
+     "multiple_iqr": [
+      0.9286172221454053,
+      1.7805378026642003
+     ],
+     "multiple_util": [
+      1.0884753320130711,
+      1.641530278652369
+     ],
+     "days": [
+      14.765939207014442,
+      22.268521470510716
+     ],
+     "days_util": [
+      15.238654648183,
+      22.981423901133166
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.1875047186199969
+       ]
+      ],
+      [
+       [
+        3,
+        0.19643551962955175
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | prefix | A hi": {
+    "n100_hours": 1686.4813709443129,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.6730965981590404,
+    "n100_multiple_util": 1.7266589612047076,
+    "h285_needed": [
+     5952.478662811942,
+     8444.637305816812
+    ],
+    "h285_hours": [
+     1111.512812595438,
+     1651.6987355671695
+    ],
+    "h285": {
+     "needed": [
+      5952.478662811942,
+      8444.637305816812
+     ],
+     "capacity": [
+      5398.1370472049775,
+      5153.599879302676
+     ],
+     "capacity_iqr": [
+      4608.158665970985,
+      6133.927952118435
+     ],
+     "multiple": [
+      1.102691282336744,
+      1.6385900154436206
+     ],
+     "multiple_iqr": [
+      0.9704187446082037,
+      1.832540482639272
+     ],
+     "multiple_util": [
+      1.137992741234456,
+      1.6910476878737535
+     ],
+     "days": [
+      15.437677952714415,
+      22.940260216210685
+     ],
+     "days_util": [
+      15.931898377282382,
+      23.67466763023255
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.18673108725943102
+       ]
+      ],
+      [
+       [
+        3,
+        0.1955914358132884
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 3 | prefix | A pooled": {
+    "n100_hours": 1325.6644366859005,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3151432903629965,
+    "n100_multiple_util": 1.3572461686146202,
+    "h285_needed": [
+     5776.88986700394,
+     8269.048510008812
+    ],
+    "h285_hours": [
+     1081.451345555113,
+     1621.6372685268448
+    ],
+    "h285": {
+     "needed": [
+      5776.88986700394,
+      8269.048510008812
+     ],
+     "capacity": [
+      5384.527940044265,
+      5139.990958434797
+     ],
+     "capacity_iqr": [
+      4593.359207354508,
+      6116.755545312134
+     ],
+     "multiple": [
+      1.0728683983681677,
+      1.6087671314750442
+     ],
+     "multiple_iqr": [
+      0.944436936249861,
+      1.800218127240973
+     ],
+     "multiple_util": [
+      1.107215110158061,
+      1.6602700567973583
+     ],
+     "days": [
+      15.020157577154347,
+      22.522739840650623
+     ],
+     "days_util": [
+      15.50101154221285,
+      23.24378079516302
+     ],
+     "rho": [
+      [
+       [
+        3,
+        0.18720304012234606
+       ]
+      ],
+      [
+       [
+        3,
+        0.19610929438423583
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | full | A nbal": {
+    "n100_hours": 1398.7286147742893,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3876275940221123,
+    "n100_multiple_util": 1.4320509782098392,
+    "h285_needed": [
+     7000.130311797866,
+     9598.562870447027
+    ],
+    "h285_hours": [
+     2343.6817872940474,
+     3333.569746909732
+    ],
+    "h285": {
+     "needed": [
+      7000.130311797866,
+      9598.562870447027
+     ],
+     "capacity": [
+      8028.543115419061,
+      7739.732165400004
+     ],
+     "capacity_iqr": [
+      6744.6515681862575,
+      9176.02471611045
+     ],
+     "multiple": [
+      0.8719054268207022,
+      1.2401673165586804
+     ],
+     "multiple_iqr": [
+      0.7628717803590543,
+      1.4231369513174468
+     ],
+     "multiple_util": [
+      0.8998185282305339,
+      1.2798699207717172
+     ],
+     "days": [
+      12.20667597548983,
+      17.36234243182152
+     ],
+     "days_util": [
+      12.597459395227474,
+      17.91817889080404
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.33480545117053856
+       ]
+      ],
+      [
+       [
+        8,
+        0.34729883961831887
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | full | A lo": {
+    "n100_hours": 1105.9714628447869,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.097193911552368,
+    "n100_multiple_util": 1.1323193781194079,
+    "h285_needed": [
+     6857.662287459889,
+     9456.09484610905
+    ],
+    "h285_hours": [
+     2300.7138684748707,
+     3290.601828090555
+    ],
+    "h285": {
+     "needed": [
+      6857.662287459889,
+      9456.09484610905
+     ],
+     "capacity": [
+      8012.033343768891,
+      7724.417682309037
+     ],
+     "capacity_iqr": [
+      6728.390801545143,
+      9154.959861275891
+     ],
+     "multiple": [
+      0.8559203379742824,
+      1.22418222771226
+     ],
+     "multiple_iqr": [
+      0.7490652489331792,
+      1.4054021422087288
+     ],
+     "multiple_util": [
+      0.8833216941967463,
+      1.2633730867379291
+     ],
+     "days": [
+      11.982884731639952,
+      17.13855118797164
+     ],
+     "days_util": [
+      12.366503718754451,
+      17.68722321433101
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.33549535862709656
+       ]
+      ],
+      [
+       [
+        8,
+        0.3479873966624348
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | full | A hi": {
+    "n100_hours": 1686.4813709443129,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.6730965981590404,
+    "n100_multiple_util": 1.7266589612047076,
+    "h285_needed": [
+     7140.162985292458,
+     9738.59554394162
+    ],
+    "h285_hours": [
+     2385.9152117744343,
+     3375.8031713901196
+    ],
+    "h285": {
+     "needed": [
+      7140.162985292458,
+      9738.59554394162
+     ],
+     "capacity": [
+      8044.191180705134,
+      7754.4049498998265
+     ],
+     "capacity_iqr": [
+      6760.244208557415,
+      9195.999445749641
+     ],
+     "multiple": [
+      0.8876172662851318,
+      1.2558791560231097
+     ],
+     "multiple_iqr": [
+      0.7764423027007267,
+      1.4405686012961005
+     ],
+     "multiple_util": [
+      0.9160333651013506,
+      1.2960847576425336
+     ],
+     "days": [
+      12.426641727991846,
+      17.582308184323537
+     ],
+     "days_util": [
+      12.82446711141891,
+      18.145186606995473
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.334154166605023
+       ]
+      ],
+      [
+       [
+        8,
+        0.34664168525719363
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | full | A pooled": {
+    "n100_hours": 1325.6644366859005,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3151432903629965,
+    "n100_multiple_util": 1.3572461686146202,
+    "h285_needed": [
+     6964.574189484458,
+     9563.00674813362
+    ],
+    "h285_hours": [
+     2332.958169947723,
+     3322.846129563407
+    ],
+    "h285": {
+     "needed": [
+      6964.574189484458,
+      9563.00674813362
+     ],
+     "capacity": [
+      8024.479676698926,
+      7735.947178017727
+     ],
+     "capacity_iqr": [
+      6740.631395257661,
+      9170.83922826337
+     ],
+     "multiple": [
+      0.867915985843647,
+      1.2361778755816248
+     ],
+     "multiple_iqr": [
+      0.7594260477296907,
+      1.4187108280185186
+     ],
+     "multiple_util": [
+      0.8957013696511614,
+      1.2757527621923443
+     ],
+     "days": [
+      12.150823801811057,
+      17.306490258142745
+     ],
+     "days_util": [
+      12.539819175116257,
+      17.860538670692815
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.3349749900676149
+       ]
+      ],
+      [
+       [
+        8,
+        0.34746876344220046
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | prefix | A nbal": {
+    "n100_hours": 1398.7286147742893,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3876275940221123,
+    "n100_multiple_util": 1.4320509782098392,
+    "h285_needed": [
+     5812.44598931735,
+     8304.604632322222
+    ],
+    "h285_hours": [
+     1915.8357019725486,
+     2867.4409073552915
+    ],
+    "h285": {
+     "needed": [
+      5812.44598931735,
+      8304.604632322222
+     ],
+     "capacity": [
+      8155.112050161025,
+      7784.912740284143
+     ],
+     "capacity_iqr": [
+      6796.961143260029,
+      9344.98746968677
+     ],
+     "multiple": [
+      0.7127364962695493,
+      1.0667562899387244
+     ],
+     "multiple_iqr": [
+      0.6219854235408808,
+      1.2218114032558793
+     ],
+     "multiple_util": [
+      0.7355539779446016,
+      1.1009073292426221
+     ],
+     "days": [
+      9.978310947773691,
+      14.934588059142142
+     ],
+     "days_util": [
+      10.297755691224424,
+      15.41270260939671
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.3296092050564682
+       ]
+      ],
+      [
+       [
+        8,
+        0.345283253605472
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | prefix | A lo": {
+    "n100_hours": 1105.9714628447869,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.097193911552368,
+    "n100_multiple_util": 1.1323193781194079,
+    "h285_needed": [
+     5669.977964979373,
+     8162.136607984243
+    ],
+    "h285_hours": [
+     1872.8677831533719,
+     2824.472988536115
+    ],
+    "h285": {
+     "needed": [
+      5669.977964979373,
+      8162.136607984243
+     ],
+     "capacity": [
+      8137.734498376201,
+      7767.758194647403
+     ],
+     "capacity_iqr": [
+      6778.751989415941,
+      9322.878578145703
+     ],
+     "multiple": [
+      0.6967514074231295,
+      1.0507712010923045
+     ],
+     "multiple_iqr": [
+      0.6081788921150056,
+      1.2040765941471616
+     ],
+     "multiple_util": [
+      0.7190571439108141,
+      1.0844104952088345
+     ],
+     "days": [
+      9.754519703923812,
+      14.710796815292264
+     ],
+     "days_util": [
+      10.066800014751397,
+      15.181746932923685
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.3303130620120823
+       ]
+      ],
+      [
+       [
+        8,
+        0.3460457872970664
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | prefix | A hi": {
+    "n100_hours": 1686.4813709443129,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.6730965981590404,
+    "n100_multiple_util": 1.7266589612047076,
+    "h285_needed": [
+     5952.478662811942,
+     8444.637305816812
+    ],
+    "h285_hours": [
+     1958.0691264529362,
+     2909.6743318356785
+    ],
+    "h285": {
+     "needed": [
+      5952.478662811942,
+      8444.637305816812
+     ],
+     "capacity": [
+      8171.449327033287,
+      7801.280311571827
+     ],
+     "capacity_iqr": [
+      6814.351134570064,
+      9365.782353819603
+     ],
+     "multiple": [
+      0.7284483357339792,
+      1.0824681294031542
+     ],
+     "multiple_iqr": [
+      0.635555945882553,
+      1.2392430532345333
+     ],
+     "multiple_util": [
+      0.7517688148154186,
+      1.117122166113439
+     ],
+     "days": [
+      10.19827670027571,
+      15.154553811644158
+     ],
+     "days_util": [
+      10.524763407415863,
+      15.639710325588146
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.328950213410416
+       ]
+      ],
+      [
+       [
+        8,
+        0.3445588278648089
+       ]
+      ]
+     ]
+    }
+   },
+   "N100 3 + 285H 8 | prefix | A pooled": {
+    "n100_hours": 1325.6644366859005,
+    "n100_capacity": 1008.0,
+    "n100_multiple": 1.3151432903629965,
+    "n100_multiple_util": 1.3572461686146202,
+    "h285_needed": [
+     5776.88986700394,
+     8269.048510008812
+    ],
+    "h285_hours": [
+     1905.1120846262243,
+     2856.717290008967
+    ],
+    "h285": {
+     "needed": [
+      5776.88986700394,
+      8269.048510008812
+     ],
+     "capacity": [
+      8150.8484922309335,
+      7780.67975877092
+     ],
+     "capacity_iqr": [
+      6792.466317895038,
+      9339.5621200812
+     ],
+     "multiple": [
+      0.7087470552924942,
+      1.0627668489616693
+     ],
+     "multiple_iqr": [
+      0.6185396909115172,
+      1.2173852799569511
+     ],
+     "multiple_util": [
+      0.7314368193652291,
+      1.0967901706632495
+     ],
+     "days": [
+      9.922458774094917,
+      14.87873588546337
+     ],
+     "days_util": [
+      10.240115471113208,
+      15.355062389285493
+     ],
+     "rho": [
+      [
+       [
+        8,
+        0.329781617528788
+       ]
+      ],
+      [
+       [
+        8,
+        0.34547110064129044
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  "per_unit_dev": 0.0,
+  "vmix": {
+   "v_rows": 7400.0,
+   "items": {
+    "m2-gate-occam-reproductions": 12.525379786483654,
+    "m2-gate-fresh-seed": 12.392462860859723
+   },
+   "total": [
+    8423.776769219498,
+    11022.209327868659
+   ],
+   "delta": 24.917842647342695
+  },
+  "h285_6_slots": "awaits the 285H's Run A"
+ },
+ "started_utc": "2026-10-11T22:51:11.722564+00:00",
+ "finished_utc": "2026-10-11T22:51:54.996696+00:00",
+ "run_seconds": 43.3,
+ "exit_reason": "completed"
+}

@@ -1,0 +1,11 @@
+== pool-000 100000 class start 05:07:28
+== pool-000 100000 class exit 0 end 05:09:04
+== pool-002 100000 class start 05:09:04
+== pool-002 100000 class exit 0 end 05:10:49
+== pool-003 100000 class start 05:10:49
+== pool-003 100000 class exit 0 end 05:13:17
+== pool-004 100000 class start 05:13:17
+== pool-004 100000 class exit 0 end 05:13:58
+== pool-006 100000 class start 05:13:58
+== pool-006 100000 class exit 0 end 05:19:11
+== pool-007 100000 class start 05:19:12

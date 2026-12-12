@@ -1,0 +1,548 @@
+[
+ {
+  "id": "C64.cv_real200",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-train-cv real n = 200 (OO summary.md line 18, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.cv_real200_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-train-cv real n = 200 95% interval, upper (OO line 18; summary.json .ci95)"
+ },
+ {
+  "id": "C64.cv_real200_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-train-cv real n = 200 95% interval, lower (OO line 18; summary.json .ci95)"
+ },
+ {
+  "id": "C64.cv_scm200",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-train-cv scm n = 200 (OO summary.md line 16, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.cv_scm2000",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-train-cv scm n = 2000 (OO summary.md line 17, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.cv_scm2000_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-train-cv scm n = 2000 95% interval, upper (OO line 17; summary.json .ci95)"
+ },
+ {
+  "id": "C64.cv_scm2000_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-train-cv scm n = 2000 95% interval, lower (OO line 17; summary.json .ci95)"
+ },
+ {
+  "id": "C64.cv_scm200_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-train-cv scm n = 200 95% interval, upper (OO line 16; summary.json .ci95)"
+ },
+ {
+  "id": "C64.cv_scm200_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-train-cv scm n = 200 95% interval, lower (OO line 16; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_real200",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-fresh-seed real n = 200 (OO summary.md line 15, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.fs_real200_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-fresh-seed real n = 200 95% interval, upper (OO line 15; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_real200_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "real",
+      "n": 200
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-fresh-seed real n = 200 95% interval, lower (OO line 15; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_scm200",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-fresh-seed scm n = 200 (OO summary.md line 13, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.fs_scm2000",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "D"
+   ]
+  },
+  "note": "C64 D = FPR_online - FPR_offline, F1-fresh-seed scm n = 2000 (OO summary.md line 14, column D; summary.json comparisons[].D)"
+ },
+ {
+  "id": "C64.fs_scm2000_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-fresh-seed scm n = 2000 95% interval, upper (OO line 14; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_scm2000_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 2000
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-fresh-seed scm n = 2000 95% interval, lower (OO line 14; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_scm200_cells",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "counts",
+    "cells_used"
+   ]
+  },
+  "note": "C64 wording limit '30 of 60 shared cells', the 30: F1-fresh-seed scm n = 200 (OO line 13, 'Cells used / shared'; summary.json .counts.cells_used)"
+ },
+ {
+  "id": "C64.fs_scm200_hi",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "ci95",
+    1
+   ]
+  },
+  "note": "C64 F1-fresh-seed scm n = 200 95% interval, upper (OO line 13; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_scm200_lo",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "ci95",
+    0
+   ]
+  },
+  "note": "C64 F1-fresh-seed scm n = 200 95% interval, lower (OO line 13; summary.json .ci95)"
+ },
+ {
+  "id": "C64.fs_scm200_shared",
+  "file": "results/m4-offline-online/m4-offline-online-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "comparisons",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "place": "scm",
+      "n": 200
+     }
+    },
+    "counts",
+    "shared_cells"
+   ]
+  },
+  "note": "C64 wording limit '30 of 60 shared cells', the 60: F1-fresh-seed scm n = 200 (OO line 13; summary.json .counts.shared_cells)"
+ },
+ {
+  "id": "C65.cv_real200",
+  "file": "results/gated-counts/m4-gated-counts-real-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "n_val": 200
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-train-cv n = 200 (GCR line 12; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.fail_fs_real200",
+  "file": "results/gated-counts/m4-gated-counts-real-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "n_val": 200
+     }
+    },
+    "shares",
+    "with_failed_units_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 failed units / greedy accepted, F1-fresh-seed n = 200 (GCR line 11; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.failed_edits_fs_real200",
+  "file": "results/gated-counts/m4-gated-counts-real-20261129/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "n_val": 200
+     }
+    },
+    "sums",
+    "with_failed_units"
+   ]
+  },
+  "note": "C65 '2 edits with failed units', real fresh-seed n = 200 (GCR line 11, column 'with failed units'; summary.json groups[].sums)"
+ },
+ {
+  "id": "C65.fs_real200",
+  "file": "results/gated-counts/m4-gated-counts-real-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "n_val": 200
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-fresh-seed n = 200 (GCR line 11; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.cv_scm200",
+  "file": "results/gated-counts/m4-gated-counts-scm-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "n_val": 200
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-train-cv n = 200 (GC line 13; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.cv_scm2000",
+  "file": "results/gated-counts/m4-gated-counts-scm-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-train-cv",
+      "n_val": 2000
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-train-cv n = 2000 (GC line 14; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.fs_scm200",
+  "file": "results/gated-counts/m4-gated-counts-scm-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "n_val": 200
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-fresh-seed n = 200 (GC line 11; summary.json groups[].shares, all loops)"
+ },
+ {
+  "id": "C65.fs_scm2000",
+  "file": "results/gated-counts/m4-gated-counts-scm-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "groups",
+    {
+     "where": {
+      "arm": "F1-fresh-seed",
+      "n_val": 2000
+     }
+    },
+    "shares",
+    "gate_accepted_of_greedy_accepted"
+   ]
+  },
+  "note": "C65 gate accepted / greedy accepted, F1-fresh-seed n = 2000 (GC line 12; summary.json groups[].shares, all loops)"
+ }
+]

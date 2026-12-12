@@ -1,0 +1,582 @@
+{
+ "b6": {
+  "copies": {
+   "m2-fresh-seed/results.jsonl": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "m2-judge/results.jsonl": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+   "m2-occam/decisions.jsonl": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd",
+   "m2-occam/results.jsonl": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+   "m2-train-cv/results.jsonl": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c"
+  },
+  "design_config": "harness/configs/m2-f1-grid.json",
+  "gate_runs": {
+   "m2-fresh-seed": "fresh-seed",
+   "m2-judge": "judge",
+   "m2-occam": "occam",
+   "m2-train-cv": "train-cv"
+  },
+  "input_runs": [
+   "m2-f1-grid"
+  ],
+  "loop_list_sha256": "cd1c55f8d4775f6823132af7b5627309560b63415bfcdb3ea9a845d55580b4b4",
+  "scm_evaluation_run_id": "m2-eval-scm"
+ },
+ "descriptive_runs": [
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-f1-grid",
+   "use": "confirmatory through b6, the luna selection and the H1/H2 module (h1_slope, h2_share, tpe_contrast; interface 4.1); also loop_replay (R37, R38) and vprime_placebo (R44), the descriptive estimands (R20, R22, R24, R30) and the strategy audit's source run (R21)"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-controls",
+   "use": "confirmatory through the c2 and tpe selections at n = 200, and through the H1/H2 module's G2 selection (interface 4.1: tpe_contrast); every proposer kind (C2, C3-TPE, C5, C3-random) and every n also to loop_replay and vprime_placebo (R37, R38, R44, C2's A near 0) and the descriptive readings by n (RQ1, R30); E1 adjusted (R20)"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-controls-c3r-2k-20k",
+   "use": "descriptive: C3-random at n = 2,000 and 20,000, how HPO scales with n (RQ1; decisions :6737, :7374, :7422); loop_replay and vprime_placebo"
+  },
+  {
+   "arms": [
+    "F0",
+    "F3"
+   ],
+   "run_id": "m2-f0f3",
+   "use": "F0 confirmatory only through the f0 selection; F0 and F3 to loop_replay and vprime_placebo (runbook section 1 item 6); F3 descriptive (RQ1, R42)"
+  },
+  {
+   "arms": [
+    "F0",
+    "F3"
+   ],
+   "run_id": "m2-f0f3-d89",
+   "use": "as m2-f0f3, main draws 8-9"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-k300",
+   "use": "member 2 through the k300 selection; also loop_replay and vprime_placebo, and the per-K readings (R24)"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-d2",
+   "use": "descriptive: disclosure D2 (PREREG.md:581-583; decisions :6732) and the strategy tagging's D2 tags (R40); loop_replay and vprime_placebo"
+  },
+  {
+   "arms": [
+    "F3"
+   ],
+   "run_id": "m2-c5-f0f3",
+   "use": "exploratory: C5 under F3, A_K(LLM) - A_K(C5) on the F3 cells (R38; decisions :6738); its F0 half was dropped and never ran (amendment 29; decisions :6849); loop_replay and vprime_placebo"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m2-c5-mixes",
+   "use": "exploratory: C5's two sensitivity mixes (PREREG.md:619, :638; decisions :6739); loop_replay and vprime_placebo"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m3-second-proposer",
+   "use": "descriptive: GLM-5.3 at effort low on the six-instance subset (R42); model comparisons in the publication only; loop_replay and vprime_placebo"
+  },
+  {
+   "arms": [
+    "F1-fresh-seed",
+    "F1-train-cv"
+   ],
+   "run_id": "m3-online-confirmation",
+   "use": "gated: confirmatory only through online_rank1 and online_rank2 (members 8-15); also gated_summary (R32); never loop_replay, vprime_placebo or the offline gates (PREREG.md:1643-1644)"
+  },
+  {
+   "arms": [
+    "F1-fresh-seed",
+    "F1-train-cv"
+   ],
+   "run_id": "m3-real-online",
+   "use": "gated: confirmatory only through real_online_rank1 and real_online_rank2 (members 16-17); also gated_summary (R32); never loop_replay, vprime_placebo, vprime_real or the offline gates (PREREG.md:1643-1644, :1741)"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m3-real-greedy",
+   "use": "confirmatory through real_greedy and as the real evaluation's input run (A5-A7); also vprime_real (R35) with vprime_real_exclusions"
+  },
+  {
+   "arms": [
+    "F1"
+   ],
+   "run_id": "m3-strategy-audit",
+   "use": "secondary, no test: the strategy audit's sensitivity and specificity (R21), its decide over m2-f1-grid's 360 loops (decisions :7698, :7804-7807); not a loop run (Claude's reading of where it belongs)"
+  },
+  {
+   "arms": [
+    "acc",
+    "acc_v2",
+    "ll",
+    "null"
+   ],
+   "run_id": "k1-g0-20261002",
+   "use": "H0 (R34): a validity check outside Holm, settled at G0 (PREREG.md:122); read by analysis/k1_g0_summary.py. The arms are the record's own names (controls/k1_g0.py): acc (C1-acc, accuracy feedback), acc_v2 (C1-acc's vote measured on V'), ll (C1-ll, log-loss feedback) and null (the coin-flip null)"
+  }
+ ],
+ "excluded": [],
+ "format": "bottomless-g3-runlist-v1",
+ "gated_arms": [
+  "F1-fresh-seed",
+  "F1-train-cv"
+ ],
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "replacements": [],
+ "selections": {
+  "c2": {
+   "K": 100,
+   "arm": "F1",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "c2",
+    "label": "c2"
+   },
+   "runs": [
+    "m2-controls"
+   ],
+   "spec_fields": {}
+  },
+  "f0": {
+   "K": 100,
+   "arm": "F0",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m2-f0f3",
+    "m2-f0f3-d89"
+   ],
+   "spec_fields": {
+    "accept_predict_headroom": 0.8,
+    "full_scoring": "near_delta",
+    "prefix_rows": 200000
+   }
+  },
+  "k300": {
+   "K": 300,
+   "arm": "F1",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1
+   ],
+   "expected_loops": 24,
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n": [
+    200,
+    2000,
+    20000
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m2-k300"
+   ],
+   "spec_fields": {}
+  },
+  "luna": {
+   "K": 100,
+   "arm": "F1",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 360,
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200,
+    2000,
+    20000
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m2-f1-grid"
+   ],
+   "spec_fields": {}
+  },
+  "online_rank1": {
+   "K": 100,
+   "arm": "F1-fresh-seed",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200,
+    2000
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": "luna",
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m3-online-confirmation"
+   ],
+   "spec_fields": {}
+  },
+  "online_rank2": {
+   "K": 100,
+   "arm": "F1-train-cv",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200,
+    2000
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": "luna",
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m3-online-confirmation"
+   ],
+   "spec_fields": {}
+  },
+  "real_greedy": {
+   "K": 100,
+   "arm": "F1",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "covertype",
+    "miniboone",
+    "higgs",
+    "jannis",
+    "adult",
+    "electricity"
+   ],
+   "n": [
+    200,
+    2000
+   ],
+   "namespace": "real",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m3-real-greedy"
+   ],
+   "spec_fields": {}
+  },
+  "real_online_rank1": {
+   "K": 100,
+   "arm": "F1-fresh-seed",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 60,
+   "instances": [
+    "covertype",
+    "miniboone",
+    "higgs",
+    "jannis",
+    "adult",
+    "electricity"
+   ],
+   "n": [
+    200
+   ],
+   "namespace": "real",
+   "not_done": [],
+   "partner": "real_greedy",
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m3-real-online"
+   ],
+   "spec_fields": {}
+  },
+  "real_online_rank2": {
+   "K": 100,
+   "arm": "F1-train-cv",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 60,
+   "instances": [
+    "covertype",
+    "miniboone",
+    "higgs",
+    "jannis",
+    "adult",
+    "electricity"
+   ],
+   "n": [
+    200
+   ],
+   "namespace": "real",
+   "not_done": [],
+   "partner": "real_greedy",
+   "proposer": {
+    "kind": "llm",
+    "label": "luna-flex",
+    "model": "gpt-6-luna"
+   },
+   "runs": [
+    "m3-real-online"
+   ],
+   "spec_fields": {}
+  },
+  "tpe": {
+   "K": 100,
+   "arm": "F1",
+   "disclosure": "D1",
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "expected_loops": 120,
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-003",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029",
+    "pool-035"
+   ],
+   "n": [
+    200
+   ],
+   "namespace": "main",
+   "not_done": [],
+   "partner": null,
+   "proposer": {
+    "kind": "c3-tpe",
+    "label": "c3t"
+   },
+   "runs": [
+    "m2-controls"
+   ],
+   "spec_fields": {}
+  }
+ },
+ "vprime_real_exclusions": []
+}

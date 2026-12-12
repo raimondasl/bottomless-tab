@@ -1,0 +1,42 @@
+pool-000 12 linear max rel diff 2.41e-16
+pool-000 14 linear max rel diff 2.76e-16
+pool-002 16 linear max rel diff 4.07e-16
+pool-002 17 linear max rel diff 3.97e-16
+pool-002 18 linear max rel diff 1.98e-16
+pool-003 11 linear max rel diff 2.45e-16
+pool-003 12 linear max rel diff 2.55e-16
+pool-003 13 linear max rel diff 2.13e-16
+pool-003 14 linear max rel diff 2.96e-16
+pool-003 15 linear max rel diff 1.26e-16
+pool-004 15 linear max rel diff 2.33e-16
+pool-006 14 linear max rel diff 3.02e-16
+pool-006 15 linear max rel diff 4.24e-16
+pool-006 16 linear max rel diff 2.04e-16
+pool-006 17 linear max rel diff 2.78e-16
+pool-006 18 linear max rel diff 2.21e-16
+pool-007 15 mlp max rel diff 0.00e+00
+pool-007 16 product max rel diff 3.04e-16
+pool-007 17 product max rel diff 1.87e-16
+pool-007 18 mlp max rel diff 0.00e+00
+pool-007 19 mlp max rel diff 0.00e+00
+pool-008 16 linear max rel diff 2.50e-16
+pool-009 16 linear max rel diff 2.98e-16
+pool-009 17 linear max rel diff 2.81e-16
+pool-009 18 linear max rel diff 2.99e-16
+pool-009 19 linear max rel diff 2.17e-16
+pool-010 16 linear max rel diff 2.32e-16
+pool-010 17 linear max rel diff 2.20e-16
+pool-010 18 linear max rel diff 2.63e-16
+pool-010 19 linear max rel diff 2.47e-16
+pool-013 8 mlp max rel diff 0.00e+00
+pool-013 9 mlp max rel diff 0.00e+00
+pool-013 10 product max rel diff 2.10e-16
+pool-029 20 mlp max rel diff 0.00e+00
+pool-029 22 mlp max rel diff 0.00e+00
+pool-029 23 linear max rel diff 1.28e-16
+pool-035 21 mlp max rel diff 0.00e+00
+pool-035 23 mlp max rel diff 0.00e+00
+pool-035 24 product max rel diff 2.72e-16
+worst 4.2396298375385067e-16
+pool-035 child 24 parents [7, 16, 19] pairs [(1, 2, -1.29864214098692)] w [-0.2805915279131496, 0.4307746120636816, -1.0627535986516603] scale 0.30048686241266787
+G range [-2.948, 2.224]  slope range [-1.1873, 0.8310]  |slope| max 1.1873  first 50k |slope| max 1.1322  frac slope>0 0.2175  sd/max 0.706

@@ -1,0 +1,3 @@
+mu=-20.0 beyond=100.0: prod P=[1. 0.] err=0.0e+00; REF RAISED OverflowError: math range error at reference_oracle.py:513
+mu=-8.0 beyond=30.0: prod P=[0. 1.] err=0.0e+00; REF RAISED OverflowError: math range error at reference_oracle.py:513
+mu=-4.0 beyond=10.0: prod P=[1.01624249e-04 9.99898376e-01] err=5.4e-20; ref keys=['log_norm', 'rel_err', 'tail_bound', 'n_modes', 'flags', 'P'] ref P=[[1.01624249e-04 9.99898376e-01]]

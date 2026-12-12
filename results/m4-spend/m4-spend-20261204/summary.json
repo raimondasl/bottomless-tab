@@ -1,0 +1,389 @@
+{
+ "format": "bottomless-m4-spend-v1",
+ "run_id": "m4-spend-20261204",
+ "role": "accounting (not an estimate: no interval and no test)",
+ "total": {
+  "rows": 2749,
+  "n_calls": 269094,
+  "usd": 434.6565674090003,
+  "cpu_core_hours": 2547.6563431363024,
+  "cpu_core_hours_whole": 2548
+ },
+ "by_milestone": [
+  {
+   "milestone": "M0",
+   "rows": 12,
+   "n_calls": 12,
+   "usd": 0.007620012000000001,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M1",
+   "rows": 1241,
+   "n_calls": 10790,
+   "usd": 49.90523768950004,
+   "cpu_core_hours": 494.15135068413997
+  },
+  {
+   "milestone": "M2",
+   "rows": 786,
+   "n_calls": 174343,
+   "usd": 122.24351839749994,
+   "cpu_core_hours": 1266.0494807668254
+  },
+  {
+   "milestone": "M3",
+   "rows": 644,
+   "n_calls": 77849,
+   "usd": 113.48393930999997,
+   "cpu_core_hours": 728.317552588942
+  },
+  {
+   "milestone": "M4",
+   "rows": 66,
+   "n_calls": 6100,
+   "usd": 149.01625199999998,
+   "cpu_core_hours": 59.137959096392215
+  }
+ ],
+ "by_experiment": [
+  {
+   "milestone": "M0",
+   "experiment": "llm-smoke",
+   "rows": 12,
+   "n_calls": 12,
+   "usd": 0.007620012000000001,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M1",
+   "experiment": "h285-trial-glm",
+   "rows": 6,
+   "n_calls": 310,
+   "usd": 13.6981116,
+   "cpu_core_hours": 2.9061055541111855
+  },
+  {
+   "milestone": "M1",
+   "experiment": "h285-trial-luna",
+   "rows": 23,
+   "n_calls": 1437,
+   "usd": 1.48675307,
+   "cpu_core_hours": 26.41160032730537
+  },
+  {
+   "milestone": "M1",
+   "experiment": "h285-trial-luna-load",
+   "rows": 24,
+   "n_calls": 2484,
+   "usd": 2.4946142825,
+   "cpu_core_hours": 50.3040044448333
+  },
+  {
+   "milestone": "M1",
+   "experiment": "h285-trial-sol",
+   "rows": 2,
+   "n_calls": 200,
+   "usd": 9.5809171,
+   "cpu_core_hours": 4.777888199916726
+  },
+  {
+   "milestone": "M1",
+   "experiment": "llm-smoke",
+   "rows": 23,
+   "n_calls": 23,
+   "usd": 0.09532230000000003,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M1",
+   "experiment": "m1-pilot",
+   "rows": 52,
+   "n_calls": 3842,
+   "usd": 4.236676545,
+   "cpu_core_hours": 311.8718323441398
+  },
+  {
+   "milestone": "M1",
+   "experiment": "m1-probe",
+   "rows": 12,
+   "n_calls": 921,
+   "usd": 0.9931180274999999,
+   "cpu_core_hours": 69.741347280556
+  },
+  {
+   "milestone": "M1",
+   "experiment": "m1-second-proposer-pilot",
+   "rows": 4,
+   "n_calls": 465,
+   "usd": 4.0453250999999995,
+   "cpu_core_hours": 27.440996739722223
+  },
+  {
+   "milestone": "M1",
+   "experiment": "m1-shakedown",
+   "rows": 2,
+   "n_calls": 15,
+   "usd": 0.010699476,
+   "cpu_core_hours": 0.6975757935555561
+  },
+  {
+   "milestone": "M1",
+   "experiment": "proposer-diagnostic",
+   "rows": 1093,
+   "n_calls": 1093,
+   "usd": 13.263700188499982,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M2",
+   "experiment": "gate-judge",
+   "rows": 8,
+   "n_calls": 12052,
+   "usd": 9.587327,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M2",
+   "experiment": "gate-occam",
+   "rows": 41,
+   "n_calls": 45631,
+   "usd": 26.326404789999998,
+   "cpu_core_hours": 172.78151972222224
+  },
+  {
+   "milestone": "M2",
+   "experiment": "gate-strategy-tag",
+   "rows": 22,
+   "n_calls": 41453,
+   "usd": 12.932168800000001,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-d2",
+   "rows": 40,
+   "n_calls": 4183,
+   "usd": 4.367291434999999,
+   "cpu_core_hours": 54.47241854624964
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-f0f3",
+   "rows": 251,
+   "n_calls": 24715,
+   "usd": 20.641825192500004,
+   "cpu_core_hours": 339.7699396985563
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-f1-grid",
+   "rows": 378,
+   "n_calls": 37320,
+   "usd": 39.175310232499996,
+   "cpu_core_hours": 552.9113900386885
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-k300",
+   "rows": 32,
+   "n_calls": 7717,
+   "usd": 8.091676847499999,
+   "cpu_core_hours": 128.56956007436108
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-pilot-d2",
+   "rows": 5,
+   "n_calls": 442,
+   "usd": 0.388449555,
+   "cpu_core_hours": 6.042627429444224
+  },
+  {
+   "milestone": "M2",
+   "experiment": "m2-pilot-f0f3",
+   "rows": 9,
+   "n_calls": 830,
+   "usd": 0.733064545,
+   "cpu_core_hours": 11.502025257304663
+  },
+  {
+   "milestone": "M3",
+   "experiment": "gate-judge",
+   "rows": 2,
+   "n_calls": 4346,
+   "usd": 3.9600015,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M3",
+   "experiment": "gate-occam",
+   "rows": 14,
+   "n_calls": 15323,
+   "usd": 10.033454070000001,
+   "cpu_core_hours": 33.967408055555545
+  },
+  {
+   "milestone": "M3",
+   "experiment": "gate-strategy-audit",
+   "rows": 28,
+   "n_calls": 1456,
+   "usd": 0.8211051725,
+   "cpu_core_hours": 5.2513988888888905
+  },
+  {
+   "milestone": "M3",
+   "experiment": "m3-online-confirmation",
+   "rows": 281,
+   "n_calls": 24868,
+   "usd": 21.25819000999999,
+   "cpu_core_hours": 396.6799139047217
+  },
+  {
+   "milestone": "M3",
+   "experiment": "m3-real-greedy",
+   "rows": 133,
+   "n_calls": 12433,
+   "usd": 13.454368344999999,
+   "cpu_core_hours": 93.55274016274865
+  },
+  {
+   "milestone": "M3",
+   "experiment": "m3-real-online",
+   "rows": 126,
+   "n_calls": 12525,
+   "usd": 11.353021712500002,
+   "cpu_core_hours": 130.39262080763953
+  },
+  {
+   "milestone": "M3",
+   "experiment": "m3-second-proposer",
+   "rows": 60,
+   "n_calls": 6898,
+   "usd": 52.603798499999996,
+   "cpu_core_hours": 68.47347076938777
+  },
+  {
+   "milestone": "M4",
+   "experiment": "llm-smoke",
+   "rows": 2,
+   "n_calls": 2,
+   "usd": 0.016842,
+   "cpu_core_hours": 0.0
+  },
+  {
+   "milestone": "M4",
+   "experiment": "m4-sonnet",
+   "rows": 64,
+   "n_calls": 6098,
+   "usd": 148.99940999999998,
+   "cpu_core_hours": 59.137959096392215
+  }
+ ],
+ "models": [
+  {
+   "provider": "anthropic",
+   "model_requested": "claude-haiku-5-5",
+   "rows": 137,
+   "returned": {
+    "claude-haiku-5-5": 137
+   },
+   "rows_without_returned": 0,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "anthropic",
+   "model_requested": "claude-sonnet-5-5",
+   "rows": 66,
+   "returned": {
+    "claude-sonnet-5-5": 66
+   },
+   "rows_without_returned": 0,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "XiaomiMiMo/MiMo-V2.6-Pro",
+   "rows": 25,
+   "returned": {
+    "XiaomiMiMo/MiMo-V2.6-Pro": 18
+   },
+   "rows_without_returned": 7,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "rows": 142,
+   "returned": {
+    "deepseek-ai/DeepSeek-V4-Flash-0731": 142
+   },
+   "rows_without_returned": 0,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "rows": 153,
+   "returned": {
+    "deepseek-ai/DeepSeek-V4.1-Flash": 152
+   },
+   "rows_without_returned": 1,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "openai/gpt-oss-120b",
+   "rows": 108,
+   "returned": {
+    "openai/gpt-oss-120b": 108
+   },
+   "rows_without_returned": 0,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "zai-org/GLM-5.3",
+   "rows": 361,
+   "returned": {
+    "zai-org/GLM-5.3": 310
+   },
+   "rows_without_returned": 51,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "deepinfra",
+   "model_requested": "zai-org/GLM-5.3-Flash",
+   "rows": 111,
+   "returned": {
+    "zai-org/GLM-5.3-Flash": 82
+   },
+   "rows_without_returned": 29,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "openai",
+   "model_requested": "gpt-6-luna",
+   "rows": 1595,
+   "returned": {
+    "gpt-6-luna": 1502
+   },
+   "rows_without_returned": 93,
+   "returned_matches_requested": true
+  },
+  {
+   "provider": "openai",
+   "model_requested": "gpt-6.1-sol",
+   "rows": 51,
+   "returned": {
+    "gpt-6.1-sol": 51
+   },
+   "rows_without_returned": 0,
+   "returned_matches_requested": true
+  }
+ ],
+ "does_not_show": [
+  "the CPU of runs with no paid call (the scripted controls, the reference fits, the offline replays and scoring), which have no row in costs.csv",
+  "what a provider finally billed: the spend is the larger of the list cost and the billed estimate per row"
+ ]
+}

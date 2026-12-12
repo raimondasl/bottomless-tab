@@ -1,0 +1,22 @@
+{
+  "unit": "spend",
+  "values": {
+    "C102.total": 434.6565674090003,
+    "C102.m3": 113.48393930999997,
+    "C102.m4": 149.01625199999998,
+    "C102.tagger": 12.932168800000001,
+    "C102.cpu_h": 2548,
+    "C89.m3_cap": 250.0,
+    "C89.mvp_cap": 500.0
+  },
+  "notes": {
+    "C102.total": "costs bytes: the working file results/costs.csv (sha256 matches the pin)",
+    "C102.m3": "costs bytes: the working file results/costs.csv (sha256 matches the pin)",
+    "C102.m4": "costs bytes: the working file results/costs.csv (sha256 matches the pin)",
+    "C102.tagger": "costs bytes: the working file results/costs.csv (sha256 matches the pin)",
+    "C102.cpu_h": "costs bytes: the working file results/costs.csv (sha256 matches the pin)",
+    "C89.m3_cap": "value as PLAN.md section 13's 'Per phase' table states it (Hard cap column, struck spans removed); every cross-check states the same figure",
+    "C89.mvp_cap": "value as PLAN.md section 13's 'Per phase' table states it (Hard cap column, struck spans removed); every cross-check states the same figure"
+  },
+  "not_computed": {}
+}

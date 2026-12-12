@@ -1,0 +1,22 @@
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset +0.00 steps: P=[1.74201885e-08 9.99999983e-01] err=1.1e-08 truth=[1.74201885e-08 9.99999983e-01] |dP|=1.1e-16 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset +0.50 steps: P=[1.74202862e-08 9.99999983e-01] err=1.1e-08 truth=[1.74202862e-08 9.99999983e-01] |dP|=1.9e-18 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset -0.50 steps: P=[1.74200907e-08 9.99999983e-01] err=1.1e-08 truth=[1.74200907e-08 9.99999983e-01] |dP|=3.1e-18 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset +0.10 steps: P=[1.74202080e-08 9.99999983e-01] err=1.2e-08 truth=[1.74202080e-08 9.99999983e-01] |dP|=1.6e-18 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset -0.10 steps: P=[1.74201689e-08 9.99999983e-01] err=1.1e-08 truth=[1.74201689e-08 9.99999983e-01] |dP|=1.7e-18 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset +0.00 steps: P=[1.74201885e-08 9.99999983e-01] err=1.1e-08 truth=[1.74201885e-08 9.99999983e-01] |dP|=1.1e-16 -> flagged
+H=1000 point_budget=2000000 cols=2000 boundary col 11994 (z=-0.783229) spike offset -0.00 steps: P=[1.74201885e-08 9.99999983e-01] err=1.1e-08 truth=[1.74201885e-08 9.99999983e-01] |dP|=1.1e-16 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset +0.00 steps: P=[1.74154975e-08 9.99999983e-01] err=1.2e-08 truth=[1.74154975e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset +0.50 steps: P=[1.74155952e-08 9.99999983e-01] err=1.1e-08 truth=[1.74155952e-08 9.99999983e-01] |dP|=2.5e-18 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset -0.50 steps: P=[1.74153998e-08 9.99999983e-01] err=1.2e-08 truth=[1.74153998e-08 9.99999983e-01] |dP|=2.1e-18 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset +0.10 steps: P=[1.74155171e-08 9.99999983e-01] err=1.2e-08 truth=[1.74155171e-08 9.99999983e-01] |dP|=3.3e-19 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset -0.10 steps: P=[1.74154780e-08 9.99999983e-01] err=1.2e-08 truth=[1.74154780e-08 9.99999983e-01] |dP|=3.3e-18 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset +0.00 steps: P=[1.74154975e-08 9.99999983e-01] err=1.2e-08 truth=[1.74154975e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+H=5000 point_budget=2000000 cols=400 boundary col 11970 (z=-0.805674) spike offset -0.00 steps: P=[1.74154975e-08 9.99999983e-01] err=1.2e-08 truth=[1.74154975e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset +0.00 steps: P=[1.74207749e-08 9.99999983e-01] err=1.1e-08 truth=[1.74207749e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset +0.50 steps: P=[1.74208727e-08 9.99999983e-01] err=1.1e-08 truth=[1.74208727e-08 9.99999983e-01] |dP|=1.9e-18 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset -0.50 steps: P=[1.74206772e-08 9.99999983e-01] err=1.1e-08 truth=[1.74206772e-08 9.99999983e-01] |dP|=3.1e-18 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset +0.10 steps: P=[1.74207945e-08 9.99999983e-01] err=1.1e-08 truth=[1.74207945e-08 9.99999983e-01] |dP|=2.9e-20 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset -0.10 steps: P=[1.74207554e-08 9.99999983e-01] err=1.1e-08 truth=[1.74207554e-08 9.99999983e-01] |dP|=4.0e-18 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset +0.00 steps: P=[1.74207749e-08 9.99999983e-01] err=1.1e-08 truth=[1.74207749e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+H=300 point_budget=600 cols=2 boundary col 11997 (z=-0.780423) spike offset -0.00 steps: P=[1.74207749e-08 9.99999983e-01] err=1.1e-08 truth=[1.74207749e-08 9.99999983e-01] |dP|=3.3e-17 -> flagged
+# exit=0 wall=281s

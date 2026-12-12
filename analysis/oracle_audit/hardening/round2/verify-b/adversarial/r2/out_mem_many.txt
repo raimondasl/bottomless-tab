@@ -1,0 +1,3 @@
+n=16 rows: CPU 0.5s, tracemalloc peak 68 MiB (4.2 MiB per row); flagged 0; max extra edges per row 6199; largest fine-stage call rows x panels 99712; row 0 |dP| vs brute 3.3e-16 (err 4.4e-09)
+n=64 rows: CPU 1.9s, tracemalloc peak 272 MiB (4.2 MiB per row); flagged 0; max extra edges per row 6199; largest fine-stage call rows x panels 398848; row 0 |dP| vs brute 5.6e-17 (err 4.4e-09)
+# exit=0 wall=6s

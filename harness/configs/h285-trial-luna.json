@@ -1,0 +1,84 @@
+{
+ "comment": "A 285H trial loop config, to run after G1 and before PREREG (results/decisions.md, 2026-10-14 (late night), items 7 and 9 and the correction to proposal 9; docs/h285-support-design.md section 11, the runbook): it checks the G1 factor 0.303 against the N100 pilot's quiet attempts (results/contention/contention-20261014/attempts.csv), on all 12 pilot draw-0 cells (pool-000, pool-003, pool-007 and pool-029, each at n = 200, 2,000 and 20,000) with 12 loops in flight, so that about 6 containers run at once, the load the factor assumes (compute_g1: about 11.6 loops in flight keep the 285H's 6 slots busy). Widened from 4 loops in flight by the researcher's decision of 2026-10-15 (relayed on issue #67): at 4 the trial kept only about 2 of the 6 slots busy. The 4-loop run (h285-trial-luna-20261015) was stopped and kept as a stopped run. Run order: luna first, then GLM-5.3, then sol (decisions 2026-10-14 (late night), item 7; issue #67), one config at a time with nothing else running on the 285H and no paid call on the N100 until the trials' costs.csv rows are merged. machine h285 (factor 0.303, 6 slots, decided at G1; the researcher's OK on Claude's correction to proposal 9, given 2026-10-14 (\"#66 merged; OK on the correction.\", relayed on issue #67)). accept_predict_headroom 0.8 (the researcher's decision of 2026-10-09). max_usd 21.721: the recorded spend `uv run python -m harness.runner budget --config <this file>` printed on the 285H on 2026-10-15 after the stopped run ($9.281), plus this config's planning reservation as its allowance ($12.44; decisions 2026-10-14 (late night), item 7: each max_usd is its planning reservation; issue #67). max_usd caps total recorded spend, not a run's own (docs/m2-arms-proposal.md section 6.4), and M1's own $50 cap (harness/budget.py) still binds. Its max_usd holds the reservation only while recorded spend stays at its setting, so it runs first. The milestone label stays the source config's. 12 gpt-6-luna loops with the pilot's settings (m1-pilot-luna-h80.json), at pilot draw 0; their records compare with the same cells' N100 loops (quiet attempts).",
+ "milestone": "M1",
+ "loops_in_flight": 12,
+ "max_usd": 21.721,
+ "namespace": "pilot",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "luna-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "h285-trial-luna",
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n_val": [
+    200,
+    2000,
+    20000
+   ],
+   "draws": [
+    0
+   ]
+  }
+ ],
+ "machine": "h285"
+}

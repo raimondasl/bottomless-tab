@@ -1,0 +1,278 @@
+{
+ "command": [
+  "python",
+  "-m",
+  "analysis.rederive.failures",
+  "--out",
+  "results/rederive/rederive-n100-20261205/failures-n100",
+  "--part",
+  "n100"
+ ],
+ "cpu_seconds": 3.8125,
+ "end_utc": "2026-12-05T23:01:22.423840+00:00",
+ "flag_list": {
+  "match": true,
+  "pin": "8b721fa5e2d3daa3dc0ee1be01022201af8a8e3925cea52aa45e0afed039e140",
+  "sha256": "8b721fa5e2d3daa3dc0ee1be01022201af8a8e3925cea52aa45e0afed039e140"
+ },
+ "git": {
+  "commit": "361b7d83d0730ffe5f1c84e8bb9f80ecd58c4e75",
+  "dirty": false
+ },
+ "inputs": [
+  {
+   "path": "results/raw/gates/m2-fresh-seed/meta.json",
+   "role": "m2-fresh-seed meta.json",
+   "sha256": "b60bfbb874aeb4bbddd5e20ab11bdbd18dfadfab9626c5a0bd6050349172210b"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/decisions.meta.json",
+   "role": "m2-fresh-seed decisions.meta.json",
+   "sha256": "4d7938b566ee8f7dda04262eaf22429550bcc38737232e2d6a93169cdf0287b2"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/results.jsonl",
+   "role": "m2-fresh-seed results.jsonl",
+   "sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/units.jsonl",
+   "role": "m2-fresh-seed units.jsonl",
+   "sha256": "60a79e1bd30fafbf1d18d5e71497dd18f4fd7f76caef42bb71de0146558f4482"
+  },
+  {
+   "path": "results/raw/gates/m2-fresh-seed/decisions.jsonl",
+   "role": "m2-fresh-seed decisions.jsonl",
+   "sha256": "5ede7c26ee5e957a9bee1575913be63ef03284ca26919549d9d7ea0b7da2b7ff"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/meta.json",
+   "role": "m2-train-cv meta.json",
+   "sha256": "05b72a3652a8c7e2bbb6c102a7fd5c40adf250c474a2299953a392c41f27b990"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/decisions.meta.json",
+   "role": "m2-train-cv decisions.meta.json",
+   "sha256": "752b4f3b2768eb8e0ab0bc4a39277b8eb53219647c06b61ef6e98fe5f5efce45"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/results.jsonl",
+   "role": "m2-train-cv results.jsonl",
+   "sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/units.jsonl",
+   "role": "m2-train-cv units.jsonl",
+   "sha256": "a085ba31d57c8e3a3efe1fc3bd71f5c06ccba02c3677b2a7cc1481cf5c6e5af0"
+  },
+  {
+   "path": "results/raw/gates/m2-train-cv/decisions.jsonl",
+   "role": "m2-train-cv decisions.jsonl",
+   "sha256": "8e2558161b0ca260dfdd240a18a8375d4b1cff720e8527fe60c9d1da71b2110d"
+  },
+  {
+   "path": "results/raw/gates/m3-real-fresh-seed/meta.json",
+   "role": "m3-real-fresh-seed meta.json",
+   "sha256": "2ffebd0cdaa99f2403a122cd22041b1aa255e834eba4b3301d8ec2ba50c3473f"
+  },
+  {
+   "path": "results/raw/gates/m3-real-fresh-seed/decisions.meta.json",
+   "role": "m3-real-fresh-seed decisions.meta.json",
+   "sha256": "0f7876c26e4c15c034b014c2450576fba420800755b1bd4399338c75c2a54be2"
+  },
+  {
+   "path": "results/raw/gates/m3-real-fresh-seed/results.jsonl",
+   "role": "m3-real-fresh-seed results.jsonl",
+   "sha256": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba"
+  },
+  {
+   "path": "results/raw/gates/m3-real-fresh-seed/units.jsonl",
+   "role": "m3-real-fresh-seed units.jsonl",
+   "sha256": "f85c9d7babc820a65a66b723e5e0bd764113c6e37b18570d4131311d5f5629d0"
+  },
+  {
+   "path": "results/raw/gates/m3-real-fresh-seed/decisions.jsonl",
+   "role": "m3-real-fresh-seed decisions.jsonl",
+   "sha256": "b8de99a0304930ce603524fc54a929d581a5468301f488831260c0d4bbb19183"
+  },
+  {
+   "path": "results/raw/gates/m3-real-train-cv/meta.json",
+   "role": "m3-real-train-cv meta.json",
+   "sha256": "7e1cd858418f0adcf7b416bfda53122fba148c0e3405d2bf5cb15b3cbb6259b0"
+  },
+  {
+   "path": "results/raw/gates/m3-real-train-cv/decisions.meta.json",
+   "role": "m3-real-train-cv decisions.meta.json",
+   "sha256": "b23a6f7520bf8d1c09e5b6ca278a4f5427b7220db3d3ba910dc8044d3194fc66"
+  },
+  {
+   "path": "results/raw/gates/m3-real-train-cv/results.jsonl",
+   "role": "m3-real-train-cv results.jsonl",
+   "sha256": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61"
+  },
+  {
+   "path": "results/raw/gates/m3-real-train-cv/units.jsonl",
+   "role": "m3-real-train-cv units.jsonl",
+   "sha256": "58f446957a3287193383afd7ac4901e35856d83babf2d08e4bf9dd45e1ede951"
+  },
+  {
+   "path": "results/raw/gates/m3-real-train-cv/decisions.jsonl",
+   "role": "m3-real-train-cv decisions.jsonl",
+   "sha256": "806c0a67f80383e0968b80134948d2da27a65a4433c949a83991187265e89983"
+  }
+ ],
+ "inputs_absent": [],
+ "outputs": {
+  "n100-part.json": "dd7866b139724155ebfd4134964b81d4f25acd6845fc458074dfa95d855b69bb",
+  "values.json": "8ed0f87974cea7faae086bdfc8fa835f38911261e048ac68afcaf8f53481241c"
+ },
+ "part": "n100",
+ "pin_checks": [
+  {
+   "expected": "b60bfbb874aeb4bbddd5e20ab11bdbd18dfadfab9626c5a0bd6050349172210b",
+   "found": "b60bfbb874aeb4bbddd5e20ab11bdbd18dfadfab9626c5a0bd6050349172210b",
+   "match": true,
+   "name": "m2-fresh-seed/meta.json"
+  },
+  {
+   "expected": "4d7938b566ee8f7dda04262eaf22429550bcc38737232e2d6a93169cdf0287b2",
+   "found": "4d7938b566ee8f7dda04262eaf22429550bcc38737232e2d6a93169cdf0287b2",
+   "match": true,
+   "name": "m2-fresh-seed/decisions.meta.json"
+  },
+  {
+   "expected": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "found": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "match": true,
+   "name": "m2-fresh-seed/results.jsonl"
+  },
+  {
+   "expected": "60a79e1bd30fafbf1d18d5e71497dd18f4fd7f76caef42bb71de0146558f4482",
+   "found": "60a79e1bd30fafbf1d18d5e71497dd18f4fd7f76caef42bb71de0146558f4482",
+   "match": true,
+   "name": "m2-fresh-seed/units.jsonl"
+  },
+  {
+   "expected": "5ede7c26ee5e957a9bee1575913be63ef03284ca26919549d9d7ea0b7da2b7ff",
+   "found": "5ede7c26ee5e957a9bee1575913be63ef03284ca26919549d9d7ea0b7da2b7ff",
+   "match": true,
+   "name": "m2-fresh-seed/decisions.jsonl"
+  },
+  {
+   "expected": "05b72a3652a8c7e2bbb6c102a7fd5c40adf250c474a2299953a392c41f27b990",
+   "found": "05b72a3652a8c7e2bbb6c102a7fd5c40adf250c474a2299953a392c41f27b990",
+   "match": true,
+   "name": "m2-train-cv/meta.json"
+  },
+  {
+   "expected": "752b4f3b2768eb8e0ab0bc4a39277b8eb53219647c06b61ef6e98fe5f5efce45",
+   "found": "752b4f3b2768eb8e0ab0bc4a39277b8eb53219647c06b61ef6e98fe5f5efce45",
+   "match": true,
+   "name": "m2-train-cv/decisions.meta.json"
+  },
+  {
+   "expected": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "found": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "match": true,
+   "name": "m2-train-cv/results.jsonl"
+  },
+  {
+   "expected": "a085ba31d57c8e3a3efe1fc3bd71f5c06ccba02c3677b2a7cc1481cf5c6e5af0",
+   "found": "a085ba31d57c8e3a3efe1fc3bd71f5c06ccba02c3677b2a7cc1481cf5c6e5af0",
+   "match": true,
+   "name": "m2-train-cv/units.jsonl"
+  },
+  {
+   "expected": "8e2558161b0ca260dfdd240a18a8375d4b1cff720e8527fe60c9d1da71b2110d",
+   "found": "8e2558161b0ca260dfdd240a18a8375d4b1cff720e8527fe60c9d1da71b2110d",
+   "match": true,
+   "name": "m2-train-cv/decisions.jsonl"
+  },
+  {
+   "expected": "2ffebd0cdaa99f2403a122cd22041b1aa255e834eba4b3301d8ec2ba50c3473f",
+   "found": "2ffebd0cdaa99f2403a122cd22041b1aa255e834eba4b3301d8ec2ba50c3473f",
+   "match": true,
+   "name": "m3-real-fresh-seed/meta.json"
+  },
+  {
+   "expected": "0f7876c26e4c15c034b014c2450576fba420800755b1bd4399338c75c2a54be2",
+   "found": "0f7876c26e4c15c034b014c2450576fba420800755b1bd4399338c75c2a54be2",
+   "match": true,
+   "name": "m3-real-fresh-seed/decisions.meta.json"
+  },
+  {
+   "expected": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba",
+   "found": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba",
+   "match": true,
+   "name": "m3-real-fresh-seed/results.jsonl"
+  },
+  {
+   "expected": "f85c9d7babc820a65a66b723e5e0bd764113c6e37b18570d4131311d5f5629d0",
+   "found": "f85c9d7babc820a65a66b723e5e0bd764113c6e37b18570d4131311d5f5629d0",
+   "match": true,
+   "name": "m3-real-fresh-seed/units.jsonl"
+  },
+  {
+   "expected": "b8de99a0304930ce603524fc54a929d581a5468301f488831260c0d4bbb19183",
+   "found": "b8de99a0304930ce603524fc54a929d581a5468301f488831260c0d4bbb19183",
+   "match": true,
+   "name": "m3-real-fresh-seed/decisions.jsonl"
+  },
+  {
+   "expected": "7e1cd858418f0adcf7b416bfda53122fba148c0e3405d2bf5cb15b3cbb6259b0",
+   "found": "7e1cd858418f0adcf7b416bfda53122fba148c0e3405d2bf5cb15b3cbb6259b0",
+   "match": true,
+   "name": "m3-real-train-cv/meta.json"
+  },
+  {
+   "expected": "b23a6f7520bf8d1c09e5b6ca278a4f5427b7220db3d3ba910dc8044d3194fc66",
+   "found": "b23a6f7520bf8d1c09e5b6ca278a4f5427b7220db3d3ba910dc8044d3194fc66",
+   "match": true,
+   "name": "m3-real-train-cv/decisions.meta.json"
+  },
+  {
+   "expected": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61",
+   "found": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61",
+   "match": true,
+   "name": "m3-real-train-cv/results.jsonl"
+  },
+  {
+   "expected": "58f446957a3287193383afd7ac4901e35856d83babf2d08e4bf9dd45e1ede951",
+   "found": "58f446957a3287193383afd7ac4901e35856d83babf2d08e4bf9dd45e1ede951",
+   "match": true,
+   "name": "m3-real-train-cv/units.jsonl"
+  },
+  {
+   "expected": "806c0a67f80383e0968b80134948d2da27a65a4433c949a83991187265e89983",
+   "found": "806c0a67f80383e0968b80134948d2da27a65a4433c949a83991187265e89983",
+   "match": true,
+   "name": "m3-real-train-cv/decisions.jsonl"
+  },
+  {
+   "expected": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "found": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "match": true,
+   "name": "m2-fresh-seed/results.jsonl (B6's copy, flag list)"
+  },
+  {
+   "expected": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "found": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "match": true,
+   "name": "m2-train-cv/results.jsonl (B6's copy, flag list)"
+  }
+ ],
+ "roots": {
+  "gates_root": "results/raw/gates",
+  "loops_root": "results/raw/loops",
+  "raw_root": "results/raw",
+  "repo_root": "~/bottomless"
+ },
+ "start_utc": "2026-12-05T23:01:17.287541+00:00",
+ "try": false,
+ "unit": "failures",
+ "versions": {
+  "numpy": "2.5.3",
+  "python": "3.12.15",
+  "scipy": "1.18.1"
+ }
+}

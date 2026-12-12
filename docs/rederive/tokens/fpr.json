@@ -1,0 +1,601 @@
+[
+ {
+  "id": "C100.imp_n200",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "improving"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: truly improving accepted edits (label true), column 'truly improving' (summary.json rows[] improving; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_false_n200",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "mean_gain_su_per_edit",
+    "false"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: mean true gain per false promotion, SU (summary.json rows[] mean_gain_su_per_edit.false; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_false_n2000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "mean_gain_su_per_edit",
+    "false"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 2,000: mean true gain per false promotion, SU (summary.json rows[] mean_gain_su_per_edit.false; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_false_n20000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "mean_gain_su_per_edit",
+    "false"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 20,000: mean true gain per false promotion, SU (summary.json rows[] mean_gain_su_per_edit.false; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_imp_n200",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "mean_gain_su_per_edit",
+    "improving"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: mean true gain per truly improving edit, SU (summary.json rows[] mean_gain_su_per_edit.improving; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_imp_n2000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "mean_gain_su_per_edit",
+    "improving"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 2,000: mean true gain per truly improving edit, SU (summary.json rows[] mean_gain_su_per_edit.improving; summary.md Readings table)"
+ },
+ {
+  "id": "C100.mean_imp_n20000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "mean_gain_su_per_edit",
+    "improving"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 20,000: mean true gain per truly improving edit, SU (summary.json rows[] mean_gain_su_per_edit.improving; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n200",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "share_improving",
+    "point"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: share of the accepted edits' summed true gain (SU) carried by the truly improving edits, point (summary.json rows[] share_improving.point; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n2000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "share_improving",
+    "point"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 2,000: share of the accepted edits' summed true gain (SU) carried by the truly improving edits, point (summary.json rows[] share_improving.point; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n20000",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "share_improving",
+    "point"
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 20,000: share of the accepted edits' summed true gain (SU) carried by the truly improving edits, point (summary.json rows[] share_improving.point; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n20000_hi",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "share_improving",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 20,000: that share's 95% interval, upper (summary.json rows[] share_improving.ci95.1; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n20000_lo",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "share_improving",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 20,000: that share's 95% interval, lower (summary.json rows[] share_improving.ci95.0; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n2000_hi",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "share_improving",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 2,000: that share's 95% interval, upper (summary.json rows[] share_improving.ci95.1; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n2000_lo",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "share_improving",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 2,000: that share's 95% interval, lower (summary.json rows[] share_improving.ci95.0; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n200_hi",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "share_improving",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: that share's 95% interval, upper (summary.json rows[] share_improving.ci95.1; summary.md Readings table)"
+ },
+ {
+  "id": "C100.share_n200_lo",
+  "file": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "share_improving",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C100 comment 94's gain split (exploratory), n = 200: that share's 95% interval, lower (summary.json rows[] share_improving.ci95.0; summary.md Readings table)"
+ },
+ {
+  "id": "C17.acc_n200",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "accepted_resolved"
+   ]
+  },
+  "note": "C17 accepted edits (resolved) at n = 200 (FS column 'accepted edits (resolved)'; rows[].accepted_resolved)"
+ },
+ {
+  "id": "C17.acc_n2000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "accepted_resolved"
+   ]
+  },
+  "note": "C17 accepted edits (resolved) at n = 2000 (FS column 'accepted edits (resolved)'; rows[].accepted_resolved)"
+ },
+ {
+  "id": "C17.acc_n20000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "accepted_resolved"
+   ]
+  },
+  "note": "C17 accepted edits (resolved) at n = 20000 (FS column 'accepted edits (resolved)'; rows[].accepted_resolved)"
+ },
+ {
+  "id": "C17.e4_n200",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "fpr",
+    "point"
+   ]
+  },
+  "note": "C17 E4 FPR at n = 200 (FS Readings table, column FPR; summary.json rows[].fpr.point)"
+ },
+ {
+  "id": "C17.e4_n2000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "fpr",
+    "point"
+   ]
+  },
+  "note": "C17 E4 FPR at n = 2000 (FS Readings table, column FPR; summary.json rows[].fpr.point)"
+ },
+ {
+  "id": "C17.e4_n20000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "fpr",
+    "point"
+   ]
+  },
+  "note": "C17 E4 FPR at n = 20000 (FS Readings table, column FPR; summary.json rows[].fpr.point)"
+ },
+ {
+  "id": "C17.e4_n20000_hi",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C17 E4 at n = 20000, 95% interval, upper (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.e4_n20000_lo",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C17 E4 at n = 20000, 95% interval, lower (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.e4_n2000_hi",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C17 E4 at n = 2000, 95% interval, upper (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.e4_n2000_lo",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C17 E4 at n = 2000, 95% interval, lower (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.e4_n200_hi",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C17 E4 at n = 200, 95% interval, upper (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.e4_n200_lo",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C17 E4 at n = 200, 95% interval, lower (FS rows[].fpr.ci95)"
+ },
+ {
+  "id": "C17.false_n200",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "false"
+   ]
+  },
+  "note": "C17 false accepted edits (ΔT ≤ δ) at n = 200 (FS column 'false'; rows[].false)"
+ },
+ {
+  "id": "C17.false_n2000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "false"
+   ]
+  },
+  "note": "C17 false accepted edits (ΔT ≤ δ) at n = 2000 (FS column 'false'; rows[].false)"
+ },
+ {
+  "id": "C17.false_n20000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "int_commas",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "false"
+   ]
+  },
+  "note": "C17 false accepted edits (ΔT ≤ δ) at n = 20000 (FS column 'false'; rows[].false)"
+ },
+ {
+  "id": "C70.scm_e4_n200",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "fpr",
+    "point"
+   ]
+  },
+  "note": "C70 draft sentence, the SCM grid's E4 at n = 200 (FS summary.json rows[].fpr.point; the same field as C17.e4_n200)"
+ },
+ {
+  "id": "C70.scm_e4_n2000",
+  "file": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "fpr",
+    "point"
+   ]
+  },
+  "note": "C70 draft sentence, the SCM grid's E4 at n = 2,000 (FS summary.json rows[].fpr.point; the same field as C17.e4_n2000)"
+ }
+]

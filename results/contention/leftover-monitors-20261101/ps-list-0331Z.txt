@@ -1,0 +1,27 @@
+# Saved by analysis/leftover_monitors.py extract from Claude Code's session transcript b28861e9-ee47-4c78-844e-193f37a57842.jsonl.
+# What: the tail and grep processes running at 03:31 UTC on 2026-11-01, with their start times.
+# Tool call: PowerShell toolu_01UkNi31euHjgG1LRNYTfYD9, sent 2026-11-01T03:31:43.588Z, result recorded 2026-11-01T03:31:46.019Z.
+# Command:
+# Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^(tail|grep|bash|sleep|python|uv)\.exe$' } | Select-Object ProcessId, ParentProcessId, Name, @{n='Created';e={$_.CreationDate.ToUniversalTime().ToString('MM-dd HH:mm:ss')}}, @{n='Cmd';e={ if ($_.CommandLine) { $_.CommandLine.Substring(0, [Math]::Min(110, $_.CommandLine.Length)) } }} | Sort-Object Created | Format-Table -AutoSize -Wrap | Out-String -Width 250
+# Output, as recorded (the user folder written as ~, line ends as LF):
+ProcessId ParentProcessId Name     Created        Cmd                                                                                                           
+--------- --------------- ----     -------        ---                                                                                                           
+     9184            8428 grep.exe 10-31 23:24:00 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "restarted|STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER
+    11124            1796 tail.exe 10-31 23:24:00 "C:\Program Files\Git\usr\bin\tail.exe" -n 4 -F ~/AppData/Local/Temp/claude/~-bottom
+    10740            5128 grep.exe 10-31 23:54:05 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+    11768           18280 tail.exe 10-31 23:54:05 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+    22924           23064 grep.exe 11-01 00:24:15 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "HOURLY|STALL|RUNNER GONE|MEMORY|FINAL|SESSION EXIT
+    21660            8500 tail.exe 11-01 00:24:15 "C:\Program Files\Git\usr\bin\tail.exe" -n 1 -F ~/AppData/Local/Temp/claude/~-bottom
+    19304            9476 grep.exe 11-01 00:24:16 "C:\Program Files\Git\usr\bin\grep.exe" -v --line-buffered ^23:23:55Z                                         
+    23952           21204 grep.exe 11-01 00:54:22 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+     4636           22708 tail.exe 11-01 00:54:22 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+    20716           16024 grep.exe 11-01 01:24:30 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+    25560           15880 tail.exe 11-01 01:24:30 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+    23352           25316 grep.exe 11-01 01:54:39 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+    23560           24992 tail.exe 11-01 01:54:39 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+     3916           12172 grep.exe 11-01 02:24:47 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+     3508           20644 tail.exe 11-01 02:24:47 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+     5032           22804 grep.exe 11-01 02:54:54 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+    19800           11020 tail.exe 11-01 02:54:54 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom
+     2328           19896 grep.exe 11-01 03:25:02 "C:\Program Files\Git\usr\bin\grep.exe" -E --line-buffered "STATUS|SESSION|FINAL|HOURLY|STALL|RUNNER GONE|MEMO
+     8048            4780 tail.exe 11-01 03:25:02 "C:\Program Files\Git\usr\bin\tail.exe" -n 0 -F ~/AppData/Local/Temp/claude/~-bottom

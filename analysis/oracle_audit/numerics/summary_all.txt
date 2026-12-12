@@ -1,0 +1,239 @@
+== pool-000  rows 510  prod exc 0  ref exc 4  brute exc 0  warnings 0  batch dev 1.1e-16  59s
+   max|prod-ref| 9.16e-16  max|prod-brute| 5.27e-16  max|ref-brute| 9.99e-16  max prod err 1.25e-15  max brute err 3.7e-17
+   A_random                         n= 150  |p-r| 3.9e-16  |p-b| 4.4e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 1.7e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.2e-16  |p-b| 1.7e-16  |r-b| 2.2e-16  prod err 1.1e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 4.4e-16
+   B_mu_extreme                     n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 0.0e+00  prod err 3.3e-16
+   B_narrowest_hull                 n=  10  |p-r| 3.5e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.9e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 1.1e-16
+   C_push_conflict                  n= 168  |p-r| 6.7e-16  |p-b| 5.3e-16  |r-b| 7.8e-16  prod err 4.4e-16
+   D_push_consistent                n=  66  |p-r| 3.3e-16  |p-b| 3.9e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 1.5e-16  prod err 1.4e-17
+   E_conflict_one_child             n=  20  |p-r| 3.9e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 9.2e-16  |p-b| 1.7e-16  |r-b| 1.0e-15  prod err 1.2e-15
+   E_split_pull                     n=   5  |p-r| 9.2e-16  |p-b| 1.7e-16  |r-b| 1.0e-15  prod err 1.2e-15
+   F_child_beyond_range             n=  16  |p-r| 3.6e-16  |p-b| 3.3e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   H_threshold_centred              n=  10  |p-r| 2.2e-16  |p-b| 3.3e-16  |r-b| 1.7e-16  prod err 1.1e-16
+   ref exc 4 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-002  rows 576  prod exc 0  ref exc 6  brute exc 0  warnings 0  batch dev 1.2e-15  111s
+   max|prod-ref| 4.75e-15  max|prod-brute| 2.33e-15  max|ref-brute| 2.46e-15  max prod err 2.28e-15  max brute err 2.6e-17
+   A_random                         n= 150  |p-r| 1.2e-15  |p-b| 1.5e-15  |r-b| 6.7e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 6.7e-16  |p-b| 7.2e-16  |r-b| 4.4e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 3.5e-16  |p-b| 4.4e-16  |r-b| 6.7e-16  prod err 1.7e-16
+   B_largest_prod_err               n=  10  |p-r| 3.5e-16  |p-b| 3.5e-16  |r-b| 1.1e-16  prod err 5.6e-16
+   B_mu_extreme                     n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 0.0e+00  prod err 1.1e-16
+   B_narrowest_hull                 n=  10  |p-r| 1.2e-15  |p-b| 1.4e-15  |r-b| 4.4e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 4.4e-16  |p-b| 4.7e-16  |r-b| 6.7e-16  prod err 2.2e-16
+   C_push_conflict                  n= 204  |p-r| 4.7e-15  |p-b| 2.3e-15  |r-b| 2.5e-15  prod err 2.3e-15
+   D_push_consistent                n=  78  |p-r| 9.2e-16  |p-b| 1.1e-15  |r-b| 2.8e-16  prod err 4.4e-16
+   E_conflict_all_children          n=  10  |p-r| 5.6e-16  |p-b| 6.7e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_conflict_one_child             n=  30  |p-r| 1.1e-15  |p-b| 7.8e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 1.3e-15  |p-b| 3.5e-16  |r-b| 1.6e-15  prod err 3.0e-16
+   E_split_pull                     n=   5  |p-r| 1.7e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 6.9e-18
+   F_child_beyond_range             n=  24  |p-r| 2.4e-15  |p-b| 1.2e-15  |r-b| 1.3e-15  prod err 6.1e-16
+   H_threshold_centred              n=  10  |p-r| 4.4e-16  |p-b| 8.9e-16  |r-b| 6.1e-16  prod err 1.7e-16
+   ref exc 6 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-003  rows 546  prod exc 0  ref exc 9  brute exc 0  warnings 0  batch dev 2.2e-16  133s
+   max|prod-ref| 3.44e-15  max|prod-brute| 2.89e-15  max|ref-brute| 2.33e-15  max prod err 2.00e-15  max brute err 3.7e-17
+   A_random                         n= 150  |p-r| 2.9e-16  |p-b| 4.4e-16  |r-b| 5.0e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 1.1e-16  |p-b| 3.3e-16  |r-b| 4.4e-16  prod err 1.1e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 6.7e-16
+   B_mu_extreme                     n=  10  |p-r| 0.0e+00  |p-b| 0.0e+00  |r-b| 0.0e+00  prod err 2.2e-16
+   B_narrowest_hull                 n=  10  |p-r| 3.3e-16  |p-b| 4.4e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   B_target_resid_extreme           n=  10  |p-r| 1.1e-16  |p-b| 1.3e-16  |r-b| 1.1e-16  prod err 1.1e-16
+   C_push_conflict                  n= 168  |p-r| 3.4e-15  |p-b| 2.9e-15  |r-b| 2.3e-15  prod err 2.0e-15
+   D_push_consistent                n=  48  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 1.9e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 3.3e-16  |p-b| 4.4e-16  |r-b| 3.9e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  50  |p-r| 7.8e-16  |p-b| 3.3e-16  |r-b| 4.4e-16  prod err 4.4e-16
+   E_one_vs_rest                    n=   5  |p-r| 1.9e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 1.5e-16  |p-b| 1.2e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   F_child_beyond_range             n=  40  |p-r| 7.8e-16  |p-b| 4.6e-16  |r-b| 6.1e-16  prod err 5.6e-16
+   H_threshold_centred              n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 2.2e-16
+   ref exc 3 (np.str_('C_push_conflict'), 'OverflowError: math range error')
+   ref exc 6 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-004  rows 512  prod exc 0  ref exc 2  brute exc 0  warnings 0  batch dev 2.2e-16  48s
+   max|prod-ref| 6.11e-16  max|prod-brute| 5.55e-16  max|ref-brute| 5.00e-16  max prod err 5.55e-16  max brute err 2.2e-17
+   A_random                         n= 150  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 4.4e-16  |p-b| 5.0e-16  |r-b| 2.2e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.2e-16  |p-b| 1.7e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   B_largest_prod_err               n=  10  |p-r| 3.8e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 5.6e-16
+   B_mu_extreme                     n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 0.0e+00  prod err 3.3e-16
+   B_narrowest_hull                 n=  10  |p-r| 3.3e-16  |p-b| 3.0e-16  |r-b| 1.1e-16  prod err 4.4e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.8e-16  |p-b| 2.8e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   C_push_conflict                  n= 180  |p-r| 6.1e-16  |p-b| 5.6e-16  |r-b| 4.4e-16  prod err 4.4e-16
+   D_push_consistent                n=  84  |p-r| 3.3e-16  |p-b| 2.5e-16  |r-b| 1.7e-16  prod err 2.2e-16
+   E_conflict_all_children          n=  10  |p-r| 3.9e-16  |p-b| 2.2e-16  |r-b| 5.0e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  10  |p-r| 3.9e-16  |p-b| 2.2e-16  |r-b| 5.0e-16  prod err 2.2e-16
+   F_child_beyond_range             n=   8  |p-r| 3.9e-16  |p-b| 2.8e-16  |r-b| 4.4e-16  prod err 3.3e-16
+   H_threshold_centred              n=  10  |p-r| 4.4e-16  |p-b| 5.6e-16  |r-b| 1.7e-16  prod err 2.2e-16
+   ref exc 2 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-006  rows 582  prod exc 0  ref exc 8  brute exc 0  warnings 0  batch dev 6.1e-16  250s
+   max|prod-ref| 2.11e-15  max|prod-brute| 1.92e-15  max|ref-brute| 3.55e-15  max prod err 1.89e-15  max brute err 3.7e-17
+   A_random                         n= 150  |p-r| 7.2e-16  |p-b| 7.2e-16  |r-b| 4.4e-16  prod err 4.4e-16
+   B_P_near_half                    n=  10  |p-r| 5.6e-16  |p-b| 6.7e-16  |r-b| 3.3e-16  prod err 2.2e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.2e-16  |p-b| 2.8e-16  |r-b| 3.3e-16  prod err 1.1e-16
+   B_largest_prod_err               n=  10  |p-r| 5.0e-16  |p-b| 5.6e-16  |r-b| 1.1e-16  prod err 6.7e-16
+   B_mu_extreme                     n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 0.0e+00  prod err 3.3e-16
+   B_narrowest_hull                 n=  10  |p-r| 2.2e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   B_target_resid_extreme           n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   C_push_conflict                  n= 192  |p-r| 2.1e-15  |p-b| 1.9e-15  |r-b| 3.6e-15  prod err 1.9e-15
+   D_push_consistent                n=  60  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 1.1e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 2.2e-16  |p-b| 4.4e-16  |r-b| 4.4e-16  prod err 1.1e-16
+   E_conflict_one_child             n=  50  |p-r| 6.7e-16  |p-b| 5.0e-16  |r-b| 4.4e-16  prod err 7.2e-16
+   E_one_vs_rest                    n=   5  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 2.7e-16  |p-b| 3.9e-16  |r-b| 4.4e-16  prod err 1.1e-16
+   F_child_beyond_range             n=  40  |p-r| 7.8e-16  |p-b| 8.9e-16  |r-b| 6.7e-16  prod err 4.2e-16
+   H_threshold_centred              n=  10  |p-r| 7.2e-16  |p-b| 4.4e-16  |r-b| 4.4e-16  prod err 1.1e-16
+   ref exc 4 (np.str_('C_push_conflict'), 'OverflowError: math range error')
+   ref exc 4 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-007  rows 576  prod exc 0  ref exc 6  brute exc 0  warnings 0  batch dev 3.3e-16  326s
+   max|prod-ref| 8.88e-16  max|prod-brute| 9.55e-15  max|ref-brute| 1.22e-15  max prod err 5.94e-15  max brute err 5.2e-17
+   A_random                         n= 150  |p-r| 5.6e-16  |p-b| 7.8e-16  |r-b| 7.8e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 2.2e-16  |p-b| 5.6e-16  |r-b| 5.6e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.2e-16  |p-b| 4.7e-16  |r-b| 3.3e-16  prod err 2.8e-16
+   B_largest_prod_err               n=  10  |p-r| 3.3e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 6.7e-16
+   B_mu_extreme                     n=  10  |p-r| 1.5e-16  |p-b| 1.5e-16  |r-b| 1.1e-16  prod err 1.0e-24
+   B_narrowest_hull                 n=  10  |p-r| 2.7e-16  |p-b| 2.7e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.2e-16  |p-b| 1.7e-16  |r-b| 2.2e-16  prod err 5.2e-18
+   C_push_conflict                  n= 204  |p-r| 8.9e-16  |p-b| 7.8e-16  |r-b| 1.2e-15  prod err 1.3e-15
+   D_push_consistent                n=  42  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 1.7e-16  |p-b| 1.7e-16  |r-b| 1.1e-16  prod err 1.1e-16
+   E_conflict_one_child             n=  50  |p-r| 4.1e-16  |p-b| 4.4e-16  |r-b| 1.2e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 1.3e-16  |p-b| 1.3e-16  |r-b| 1.2e-19  prod err 3.3e-16
+   E_split_pull                     n=   5  |p-r| 3.3e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 4.4e-16
+   F_child_beyond_range             n=  40  |p-r| 3.9e-16  |p-b| 9.5e-15  |r-b| 2.5e-16  prod err 5.9e-15
+   H_threshold_centred              n=  10  |p-r| 2.2e-16  |p-b| 2.8e-16  |r-b| 3.3e-16  prod err 1.1e-16
+   ref exc 2 (np.str_('F_child_beyond_range'), 'ValueError: zero-size array to reduction operation maximum which has n')
+   ref exc 4 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-008  rows 530  prod exc 0  ref exc 2  brute exc 0  warnings 0  batch dev 3.3e-16  51s
+   max|prod-ref| 6.11e-16  max|prod-brute| 7.22e-16  max|ref-brute| 3.33e-16  max prod err 5.55e-16  max brute err 3.0e-17
+   A_random                         n= 150  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 1.7e-16
+   B_child_resid_extreme            n=  10  |p-r| 5.0e-16  |p-b| 3.3e-16  |r-b| 2.8e-16  prod err 2.2e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 3.4e-16  |r-b| 1.1e-16  prod err 5.6e-16
+   B_mu_extreme                     n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 0.0e+00  prod err 2.2e-16
+   B_narrowest_hull                 n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 1.4e-16  prod err 3.3e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.2e-16  |p-b| 2.4e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   C_push_conflict                  n= 192  |p-r| 4.4e-16  |p-b| 7.2e-16  |r-b| 2.8e-16  prod err 4.4e-16
+   D_push_consistent                n=  90  |p-r| 6.1e-16  |p-b| 7.2e-16  |r-b| 1.2e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 2.8e-16  |p-b| 2.5e-16  |r-b| 1.7e-16  prod err 1.1e-16
+   E_conflict_one_child             n=  10  |p-r| 2.8e-16  |p-b| 2.5e-16  |r-b| 1.7e-16  prod err 1.1e-16
+   F_child_beyond_range             n=   8  |p-r| 2.2e-16  |p-b| 1.5e-16  |r-b| 2.5e-16  prod err 1.1e-16
+   H_threshold_centred              n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 1.7e-16
+   ref exc 2 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-009  rows 570  prod exc 0  ref exc 4  brute exc 0  warnings 0  batch dev 3.3e-16  201s
+   max|prod-ref| 6.66e-16  max|prod-brute| 8.88e-16  max|ref-brute| 8.88e-16  max prod err 2.78e-15  max brute err 1.1e-16
+   A_random                         n= 150  |p-r| 4.4e-16  |p-b| 8.9e-16  |r-b| 8.3e-16  prod err 4.4e-16
+   B_P_near_half                    n=  10  |p-r| 3.3e-16  |p-b| 7.8e-16  |r-b| 7.8e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 3.4e-16  |p-b| 6.7e-16  |r-b| 7.8e-16  prod err 1.4e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 2.8e-15
+   B_mu_extreme                     n=  10  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 0.0e+00  prod err 1.1e-16
+   B_narrowest_hull                 n=  10  |p-r| 2.2e-16  |p-b| 2.0e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 3.3e-16  |p-b| 5.0e-16  |r-b| 3.3e-16  prod err 5.7e-16
+   C_push_conflict                  n= 192  |p-r| 6.7e-16  |p-b| 4.4e-16  |r-b| 7.8e-16  prod err 2.4e-15
+   D_push_consistent                n=  66  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 2.2e-16  |p-b| 1.7e-16  |r-b| 1.1e-16  prod err 7.2e-16
+   E_conflict_one_child             n=  40  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 2.4e-20  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 1.2e-16  |p-b| 1.2e-16  |r-b| 1.1e-16  prod err 3.3e-16
+   F_child_beyond_range             n=  32  |p-r| 2.5e-16  |p-b| 2.4e-16  |r-b| 1.4e-16  prod err 5.8e-16
+   H_threshold_centred              n=  10  |p-r| 2.8e-16  |p-b| 8.3e-16  |r-b| 8.9e-16  prod err 1.1e-16
+   ref exc 4 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-010  rows 576  prod exc 0  ref exc 12  brute exc 0  warnings 0  batch dev 4.4e-16  174s
+   max|prod-ref| 1.83e-15  max|prod-brute| 1.11e-15  max|ref-brute| 8.88e-16  max prod err 1.83e-15  max brute err 4.4e-17
+   A_random                         n= 150  |p-r| 6.7e-16  |p-b| 6.4e-16  |r-b| 3.9e-16  prod err 4.4e-16
+   B_P_near_half                    n=  10  |p-r| 3.9e-16  |p-b| 5.6e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.2e-16  |p-b| 4.4e-16  |r-b| 2.8e-16  prod err 1.1e-16
+   B_largest_prod_err               n=  10  |p-r| 3.5e-16  |p-b| 3.6e-16  |r-b| 1.1e-16  prod err 6.7e-16
+   B_mu_extreme                     n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 5.2e-37  prod err 3.3e-16
+   B_narrowest_hull                 n=  10  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 1.1e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   C_push_conflict                  n= 192  |p-r| 1.8e-15  |p-b| 1.1e-15  |r-b| 7.2e-16  prod err 4.4e-16
+   D_push_consistent                n=  72  |p-r| 3.3e-16  |p-b| 2.5e-16  |r-b| 2.2e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 3.3e-16  |p-b| 1.1e-16  |r-b| 3.3e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  40  |p-r| 6.7e-16  |p-b| 4.4e-16  |r-b| 8.9e-16  prod err 1.8e-15
+   E_one_vs_rest                    n=   5  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 1.3e-15  |p-b| 6.7e-16  |r-b| 6.8e-16  prod err 3.3e-16
+   F_child_beyond_range             n=  32  |p-r| 6.7e-16  |p-b| 4.7e-16  |r-b| 8.9e-16  prod err 5.6e-16
+   H_threshold_centred              n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 3.3e-16  prod err 1.1e-16
+   ref exc 4 (np.str_('C_push_conflict'), 'OverflowError: math range error')
+   ref exc 8 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-013  rows 456  prod exc 0  ref exc 17  brute exc 0  warnings 0  batch dev 4.4e-16  107s
+   max|prod-ref| 5.31e-16  max|prod-brute| 6.66e-16  max|ref-brute| 7.77e-16  max prod err 6.66e-16  max brute err 5.2e-17
+   A_random                         n= 150  |p-r| 4.4e-16  |p-b| 6.1e-16  |r-b| 6.7e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 2.2e-16  |p-b| 3.9e-16  |r-b| 4.4e-16  prod err 1.7e-16
+   B_child_resid_extreme            n=  10  |p-r| 2.9e-16  |p-b| 6.1e-16  |r-b| 4.4e-16  prod err 3.3e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 4.0e-16  |r-b| 1.1e-16  prod err 6.7e-16
+   B_mu_extreme                     n=  10  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 3.6e-25
+   B_narrowest_hull                 n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 3.3e-16
+   C_push_conflict                  n= 120  |p-r| 3.9e-16  |p-b| 4.4e-16  |r-b| 3.3e-16  prod err 4.4e-16
+   D_push_consistent                n=  42  |p-r| 3.3e-16  |p-b| 6.7e-16  |r-b| 6.7e-16  prod err 3.3e-16
+   E_conflict_all_children          n=  10  |p-r| 3.3e-16  |p-b| 2.3e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  30  |p-r| 5.3e-16  |p-b| 6.7e-16  |r-b| 7.8e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 2.2e-16  |p-b| 3.9e-16  |r-b| 4.2e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 5.4e-20
+   F_child_beyond_range             n=  24  |p-r| 3.3e-16  |p-b| 2.2e-16  |r-b| 1.7e-16  prod err 4.4e-16
+   H_threshold_centred              n=  10  |p-r| 3.3e-16  |p-b| 5.6e-16  |r-b| 4.4e-16  prod err 2.2e-16
+   ref exc 11 (np.str_('C_push_conflict'), 'OverflowError: math range error')
+   ref exc 6 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-029  rows 540  prod exc 0  ref exc 6  brute exc 0  warnings 0  batch dev 1.1e-16  187s
+   max|prod-ref| 5.55e-16  max|prod-brute| 5.55e-16  max|ref-brute| 4.44e-16  max prod err 4.44e-16  max brute err 4.1e-17
+   A_random                         n= 150  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 4.4e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 2.2e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 1.1e-16
+   B_child_resid_extreme            n=  10  |p-r| 3.3e-16  |p-b| 2.2e-16  |r-b| 3.3e-16  prod err 2.2e-16
+   B_largest_prod_err               n=  10  |p-r| 3.8e-16  |p-b| 3.8e-16  |r-b| 1.1e-16  prod err 4.4e-16
+   B_mu_extreme                     n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 9.3e-34  prod err 4.4e-16
+   B_narrowest_hull                 n=  10  |p-r| 1.3e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 1.1e-16
+   B_target_resid_extreme           n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 1.1e-16
+   C_push_conflict                  n= 192  |p-r| 5.6e-16  |p-b| 5.6e-16  |r-b| 2.2e-16  prod err 4.4e-16
+   D_push_consistent                n=  54  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 2.2e-16  prod err 4.4e-16
+   E_conflict_all_children          n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  30  |p-r| 4.4e-16  |p-b| 2.8e-16  |r-b| 4.4e-16  prod err 3.3e-16
+   E_one_vs_rest                    n=   5  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 2.9e-16  prod err 1.7e-16
+   F_child_beyond_range             n=  24  |p-r| 3.3e-16  |p-b| 5.3e-16  |r-b| 3.3e-16  prod err 4.4e-16
+   H_threshold_centred              n=  10  |p-r| 3.3e-16  |p-b| 3.3e-16  |r-b| 2.2e-16  prod err 1.1e-16
+   ref exc 6 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+== pool-035  rows 594  prod exc 6  ref exc 26  brute exc 6  warnings 0  batch dev 1.2e-15  219s
+   max|prod-ref| 2.55e-15  max|prod-brute| 4.39e-15  max|ref-brute| 1.78e-15  max prod err 6.72e-15  max brute err 3.3e-17
+   A_random                         n= 150  |p-r| 5.6e-16  |p-b| 4.4e-16  |r-b| 4.4e-16  prod err 3.3e-16
+   B_P_near_half                    n=  10  |p-r| 2.2e-16  |p-b| 3.3e-16  |r-b| 3.3e-16  prod err 1.7e-16
+   B_child_resid_extreme            n=  10  |p-r| 3.3e-16  |p-b| 5.6e-16  |r-b| 4.4e-16  prod err 2.2e-16
+   B_largest_prod_err               n=  10  |p-r| 4.4e-16  |p-b| 4.4e-16  |r-b| 1.1e-16  prod err 5.6e-16
+   B_mu_extreme                     n=  10  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 5.3e-37  prod err 2.2e-16
+   B_narrowest_hull                 n=  10  |p-r| 1.7e-16  |p-b| 2.2e-16  |r-b| 2.2e-16  prod err 2.2e-16
+   B_target_resid_extreme           n=  10  |p-r| 1.7e-16  |p-b| 2.8e-16  |r-b| 4.4e-16  prod err 2.2e-16
+   C_push_conflict                  n= 192  |p-r| 1.7e-15  |p-b| 8.9e-16  |r-b| 9.4e-16  prod err 3.2e-15
+   D_push_consistent                n=  60  |p-r| 2.2e-16  |p-b| 2.2e-16  |r-b| 1.1e-16  prod err 4.4e-16
+   E_conflict_all_children          n=  10  |p-r| 3.3e-16  |p-b| 2.2e-16  |r-b| 1.4e-16  prod err 2.2e-16
+   E_conflict_one_child             n=  30  |p-r| 1.5e-15  |p-b| 6.1e-16  |r-b| 8.9e-16  prod err 4.4e-16
+   E_one_vs_rest                    n=   5  |p-r| 2.2e-16  |p-b| 2.3e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   E_split_pull                     n=   5  |p-r| 7.8e-16  |p-b| 4.4e-16  |r-b| 6.7e-16  prod err 3.3e-16
+   F_child_beyond_range             n=  24  |p-r| 1.0e-15  |p-b| 2.2e-16  |r-b| 1.0e-15  prod err 4.4e-16
+   G_sharp_at_threshold_16          n=  36  |p-r| 2.6e-15  |p-b| 4.4e-15  |r-b| 1.8e-15  prod err 6.7e-15
+   G_sharp_coparent_16              n=  12  |p-r| 1.1e-16  |p-b| 1.1e-16  |r-b| 1.1e-16  prod err 2.2e-16
+   H_threshold_centred              n=  10  |p-r| 3.1e-16  |p-b| 3.9e-16  |r-b| 3.9e-16  prod err 1.1e-16
+   prod exc 547 G_sharp_at_threshold_16 FloatingPointError: non-finite log_norm in the posterior
+   prod exc 548 G_sharp_at_threshold_16 FloatingPointError: non-finite log_norm in the posterior
+   prod exc 549 G_sharp_at_threshold_16 FloatingPointError: non-finite log_norm in the posterior
+   prod exc 591 G_sharp_at_threshold_16 FloatingPointError: non-finite log_norm in the posterior
+   prod exc 592 G_sharp_at_threshold_16 FloatingPointError: non-finite log_norm in the posterior
+   ref exc 3 (np.str_('C_push_conflict'), 'OverflowError: math range error')
+   ref exc 6 (np.str_('F_child_beyond_range'), 'OverflowError: math range error')
+   ref exc 1 (np.str_('G_sharp_coparent_16'), 'AssertionError: scalar and vector log densities disagree by 3.28e-10')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 94525727 points')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 94525842 points')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 94525956 points')
+   ref exc 9 (np.str_('G_sharp_at_threshold_16'), 'OverflowError: math range error')
+   ref exc 1 (np.str_('G_sharp_coparent_16'), 'AssertionError: scalar and vector log densities disagree by 7.93e-10')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 476042181 points')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 476042295 points')
+   ref exc 1 (np.str_('G_sharp_at_threshold_16'), 'RuntimeError: fine grid would need 476042410 points')
+   brute exc 547 G_sharp_at_threshold_16 scan needs 82182003713 points
+   brute exc 548 G_sharp_at_threshold_16 scan needs 82182098410 points
+   brute exc 549 G_sharp_at_threshold_16 scan needs 82182203954 points
+   brute exc 591 G_sharp_at_threshold_16 scan needs 416008899333 points
+   brute exc 592 G_sharp_at_threshold_16 scan needs 416009042872 points

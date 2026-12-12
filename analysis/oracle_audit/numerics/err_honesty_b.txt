@@ -1,0 +1,30 @@
+pool-003 panels=1       kinks=on  rows=546 max true|dP|=2.27e-08 max est=6.98e-04 rows true>1e-13:  383  under-reported:    0  worst true/est=0.02  rows est>1e-8: 379
+pool-003 panels=2       kinks=on  rows=546 max true|dP|=1.93e-09 max est=5.11e-04 rows true>1e-13:  327  under-reported:    0  worst true/est=0.00  rows est>1e-8: 353
+pool-003 panels=4       kinks=on  rows=546 max true|dP|=4.19e-14 max est=1.11e-06 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 213
+pool-003 panels=8       kinks=on  rows=546 max true|dP|=5.88e-15 max est=1.80e-10 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 0
+pool-003 panels=16      kinks=on  rows=546 max true|dP|=3.89e-15 max est=9.94e-15 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 0
+pool-003 panels=1       kinks=off rows=546 max true|dP|=1.02e-03 max est=5.51e-03 rows true>1e-13:  418  under-reported:   11  worst true/est=63.08  rows est>1e-8: 390
+     row 336 C_push_conflict true 5.84e-04 est 5.58e-04
+     row 147 A_random true 5.83e-04 est 2.87e-04
+     row 370 C_push_conflict true 3.88e-04 est 3.58e-04
+pool-003 panels=4       kinks=off rows=546 max true|dP|=3.84e-04 max est=1.71e-03 rows true>1e-13:  258  under-reported:   24  worst true/est=375.28  rows est>1e-8: 266
+     row 356 C_push_conflict true 3.55e-04 est 5.61e-05
+     row 185 B_P_near_half true 3.48e-04 est 3.39e-04
+     row 187 B_P_near_half true 3.39e-04 est 3.34e-04
+pool-003 panels=32      kinks=off rows=546 max true|dP|=1.23e-05 max est=5.66e-05 rows true>1e-13:  211  under-reported:   39  worst true/est=72.77  rows est>1e-8: 124
+     row 64 A_random true 8.96e-06 est 2.53e-06
+     row 370 C_push_conflict true 6.90e-06 est 3.97e-06
+     row 306 C_push_conflict true 6.03e-06 est 1.46e-06
+pool-003 panels=2048    kinks=off rows=546 max true|dP|=6.49e-09 max est=2.12e-08 rows true>1e-13:  146  under-reported:   22  worst true/est=135.28  rows est>1e-8: 4
+     row 393 D_push_consistent true 2.20e-09 est 6.86e-10
+     row 206 B_narrowest_hull true 1.30e-09 est 6.96e-10
+     row 26 A_random true 7.76e-10 est 3.24e-10
+pool-003 panels=default kinks=off rows=546 max true|dP|=6.49e-09 max est=2.12e-08 rows true>1e-13:  208  under-reported:   60  worst true/est=121108234552025345250632726103686297496105786074795286713716419440455871878910460630404223170256753052442581805959315562104676578634640591315212147248039042715647746568245729489410830653047430193355979634204814075467509103287485256696127994996127079454956120151889165744782036682875416346624.00  rows est>1e-8: 4
+     row 336 C_push_conflict true 4.61e-09 est 5.54e-11
+     row 273 C_push_conflict true 3.51e-09 est 8.44e-11
+     row 393 D_push_consistent true 2.20e-09 est 6.86e-10
+pool-004 panels=1       kinks=on  rows=512 max true|dP|=1.87e-08 max est=6.57e-04 rows true>1e-13:  358  under-reported:    0  worst true/est=0.02  rows est>1e-8: 335
+pool-004 panels=2       kinks=on  rows=512 max true|dP|=6.39e-10 max est=2.25e-04 rows true>1e-13:  286  under-reported:    0  worst true/est=0.00  rows est>1e-8: 293
+pool-004 panels=4       kinks=on  rows=512 max true|dP|=1.51e-14 max est=3.63e-07 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 134
+pool-004 panels=8       kinks=on  rows=512 max true|dP|=5.55e-16 max est=8.39e-11 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 0
+pool-004 panels=16      kinks=on  rows=512 max true|dP|=8.33e-16 max est=7.66e-15 rows true>1e-13:    0  under-reported:    0  worst true/est=0.00  rows est>1e-8: 0

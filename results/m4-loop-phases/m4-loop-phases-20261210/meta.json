@@ -1,0 +1,167 @@
+{
+ "experiment": "m4-loop-phases",
+ "run_id": "m4-loop-phases-20261210",
+ "reading": "C2",
+ "format": "bottomless-m4-loop-phases-v1",
+ "generated_by": "analysis/m4_loop_phases.py",
+ "role": "exploratory, descriptive (not pre-registered; no test; not in Holm or BH)",
+ "exploratory": true,
+ "statistic_source": "results/decisions.md, 2026-12-10 (early, later): analysis C2, the gains along the loop and by task (specs C106 and C107), recorded before first use",
+ "git": {
+  "commit": "07ebb38b895b2beeb7d4b8b217bec71de20d16e7",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_loop_phases.py": "da0b19685e5622fcf7599cd33cc116ac7d2a0ba3b9ea44eea020de4fd796cec7",
+  "analysis/inference.py": "a9924eb831ae98e7fc8db1bbeca19810f7663dcef3e80c94e5ef25144cac8d40",
+  "analysis/loop_summary.py": "7a914ec86004d6d6d9c289e3208bc738fbc260d2e4d0d1a41fc646fbc73164ac",
+  "analysis/m3_instances.py": "90f0457333d46d05aa477f43c80e15839579fa31c34f036f7731485b68a46cca"
+ },
+ "command": "uv run python -m analysis.m4_loop_phases --run-id m4-loop-phases-20261210 --loops results/loops/m2-f1-grid/loops.jsonl --k300-loops results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl --admission results/admission/admission-20261002/meta.json --pilot-summary results/loops/pilot-luna-20261010/summary.json --boot-summary results/m4-estimands/m4-estimands-boot-20261129/main/summary.json --grid-summary results/loops/m2-f1-grid/summary.json --k300-summary results/m4-estimands/m4-estimands-20261129/k300/summary.json --fpr-summary results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json --f1-controls-summary results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json --out results/m4-loop-phases/m4-loop-phases-20261210",
+ "command_form": "effective: rebuilt from the parsed arguments, with defaults filled in and paths relative to the repository root; argv holds the arguments as typed, each path value relative to the repository root",
+ "argv": [
+  "--run-id",
+  "m4-loop-phases-20261210",
+  "--loops",
+  "results/loops/m2-f1-grid/loops.jsonl",
+  "--k300-loops",
+  "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "loops",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "committed_unchanged": true,
+   "sha256_in_entry": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "matches_entry": true,
+   "lines": 360
+  },
+  {
+   "role": "k300_loops",
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+   "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+   "committed_unchanged": true,
+   "sha256_in_entry": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4",
+   "matches_entry": true,
+   "lines": 24
+  },
+  {
+   "role": "admission",
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "committed_unchanged": true,
+   "sha256_in_entry": "e3ed8557",
+   "matches_entry": true
+  },
+  {
+   "role": "pilot_summary",
+   "path": "results/loops/pilot-luna-20261010/summary.json",
+   "sha256": "45dcb7dcdeb3c2e84af215832c49f5b596cc6191ae014bbdf934477028069d5f",
+   "committed_unchanged": true,
+   "sha256_in_entry": "45dcb7dc",
+   "matches_entry": true
+  },
+  {
+   "role": "boot_summary",
+   "path": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+   "sha256": "534a5cb289a4d9603742af0d17b35f4e02a3f6da3b6c051fd365219d835fdc8a",
+   "committed_unchanged": true,
+   "sha256_in_entry": "534a5cb2",
+   "matches_entry": true
+  },
+  {
+   "role": "grid_summary",
+   "path": "results/loops/m2-f1-grid/summary.json",
+   "sha256": "6310a3bdfe82a4393e7f8f5d4a53eb230638cb4d23569972811e85ffbb31ee77",
+   "committed_unchanged": true,
+   "sha256_in_entry": "6310a3bd",
+   "matches_entry": true
+  },
+  {
+   "role": "k300_summary",
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json",
+   "sha256": "cb7594af5f3cb143f0b1a5690f6cf8685c0f3f72d0e4c515f2ed1eabb0346a16",
+   "committed_unchanged": true,
+   "sha256_in_entry": "cb7594af",
+   "matches_entry": true
+  },
+  {
+   "role": "fpr_summary",
+   "path": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+   "sha256": "25a8871b51880f34ebcfdb6d70b72dea3a4064c6c011d9a0e4844b941e04a35e",
+   "committed_unchanged": true,
+   "sha256_in_entry": "25a8871b",
+   "matches_entry": true
+  },
+  {
+   "role": "f1_controls_summary",
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+   "sha256": "26083d9512c9ea5d13ef7b3002eda1de930cc6dca7323e4e2913836251ceaeaf",
+   "committed_unchanged": true,
+   "sha256_in_entry": "26083d95",
+   "matches_entry": true
+  }
+ ],
+ "input_runs": [
+  "m2-f1-grid",
+  "m2-k300"
+ ],
+ "settings": {
+  "sets": {
+   "grid": {
+    "arm": "F1/D1/K100/luna-flex",
+    "reads": [
+     10,
+     30,
+     100
+    ],
+    "subsets": [
+     "all"
+    ]
+   },
+   "k300": {
+    "arm": "F1/D1/K300/luna-flex",
+    "reads": [
+     10,
+     30,
+     100,
+     300
+    ],
+    "subsets": [
+     "all",
+     "no_truncated_loops",
+     "no_truncated_reads"
+    ]
+   }
+  },
+  "B": 2000,
+  "seed": 20261016,
+  "seed_part": "loop-phases",
+  "task_K": 100,
+  "task_n": 200,
+  "tolerances": {
+   "SU": 1e-09,
+   "ratio": 1e-12
+  }
+ },
+ "out": "results/m4-loop-phases/m4-loop-phases-20261210",
+ "started_utc": "2026-12-10T01:38:00.516447+00:00",
+ "finished_utc": "2026-12-10T01:38:12.952696+00:00",
+ "cpu_seconds": 9.75,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "fee0c4389b9c8087bd8c294acf9bcb094af88beadf1325952cfdbfb13f0f8326",
+  "summary.md": "afd65139c5783475630fc9729cdf5415eaba8e759d754cbe50357cbdefdc8b97"
+ }
+}

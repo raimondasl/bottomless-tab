@@ -1,0 +1,379 @@
+{
+ "coincides_with_primary": true,
+ "decides": "no claim",
+ "experiment": "h1h2",
+ "input_runs": [
+  "m2-f1-grid",
+  "m2-controls"
+ ],
+ "interim": true,
+ "not_done_reading": "not computed: every loop is done (item D); a not-done reading would need new code (item 5)",
+ "note": "interim (PREREG section 3.1): H1 and H2 at G2 are estimates with their intervals, labelled interim, and decide no claim; no Holm run over fewer than 8 tests is reported, and no p-value, pass flag or Holm level is computed",
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "read_K": 100,
+ "reading": "without truncated reads (inference.reads(drop_truncated=True)); a check shows the loops loop.json marks truncated are exactly the loops whose read at K = 100 is truncated, so this is also the reading without truncated loops (PREREG section 9.4)",
+ "synthetic": false,
+ "tests": {
+  "h1_slope": {
+   "bootstrap": {
+    "B": 20000,
+    "ci90": [
+     null,
+     null
+    ],
+    "ci95": [
+     null,
+     null
+    ],
+    "computed": true,
+    "evidence": "slope",
+    "fields": {
+     "cells": 120,
+     "claim": {
+      "hi": -0.35,
+      "kind": "band",
+      "lo": -0.65,
+      "point_at_least": null,
+      "side": null
+     },
+     "identity": {
+      "sigma0_weighted": {
+       "gap": 8.881784197001252e-16,
+       "su_slope": -0.31555453737164274
+      },
+      "unweighted": {
+       "gap": 0.0004802706342996732,
+       "su_slope": -0.31507426673734396
+      }
+     },
+     "instances": 12,
+     "n_loops": 360,
+     "ns": [
+      200,
+      2000,
+      20000
+     ],
+     "per_n": [
+      {
+       "loops": 120,
+       "mean_O": 0.014847268344170104,
+       "mean_O_SU": 0.3786158757330303,
+       "n_val": 200
+      },
+      {
+       "loops": 120,
+       "mean_O": 0.0021699604023132477,
+       "mean_O_SU": 0.16972078934687612,
+       "n_val": 2000
+      },
+      {
+       "loops": 120,
+       "mean_O": 0.0003471662378599749,
+       "mean_O_SU": 0.08872587417149208,
+       "n_val": 20000
+      }
+     ],
+     "role": "primary (Holm over the 8 tests; row 2)",
+     "undefined_share": 0.22945
+    },
+    "function": "analysis.inference.h1_slope",
+    "point": -0.8155545373716436,
+    "undefined": 4589,
+    "undefined_rule": "against",
+    "undefined_share": 0.22945
+   },
+   "mixed": {
+    "ci90": [
+     -0.7069760375651211,
+     -0.456109959251517
+    ],
+    "ci95": [
+     -0.7352701500017818,
+     -0.4278158468148563
+    ],
+    "computed": true,
+    "df": 11.0,
+    "diagnostics": {
+     "a": -1.998669746572319,
+     "at_boundary": [],
+     "b": -0.581542998408319,
+     "converged": true,
+     "failure": null,
+     "held_flat": [],
+     "n_cells": 120,
+     "n_instances": 12,
+     "n_obs": 360,
+     "neg2ll": -2328.3727223851783,
+     "nodes": 40,
+     "quadrature_check": 0.0007446770352430576,
+     "quadrature_ok": true,
+     "residual": "su",
+     "sd_draw": 0.949522629272213,
+     "sd_instance": 0.43236000335290037,
+     "se_b": 0.06984470153677103,
+     "sigma": [
+      0.7282532440466677
+     ],
+     "sigma_ns": null
+    },
+    "failed": false,
+    "fields": {
+     "claim": {
+      "hi": -0.35,
+      "kind": "band",
+      "lo": -0.65,
+      "point_at_least": null,
+      "side": null
+     },
+     "df": 11.0,
+     "instances": 12,
+     "n_loops": 360,
+     "residual": "su",
+     "role": "primary (Holm over the 8 tests; row 2)"
+    },
+    "function": "analysis.mixed_model.h1_mixed",
+    "point": -0.581542998408319,
+    "se": 0.06984470153677103,
+    "status": "fitted"
+   }
+  },
+  "h2_share": {
+   "bootstrap": {
+    "B": 20000,
+    "ci90": [
+     -1.448034858461403,
+     -0.946172523094421
+    ],
+    "ci95": [
+     -1.5023902617566665,
+     -0.9017222942945984
+    ],
+    "computed": true,
+    "evidence": "contrast",
+    "fields": {
+     "claim": {
+      "hi": null,
+      "kind": "at_least",
+      "lo": 0.0,
+      "point_at_least": null,
+      "side": null
+     },
+     "instances": 12,
+     "mean_O_SU": 0.3786158757330303,
+     "mean_vgain_SU": 3.150812726165363,
+     "n_loops": 120,
+     "ratio": {
+      "B": 20000,
+      "ci90": [
+       0.07655149099675818,
+       0.16456496268497334
+      ],
+      "ci95": [
+       0.06744332735715516,
+       0.1730979445685199
+      ],
+      "point": 0.12016451266331452,
+      "undefined": 0,
+      "undefined_rule": "drop",
+      "undefined_share": 0.0
+     },
+     "role": "primary (Holm over the 8 tests; row 2)",
+     "share": 0.5
+    },
+    "function": "analysis.inference.h2_share",
+    "point": -1.1967904873496513,
+    "undefined": 0,
+    "undefined_rule": "against",
+    "undefined_share": 0.0
+   },
+   "mixed": {
+    "ci90": [
+     -1.4733583475221954,
+     -0.9202226271771117
+    ],
+    "ci95": [
+     -1.5357441605798405,
+     -0.8578368141194666
+    ],
+    "computed": true,
+    "df": 11.0,
+    "diagnostics": {
+     "at_boundary": [],
+     "beta": [
+      -1.1967904873496535
+     ],
+     "converged": true,
+     "draw_term": false,
+     "failure": null,
+     "held_flat": [],
+     "hessian_pd": true,
+     "method": "REML",
+     "n_cells": 120,
+     "n_instances": 12,
+     "n_obs": 120,
+     "names": [
+      "mean"
+     ],
+     "neg2ll": 180.12437336737528,
+     "sd_draw": null,
+     "sd_instance": 0.5143983572872959,
+     "sd_resid": 0.4470975169317489,
+     "se": [
+      0.15400088986337124
+     ]
+    },
+    "failed": false,
+    "fields": {
+     "claim": {
+      "hi": null,
+      "kind": "at_least",
+      "lo": 0.0,
+      "point_at_least": null,
+      "side": null
+     },
+     "df": 11.0,
+     "instances": 12,
+     "n_loops": 120,
+     "role": "primary (Holm over the 8 tests; row 2)",
+     "share": 0.5
+    },
+    "function": "analysis.mixed_model.h2_share",
+    "point": -1.1967904873496535,
+    "se": 0.15400088986337124,
+    "status": "fitted"
+   }
+  },
+  "tpe_contrast": {
+   "bootstrap": {
+    "B": 20000,
+    "ci90": [
+     -0.5542201257633111,
+     -0.2543270211816235
+    ],
+    "ci95": [
+     -0.5893764890552936,
+     -0.22765772187609754
+    ],
+    "computed": true,
+    "evidence": "contrast",
+    "fields": {
+     "claim": {
+      "hi": 0.5,
+      "kind": "band",
+      "lo": -0.5,
+      "point_at_least": null,
+      "side": null
+     },
+     "coef_b": 1.0,
+     "instances": 12,
+     "n_pairs": 120,
+     "only_a": 0,
+     "only_b": 0,
+     "role": "primary (Holm over the 8 tests; row 2)",
+     "value": "O_SU"
+    },
+    "function": "analysis.inference.tpe_contrast",
+    "point": -0.3976071908196111,
+    "undefined": 0,
+    "undefined_rule": "against",
+    "undefined_share": 0.0
+   },
+   "mixed": {
+    "ci90": [
+     -0.5228988710705813,
+     -0.2723155105686409
+    ],
+    "ci95": [
+     -0.5511610969739776,
+     -0.2440532846652446
+    ],
+    "computed": true,
+    "df": 11.0,
+    "diagnostics": {
+     "at_boundary": [
+      "log_ratio_instance"
+     ],
+     "beta": [
+      -0.3976071908196111
+     ],
+     "converged": true,
+     "draw_term": false,
+     "failure": null,
+     "held_flat": [],
+     "hessian_pd": true,
+     "method": "REML",
+     "n_cells": 120,
+     "n_instances": 12,
+     "n_obs": 120,
+     "names": [
+      "contrast"
+     ],
+     "neg2ll": 278.5055204752661,
+     "sd_draw": null,
+     "sd_instance": 0.0,
+     "sd_resid": 0.7642481168775909,
+     "se": [
+      0.0697659888574502
+     ]
+    },
+    "failed": false,
+    "fields": {
+     "claim": {
+      "hi": 0.5,
+      "kind": "band",
+      "lo": -0.5,
+      "point_at_least": null,
+      "side": null
+     },
+     "coef_b": 1.0,
+     "df": 11.0,
+     "instances": 12,
+     "n_pairs": 120,
+     "only_a": 0,
+     "only_b": 0,
+     "role": "primary (Holm over the 8 tests; row 2)",
+     "value": "O_SU"
+    },
+    "function": "analysis.mixed_model.tpe_contrast",
+    "point": -0.3976071908196111,
+    "se": 0.0697659888574502,
+    "status": "fitted"
+   }
+  }
+ },
+ "truncated_loops_equal_truncated_reads": true,
+ "truncation_per_cell": {
+  "luna": {
+   "200": {
+    "left_out": 0,
+    "loops": 120,
+    "truncated_loops": 0,
+    "truncated_reads": 0
+   },
+   "2000": {
+    "left_out": 0,
+    "loops": 120,
+    "truncated_loops": 0,
+    "truncated_reads": 0
+   },
+   "20000": {
+    "left_out": 0,
+    "loops": 120,
+    "truncated_loops": 0,
+    "truncated_reads": 0
+   }
+  },
+  "tpe": {
+   "200": {
+    "left_out": 0,
+    "loops": 120,
+    "truncated_loops": 0,
+    "truncated_reads": 0
+   }
+  }
+ },
+ "unpaired_cells_n200": {
+  "luna_only": 0,
+  "tpe_only": 0
+ }
+}

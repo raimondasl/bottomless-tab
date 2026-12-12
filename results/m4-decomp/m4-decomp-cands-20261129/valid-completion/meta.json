@@ -1,0 +1,241 @@
+{
+ "experiment": "m4-decomp",
+ "run_id": "m4-decomp-cands-20261129",
+ "generated_by": "analysis/m4_decomposition.py",
+ "subcommand": "boot",
+ "role": "exploratory",
+ "label": "exploratory: H5 stays exploratory, outside the Holm family (PREREG.md:108, :199); descriptive readings with cluster-bootstrap intervals, no test",
+ "git": {
+  "commit": "6f4439991f86fce23a4e684d31fdf566ee6bd5fa",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "module_sha256": "fe579c6d9bbfe08fb26bd2fae89ced589c81201e90e60b150c55905c265741ac",
+ "inputs": [
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay_loops.jsonl",
+   "sha256": "f0666adc074b71119c799790632da2d96dd0e627b2b882b120398f99b9765636"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls/replay.json",
+   "sha256": "9870ccba8a6612903fe990a289e1d633c7b7a3c5af4976b124d9cc21ed78dc9b"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay_loops.jsonl",
+   "sha256": "46fb5dbc737fce077550b8b3056b7b6619976b1b69bd0eb2f2129abb982cc8dc"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k/replay.json",
+   "sha256": "a7611fb48af29e49db72b70cad66a9f611909ec0b3242cc05fc8da38945c773d"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay_loops.jsonl",
+   "sha256": "5d99737d2b1b3301cdce3abdd54cadf3a34054c3f586edd349405e0104abd2da"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/f0f3/replay.json",
+   "sha256": "711a5e563ffaff909027f51b3247dd6f09dedc46c388b9e6041de95861a85ca6"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay_loops.jsonl",
+   "sha256": "9f2e56985eb2f2244acb43851b1f403434f75c12408404ce8e349860cbd2721a"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/k300/replay.json",
+   "sha256": "02f4c2cf614f04876ca2fc89c1caee38b87d80e36c5b3694721328308b997e44"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay_loops.jsonl",
+   "sha256": "3dd44c6848f51063f52e2631780736758d284cfc7d4146d0288547a4c5945e86"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/d2/replay.json",
+   "sha256": "36f4787500e00734f9505a4460ef156f5a5d50ab858f085cc342f330a34fcc2e"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay_loops.jsonl",
+   "sha256": "dd469e631bda2d35edcdf814590350fc1e07f08944145d0e7797b14b3e26d193"
+  },
+  {
+   "path": "results/raw/m4-decomp/m4-decomp-20261129/glm/replay.json",
+   "sha256": "3aeac2197b1bd7052b6aac35d3ccfb308095c7d49fff8c1cd90bdc3f64acda97"
+  }
+ ],
+ "replays": [
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/f1-controls",
+   "run_ids": [
+    "m2-f1-grid",
+    "m2-controls",
+    "m2-c5-mixes"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 1584,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m2-f1-grid --run-id m2-controls --run-id m2-c5-mixes --out results/raw/m4-decomp/m4-decomp-20261129/f1-controls"
+  },
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k",
+   "run_ids": [
+    "m2-controls-c3r-2k-20k"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 240,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m2-controls-c3r-2k-20k --out results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k"
+  },
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/f0f3",
+   "run_ids": [
+    "m2-f0f3",
+    "m2-f0f3-d89",
+    "m2-c5-f0f3"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 360,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m2-f0f3 --run-id m2-f0f3-d89 --run-id m2-c5-f0f3 --out results/raw/m4-decomp/m4-decomp-20261129/f0f3"
+  },
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/k300",
+   "run_ids": [
+    "m2-k300"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 24,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m2-k300 --out results/raw/m4-decomp/m4-decomp-20261129/k300"
+  },
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/d2",
+   "run_ids": [
+    "m2-d2"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 40,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m2-d2 --out results/raw/m4-decomp/m4-decomp-20261129/d2"
+  },
+  {
+   "replay": "results/raw/m4-decomp/m4-decomp-20261129/glm",
+   "run_ids": [
+    "m3-second-proposer"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false,
+   "loops": 60,
+   "git": {
+    "commit": "b056ff8ad65e4484977b1917413f43e064e113e1",
+    "dirty_tracked": false,
+    "untracked_code": false
+   },
+   "command": "uv run python -m analysis.loop_replay --run-id m3-second-proposer --out results/raw/m4-decomp/m4-decomp-20261129/glm"
+  }
+ ],
+ "raw_logs": [
+  "results/raw/m4-decomp/m4-decomp-20261129/f1-controls",
+  "results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k",
+  "results/raw/m4-decomp/m4-decomp-20261129/f0f3",
+  "results/raw/m4-decomp/m4-decomp-20261129/k300",
+  "results/raw/m4-decomp/m4-decomp-20261129/d2",
+  "results/raw/m4-decomp/m4-decomp-20261129/glm"
+ ],
+ "instances": [
+  "pool-000",
+  "pool-002",
+  "pool-003",
+  "pool-004",
+  "pool-006",
+  "pool-007",
+  "pool-008",
+  "pool-009",
+  "pool-010",
+  "pool-013",
+  "pool-029",
+  "pool-035"
+ ],
+ "n_val": [
+  200,
+  2000,
+  20000
+ ],
+ "arms": [
+  "F0/m2-f0f3/K100/luna-flex",
+  "F1/m2-c5-mixes/K100/c5-global",
+  "F1/m2-c5-mixes/K100/c5-local",
+  "F1/m2-controls/K100/c2",
+  "F1/m2-controls/K100/c3r",
+  "F1/m2-controls/K100/c3t",
+  "F1/m2-controls/K100/c5",
+  "F1/m2-d2/K100/luna-flex",
+  "F1/m2-f1-grid/K100/luna-flex",
+  "F1/m2-k300/K300/luna-flex",
+  "F1/m3-second-proposer/K100/glm-low",
+  "F3/m2-c5-f0f3/K100/c5",
+  "F3/m2-f0f3/K100/luna-flex"
+ ],
+ "candidates": "valid+completion",
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261016,
+  "parts": [
+   "m4-decomp",
+   "<arm label>",
+   "n<n> | nall",
+   "K<K>",
+   "<quantity>"
+  ],
+  "seed_strings": 925
+ },
+ "started_utc": "2026-11-29T20:07:02.566428+00:00",
+ "finished_utc": "2026-11-29T20:08:59.287501+00:00",
+ "exit_reason": "ok",
+ "command": "uv run python -m analysis.m4_decomposition boot --run-id m4-decomp-cands-20261129 --replay results/raw/m4-decomp/m4-decomp-20261129/f1-controls --replay results/raw/m4-decomp/m4-decomp-20261129/c3r-2k-20k --replay results/raw/m4-decomp/m4-decomp-20261129/f0f3 --replay results/raw/m4-decomp/m4-decomp-20261129/k300 --replay results/raw/m4-decomp/m4-decomp-20261129/d2 --replay results/raw/m4-decomp/m4-decomp-20261129/glm --B 2000 --candidates valid+completion --out results/m4-decomp/m4-decomp-cands-20261129/valid-completion",
+ "cpu_seconds": 115.453,
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ }
+}

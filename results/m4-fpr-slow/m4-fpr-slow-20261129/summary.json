@@ -1,0 +1,143 @@
+{
+ "format": "bottomless-m4-fpr-slow-v1",
+ "reading": "R23",
+ "experiment": "m4-fpr-slow",
+ "role": "descriptive (no test; not in Holm or BH)",
+ "label": "descriptive",
+ "exploratory": false,
+ "statistic": "**The FPR statistic** for \"falls only slowly with n\" (`PREREG.md:99`): E4 (`PREREG.md:701`, \"FPR = P(ΔT ≤ δ | accepted)\") at each n over that n's 120 luna F1 loops: the share of their accepted edits, up to the read at K = 100 and pooled over the loops, whose full-set ΔT ≤ δ, with δ as PREREG sets it, and with the count of such edits beside it. Its 95% interval is the percentile interval of the two-stage cluster bootstrap (instances, then loops within each drawn instance, `PREREG.md:1098`) at B = 2,000, seed 20261016 (`inference.BOOTSTRAP` and `SEED`), from the seed string `20261016/fpr-slow/n<n>` (Claude's choice). It is described, never tested.",
+ "statistic_source": "results/decisions.md:5998",
+ "selection": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100
+ },
+ "estimator": "FPR_n = Σ n_accepted_false / Σ (n_accepted − n_accepted_unresolved) over the done loops' reads at K = 100 (each read's own counts), pooled over the loops; with Σ n_accepted_false beside it",
+ "bootstrap": "two-stage cluster bootstrap per n (inference.stream_weights: instances with replacement, then loops with replacement within each drawn instance), B replicates from the seed string 20261016/fpr-slow/n<n>; the ratio on the replicates by inference._ratio; a replicate with no resolved accepted edit is undefined, dropped and counted",
+ "interval": "the equal-tailed 95% percentile interval of the defined replicates (inference.Boot.interval)",
+ "se": "the SD (ddof = 1) of the defined replicates; none with fewer than 2 defined replicates",
+ "B": 2000,
+ "seed": 20261016,
+ "seed_strings": {
+  "200": "20261016/fpr-slow/n200",
+  "2000": "20261016/fpr-slow/n2000",
+  "20000": "20261016/fpr-slow/n20000"
+ },
+ "cross_n": "none: results/decisions.md:5998 states no cross-n statistic, so no difference or ratio between the n values is computed",
+ "rows": [
+  {
+   "n_val": 200,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 4036,
+   "false": 2834,
+   "accepted_unresolved": 0,
+   "left_out": {},
+   "fpr": {
+    "point": 0.7021803766105055,
+    "ci95": [
+     0.6684427094987693,
+     0.7325606570296614
+    ],
+    "se": 0.016349912924858802,
+    "undefined": 0
+   }
+  },
+  {
+   "n_val": 2000,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 3809,
+   "false": 2649,
+   "accepted_unresolved": 0,
+   "left_out": {},
+   "fpr": {
+    "point": 0.6954581254922552,
+    "ci95": [
+     0.6638294051765431,
+     0.7253213738877717
+    ],
+    "se": 0.016053814547314634,
+    "undefined": 0
+   }
+  },
+  {
+   "n_val": 20000,
+   "loops": 120,
+   "instances": 12,
+   "accepted_resolved": 4183,
+   "false": 3030,
+   "accepted_unresolved": 0,
+   "left_out": {},
+   "fpr": {
+    "point": 0.7243605068132919,
+    "ci95": [
+     0.6970190070355633,
+     0.7483286368095545
+    ],
+    "se": 0.01343119941038653,
+    "undefined": 0
+   }
+  }
+ ],
+ "context": "PREREG.md:99: \"The false-promotion rate falls only slowly with n. REUSE's best-of-K made 75 → 71 false promotions from n = 2k to 10k.\"",
+ "readings": [
+  "Unit order (Claude's reading): within each n the loops are sorted by (instance, namespace, draw, loop id) before resampling, so the replicates do not depend on the order of the file's lines (as analysis/online_fpr.py orders its cells).",
+  "Unresolved accepted edits (Claude's reading): the denominator leaves them out (the build spec's formula). loop_summary counts n_accepted_false as label false over every accepted edit (analysis/loop_summary.py:636), so an unresolved one logged false would stay in the numerator. The harness never leaves an accepted edit unresolved: harness/loop.py:819-823 fails a would-be-accepted proposal whose completion fails, and only a proposal that is not accepted keeps the status unresolved. So on harness records the unresolved count is 0 and the two agree. A read whose false count exceeds its resolved count refuses, and the unresolved count is reported per n (accepted_unresolved).",
+  "Loops left out (Claude's reading): a line that is not done, or is done with no read at K = 100, is left out and counted by reason per n (left_out). Truncated reads are kept, since the statistic names no exclusion. The one exception is a read the truncated-K rule exclude left with no incumbent (harness/rules.py:397-398): loop_summary writes no counts for it (analysis/loop_summary.py:619-637), so it is left out and counted as excluded truncated read (or no incumbent at K = 100 if it is not marked truncated). A read that has an incumbent but no counts refuses, and a line of another setting, namespace or n refuses the whole file.",
+  "On main (Claude's reading): the cross-check is made only when the evaluator's summary.json is in this checkout, tracked by git and unchanged against HEAD. Otherwise its status says why: absent, not committed or unreadable."
+ ],
+ "does_not_show": [
+  "It is no test, and it does not judge whether the rate falls only slowly. No cross-n statistic and no threshold for \"slowly\" is defined (results/decisions.md:5998), so the per-n readings are described side by side only.",
+  "It is not comparable with REUSE's 75 → 71, which are counts of false promotions by best-of-K in another setting (n = 2k to 10k). These are rates among greedy-accepted edits on these loops.",
+  "It covers greedy acceptance under full-score feedback (F1) by one proposer (gpt-6-luna, D1, K = 100) on this design's SCM instances. It says nothing about gated arms, other proposers or feedback arms, or real data.",
+  "Its interval reflects resampling of this design's instances and loops at B = 2,000, not uncertainty about other instance families."
+ ],
+ "cross_check": {
+  "source": "results/gates/m2-eval-scm/summary.json",
+  "gate": "greedy",
+  "metric": "native_fpr",
+  "tolerance": 1e-12,
+  "status": "compared",
+  "rows": [
+   {
+    "n_val": 200,
+    "stratum": "n=200",
+    "point": 0.7021803766105055,
+    "greedy_native_fpr": 0.7021803766105055,
+    "difference": 0.0,
+    "agree": true,
+    "accepted_resolved": 4036,
+    "greedy_n_edits": 4036,
+    "same_edit_count": true
+   },
+   {
+    "n_val": 2000,
+    "stratum": "n=2000",
+    "point": 0.6954581254922552,
+    "greedy_native_fpr": 0.6954581254922552,
+    "difference": 0.0,
+    "agree": true,
+    "accepted_resolved": 3809,
+    "greedy_n_edits": 3809,
+    "same_edit_count": true
+   },
+   {
+    "n_val": 20000,
+    "stratum": "n=20000",
+    "point": 0.7243605068132919,
+    "greedy_native_fpr": 0.7243605068132919,
+    "difference": 0.0,
+    "agree": true,
+    "accepted_resolved": 4183,
+    "greedy_n_edits": 4183,
+    "same_edit_count": true
+   }
+  ]
+ }
+}

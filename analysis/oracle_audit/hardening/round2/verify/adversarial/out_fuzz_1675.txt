@@ -1,0 +1,15 @@
+seed 1699: {'cards': 25, 'rows': 500, 'silent': 0, 'flagged': 2, 'raised': 0, 'ref_fail': 22, 'no_truth': 1, 'brute_used': 22} 73s
+seed 1724: {'cards': 50, 'rows': 1000, 'silent': 0, 'flagged': 4, 'raised': 0, 'ref_fail': 22, 'no_truth': 1, 'brute_used': 22} 78s
+seed 1749: {'cards': 75, 'rows': 1500, 'silent': 0, 'flagged': 4, 'raised': 0, 'ref_fail': 23, 'no_truth': 1, 'brute_used': 24} 95s
+seed 1774: {'cards': 100, 'rows': 2000, 'silent': 0, 'flagged': 4, 'raised': 0, 'ref_fail': 27, 'no_truth': 4, 'brute_used': 28} 138s
+seed 1799: {'cards': 125, 'rows': 2500, 'silent': 0, 'flagged': 6, 'raised': 0, 'ref_fail': 29, 'no_truth': 5, 'brute_used': 30} 152s
+seed 1824: {'cards': 150, 'rows': 3000, 'silent': 0, 'flagged': 8, 'raised': 0, 'ref_fail': 33, 'no_truth': 5, 'brute_used': 34} 185s
+seed 1849: {'cards': 175, 'rows': 3500, 'silent': 0, 'flagged': 11, 'raised': 0, 'ref_fail': 34, 'no_truth': 6, 'brute_used': 35} 199s
+seed 1874: {'cards': 200, 'rows': 4000, 'silent': 0, 'flagged': 11, 'raised': 0, 'ref_fail': 40, 'no_truth': 6, 'brute_used': 42} 217s
+seed 1899: {'cards': 225, 'rows': 4500, 'silent': 0, 'flagged': 12, 'raised': 0, 'ref_fail': 43, 'no_truth': 8, 'brute_used': 45} 243s
+seed 1924: {'cards': 250, 'rows': 5000, 'silent': 0, 'flagged': 13, 'raised': 0, 'ref_fail': 44, 'no_truth': 8, 'brute_used': 46} 250s
+seed 1949: {'cards': 275, 'rows': 5500, 'silent': 0, 'flagged': 14, 'raised': 0, 'ref_fail': 44, 'no_truth': 8, 'brute_used': 46} 254s
+seed 1974: {'cards': 300, 'rows': 6000, 'silent': 0, 'flagged': 15, 'raised': 0, 'ref_fail': 45, 'no_truth': 8, 'brute_used': 47} 261s
+seed 1999: {'cards': 325, 'rows': 6500, 'silent': 0, 'flagged': 16, 'raised': 0, 'ref_fail': 45, 'no_truth': 8, 'brute_used': 48} 270s
+DONE 1675 2000 {'cards': 325, 'rows': 6500, 'silent': 0, 'flagged': 16, 'raised': 0, 'ref_fail': 45, 'no_truth': 8, 'brute_used': 48} 270s
+EXIT 0 after 277 s

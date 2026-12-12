@@ -1,0 +1,39 @@
+{
+ "run_id": "diag-20261007",
+ "factor": 10.0,
+ "sessions": [
+  {
+   "started_utc": "2026-10-10T10:00:00+00:00",
+   "git_commit": "2614af9ffffffffffffffffffffffffffffffff0",
+   "git_dirty_tracked": false,
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "redteam_run_id": "redteam-20261006b-loops",
+   "workers": 3,
+   "items": 7,
+   "todo": 7,
+   "ended_utc": "2026-10-10T12:00:00+00:00",
+   "exit_reason": "incomplete: 1 items pending (1 failed before predict in this session; a later session tries them again)",
+   "not_reached": {
+    "v8s/L-pool-029/a0007": "train/train_timeout"
+   }
+  },
+  {
+   "started_utc": "2026-10-10T12:10:00+00:00",
+   "git_commit": "2614af9ffffffffffffffffffffffffffffffff0",
+   "git_dirty_tracked": false,
+   "science_hash": {
+    "llm": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110"
+   },
+   "redteam_run_id": "redteam-20261006b-loops",
+   "workers": 3,
+   "items": 1,
+   "todo": 1,
+   "ended_utc": "2026-10-10T12:40:00+00:00",
+   "exit_reason": "completed",
+   "not_reached": {}
+  }
+ ],
+ "exit_reason": "completed"
+}

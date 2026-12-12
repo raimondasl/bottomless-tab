@@ -1,0 +1,1224 @@
+{
+ "act": {
+  "held_by_stop_and_ask": false,
+  "launch_now": false
+ },
+ "experiment": "m2-progress",
+ "gates": [],
+ "generated_utc": "2026-10-21T13:42:21.685645+00:00",
+ "inputs": {
+  "abandoned": [],
+  "earlier_readings": [],
+  "gate_runs": [],
+  "loop_runs": [],
+  "replacements": [],
+  "replacements_not_started": [],
+  "set_aside": {
+   "droppable_items_held": {},
+   "gate_runs_removed_with_them": [],
+   "runs": []
+  }
+ },
+ "left_to_researcher": [
+  "a projection still above 1 after every item the rule may drop (Claude stops and asks rather than extending anything, \u00a79.7), or an incomplete projection",
+  "the N100's multiple: no item in the drop order is N100 work, so it never drives a drop",
+  "spend against the approved pieces, M2's $320 cap and the MVP's $500 (by dollars no descoping step applies, \u00a79.7; the $500 line here is M2's part only, not the K6 check)",
+  "abandoned loops and replacements (\u00a79.1), which this script takes only as --abandoned and --replacement, each named in a decisions entry",
+  "the K = 300 block's inspection after its first 4 loops (\u00a75.8), which can only stop and ask"
+ ],
+ "progress": [
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "f1-grid",
+   "cached_input_tokens": 0,
+   "description": "F1 greedy, luna: 12 instances x 3 n x 10 draws",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 360,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 360,
+   "reasoning_tokens": 0,
+   "role": "confirmatory",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "f0f3-draws-0-7",
+   "cached_input_tokens": 0,
+   "description": "F0 and F3 at n = 200, main draws 0-7",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 192,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 192,
+   "reasoning_tokens": 0,
+   "role": "confirmatory",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "f0f3-draws-8-9",
+   "cached_input_tokens": 0,
+   "description": "F0 and F3 at n = 200, main draws 8-9 (PLAN \u00a713 step 3)",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 48,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 48,
+   "reasoning_tokens": 0,
+   "role": "run-last",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "d2",
+   "cached_input_tokens": 0,
+   "description": "D2 family disclosed: 4 instances x n = 2,000 x 10 draws (PLAN \u00a713 step 2)",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 40,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 40,
+   "reasoning_tokens": 0,
+   "role": "run-last",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "k300",
+   "cached_input_tokens": 0,
+   "description": "K = 300 subset: 4 instances x 3 n x main draws 0-1, up to 450 attempts (PLAN \u00a713 step 1)",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 24,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 24,
+   "reasoning_tokens": 0,
+   "role": "run-last",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c2",
+   "cached_input_tokens": 0,
+   "description": "C2 seed-swap, matched to the 360 F1 cells",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 360,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 360,
+   "reasoning_tokens": 0,
+   "role": "control",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c3-tpe",
+   "cached_input_tokens": 0,
+   "description": "C3-TPE, matched to the 360 F1 cells",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 360,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 360,
+   "reasoning_tokens": 0,
+   "role": "control",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c3-random-n200",
+   "cached_input_tokens": 0,
+   "description": "C3-random at n = 200",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 120,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 120,
+   "reasoning_tokens": 0,
+   "role": "control",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c3-random-n2k-20k",
+   "cached_input_tokens": 0,
+   "description": "C3-random at n = 2,000 and 20,000 (cut first to n = 200 if room is needed)",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 240,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 240,
+   "reasoning_tokens": 0,
+   "role": "conditional",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c5",
+   "cached_input_tokens": 0,
+   "description": "C5 (mix 0.6/0.3/0.1), matched to the 360 F1 cells",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 360,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 360,
+   "reasoning_tokens": 0,
+   "role": "control",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c5-mixes",
+   "cached_input_tokens": 0,
+   "description": "C5's two sensitivity mixes: 12 instances x n = 200 x draw 0",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 24,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 24,
+   "reasoning_tokens": 0,
+   "role": "control",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  },
+  {
+   "abandoned": 0,
+   "attempts": 0,
+   "block": "c5-f0f3",
+   "cached_input_tokens": 0,
+   "description": "C5 under F0 and F3 at n = 200, exploratory, only if compute allows (Claude's count: the F0/F3 cells, compute_items' high basis)",
+   "done": 0,
+   "exit_reasons": {},
+   "failed": 0,
+   "failure_kinds": {},
+   "in_progress": 0,
+   "input_tokens": 0,
+   "llm_cost_usd": 0,
+   "not_started": 240,
+   "output_tokens": 0,
+   "paused": 0,
+   "planned": 240,
+   "reasoning_tokens": 0,
+   "role": "conditional",
+   "slot_hours": 0,
+   "state": "not started",
+   "truncated": 0,
+   "valid": 0
+  }
+ ],
+ "projection": {
+  "before": {
+   "capacity_slot_hours": 1566.7671921099334,
+   "incomplete": [
+    "no M2 attempt yet at llm/F1/200 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F1/2000 for 168 loops left (f1-grid, d2, k300)",
+    "no M2 attempt yet at llm/F1/20000 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F0/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at llm/F3/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at c2/F1/200 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/200 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/2000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/2000 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/20000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/20000 for 120 checks left (c2)",
+    "no M2 attempt yet at c3-tpe/F1/200 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/200 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/2000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/2000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/20000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/20000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-random/F1/200 for 120 loops left (c3-random-n200)",
+    "no complete M2 sandbox check yet at c3-random/F1/200 for 120 checks left (c3-random-n200)",
+    "no M2 attempt yet at c3-random/F1/2000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/2000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c3-random/F1/20000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/20000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c5/F1/200 for 144 loops left (c5, c5-mixes)",
+    "no complete M2 sandbox check yet at c5/F1/200 for 144 checks left (c5, c5-mixes)",
+    "no M2 attempt yet at c5/F1/2000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/2000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F1/20000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/20000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F0/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F0/200 for 120 checks left (c5-f0f3)",
+    "no M2 attempt yet at c5/F3/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F3/200 for 120 checks left (c5-f0f3)"
+   ],
+   "multiple": null,
+   "need_slot_hours": null
+  },
+  "n100": {
+   "capacity_slot_hours": 783.3835960549667,
+   "incomplete": [],
+   "multiple": null,
+   "need_slot_hours": null,
+   "read": false,
+   "runs": []
+  },
+  "parts": {
+   "c2": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c2",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c2",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 2000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c2",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 20000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c3-random-n200": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-random",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c3-random-n2k-20k": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-random",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 2000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-random",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 20000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c3-tpe": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-tpe",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-tpe",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 2000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c3-tpe",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 20000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c5": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c5",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c5",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 2000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c5",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 20000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c5-f0f3": [
+    {
+     "arm": "F0",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c5",
+      "F0",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F3",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 120,
+     "key": [
+      "c5",
+      "F3",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "c5-mixes": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": null,
+     "checks_left": 24,
+     "key": [
+      "c5",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 24,
+     "missing": [
+      "attempts",
+      "checks"
+     ],
+     "n": 200,
+     "not_started": 24,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "d2": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 40,
+     "missing": [
+      "attempts"
+     ],
+     "n": 2000,
+     "not_started": 40,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "f0f3-draws-0-7": [
+    {
+     "arm": "F0",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F0",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 96,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 96,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F3",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F3",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 96,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 96,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "f0f3-draws-8-9": [
+    {
+     "arm": "F0",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F0",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 24,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 24,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F3",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F3",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 24,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 24,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "f1-grid": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts"
+     ],
+     "n": 2000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 120,
+     "missing": [
+      "attempts"
+     ],
+     "n": 20000,
+     "not_started": 120,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ],
+   "k300": [
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      200
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 8,
+     "missing": [
+      "attempts"
+     ],
+     "n": 200,
+     "not_started": 8,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      2000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 8,
+     "missing": [
+      "attempts"
+     ],
+     "n": 2000,
+     "not_started": 8,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    },
+    {
+     "arm": "F1",
+     "attempt_slot_hours": null,
+     "attempts_left": null,
+     "check_rate_from": null,
+     "check_slot_hours": 0.0,
+     "checks_left": 0,
+     "key": [
+      "llm",
+      "F1",
+      20000
+     ],
+     "llm_cost_usd": null,
+     "loops_left": 8,
+     "missing": [
+      "attempts"
+     ],
+     "n": 20000,
+     "not_started": 8,
+     "rate_from": null,
+     "running_or_paused": 0,
+     "slot_hours": null,
+     "slot_seconds_per_attempt": null,
+     "slot_seconds_per_check": null,
+     "valid_share": null
+    }
+   ]
+  },
+  "sensitivity": {
+   "with_extrapolated_gate_units": {
+    "h285": null,
+    "n100": null
+   }
+  }
+ },
+ "reading": "baseline",
+ "realised_utilisation": {
+  "share": null,
+  "since_utc": null
+ },
+ "rule": {
+  "block": null,
+  "deciding": false,
+  "dropped_before": [],
+  "dropped_by_this_reading": [],
+  "exceeded": null,
+  "launch": null,
+  "projection_after": {
+   "capacity_slot_hours": 1566.7671921099334,
+   "incomplete": [
+    "no M2 attempt yet at llm/F1/200 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F1/2000 for 168 loops left (f1-grid, d2, k300)",
+    "no M2 attempt yet at llm/F1/20000 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F0/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at llm/F3/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at c2/F1/200 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/200 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/2000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/2000 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/20000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/20000 for 120 checks left (c2)",
+    "no M2 attempt yet at c3-tpe/F1/200 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/200 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/2000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/2000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/20000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/20000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-random/F1/200 for 120 loops left (c3-random-n200)",
+    "no complete M2 sandbox check yet at c3-random/F1/200 for 120 checks left (c3-random-n200)",
+    "no M2 attempt yet at c3-random/F1/2000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/2000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c3-random/F1/20000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/20000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c5/F1/200 for 144 loops left (c5, c5-mixes)",
+    "no complete M2 sandbox check yet at c5/F1/200 for 144 checks left (c5, c5-mixes)",
+    "no M2 attempt yet at c5/F1/2000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/2000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F1/20000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/20000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F0/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F0/200 for 120 checks left (c5-f0f3)",
+    "no M2 attempt yet at c5/F3/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F3/200 for 120 checks left (c5-f0f3)"
+   ],
+   "multiple": null,
+   "need_slot_hours": null
+  },
+  "projection_before": {
+   "capacity_slot_hours": 1566.7671921099334,
+   "incomplete": [
+    "no M2 attempt yet at llm/F1/200 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F1/2000 for 168 loops left (f1-grid, d2, k300)",
+    "no M2 attempt yet at llm/F1/20000 for 128 loops left (f1-grid, k300)",
+    "no M2 attempt yet at llm/F0/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at llm/F3/200 for 120 loops left (f0f3-draws-0-7, f0f3-draws-8-9)",
+    "no M2 attempt yet at c2/F1/200 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/200 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/2000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/2000 for 120 checks left (c2)",
+    "no M2 attempt yet at c2/F1/20000 for 120 loops left (c2)",
+    "no complete M2 sandbox check yet at c2/F1/20000 for 120 checks left (c2)",
+    "no M2 attempt yet at c3-tpe/F1/200 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/200 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/2000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/2000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-tpe/F1/20000 for 120 loops left (c3-tpe)",
+    "no complete M2 sandbox check yet at c3-tpe/F1/20000 for 120 checks left (c3-tpe)",
+    "no M2 attempt yet at c3-random/F1/200 for 120 loops left (c3-random-n200)",
+    "no complete M2 sandbox check yet at c3-random/F1/200 for 120 checks left (c3-random-n200)",
+    "no M2 attempt yet at c3-random/F1/2000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/2000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c3-random/F1/20000 for 120 loops left (c3-random-n2k-20k)",
+    "no complete M2 sandbox check yet at c3-random/F1/20000 for 120 checks left (c3-random-n2k-20k)",
+    "no M2 attempt yet at c5/F1/200 for 144 loops left (c5, c5-mixes)",
+    "no complete M2 sandbox check yet at c5/F1/200 for 144 checks left (c5, c5-mixes)",
+    "no M2 attempt yet at c5/F1/2000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/2000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F1/20000 for 120 loops left (c5)",
+    "no complete M2 sandbox check yet at c5/F1/20000 for 120 checks left (c5)",
+    "no M2 attempt yet at c5/F0/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F0/200 for 120 checks left (c5-f0f3)",
+    "no M2 attempt yet at c5/F3/200 for 120 loops left (c5-f0f3)",
+    "no complete M2 sandbox check yet at c5/F3/200 for 120 checks left (c5-f0f3)"
+   ],
+   "multiple": null,
+   "need_slot_hours": null
+  },
+  "reading": "baseline",
+  "steps": [],
+  "stop_and_ask": []
+ },
+ "run_id": "m2-progress-20261021-baseline",
+ "spend": {
+  "approved_usd": 150.0,
+  "m2_cap_usd": 320.0,
+  "mvp_cap_usd": 500.0,
+  "notes": [],
+  "projected_remaining_m2_llm_usd": null,
+  "recorded_m2_usd": 0,
+  "recorded_usd": 37.886352078,
+  "stop_and_ask": []
+ },
+ "states": {
+  "c2": "not started",
+  "c3-random-n200": "not started",
+  "c3-random-n2k-20k": "not started",
+  "c3-tpe": "not started",
+  "c5": "not started",
+  "c5-f0f3": "not started",
+  "c5-mixes": "not started",
+  "d2": "not started",
+  "f0f3-draws-0-7": "not started",
+  "f0f3-draws-8-9": "not started",
+  "f1-grid": "not started",
+  "k300": "not started"
+ },
+ "stop_and_ask": [],
+ "window": {
+  "end_utc": "2026-11-02T00:00:00+00:00",
+  "hours_left": 274.29397620972225,
+  "slots": {
+   "h285": 6,
+   "n100": 3
+  },
+  "start_utc": "2026-10-19T00:00:00+00:00",
+  "utilisation": 0.952
+ }
+}

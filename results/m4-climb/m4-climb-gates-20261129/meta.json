@@ -1,0 +1,156 @@
+{
+ "experiment": "m4-climb",
+ "run_id": "m4-climb-gates-20261129",
+ "subcommand": "gates",
+ "generated_by": "analysis/m4_climb.py",
+ "role": "exploratory",
+ "label": "exploratory (PREREG.md:764, :1159)",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "git_commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "module_sha256": "6ab1398bcf24fa308a96efa5a79a8b5d227135e936e70832ea4160de0afe4eaf",
+ "inputs": [
+  {
+   "path": "results/admission/admission-20261002/meta.json",
+   "sha256": "e3ed8557dae0f8b9fa68431d903d1104c6c41028a3396e3f960cac5c2b071d0b",
+   "what": "admission record"
+  },
+  {
+   "path": "results/prereg-freeze/prereg-freeze-record-20261018/settings.json",
+   "sha256": "f38a0b632cf53c5f45cc843470bba8f2e24a86a43a4d69daeffb6b044f1dffa6",
+   "what": "frozen settings"
+  },
+  {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-fresh-seed/results.jsonl",
+   "sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "what": "B6 copy (results.jsonl)"
+  },
+  {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-judge/results.jsonl",
+   "sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+   "what": "B6 copy (results.jsonl)"
+  },
+  {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-occam/results.jsonl",
+   "sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+   "what": "B6 copy (results.jsonl)"
+  },
+  {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-train-cv/results.jsonl",
+   "sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "what": "B6 copy (results.jsonl)"
+  }
+ ],
+ "strata": {
+  "two_step": [
+   "pool-000",
+   "pool-002",
+   "pool-004",
+   "pool-006",
+   "pool-008",
+   "pool-009",
+   "pool-010"
+  ],
+  "one_step": [
+   "pool-003",
+   "pool-007",
+   "pool-013",
+   "pool-029",
+   "pool-035"
+  ]
+ },
+ "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "raw_root": "results/raw/loops",
+ "raw_logs": [
+  "results/raw/loops/m2-f1-grid"
+ ],
+ "table_edit_set_sha256": "489bf928ae4b25ac16e5f46cb79ec2d7c7cf6cc92fa0d06d67f42a413653a8bf",
+ "table_flags": {
+  "external_rows_unmatched": 0
+ },
+ "frozen_settings": {
+  "settings_file": {
+   "path": "results/prereg-freeze/prereg-freeze-record-20261018/settings.json",
+   "sha256": "f38a0b632cf53c5f45cc843470bba8f2e24a86a43a4d69daeffb6b044f1dffa6",
+   "what": "frozen settings"
+  },
+  "chain_entry": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+  "chain_position_of_prereg_version": 1,
+  "frozen_bootstrap": 2000,
+  "bootstrap": 2000
+ },
+ "evaluator_settings": {
+  "reference_gate": "effect_size_k1",
+  "extra_rates": [],
+  "match_within": "stratum",
+  "ties": "fractional",
+  "edit_flag": "accepted",
+  "gain_field": "dT_ll",
+  "done_only": true,
+  "bootstrap": 2000,
+  "ci": 0.95,
+  "seed": 20261016,
+  "chunk": 100,
+  "pooled_from": [
+   2000
+  ],
+  "arms": [
+   "F1"
+  ],
+  "proposer_kinds": [
+   "llm"
+  ],
+  "disclosures": [
+   "D1"
+  ],
+  "Ks": [
+   100
+  ],
+  "proposer_models": [
+   "gpt-6-luna"
+  ],
+  "seed_namespace": "scm",
+  "primary_bootstrap": 20000,
+  "pairs": [
+   [
+    "occam_B32",
+    "fresh_seed"
+   ]
+  ]
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed_string": "20261016/bootstrap/scm/joint"
+ },
+ "started_utc": "2026-11-29T06:59:05.863565+00:00",
+ "finished_utc": "2026-11-29T07:01:19.097771+00:00",
+ "exit_reason": "done",
+ "command": "uv run python -m analysis.m4_climb gates --run-id m4-climb-gates-20261129 --admission results/admission/admission-20261002/meta.json --input-run m2-f1-grid --prereg-version df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d --copies results/raw/gates-eval/m2-eval-scm/inputs --bootstrap 2000 --raw-root results/raw/loops --out results/m4-climb/m4-climb-gates-20261129",
+ "cpu_seconds": 128.594,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "VECLIB_MAXIMUM_THREADS": "1",
+  "NUMEXPR_NUM_THREADS": "1"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378"
+}

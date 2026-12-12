@@ -1,0 +1,32 @@
+# Saved by analysis/leftover_monitors.py extract from Claude Code's session transcript b28861e9-ee47-4c78-844e-193f37a57842.jsonl.
+# What: the memory of a probe pipe (timeout tail | grep) and of the other probes at 04:24 UTC.
+# Tool call: PowerShell toolu_01GjBxUr6zQ61S3kv2qiRJyC, sent 2026-11-01T04:24:15.831Z, result recorded 2026-11-01T04:24:21.736Z.
+# Command:
+# Start-Sleep -Seconds 3; (Get-Date).ToUniversalTime().ToString('HH:mm:ss') + 'Z'; Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -match 'probe-(loop|stop-single|stop-pipe|bgloop)' } | Select-Object ProcessId, ParentProcessId, Name, @{n='Created';e={$_.CreationDate.ToUniversalTime().ToString('HH:mm:ss')}}, @{n='Tag';e={ [regex]::Match($_.CommandLine,'probe-[a-z-]+').Value }}, @{n='WS_MB';e={[math]::Round($_.WorkingSetSize/1MB,1)}}, @{n='Priv_MB';e={[math]::Round($_.PrivatePageCount/1MB,1)}} | Format-Table -AutoSize | Out-String -Width 200; Get-CimInstance Win32_Process | Where-Object { $_.Name -match '^(tail|grep|timeout)\.exe$' } | Select-Object ProcessId, Name, @{n='WS_MB';e={[math]::Round($_.WorkingSetSize/1MB,1)}}, @{n='Priv_MB';e={[math]::Round($_.PrivatePageCount/1MB,1)}} | Format-Table -AutoSize | Out-String -Width 200
+# Output, as recorded (the user folder written as ~, line ends as LF):
+04:24:20Z
+
+ProcessId ParentProcessId Name        Created  Tag                    WS_MB Priv_MB
+--------- --------------- ----        -------  ---                    ----- -------
+     2220           20836 bash.exe    04:24:10 probe-stop-single        6.4     1.5
+    25584           20836 bash.exe    04:24:10 probe-stop-pipe          6.4     1.5
+    18164            2220 bash.exe    04:24:10 probe-stop-single       10.2     6.1
+     9204           25584 bash.exe    04:24:10 probe-stop-pipe         10.1     6.1
+    24524           18164 bash.exe    04:24:10 probe-stop-single          8     5.8
+    10452           24524 uv.exe      04:24:10 probe-stop-single       19.9    41.9
+    22120           20284 timeout.exe 04:24:10 probe-stop-pipe          5.9     5.4
+    25088           20836 bash.exe    04:24:10 probe-bgloop-marker      6.4     1.5
+    14972            6816 grep.exe    04:24:10 probe-stop-pipe-marker   5.5     4.8
+    13876           25088 bash.exe    04:24:10 probe-bgloop-marker     10.2     6.3
+     1772           22892 tail.exe    04:24:10 probe-stop-pipe          5.5     5.3
+    22424           10452 python.exe  04:24:10 probe-stop-single        4.2     0.8
+    22904           22424 python.exe  04:24:10 probe-stop-single       10.1     5.5
+
+
+
+
+ProcessId Name        WS_MB Priv_MB
+--------- ----        ----- -------
+    22120 timeout.exe   5.9     5.4
+    14972 grep.exe      5.5     4.8
+     1772 tail.exe      5.5     5.3

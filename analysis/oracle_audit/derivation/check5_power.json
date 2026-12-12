@@ -1,0 +1,200 @@
+{
+ "pool004_oracle_vs_closed_form": {
+  "max_abs_mean": 1.7763568394002505e-15,
+  "max_abs_var": 1.1102230246251565e-16
+ },
+ "pool004_closed_form_N": 4000000,
+ "pool004_r_mean_z": 0.001039732893532289,
+ "pool004_r_var": 1.0008531808294738,
+ "pool004_r_var_z": 1.20657990019862,
+ "pool004_r_ks_p": 0.5170908540137883,
+ "pool004_pit_mean_z": -0.5663887804125223,
+ "pool004_seconds": 67.2,
+ "residuals": {
+  "pool-000": {
+   "worst_mean_z": 1.2659021113541002,
+   "worst_sd_z": 1.861675724745193,
+   "min_ks_p": 0.15563215368917804,
+   "worst_mean_node": 14,
+   "worst_sd_node": [
+    7,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    0,
+    "gaussian"
+   ],
+   "seconds": 10.7
+  },
+  "pool-002": {
+   "worst_mean_z": -1.7156263091304076,
+   "worst_sd_z": -1.9476718751615605,
+   "min_ks_p": 0.018094085270792884,
+   "worst_mean_node": 16,
+   "worst_sd_node": [
+    10,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    15,
+    "gaussian"
+   ],
+   "seconds": 15.4
+  },
+  "pool-003": {
+   "worst_mean_z": 1.7413946763273755,
+   "worst_sd_z": 2.2865721664454592,
+   "min_ks_p": 0.030368156747076824,
+   "worst_mean_node": 10,
+   "worst_sd_node": [
+    13,
+    "student_t"
+   ],
+   "min_ks_node": [
+    9,
+    "laplace"
+   ],
+   "seconds": 11.7
+  },
+  "pool-004": {
+   "worst_mean_z": -1.9433640474059724,
+   "worst_sd_z": 1.8720362414894118,
+   "min_ks_p": 0.020458509942702333,
+   "worst_mean_node": 11,
+   "worst_sd_node": [
+    13,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    0,
+    "gaussian"
+   ],
+   "seconds": 13.2
+  },
+  "pool-006": {
+   "worst_mean_z": -1.6235849827520983,
+   "worst_sd_z": 2.1186680418850687,
+   "min_ks_p": 0.1449568471204009,
+   "worst_mean_node": 7,
+   "worst_sd_node": [
+    0,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    13,
+    "gaussian"
+   ],
+   "seconds": 17.8
+  },
+  "pool-007": {
+   "worst_mean_z": -4.238598733917644,
+   "worst_sd_z": -1.709274362710351,
+   "min_ks_p": 0.002938392472638871,
+   "worst_mean_node": 16,
+   "worst_sd_node": [
+    18,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    16,
+    "laplace"
+   ],
+   "seconds": 25.7
+  },
+  "pool-008": {
+   "worst_mean_z": -2.2413045705194823,
+   "worst_sd_z": 1.6867865498014654,
+   "min_ks_p": 0.011432850994551704,
+   "worst_mean_node": 6,
+   "worst_sd_node": [
+    4,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    10,
+    "gaussian"
+   ],
+   "seconds": 14.8
+  },
+  "pool-009": {
+   "worst_mean_z": 2.7377702005738955,
+   "worst_sd_z": 1.4982456090326457,
+   "min_ks_p": 0.005692101464572823,
+   "worst_mean_node": 10,
+   "worst_sd_node": [
+    4,
+    "student_t"
+   ],
+   "min_ks_node": [
+    10,
+    "laplace"
+   ],
+   "seconds": 16.1
+  },
+  "pool-010": {
+   "worst_mean_z": 2.3498645612132116,
+   "worst_sd_z": -2.425479292796914,
+   "min_ks_p": 0.03471133734676668,
+   "worst_mean_node": 12,
+   "worst_sd_node": [
+    18,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    12,
+    "gaussian"
+   ],
+   "seconds": 14.7
+  },
+  "pool-013": {
+   "worst_mean_z": -1.475173373641192,
+   "worst_sd_z": 1.5843672770980686,
+   "min_ks_p": 0.12414440074089905,
+   "worst_mean_node": 13,
+   "worst_sd_node": [
+    11,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    0,
+    "student_t"
+   ],
+   "seconds": 10.5
+  },
+  "pool-029": {
+   "worst_mean_z": 1.9403726013560645,
+   "worst_sd_z": 2.520667886264172,
+   "min_ks_p": 0.09654339757389241,
+   "worst_mean_node": 22,
+   "worst_sd_node": [
+    13,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    22,
+    "gaussian"
+   ],
+   "seconds": 15.7
+  },
+  "pool-035": {
+   "worst_mean_z": 2.3289987814607507,
+   "worst_sd_z": -1.8990858173523566,
+   "min_ks_p": 0.049256094306667775,
+   "worst_mean_node": 10,
+   "worst_sd_node": [
+    13,
+    "gaussian"
+   ],
+   "min_ks_node": [
+    12,
+    "laplace"
+   ],
+   "seconds": 15.6
+  }
+ },
+ "residual_tests_total": 241,
+ "mean_z_abs_gt_4": 1,
+ "var_z_abs_gt_4": 0,
+ "mean_z_rms": 1.0380555511170202,
+ "var_z_rms": 0.9800831620951375
+}

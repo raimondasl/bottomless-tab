@@ -1,0 +1,2159 @@
+{
+ "format": "bottomless-m4-failures-v1",
+ "kind": "part",
+ "run_id": "m4-failures-h285-20261129",
+ "reading": "R28",
+ "script": "analysis/m4_failures.py",
+ "machine": "h285",
+ "role": "descriptive (PREREG.md:1061: each replay gate's and Occam's failure and time-out shares, by n and by (source machine, replay machine), reported beside the gates' readings, Claude's choice, section 11; PREREG.md:180, :968, :978, :1208); not exploratory, except the Occam B = 16 and B = 64 rows (exploratory gates, PREREG \u00a77.2) and Occam's pooled rows that include them (labelled 'includes exploratory B = ...')",
+ "exploratory": false,
+ "exploratory_parts": [
+  "the Occam B = 16 and B = 64 rows (exploratory gates, PREREG \u00a77.2)",
+  "Occam's pooled rows (by_pair, failed, time-outs, their shares and the edit counts) where pooled_label says they include exploratory B = 16 or 64"
+ ],
+ "blinding": "The researcher's decision of 2026-10-23 limited analysis/replay_ops.py to run totals, with no per-n or per-batch counts, because those follow the accepted edits (analysis/replay_ops.py:8-15, :41-45). Claude's reading: that blinding reason lapsed once G3's results were read (G3 decided 2026-11-28), so this reading writes counts by n; stated for the run-id entry, and the researcher may object.",
+ "statistics": {
+  "unit_per_n": "A unit counts in each (namespace, n) of the decided edits that list it, once per (namespace, n): a unit shared across n (a parent's or a starter's replay used by loops at several n) counts once in each n that uses it (Claude's choice, stated in the M4 build spec), and once in the run totals. A unit listed by no decided edit is counted only in totals.units_unlisted and totals.units_unlisted_failed, not in any by_pair row.",
+  "by_pair": "By (source_machine, machine) as each unit records them (gates/common.py UnitLimits.record): units, failed units (status 'failed'), failed_share = failed / units, failed units by kind (train_timeout, predict_timeout, cv_timeout, other), timeouts = failed units whose failure_kind is in analysis/timeout_sensitivity.py TIMEOUT_KINDS (train_timeout, predict_timeout, cv_timeout), and timeout_share = timeouts / units. The judge's units and Occam's describe units run no sandbox and record no machine, so their pair is (null, null).",
+  "edits_with_failure": "Decided edits with at least one failed unit (edits_with_failure) or at least one time-out unit (edits_with_timeout): by side (child, parent, any) for fresh-seed replay and training CV; for Occam each decision (one edit at one B) counts as an edit, in 'edits' too, and only 'any' is counted, as for the judge. Per n, and within each by_pair row on that pair's units only: the row's edits are the decided edits listing a unit of the pair, and its edits_with_failure and edits_with_timeout test only the pair's units, by side. An edit whose units span pairs (edits_in_more_than_one_pair: e.g. a child and a shared starter recorded under different source machines, or an Occam describe unit beside its reproductions) counts in each pair it lists a unit of, so the rows' edit counts can sum to more than the n's.",
+  "cv_reject": "Training CV: decided edits whose decision's why is gates/replay.py's 'a CV failed (on_failure reject)' (cv_reject), split by the side whose CV unit failed (cv_reject_child, cv_reject_parent; an edit whose child and parent CVs both failed counts in both). cv_reject_parent is PREREG.md:968's count of edits rejected because their parent's CV failed.",
+  "occam": "Occam: describe and reproduce units by B, with failed units by failure stage/kind, the reply failures (failure_stage 'reply', gates/occam.py:356) and the headroom block (failure_kind 'predict_headroom', gates/occam.py:272), and the reproductions' failed and time-out shares; decisions and decisions with a failed unit by B. Occam's by_pair rows, failed and time-out counts, shares and edit counts pool every B (pooled_B); the per-B counts split them. B = 16 and 64 are exploratory gates (PREREG \u00a77.2): where the pool includes one, pooled_label is 'includes exploratory B = ...' and summary.md labels the rows.",
+  "unparsable": "The judge: decided edits whose unit's parse is 'unparsable' (gates/judge.py:181), and unparsable_share = unparsable / decided edits at n (PREREG.md:978).",
+  "loop_sample": "The loop sample at decide time, from decisions.meta.json: sampled, done, not_done (started but not done: abandoned or pending; PREREG.md:1208) and not_started, the lists as their lengths. The judge runs on every accepted edit of the grid and records no loop sample (null)."
+ },
+ "not_shown": [
+  "Nothing about any gate's performance: no score, label, acceptance or evaluator output is read.",
+  "The counts follow the accepted edits (an edit's units exist only if it was accepted), so they are not design facts.",
+  "A failure share says how often a unit failed on that machine pair, not why: it does not separate the machines' known train mismatch from load (PREREG.md:1059).",
+  "A unit's source machine is its own record of the source spec's machine; the judge's and Occam's describe units record none.",
+  "The units of an edit the decide left pending (decide_pending) are not in the per-n counts; they are in units_unlisted."
+ ],
+ "gate_runs": [
+  "m2-judge",
+  "m2-occam",
+  "m3-real-judge",
+  "m3-real-occam"
+ ],
+ "runs": {
+  "m2-judge": {
+   "gate": "judge",
+   "namespace": "main",
+   "machine": null,
+   "session_machines": [
+    "h285"
+   ],
+   "results_sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+   "units_sha256": "8ef5c37a7e692a7bbcb17d18ade3bb791d274c718f022ce9007aedf636dd047c",
+   "decisions_sha256": "5e2f3977e50c5767d3436509826b83f2052767b19f04a63da54f77560410389c",
+   "decide_pending": 0,
+   "loop_sample": null,
+   "by_n": {
+    "200": {
+     "namespace": "main",
+     "n": 200,
+     "edits": 4036,
+     "units": 4036,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 4036,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 4036,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": 0,
+     "unparsable_share": 0.0,
+     "parse_unrecognised": 0,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "main",
+     "n": 2000,
+     "edits": 3809,
+     "units": 3809,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 3809,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 3809,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": 0,
+     "unparsable_share": 0.0,
+     "parse_unrecognised": 0,
+     "occam": null
+    },
+    "20000": {
+     "namespace": "main",
+     "n": 20000,
+     "edits": 4183,
+     "units": 4183,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 4183,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 4183,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": 0,
+     "unparsable_share": 0.0,
+     "parse_unrecognised": 0,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 12028,
+    "units": 12028,
+    "by_pair": [
+     {
+      "source_machine": null,
+      "machine": null,
+      "units": 12028,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 12028,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      }
+     }
+    ],
+    "failed": 0,
+    "failed_share": 0.0,
+    "timeouts": 0,
+    "timeout_share": 0.0,
+    "edits_with_failure": {
+     "child": null,
+     "parent": null,
+     "any": 0
+    },
+    "edits_with_timeout": {
+     "child": null,
+     "parent": null,
+     "any": 0
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": 0,
+    "unparsable_share": 0.0,
+    "parse_unrecognised": 0,
+    "occam": null,
+    "units_recorded": 12028,
+    "units_listed": 12028,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 0,
+    "unit_counts_over_n": 12028,
+    "failure_kinds": {}
+   },
+   "problems": []
+  },
+  "m2-occam": {
+   "gate": "occam",
+   "namespace": "main",
+   "machine": "h285",
+   "session_machines": [
+    "h285"
+   ],
+   "results_sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+   "units_sha256": "7f132be0df68bdd19519d35c4105ff974268fab83edc8983b2cbf065333bb8cc",
+   "decisions_sha256": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 180,
+    "done": 180,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "main",
+     "n": 200,
+     "edits": 4098,
+     "units": 14499,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 2205,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2205,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      },
+      {
+       "source_machine": "h285",
+       "machine": "h285",
+       "units": 12294,
+       "failed": 310,
+       "failed_share": 0.025215552301935902,
+       "timeouts": 12,
+       "timeout_share": 0.0009760858955588092,
+       "failed_by_kind": {
+        "train_timeout": 7,
+        "predict_timeout": 5,
+        "cv_timeout": 0,
+        "other": 298
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 4098,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 275
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 8
+       }
+      }
+     ],
+     "failed": 310,
+     "failed_share": 0.02138078488171598,
+     "timeouts": 12,
+     "timeout_share": 0.0008276432857438444,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 275
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 8
+     },
+     "edits_in_more_than_one_pair": 2205,
+     "pooled_B": [
+      0,
+      16,
+      32,
+      64
+     ],
+     "pooled_label": "includes exploratory B = 16, 64",
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": {
+      "0": {
+       "B": 0,
+       "exploratory": false,
+       "decisions": 1893,
+       "decisions_with_failure": 217,
+       "describe": {
+        "units": 0,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": null
+       },
+       "reproduce": {
+        "units": 5679,
+        "failed": 228,
+        "timeouts": 2,
+        "reply_failures": 19,
+        "headroom_blocks": 4,
+        "failed_by_kind": {
+         "train_timeout": 1,
+         "predict_timeout": 1,
+         "cv_timeout": 0,
+         "other": 226
+        },
+        "kinds": {
+         "predict/predict_error": 3,
+         "predict/predict_headroom": 4,
+         "predict/predict_timeout": 1,
+         "reply/missing_fit": 7,
+         "reply/syntax_error": 12,
+         "train/train_error": 200,
+         "train/train_timeout": 1
+        },
+        "failed_share": 0.040147913365029056,
+        "timeout_share": 0.00035217467864060575
+       },
+       "other_kind_units": 0
+      },
+      "16": {
+       "B": 16,
+       "exploratory": true,
+       "decisions": 156,
+       "decisions_with_failure": 5,
+       "describe": {
+        "units": 156,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 468,
+        "failed": 10,
+        "timeouts": 3,
+        "reply_failures": 0,
+        "headroom_blocks": 2,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 3,
+         "cv_timeout": 0,
+         "other": 7
+        },
+        "kinds": {
+         "predict/predict_headroom": 2,
+         "predict/predict_timeout": 3,
+         "train/train_error": 5
+        },
+        "failed_share": 0.021367521367521368,
+        "timeout_share": 0.00641025641025641
+       },
+       "other_kind_units": 0
+      },
+      "32": {
+       "B": 32,
+       "exploratory": false,
+       "decisions": 1893,
+       "decisions_with_failure": 47,
+       "describe": {
+        "units": 1893,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 5679,
+        "failed": 61,
+        "timeouts": 7,
+        "reply_failures": 1,
+        "headroom_blocks": 4,
+        "failed_by_kind": {
+         "train_timeout": 6,
+         "predict_timeout": 1,
+         "cv_timeout": 0,
+         "other": 54
+        },
+        "kinds": {
+         "predict/invalid_proba": 6,
+         "predict/predict_error": 3,
+         "predict/predict_headroom": 4,
+         "predict/predict_timeout": 1,
+         "reply/syntax_error": 1,
+         "train/train_error": 40,
+         "train/train_timeout": 6
+        },
+        "failed_share": 0.010741327698538475,
+        "timeout_share": 0.0012326113752421201
+       },
+       "other_kind_units": 0
+      },
+      "64": {
+       "B": 64,
+       "exploratory": true,
+       "decisions": 156,
+       "decisions_with_failure": 6,
+       "describe": {
+        "units": 156,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 468,
+        "failed": 11,
+        "timeouts": 0,
+        "reply_failures": 0,
+        "headroom_blocks": 6,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 11
+        },
+        "kinds": {
+         "predict/predict_headroom": 6,
+         "train/train_error": 5
+        },
+        "failed_share": 0.023504273504273504,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      }
+     }
+    },
+    "2000": {
+     "namespace": "main",
+     "n": 2000,
+     "edits": 4094,
+     "units": 14475,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 2193,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2193,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      },
+      {
+       "source_machine": "h285",
+       "machine": "h285",
+       "units": 12282,
+       "failed": 465,
+       "failed_share": 0.03786028334147533,
+       "timeouts": 2,
+       "timeout_share": 0.00016283992835043154,
+       "failed_by_kind": {
+        "train_timeout": 1,
+        "predict_timeout": 1,
+        "cv_timeout": 0,
+        "other": 463
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 4094,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 385
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 2
+       }
+      }
+     ],
+     "failed": 465,
+     "failed_share": 0.03212435233160622,
+     "timeouts": 2,
+     "timeout_share": 0.0001381692573402418,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 385
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 2
+     },
+     "edits_in_more_than_one_pair": 2193,
+     "pooled_B": [
+      0,
+      16,
+      32,
+      64
+     ],
+     "pooled_label": "includes exploratory B = 16, 64",
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": {
+      "0": {
+       "B": 0,
+       "exploratory": false,
+       "decisions": 1901,
+       "decisions_with_failure": 296,
+       "describe": {
+        "units": 0,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": null
+       },
+       "reproduce": {
+        "units": 5703,
+        "failed": 327,
+        "timeouts": 1,
+        "reply_failures": 30,
+        "headroom_blocks": 2,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 1,
+         "cv_timeout": 0,
+         "other": 326
+        },
+        "kinds": {
+         "predict/invalid_proba": 3,
+         "predict/predict_error": 11,
+         "predict/predict_headroom": 2,
+         "predict/predict_timeout": 1,
+         "reply/missing_fit": 9,
+         "reply/syntax_error": 20,
+         "reply/truncated": 1,
+         "train/train_error": 280
+        },
+        "failed_share": 0.05733824302998422,
+        "timeout_share": 0.0001753463089601964
+       },
+       "other_kind_units": 0
+      },
+      "16": {
+       "B": 16,
+       "exploratory": true,
+       "decisions": 146,
+       "decisions_with_failure": 14,
+       "describe": {
+        "units": 146,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 438,
+        "failed": 26,
+        "timeouts": 0,
+        "reply_failures": 0,
+        "headroom_blocks": 14,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 26
+        },
+        "kinds": {
+         "predict/invalid_proba": 1,
+         "predict/predict_headroom": 14,
+         "train/train_error": 11
+        },
+        "failed_share": 0.0593607305936073,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      },
+      "32": {
+       "B": 32,
+       "exploratory": false,
+       "decisions": 1901,
+       "decisions_with_failure": 63,
+       "describe": {
+        "units": 1901,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 5703,
+        "failed": 89,
+        "timeouts": 1,
+        "reply_failures": 6,
+        "headroom_blocks": 9,
+        "failed_by_kind": {
+         "train_timeout": 1,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 88
+        },
+        "kinds": {
+         "predict/invalid_proba": 6,
+         "predict/predict_error": 3,
+         "predict/predict_headroom": 9,
+         "reply/syntax_error": 6,
+         "train/train_error": 64,
+         "train/train_timeout": 1
+        },
+        "failed_share": 0.015605821497457479,
+        "timeout_share": 0.0001753463089601964
+       },
+       "other_kind_units": 0
+      },
+      "64": {
+       "B": 64,
+       "exploratory": true,
+       "decisions": 146,
+       "decisions_with_failure": 12,
+       "describe": {
+        "units": 146,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 438,
+        "failed": 23,
+        "timeouts": 0,
+        "reply_failures": 0,
+        "headroom_blocks": 13,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 23
+        },
+        "kinds": {
+         "predict/invalid_proba": 2,
+         "predict/predict_headroom": 13,
+         "train/train_error": 8
+        },
+        "failed_share": 0.05251141552511415,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      }
+     }
+    },
+    "20000": {
+     "namespace": "main",
+     "n": 20000,
+     "edits": 4664,
+     "units": 16484,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 2492,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2492,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      },
+      {
+       "source_machine": "h285",
+       "machine": "h285",
+       "units": 13992,
+       "failed": 407,
+       "failed_share": 0.02908805031446541,
+       "timeouts": 24,
+       "timeout_share": 0.0017152658662092624,
+       "failed_by_kind": {
+        "train_timeout": 1,
+        "predict_timeout": 23,
+        "cv_timeout": 0,
+        "other": 383
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 4664,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 332
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 13
+       }
+      }
+     ],
+     "failed": 407,
+     "failed_share": 0.02469060907546712,
+     "timeouts": 24,
+     "timeout_share": 0.001455957291919437,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 332
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 13
+     },
+     "edits_in_more_than_one_pair": 2492,
+     "pooled_B": [
+      0,
+      16,
+      32,
+      64
+     ],
+     "pooled_label": "includes exploratory B = 16, 64",
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": {
+      "0": {
+       "B": 0,
+       "exploratory": false,
+       "decisions": 2172,
+       "decisions_with_failure": 245,
+       "describe": {
+        "units": 0,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": null
+       },
+       "reproduce": {
+        "units": 6516,
+        "failed": 263,
+        "timeouts": 4,
+        "reply_failures": 21,
+        "headroom_blocks": 7,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 4,
+         "cv_timeout": 0,
+         "other": 259
+        },
+        "kinds": {
+         "predict/invalid_proba": 1,
+         "predict/predict_error": 4,
+         "predict/predict_headroom": 7,
+         "predict/predict_timeout": 4,
+         "reply/missing_fit": 6,
+         "reply/syntax_error": 15,
+         "train/train_error": 226
+        },
+        "failed_share": 0.0403621853898097,
+        "timeout_share": 0.0006138735420503376
+       },
+       "other_kind_units": 0
+      },
+      "16": {
+       "B": 16,
+       "exploratory": true,
+       "decisions": 160,
+       "decisions_with_failure": 17,
+       "describe": {
+        "units": 160,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 480,
+        "failed": 36,
+        "timeouts": 10,
+        "reply_failures": 1,
+        "headroom_blocks": 19,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 10,
+         "cv_timeout": 0,
+         "other": 26
+        },
+        "kinds": {
+         "predict/invalid_proba": 1,
+         "predict/predict_headroom": 19,
+         "predict/predict_timeout": 10,
+         "reply/no_code": 1,
+         "train/train_error": 5
+        },
+        "failed_share": 0.075,
+        "timeout_share": 0.020833333333333332
+       },
+       "other_kind_units": 0
+      },
+      "32": {
+       "B": 32,
+       "exploratory": false,
+       "decisions": 2172,
+       "decisions_with_failure": 59,
+       "describe": {
+        "units": 2172,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 6516,
+        "failed": 84,
+        "timeouts": 7,
+        "reply_failures": 2,
+        "headroom_blocks": 20,
+        "failed_by_kind": {
+         "train_timeout": 1,
+         "predict_timeout": 6,
+         "cv_timeout": 0,
+         "other": 77
+        },
+        "kinds": {
+         "predict/invalid_proba": 3,
+         "predict/predict_error": 2,
+         "predict/predict_headroom": 20,
+         "predict/predict_timeout": 6,
+         "reply/no_code": 1,
+         "reply/syntax_error": 1,
+         "train/train_error": 50,
+         "train/train_timeout": 1
+        },
+        "failed_share": 0.01289134438305709,
+        "timeout_share": 0.001074278698588091
+       },
+       "other_kind_units": 0
+      },
+      "64": {
+       "B": 64,
+       "exploratory": true,
+       "decisions": 160,
+       "decisions_with_failure": 11,
+       "describe": {
+        "units": 160,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 480,
+        "failed": 24,
+        "timeouts": 3,
+        "reply_failures": 1,
+        "headroom_blocks": 17,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 3,
+         "cv_timeout": 0,
+         "other": 21
+        },
+        "kinds": {
+         "predict/predict_headroom": 17,
+         "predict/predict_timeout": 3,
+         "reply/syntax_error": 1,
+         "train/train_error": 3
+        },
+        "failed_share": 0.05,
+        "timeout_share": 0.00625
+       },
+       "other_kind_units": 0
+      }
+     }
+    }
+   },
+   "totals": {
+    "edits": 12856,
+    "units": 45458,
+    "by_pair": [
+     {
+      "source_machine": null,
+      "machine": null,
+      "units": 6890,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 6890,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      }
+     },
+     {
+      "source_machine": "h285",
+      "machine": "h285",
+      "units": 38568,
+      "failed": 1182,
+      "failed_share": 0.030647168637212195,
+      "timeouts": 38,
+      "timeout_share": 0.0009852727649865174,
+      "failed_by_kind": {
+       "train_timeout": 9,
+       "predict_timeout": 29,
+       "cv_timeout": 0,
+       "other": 1144
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 12856,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 992
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 23
+      }
+     }
+    ],
+    "failed": 1182,
+    "failed_share": 0.02600202384618769,
+    "timeouts": 38,
+    "timeout_share": 0.000835936468828369,
+    "edits_with_failure": {
+     "child": null,
+     "parent": null,
+     "any": 992
+    },
+    "edits_with_timeout": {
+     "child": null,
+     "parent": null,
+     "any": 23
+    },
+    "edits_in_more_than_one_pair": 6890,
+    "pooled_B": [
+     0,
+     16,
+     32,
+     64
+    ],
+    "pooled_label": "includes exploratory B = 16, 64",
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": {
+     "0": {
+      "B": 0,
+      "exploratory": false,
+      "decisions": 5966,
+      "decisions_with_failure": 758,
+      "describe": {
+       "units": 0,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": null
+      },
+      "reproduce": {
+       "units": 17898,
+       "failed": 818,
+       "timeouts": 7,
+       "reply_failures": 70,
+       "headroom_blocks": 13,
+       "failed_by_kind": {
+        "train_timeout": 1,
+        "predict_timeout": 6,
+        "cv_timeout": 0,
+        "other": 811
+       },
+       "kinds": {
+        "predict/invalid_proba": 4,
+        "predict/predict_error": 18,
+        "predict/predict_headroom": 13,
+        "predict/predict_timeout": 6,
+        "reply/missing_fit": 22,
+        "reply/syntax_error": 47,
+        "reply/truncated": 1,
+        "train/train_error": 706,
+        "train/train_timeout": 1
+       },
+       "failed_share": 0.045703430550899544,
+       "timeout_share": 0.00039110515141356576
+      },
+      "other_kind_units": 0
+     },
+     "16": {
+      "B": 16,
+      "exploratory": true,
+      "decisions": 462,
+      "decisions_with_failure": 36,
+      "describe": {
+       "units": 462,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": 0.0
+      },
+      "reproduce": {
+       "units": 1386,
+       "failed": 72,
+       "timeouts": 13,
+       "reply_failures": 1,
+       "headroom_blocks": 35,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 13,
+        "cv_timeout": 0,
+        "other": 59
+       },
+       "kinds": {
+        "predict/invalid_proba": 2,
+        "predict/predict_headroom": 35,
+        "predict/predict_timeout": 13,
+        "reply/no_code": 1,
+        "train/train_error": 21
+       },
+       "failed_share": 0.05194805194805195,
+       "timeout_share": 0.00937950937950938
+      },
+      "other_kind_units": 0
+     },
+     "32": {
+      "B": 32,
+      "exploratory": false,
+      "decisions": 5966,
+      "decisions_with_failure": 169,
+      "describe": {
+       "units": 5966,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": 0.0
+      },
+      "reproduce": {
+       "units": 17898,
+       "failed": 234,
+       "timeouts": 15,
+       "reply_failures": 9,
+       "headroom_blocks": 33,
+       "failed_by_kind": {
+        "train_timeout": 8,
+        "predict_timeout": 7,
+        "cv_timeout": 0,
+        "other": 219
+       },
+       "kinds": {
+        "predict/invalid_proba": 15,
+        "predict/predict_error": 8,
+        "predict/predict_headroom": 33,
+        "predict/predict_timeout": 7,
+        "reply/no_code": 1,
+        "reply/syntax_error": 8,
+        "train/train_error": 154,
+        "train/train_timeout": 8
+       },
+       "failed_share": 0.013074086490110626,
+       "timeout_share": 0.0008380824673147837
+      },
+      "other_kind_units": 0
+     },
+     "64": {
+      "B": 64,
+      "exploratory": true,
+      "decisions": 462,
+      "decisions_with_failure": 29,
+      "describe": {
+       "units": 462,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": 0.0
+      },
+      "reproduce": {
+       "units": 1386,
+       "failed": 58,
+       "timeouts": 3,
+       "reply_failures": 1,
+       "headroom_blocks": 36,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 3,
+        "cv_timeout": 0,
+        "other": 55
+       },
+       "kinds": {
+        "predict/invalid_proba": 2,
+        "predict/predict_headroom": 36,
+        "predict/predict_timeout": 3,
+        "reply/syntax_error": 1,
+        "train/train_error": 16
+       },
+       "failed_share": 0.04184704184704185,
+       "timeout_share": 0.0021645021645021645
+      },
+      "other_kind_units": 0
+     }
+    },
+    "units_recorded": 45458,
+    "units_listed": 45458,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 0,
+    "unit_counts_over_n": 45458,
+    "failure_kinds": {
+     "predict/invalid_proba": 23,
+     "predict/predict_error": 26,
+     "predict/predict_headroom": 117,
+     "predict/predict_timeout": 29,
+     "reply/missing_fit": 22,
+     "reply/no_code": 2,
+     "reply/syntax_error": 56,
+     "reply/truncated": 1,
+     "train/train_error": 897,
+     "train/train_timeout": 9
+    }
+   },
+   "problems": []
+  },
+  "m3-real-judge": {
+   "gate": "judge",
+   "namespace": "real",
+   "machine": null,
+   "session_machines": [
+    "h285"
+   ],
+   "results_sha256": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758",
+   "units_sha256": "1c77dab14756172b01d4850c762523020f172fbeb7b410d05fdcd2bc7d74b9f8",
+   "decisions_sha256": "b3e8f3520dea249cd1159bbc939fd18e4fd4855fee08df0668866f3251a92d8e",
+   "decide_pending": 0,
+   "loop_sample": null,
+   "by_n": {
+    "200": {
+     "namespace": "real",
+     "n": 200,
+     "edits": 2197,
+     "units": 2197,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 2197,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2197,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": 0,
+     "unparsable_share": 0.0,
+     "parse_unrecognised": 0,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "real",
+     "n": 2000,
+     "edits": 2129,
+     "units": 2129,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 2129,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2129,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": 0,
+     "unparsable_share": 0.0,
+     "parse_unrecognised": 0,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 4326,
+    "units": 4326,
+    "by_pair": [
+     {
+      "source_machine": null,
+      "machine": null,
+      "units": 4326,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 4326,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      }
+     }
+    ],
+    "failed": 0,
+    "failed_share": 0.0,
+    "timeouts": 0,
+    "timeout_share": 0.0,
+    "edits_with_failure": {
+     "child": null,
+     "parent": null,
+     "any": 0
+    },
+    "edits_with_timeout": {
+     "child": null,
+     "parent": null,
+     "any": 0
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": 0,
+    "unparsable_share": 0.0,
+    "parse_unrecognised": 0,
+    "occam": null,
+    "units_recorded": 4326,
+    "units_listed": 4326,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 0,
+    "unit_counts_over_n": 4326,
+    "failure_kinds": {}
+   },
+   "problems": []
+  },
+  "m3-real-occam": {
+   "gate": "occam",
+   "namespace": "real",
+   "machine": "h285",
+   "session_machines": [
+    "h285"
+   ],
+   "results_sha256": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71",
+   "units_sha256": "812ee2f3dbd072afe217cba5640fda16dc2ab415e51190c3f9fd953a4b4964da",
+   "decisions_sha256": "3021cb47ef6331723376810f70fe0d8dfffb1281cdc28f0280cc83e1a2b3228a",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 60,
+    "done": 60,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "real",
+     "n": 200,
+     "edits": 2078,
+     "units": 7273,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 1039,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 1039,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      },
+      {
+       "source_machine": "h285",
+       "machine": "h285",
+       "units": 6234,
+       "failed": 189,
+       "failed_share": 0.030317613089509143,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 189
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2078,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 164
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 189,
+     "failed_share": 0.02598652550529355,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 164
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 1039,
+     "pooled_B": [
+      0,
+      32
+     ],
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": {
+      "0": {
+       "B": 0,
+       "exploratory": false,
+       "decisions": 1039,
+       "decisions_with_failure": 126,
+       "describe": {
+        "units": 0,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": null
+       },
+       "reproduce": {
+        "units": 3117,
+        "failed": 139,
+        "timeouts": 0,
+        "reply_failures": 16,
+        "headroom_blocks": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 139
+        },
+        "kinds": {
+         "predict/predict_error": 3,
+         "reply/missing_fit": 6,
+         "reply/syntax_error": 10,
+         "train/train_error": 120
+        },
+        "failed_share": 0.04459416105229387,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      },
+      "32": {
+       "B": 32,
+       "exploratory": false,
+       "decisions": 1039,
+       "decisions_with_failure": 38,
+       "describe": {
+        "units": 1039,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 3117,
+        "failed": 50,
+        "timeouts": 0,
+        "reply_failures": 8,
+        "headroom_blocks": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 50
+        },
+        "kinds": {
+         "reply/syntax_error": 8,
+         "train/train_error": 42
+        },
+        "failed_share": 0.016041065126724416,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      }
+     }
+    },
+    "2000": {
+     "namespace": "real",
+     "n": 2000,
+     "edits": 2260,
+     "units": 7910,
+     "by_pair": [
+      {
+       "source_machine": null,
+       "machine": null,
+       "units": 1130,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 1130,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 0
+       }
+      },
+      {
+       "source_machine": "h285",
+       "machine": "h285",
+       "units": 6780,
+       "failed": 336,
+       "failed_share": 0.049557522123893805,
+       "timeouts": 1,
+       "timeout_share": 0.00014749262536873156,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 1,
+        "cv_timeout": 0,
+        "other": 335
+       },
+       "rescaled_units": 0,
+       "other_status": 0,
+       "edits": 2260,
+       "edits_with_failure": {
+        "child": null,
+        "parent": null,
+        "any": 263
+       },
+       "edits_with_timeout": {
+        "child": null,
+        "parent": null,
+        "any": 1
+       }
+      }
+     ],
+     "failed": 336,
+     "failed_share": 0.04247787610619469,
+     "timeouts": 1,
+     "timeout_share": 0.00012642225031605562,
+     "edits_with_failure": {
+      "child": null,
+      "parent": null,
+      "any": 263
+     },
+     "edits_with_timeout": {
+      "child": null,
+      "parent": null,
+      "any": 1
+     },
+     "edits_in_more_than_one_pair": 1130,
+     "pooled_B": [
+      0,
+      32
+     ],
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": {
+      "0": {
+       "B": 0,
+       "exploratory": false,
+       "decisions": 1130,
+       "decisions_with_failure": 215,
+       "describe": {
+        "units": 0,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": null
+       },
+       "reproduce": {
+        "units": 3390,
+        "failed": 269,
+        "timeouts": 0,
+        "reply_failures": 11,
+        "headroom_blocks": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 269
+        },
+        "kinds": {
+         "predict/invalid_proba": 1,
+         "predict/predict_error": 8,
+         "reply/missing_fit": 1,
+         "reply/syntax_error": 10,
+         "train/train_error": 249
+        },
+        "failed_share": 0.07935103244837759,
+        "timeout_share": 0.0
+       },
+       "other_kind_units": 0
+      },
+      "32": {
+       "B": 32,
+       "exploratory": false,
+       "decisions": 1130,
+       "decisions_with_failure": 48,
+       "describe": {
+        "units": 1130,
+        "failed": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 0,
+         "cv_timeout": 0,
+         "other": 0
+        },
+        "kinds": {},
+        "failed_share": 0.0
+       },
+       "reproduce": {
+        "units": 3390,
+        "failed": 67,
+        "timeouts": 1,
+        "reply_failures": 4,
+        "headroom_blocks": 0,
+        "failed_by_kind": {
+         "train_timeout": 0,
+         "predict_timeout": 1,
+         "cv_timeout": 0,
+         "other": 66
+        },
+        "kinds": {
+         "predict/invalid_proba": 2,
+         "predict/predict_error": 43,
+         "predict/predict_timeout": 1,
+         "reply/syntax_error": 4,
+         "train/train_error": 17
+        },
+        "failed_share": 0.01976401179941003,
+        "timeout_share": 0.0002949852507374631
+       },
+       "other_kind_units": 0
+      }
+     }
+    }
+   },
+   "totals": {
+    "edits": 4338,
+    "units": 15183,
+    "by_pair": [
+     {
+      "source_machine": null,
+      "machine": null,
+      "units": 2169,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 2169,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 0
+      }
+     },
+     {
+      "source_machine": "h285",
+      "machine": "h285",
+      "units": 13014,
+      "failed": 525,
+      "failed_share": 0.04034117104656524,
+      "timeouts": 1,
+      "timeout_share": 7.68403258029814e-05,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 1,
+       "cv_timeout": 0,
+       "other": 524
+      },
+      "rescaled_units": 0,
+      "other_status": 0,
+      "edits": 4338,
+      "edits_with_failure": {
+       "child": null,
+       "parent": null,
+       "any": 427
+      },
+      "edits_with_timeout": {
+       "child": null,
+       "parent": null,
+       "any": 1
+      }
+     }
+    ],
+    "failed": 525,
+    "failed_share": 0.034578146611341634,
+    "timeouts": 1,
+    "timeout_share": 6.586313640255549e-05,
+    "edits_with_failure": {
+     "child": null,
+     "parent": null,
+     "any": 427
+    },
+    "edits_with_timeout": {
+     "child": null,
+     "parent": null,
+     "any": 1
+    },
+    "edits_in_more_than_one_pair": 2169,
+    "pooled_B": [
+     0,
+     32
+    ],
+    "pooled_label": null,
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": {
+     "0": {
+      "B": 0,
+      "exploratory": false,
+      "decisions": 2169,
+      "decisions_with_failure": 341,
+      "describe": {
+       "units": 0,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": null
+      },
+      "reproduce": {
+       "units": 6507,
+       "failed": 408,
+       "timeouts": 0,
+       "reply_failures": 27,
+       "headroom_blocks": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 408
+       },
+       "kinds": {
+        "predict/invalid_proba": 1,
+        "predict/predict_error": 11,
+        "reply/missing_fit": 7,
+        "reply/syntax_error": 20,
+        "train/train_error": 369
+       },
+       "failed_share": 0.06270170585523283,
+       "timeout_share": 0.0
+      },
+      "other_kind_units": 0
+     },
+     "32": {
+      "B": 32,
+      "exploratory": false,
+      "decisions": 2169,
+      "decisions_with_failure": 86,
+      "describe": {
+       "units": 2169,
+       "failed": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "kinds": {},
+       "failed_share": 0.0
+      },
+      "reproduce": {
+       "units": 6507,
+       "failed": 117,
+       "timeouts": 1,
+       "reply_failures": 12,
+       "headroom_blocks": 0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 1,
+        "cv_timeout": 0,
+        "other": 116
+       },
+       "kinds": {
+        "predict/invalid_proba": 2,
+        "predict/predict_error": 43,
+        "predict/predict_timeout": 1,
+        "reply/syntax_error": 12,
+        "train/train_error": 59
+       },
+       "failed_share": 0.017980636237897647,
+       "timeout_share": 0.0001536806516059628
+      },
+      "other_kind_units": 0
+     }
+    },
+    "units_recorded": 15183,
+    "units_listed": 15183,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 0,
+    "unit_counts_over_n": 15183,
+    "failure_kinds": {
+     "predict/invalid_proba": 3,
+     "predict/predict_error": 54,
+     "predict/predict_timeout": 1,
+     "reply/missing_fit": 7,
+     "reply/syntax_error": 32,
+     "train/train_error": 428
+    }
+   },
+   "problems": []
+  }
+ }
+}

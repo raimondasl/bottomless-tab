@@ -1,0 +1,374 @@
+[
+ {
+  "id": "C01.adv_err",
+  "file": "docs/oracle-audit.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 47,
+    "regex": "silent errors of up to about ([0-9.]+e-[0-9]+)\\."
+   }
+  },
+  "note": "C01 wording limit, adversarial synthetic cards' silent errors 'up to about <value>'; ledger source docs/oracle-audit.md:46-48"
+ },
+ {
+  "id": "C02.max_diff",
+  "file": "docs/oracle-audit.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 7,
+    "regex": "at most ([0-9.]+e-[0-9]+)\\)"
+   }
+  },
+  "note": "C02, largest change on rows from the 12 tasks after the audit; ledger source docs/oracle-audit.md:7 (also :38)"
+ },
+ {
+  "id": "C02.rows_m",
+  "file": "docs/oracle-audit.md",
+  "fmt": "fixed:2",
+  "locator": {
+   "md": {
+    "line": 37,
+    "regex": "On ([0-9.]+) million rows"
+   }
+  },
+  "note": "C02, rows checked, in millions (the outline prints '<value>M'); ledger source docs/oracle-audit.md:37-42"
+ },
+ {
+  "id": "C01.cards",
+  "file": "docs/oracle-note.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 131,
+    "regex": "\\| all ([0-9]+) cards in `instances/`"
+   }
+  },
+  "note": "C01 draft sentence, 'the 12 admitted cards'; docs/oracle-note.md:131 ('all 12 cards in instances/')"
+ },
+ {
+  "id": "C01.dp_bound",
+  "file": "docs/oracle-note.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 131,
+    "regex": "vs the reference ≤ ([0-9.]+e-[0-9]+) on"
+   }
+  },
+  "note": "C01, asserted |ΔP| bound on the admitted cards; ledger source docs/oracle-note.md:131"
+ },
+ {
+  "id": "C01.dp_obs",
+  "file": "docs/oracle-note.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 131,
+    "regex": "observed ≤ ([0-9.]+e-[0-9]+) \\|"
+   }
+  },
+  "note": "C01, observed |ΔP| on the admitted cards; ledger source docs/oracle-note.md:131"
+ },
+ {
+  "id": "C03.resolution",
+  "file": "docs/oracle-note.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 138,
+    "regex": "resolve errors of about ([0-9.]+e-[0-9]+) nats"
+   }
+  },
+  "note": "C03, the sampled-label checks' resolution in nats; ledger source docs/oracle-note.md:138"
+ },
+ {
+  "id": "S3.fulljoint_spread",
+  "file": "docs/oracle-note.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 128,
+    "regex": "observed spread ≤ ([0-9.]+e-[0-9]+) \\|"
+   }
+  },
+  "note": "Full-joint oracle check, observed spread, from the 'Full joint' row's 'Asserted bound' cell (docs/oracle-note.md:128); draft A3-instrument.md:32"
+ },
+ {
+  "id": "S3.gibbs_bound",
+  "file": "docs/oracle-note.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 119,
+    "regex": "at most \\S+ = ([0-9.]+ × 10\\^−[0-9]+) per row for binary tasks"
+   }
+  },
+  "note": "The clip's largest per-row gain over the oracle for binary tasks, 'at most ε²/4 = <value> per row' (docs/oracle-note.md:119); draft 03-instrument.md:27"
+ },
+ {
+  "id": "C04.n",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 6174,
+    "regex": "result: [0-9]+ of ([0-9]+) pass"
+   }
+  },
+  "note": "C04, instances checked ('12 of 12'); ledger source D:6174-6185 (the heading)"
+ },
+ {
+  "id": "C04.pass",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 6174,
+    "regex": "result: ([0-9]+) of [0-9]+ pass"
+   }
+  },
+  "note": "C04, instances that pass ('12 of 12'); ledger source D:6174-6185 (the heading). The spot check's summary.md lists 12 'pass' lines but prints no count; its meta.json lists the instances but holds no count field"
+ },
+ {
+  "id": "C05.image",
+  "file": "results/decisions.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 472,
+    "regex": "image `(sha256:[0-9a-f]+)`"
+   }
+  },
+  "note": "C05, the image digest as the outline prints it (8 hex digits); ledger source D:472. No JSON holds this short form; the full digest is C05.image_full"
+ },
+ {
+  "id": "C05.passed",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 472,
+    "regex": "\\| ([0-9]+)/[0-9]+ on the N100 image"
+   }
+  },
+  "note": "C05, probes passed ('16 of 16'); ledger source D:472 ('16/16'). report.json holds 16 probe objects, each passed: true, but no count field"
+ },
+ {
+  "id": "C05.probes",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 472,
+    "regex": "\\| [0-9]+/([0-9]+) on the N100 image"
+   }
+  },
+  "note": "C05, probes run ('16 of 16'); ledger source D:472 ('16/16')"
+ },
+ {
+  "id": "C43.claim_pts",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 9994,
+    "regex": "by more than ([0-9]+) percentage points"
+   }
+  },
+  "note": "C43 draft sentence 'more than 5 points of FPR': the claim's bound in points as D prints it (D:9994; G .claim.hi holds it as 0.05)"
+ },
+ {
+  "id": "C43.gain_pts",
+  "file": "results/decisions.md",
+  "fmt": "signed:1",
+  "locator": {
+   "md": {
+    "line": 9995,
+    "regex": "gains (\\+[0-9.]+) points"
+   }
+  },
+  "note": "C43 '(<value> points)': D's own presentation of G's point in percentage points (ledger source D:9995). G stores the proportion (C43.gain); no fmt multiplies by 100 without a % sign"
+ },
+ {
+  "id": "C44.claim_pts",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 9996,
+    "regex": "the claimed ([0-9]+)\\."
+   }
+  },
+  "note": "C44 draft sentence 'the claimed 5': the claim's bound in points as D prints it (D:9996; G .claim.lo holds it as 0.05)"
+ },
+ {
+  "id": "C44.gain_pts",
+  "file": "results/decisions.md",
+  "fmt": "fixed:1",
+  "locator": {
+   "md": {
+    "line": 9996,
+    "regex": "point gain is ([0-9.]+) points"
+   }
+  },
+  "note": "C44 draft sentence '<value> points': D's own presentation of G's point in percentage points (D:9996, the G3 entry; D:10036 prints it signed). G stores the proportion (C44.gain)"
+ },
+ {
+  "id": "C85.export_trunc",
+  "file": "results/decisions.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 10866,
+    "regex": "with a truncated loop: ([a-z]+)\""
+   }
+  },
+  "note": "C85 R45's console text 'export input runs with a truncated loop: <value>', as D:10866 quotes it (the sensitivity summary.json holds export_inputs_truncated as empty lists for m2-f1-grid and m3-real-greedy; no JSON holds the word)"
+ },
+ {
+  "id": "C91.agree",
+  "file": "results/decisions.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 10017,
+    "regex": "`all agree: ([a-z]+)`"
+   }
+  },
+  "note": "C91 the re-derivation's console text 'all agree: <value>' (D:10017; D:10288 repeats it)"
+ },
+ {
+  "id": "C91.lines",
+  "file": "results/decisions.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 10017,
+    "regex": "all ([0-9]+) lines"
+   }
+  },
+  "note": "C91 the blind re-derivation's 'all 30 lines' (D:10017; D:10282-10288 list them)"
+ },
+ {
+  "id": "C07.flag_power",
+  "file": "PREREG.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 744,
+    "regex": "only about ([0-9]+)% of the time"
+   }
+  },
+  "note": "C07 wording limit, the flag catches an MDD-sized bias 'about 42%' of the time (the outline prints '42%'); ledger source PREREG.md:744"
+ },
+ {
+  "id": "C36.pilot_mismatch",
+  "file": "PREREG.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 636,
+    "regex": "about ([0-9]+) times luna's"
+   }
+  },
+  "note": "C36 wording limit: C5's mismatch 'about 40x in the pilot' (PREREG.md:636; TL line 5 and summary.json prereg_636 quote it as text only)"
+ },
+ {
+  "id": "C58.share_pct",
+  "file": "PREREG.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 104,
+    "regex": "reaches at least ([0-9]+)% of F1's true gain"
+   }
+  },
+  "note": "C58 draft sentence 'at least 70% of F1's true gain' (the draft writes the % sign). md from PREREG.md:104 (the hypothesis' text), because G, the row's source, holds no 70 (its claim is lo 0.0 on the linear contrast; the 0.7 coefficient is in PREREG.md:710)"
+ },
+ {
+  "id": "C72.sample_share",
+  "file": "PREREG.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 680,
+    "regex": "run on a fixed ([0-9]+%) sample of whole real-data loops"
+   }
+  },
+  "note": "C72 wording limit '<value> loop sample': GR holds no share (its subset rows carry 30 of 60 loops at n = 200); the share is stated in PREREG.md:680, which C74's role column cites"
+ },
+ {
+  "id": "D6.p_one",
+  "file": "PREREG.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 1504,
+    "regex": "Read one-sided, D6 gives p = ([0-9.]+),"
+   }
+  },
+  "note": "D6 read one-sided, 'p = <value>' (PREREG.md:1504, amendment 25); draft 07-limitations-discussion.md:45"
+ },
+ {
+  "id": "PR.prior_k100_hi",
+  "file": "PREREG.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 782,
+    "regex": "gives [0-9.]+-([0-9.]+) SU at K = 100"
+   }
+  },
+  "note": "Design review's null-ratchet prior at K = 100, upper end of '4.5-<value> SU' (PREREG.md:782); draft 07-limitations-discussion.md:55"
+ },
+ {
+  "id": "PR.prior_k100_lo",
+  "file": "PREREG.md",
+  "fmt": "raw",
+  "locator": {
+   "md": {
+    "line": 782,
+    "regex": "gives ([0-9.]+)-[0-9.]+ SU at K = 100"
+   }
+  },
+  "note": "Design review's null-ratchet prior at K = 100, lower end of '<value>-5.7 SU' (PREREG.md:782); draft 07-limitations-discussion.md:55"
+ },
+ {
+  "id": "S3.crit3_natural_fail",
+  "file": "PREREG.md",
+  "fmt": "int",
+  "locator": {
+   "md": {
+    "line": 302,
+    "regex": "would have given [0-9]+ pass, [0-9]+ borderline and ([0-9]+) fail"
+   }
+  },
+  "note": "Admission criterion 3: fails under the approved text's most natural reading, '1 pass, 6 borderline and 5 fail' (PREREG.md:302); draft 03-instrument.md:55"
+ },
+ {
+  "id": "S3.crit3_rate_max",
+  "file": "PREREG.md",
+  "fmt": "fixed:3",
+  "locator": {
+   "md": {
+    "line": 303,
+    "regex": "to ([0-9.]+) \\(pool-035\\)"
+   }
+  },
+  "note": "Admission criterion 3 at G1: highest P(ΔT > δ) rate, pool-035 (PREREG.md:303); draft 03-instrument.md:55"
+ },
+ {
+  "id": "S3.crit3_rate_min",
+  "file": "PREREG.md",
+  "fmt": "fixed:3",
+  "locator": {
+   "md": {
+    "line": 303,
+    "regex": "rates from ([0-9.]+) \\(pool-004\\)"
+   }
+  },
+  "note": "Admission criterion 3 at G1: lowest P(ΔT > δ) rate, pool-004 (PREREG.md:303); draft 03-instrument.md:55"
+ }
+]

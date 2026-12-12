@@ -1,0 +1,785 @@
+{
+ "format": "bottomless-m4-edit-classes-v1",
+ "reading": "analysis C1",
+ "experiment": "m4-edit-classes",
+ "role": "exploratory, descriptive (not pre-registered; no test; not in Holm or BH)",
+ "exploratory": true,
+ "statistic": "Analysis C1 of the plan for the two arXiv reviews; exploratory: not pre-registered. At each n ∈ {200, 2,000, 20,000}, the loops, reads and accepted edits are those of R23 (`analysis/m4_fpr_slow.py`): the luna F1 grid's loops in `results/loops/m2-f1-grid/loops.jsonl`, up to the read at K = 100. Each accepted edit falls in one of four classes. The class uses the edit's logged full-set ΔT over its parent (`dT_ll`, in nats), its logged δ (`delta`) and its logged paired standard error (`se_dT_ll`). The classes are: truly improving, ΔT > δ; small but clear gain, 1.96 · SE < ΔT ≤ δ; no detectable change, |ΔT| ≤ 1.96 · SE; and clearly worse, ΔT < −1.96 · SE. Each class's share of the accepted edits is a ratio of counts, pooled over the loops. Beside it are the class's count, its summed true gain in SU (each edit's ΔT over its loop's σ0_ll / √n) and its mean true gain per edit. Second, for c ∈ {0, 0.1%, 0.5%, 1%, 2%} of the admission headroom, δ_c = max((c / 1%) × `delta_headroom`, `delta_se`). FPR_c is the share of the same accepted edits with ΔT ≤ δ_c, pooled over the loops as Table 2's FPR is. At c = 1%, δ_c is Table 2's δ. Each share's 95% interval is the percentile interval of the two-stage cluster bootstrap (instances, then loops within each drawn instance) at B = 2,000, seed 20261016. The seed strings are `20261016/edit-classes/n<n>` for the classes and R23's own `20261016/fpr-slow/n<n>` for every threshold, so the threshold rows share Table 2's replicates and the 1% row is Table 2's FPR, interval included. The readings are described, never tested.",
+ "statistic_source": "results/decisions.md, 2026-12-10 (early, later): analysis C1, the edit classes and δ's sensitivity (spec C105), recorded before first use",
+ "selection": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100,
+  "as": "R23 (analysis/m4_fpr_slow.py select and read_counts); each kept loop's raw folder read by m4_gain_split.load_loop and checked by its loop_split",
+  "accepted_edits": "[r for r in loop_summary.upto(records, 100) if r[\"a\"] > 0 and r[\"accepted\"]]"
+ },
+ "B": 2000,
+ "seed": 20261016,
+ "z": 1.96,
+ "c_grid": [
+  "0",
+  "0.1",
+  "0.5",
+  "1",
+  "2"
+ ],
+ "seed_strings": {
+  "200": "20261016/edit-classes/n200",
+  "2000": "20261016/edit-classes/n2000",
+  "20000": "20261016/edit-classes/n20000"
+ },
+ "rows": [
+  {
+   "n_val": 200,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4036,
+   "false": 2834,
+   "left_out": {},
+   "classes": {
+    "improving": {
+     "count": 1202,
+     "share": {
+      "point": 0.2978196233894945,
+      "ci95": [
+       0.26564996866811375,
+       0.3336043713474099
+      ],
+      "se": 0.016661096814350698,
+      "undefined": 0
+     },
+     "gain_su": 332.483760091902,
+     "gain_nats": 13.014079149465267,
+     "mean_gain_su_per_edit": 0.2766087854341947
+    },
+    "small": {
+     "count": 1772,
+     "share": {
+      "point": 0.4390485629335976,
+      "ci95": [
+       0.3915525525844055,
+       0.4859170335000806
+      ],
+      "se": 0.02475991861913535,
+      "undefined": 0
+     },
+     "gain_su": 13.035863321340203,
+     "gain_nats": 0.5076108862145623,
+     "mean_gain_su_per_edit": 0.0073565820097856675
+    },
+    "zero": {
+     "count": 56,
+     "share": {
+      "point": 0.013875123885034688,
+      "ci95": [
+       0.008361233181955242,
+       0.020379988176174993
+      ],
+      "se": 0.0031430861234175173,
+      "undefined": 0
+     },
+     "gain_su": 0.0007424083576124062,
+     "gain_nats": 2.8369823369428504e-05,
+     "mean_gain_su_per_edit": 1.325729210022154e-05
+    },
+    "worse": {
+     "count": 1006,
+     "share": {
+      "point": 0.24925668979187315,
+      "ci95": [
+       0.21130898852658767,
+       0.2862323261429046
+      ],
+      "se": 0.019552461853154568,
+      "undefined": 0
+     },
+     "gain_su": -12.856743769719907,
+     "gain_nats": -0.5053866404220017,
+     "mean_gain_su_per_edit": -0.012780063389383605
+    }
+   },
+   "thresholds": [
+    {
+     "c": "0",
+     "multiplier": 0.0,
+     "seed_string": "20261016/fpr-slow/n200",
+     "at_or_below": 1104,
+     "fpr": {
+      "point": 0.27353815659068387,
+      "ci95": [
+       0.23298970385719692,
+       0.3146017728616317
+      ],
+      "se": 0.02099360891254992,
+      "undefined": 0
+     },
+     "se_binds": 4036,
+     "se_binds_share": 1.0
+    },
+    {
+     "c": "0.1",
+     "multiplier": 0.1,
+     "seed_string": "20261016/fpr-slow/n200",
+     "at_or_below": 1800,
+     "fpr": {
+      "point": 0.44598612487611494,
+      "ci95": [
+       0.39066469694534006,
+       0.5035710866564547
+      ],
+      "se": 0.028821843395573754,
+      "undefined": 0
+     },
+     "se_binds": 712,
+     "se_binds_share": 0.17641228939544104
+    },
+    {
+     "c": "0.5",
+     "multiplier": 0.5,
+     "seed_string": "20261016/fpr-slow/n200",
+     "at_or_below": 2474,
+     "fpr": {
+      "point": 0.6129831516352825,
+      "ci95": [
+       0.5728171356502474,
+       0.651749599726005
+      ],
+      "se": 0.02054645035359152,
+      "undefined": 0
+     },
+     "se_binds": 132,
+     "se_binds_share": 0.03270564915758176
+    },
+    {
+     "c": "1",
+     "multiplier": 1.0,
+     "seed_string": "20261016/fpr-slow/n200",
+     "at_or_below": 2834,
+     "fpr": {
+      "point": 0.7021803766105055,
+      "ci95": [
+       0.6684427094987693,
+       0.7325606570296614
+      ],
+      "se": 0.016349912924858802,
+      "undefined": 0
+     },
+     "se_binds": 23,
+     "se_binds_share": 0.005698711595639247
+    },
+    {
+     "c": "2",
+     "multiplier": 2.0,
+     "seed_string": "20261016/fpr-slow/n200",
+     "at_or_below": 3157,
+     "fpr": {
+      "point": 0.7822101090188305,
+      "ci95": [
+       0.7531607020690584,
+       0.8075097624296329
+      ],
+      "se": 0.013791194407122077,
+      "undefined": 0
+     },
+     "se_binds": 0,
+     "se_binds_share": 0.0
+    }
+   ]
+  },
+  {
+   "n_val": 2000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 3809,
+   "false": 2649,
+   "left_out": {},
+   "classes": {
+    "improving": {
+     "count": 1160,
+     "share": {
+      "point": 0.30454187450774484,
+      "ci95": [
+       0.2729189378972771,
+       0.3375747370843803
+      ],
+      "se": 0.016891331761531545,
+      "undefined": 0
+     },
+     "gain_su": 1068.5526101883115,
+     "gain_nats": 13.22842708088053,
+     "mean_gain_su_per_edit": 0.9211660432657858
+    },
+    "small": {
+     "count": 2042,
+     "share": {
+      "point": 0.5360987135731163,
+      "ci95": [
+       0.4940717845854607,
+       0.5806464933246054
+      ],
+      "se": 0.022130914766981917,
+      "undefined": 0
+     },
+     "gain_su": 38.660395395990335,
+     "gain_nats": 0.4781970747175661,
+     "mean_gain_su_per_edit": 0.01893261282859468
+    },
+    "zero": {
+     "count": 53,
+     "share": {
+      "point": 0.013914413231819375,
+      "ci95": [
+       0.009119029545871129,
+       0.01921521311805906
+      ],
+      "se": 0.0025828578628968803,
+      "undefined": 0
+     },
+     "gain_su": 0.003340340974516722,
+     "gain_nats": 4.0351405295596665e-05,
+     "mean_gain_su_per_edit": 6.302530140597589e-05
+    },
+    "worse": {
+     "count": 554,
+     "share": {
+      "point": 0.1454449986873195,
+      "ci95": [
+       0.11975982363408809,
+       0.17409473271751086
+      ],
+      "se": 0.01400646885421997,
+      "undefined": 0
+     },
+     "gain_su": -6.304610097349005,
+     "gain_nats": -0.07789683409458817,
+     "mean_gain_su_per_edit": -0.011380162630593871
+    }
+   },
+   "thresholds": [
+    {
+     "c": "0",
+     "multiplier": 0.0,
+     "seed_string": "20261016/fpr-slow/n2000",
+     "at_or_below": 669,
+     "fpr": {
+      "point": 0.17563665003938042,
+      "ci95": [
+       0.14964920133462997,
+       0.20721392176065248
+      ],
+      "se": 0.01469273026231644,
+      "undefined": 0
+     },
+     "se_binds": 3809,
+     "se_binds_share": 1.0
+    },
+    {
+     "c": "0.1",
+     "multiplier": 0.1,
+     "seed_string": "20261016/fpr-slow/n2000",
+     "at_or_below": 1595,
+     "fpr": {
+      "point": 0.4187450774481491,
+      "ci95": [
+       0.3797507623406068,
+       0.4588958074919374
+      ],
+      "se": 0.020390440717024318,
+      "undefined": 0
+     },
+     "se_binds": 686,
+     "se_binds_share": 0.18009976371751116
+    },
+    {
+     "c": "0.5",
+     "multiplier": 0.5,
+     "seed_string": "20261016/fpr-slow/n2000",
+     "at_or_below": 2345,
+     "fpr": {
+      "point": 0.6156471514833289,
+      "ci95": [
+       0.5803245317994941,
+       0.6490891929318741
+      ],
+      "se": 0.018118200547580596,
+      "undefined": 0
+     },
+     "se_binds": 137,
+     "se_binds_share": 0.035967445523759516
+    },
+    {
+     "c": "1",
+     "multiplier": 1.0,
+     "seed_string": "20261016/fpr-slow/n2000",
+     "at_or_below": 2649,
+     "fpr": {
+      "point": 0.6954581254922552,
+      "ci95": [
+       0.6638294051765431,
+       0.7253213738877717
+      ],
+      "se": 0.016053814547314634,
+      "undefined": 0
+     },
+     "se_binds": 25,
+     "se_binds_share": 0.006563402467839328
+    },
+    {
+     "c": "2",
+     "multiplier": 2.0,
+     "seed_string": "20261016/fpr-slow/n2000",
+     "at_or_below": 2939,
+     "fpr": {
+      "point": 0.7715935941191914,
+      "ci95": [
+       0.7435660939425138,
+       0.7964469452446569
+      ],
+      "se": 0.013409200060965236,
+      "undefined": 0
+     },
+     "se_binds": 1,
+     "se_binds_share": 0.00026253609871357313
+    }
+   ]
+  },
+  {
+   "n_val": 20000,
+   "loops": 120,
+   "instances": 12,
+   "accepted": 4183,
+   "false": 3030,
+   "left_out": {},
+   "classes": {
+    "improving": {
+     "count": 1153,
+     "share": {
+      "point": 0.2756394931867081,
+      "ci95": [
+       0.2503136511568692,
+       0.3037070390672583
+      ],
+      "se": 0.0137022674001336,
+      "undefined": 0
+     },
+     "gain_su": 3320.6270950785306,
+     "gain_nats": 13.006351865926014,
+     "mean_gain_su_per_edit": 2.879988807526913
+    },
+    "small": {
+     "count": 2683,
+     "share": {
+      "point": 0.6414056896963901,
+      "ci95": [
+       0.6086728337493872,
+       0.6708897373731872
+      ],
+      "se": 0.015588287749582522,
+      "undefined": 0
+     },
+     "gain_su": 144.92970159007237,
+     "gain_nats": 0.5664818104925171,
+     "mean_gain_su_per_edit": 0.05401777919868519
+    },
+    "zero": {
+     "count": 83,
+     "share": {
+      "point": 0.019842218503466413,
+      "ci95": [
+       0.013132284394608782,
+       0.027142486945261276
+      ],
+      "se": 0.003600922993417502,
+      "undefined": 0
+     },
+     "gain_su": 0.024103933725148474,
+     "gain_nats": 9.409113248862178e-05,
+     "mean_gain_su_per_edit": 0.0002904088400620298
+    },
+    "worse": {
+     "count": 264,
+     "share": {
+      "point": 0.06311259861343534,
+      "ci95": [
+       0.0503958871410622,
+       0.07713124139901041
+      ],
+      "se": 0.006778841441444443,
+      "undefined": 0
+     },
+     "gain_su": -3.876861322392799,
+     "gain_nats": -0.015378832345953136,
+     "mean_gain_su_per_edit": -0.01468508076663939
+    }
+   },
+   "thresholds": [
+    {
+     "c": "0",
+     "multiplier": 0.0,
+     "seed_string": "20261016/fpr-slow/n20000",
+     "at_or_below": 436,
+     "fpr": {
+      "point": 0.10423141286158259,
+      "ci95": [
+       0.09038434406020858,
+       0.12008944518153752
+      ],
+      "se": 0.007519442471583238,
+      "undefined": 0
+     },
+     "se_binds": 4183,
+     "se_binds_share": 1.0
+    },
+    {
+     "c": "0.1",
+     "multiplier": 0.1,
+     "seed_string": "20261016/fpr-slow/n20000",
+     "at_or_below": 1786,
+     "fpr": {
+      "point": 0.42696629213483145,
+      "ci95": [
+       0.387910656882049,
+       0.4680668754037441
+      ],
+      "se": 0.020669138645923502,
+      "undefined": 0
+     },
+     "se_binds": 719,
+     "se_binds_share": 0.17188620607219698
+    },
+    {
+     "c": "0.5",
+     "multiplier": 0.5,
+     "seed_string": "20261016/fpr-slow/n20000",
+     "at_or_below": 2666,
+     "fpr": {
+      "point": 0.6373416208462825,
+      "ci95": [
+       0.606188555232174,
+       0.6678554495760821
+      ],
+      "se": 0.016323605450225095,
+      "undefined": 0
+     },
+     "se_binds": 131,
+     "se_binds_share": 0.031317236433181926
+    },
+    {
+     "c": "1",
+     "multiplier": 1.0,
+     "seed_string": "20261016/fpr-slow/n20000",
+     "at_or_below": 3030,
+     "fpr": {
+      "point": 0.7243605068132919,
+      "ci95": [
+       0.6970190070355633,
+       0.7483286368095545
+      ],
+      "se": 0.01343119941038653,
+      "undefined": 0
+     },
+     "se_binds": 22,
+     "se_binds_share": 0.005259383217786278
+    },
+    {
+     "c": "2",
+     "multiplier": 2.0,
+     "seed_string": "20261016/fpr-slow/n20000",
+     "at_or_below": 3329,
+     "fpr": {
+      "point": 0.7958403060004782,
+      "ci95": [
+       0.7753348248184877,
+       0.8141944357834782
+      ],
+      "se": 0.009875703005287114,
+      "undefined": 0
+     },
+     "se_binds": 0,
+     "se_binds_share": 0.0
+    }
+   ]
+  }
+ ],
+ "cross_checks": {
+  "raw_records": {
+   "loops": 360,
+   "digest": "20e6e2cecf94a0341c168cb051214f2825d094d49a6209e547d586e9e5610ef8",
+   "digest_form": "sha256 of the sorted lines '<loop_id> <sha256 over spec.json, loop.json and proposals.jsonl>' (m4_gain_split.raw_digest), joined by LF, with a final LF",
+   "module": {
+    "loops": 360,
+    "digest": "20e6e2cecf94a0341c168cb051214f2825d094d49a6209e547d586e9e5610ef8"
+   },
+   "gain_split_meta": {
+    "loops": 360,
+    "digest": "20e6e2cecf94a0341c168cb051214f2825d094d49a6209e547d586e9e5610ef8"
+   },
+   "agree": true
+  },
+  "fpr_summary": {
+   "source": "results/m4-fpr-slow/m4-fpr-slow-20261129/summary.json",
+   "tolerance": 1e-12,
+   "rows": [
+    {
+     "n_val": 200,
+     "loops": 120,
+     "instances": 12,
+     "accepted": 4036,
+     "false": 2834,
+     "at_or_below_c1": 2834,
+     "fpr_c1": {
+      "point": 0.7021803766105055,
+      "ci95": [
+       0.6684427094987693,
+       0.7325606570296614
+      ],
+      "se": 0.016349912924858802
+     },
+     "r23": {
+      "loops": 120,
+      "instances": 12,
+      "accepted_resolved": 4036,
+      "accepted_unresolved": 0,
+      "false": 2834,
+      "fpr": {
+       "point": 0.7021803766105055,
+       "ci95": [
+        0.6684427094987693,
+        0.7325606570296614
+       ],
+       "se": 0.016349912924858802
+      }
+     },
+     "agree": true
+    },
+    {
+     "n_val": 2000,
+     "loops": 120,
+     "instances": 12,
+     "accepted": 3809,
+     "false": 2649,
+     "at_or_below_c1": 2649,
+     "fpr_c1": {
+      "point": 0.6954581254922552,
+      "ci95": [
+       0.6638294051765431,
+       0.7253213738877717
+      ],
+      "se": 0.016053814547314634
+     },
+     "r23": {
+      "loops": 120,
+      "instances": 12,
+      "accepted_resolved": 3809,
+      "accepted_unresolved": 0,
+      "false": 2649,
+      "fpr": {
+       "point": 0.6954581254922552,
+       "ci95": [
+        0.6638294051765431,
+        0.7253213738877717
+       ],
+       "se": 0.016053814547314634
+      }
+     },
+     "agree": true
+    },
+    {
+     "n_val": 20000,
+     "loops": 120,
+     "instances": 12,
+     "accepted": 4183,
+     "false": 3030,
+     "at_or_below_c1": 3030,
+     "fpr_c1": {
+      "point": 0.7243605068132919,
+      "ci95": [
+       0.6970190070355633,
+       0.7483286368095545
+      ],
+      "se": 0.01343119941038653
+     },
+     "r23": {
+      "loops": 120,
+      "instances": 12,
+      "accepted_resolved": 4183,
+      "accepted_unresolved": 0,
+      "false": 3030,
+      "fpr": {
+       "point": 0.7243605068132919,
+       "ci95": [
+        0.6970190070355633,
+        0.7483286368095545
+       ],
+       "se": 0.01343119941038653
+      }
+     },
+     "agree": true
+    }
+   ],
+   "agree": true
+  },
+  "gain_split_summary": {
+   "source": "results/m4-gain-split/m4-gain-split-20261204/summary.json",
+   "tolerances": {
+    "gain_su": 1e-09,
+    "gain_nats": 1e-12
+   },
+   "rows": [
+    {
+     "n_val": 200,
+     "loops": 120,
+     "instances": 12,
+     "left_out": {},
+     "accepted": 4036,
+     "improving": 1202,
+     "false": 2834,
+     "gain_su": {
+      "improving": 332.483760091902,
+      "false": 0.17986195997790855
+     },
+     "gain_nats": {
+      "improving": 13.014079149465267,
+      "false": 0.0022526156159300703
+     },
+     "gain_split": {
+      "loops": 120,
+      "instances": 12,
+      "left_out": {},
+      "accepted": 4036,
+      "improving": 1202,
+      "false": 2834,
+      "gain_su": {
+       "improving": 332.483760091902,
+       "false": 0.17986195997790858
+      },
+      "gain_nats": {
+       "improving": 13.014079149465267,
+       "false": 0.0022526156159301536
+      }
+     },
+     "agree": true
+    },
+    {
+     "n_val": 2000,
+     "loops": 120,
+     "instances": 12,
+     "left_out": {},
+     "accepted": 3809,
+     "improving": 1160,
+     "false": 2649,
+     "gain_su": {
+      "improving": 1068.5526101883115,
+      "false": 32.35912563961585
+     },
+     "gain_nats": {
+      "improving": 13.22842708088053,
+      "false": 0.40034059202827355
+     },
+     "gain_split": {
+      "loops": 120,
+      "instances": 12,
+      "left_out": {},
+      "accepted": 3809,
+      "improving": 1160,
+      "false": 2649,
+      "gain_su": {
+       "improving": 1068.5526101883115,
+       "false": 32.35912563961585
+      },
+      "gain_nats": {
+       "improving": 13.22842708088053,
+       "false": 0.40034059202827355
+      }
+     },
+     "agree": true
+    },
+    {
+     "n_val": 20000,
+     "loops": 120,
+     "instances": 12,
+     "left_out": {},
+     "accepted": 4183,
+     "improving": 1153,
+     "false": 3030,
+     "gain_su": {
+      "improving": 3320.6270950785306,
+      "false": 141.07694420140473
+     },
+     "gain_nats": {
+      "improving": 13.006351865926014,
+      "false": 0.5511970692790527
+     },
+     "gain_split": {
+      "loops": 120,
+      "instances": 12,
+      "left_out": {},
+      "accepted": 4183,
+      "improving": 1153,
+      "false": 3030,
+      "gain_su": {
+       "improving": 3320.6270950785306,
+       "false": 141.07694420140473
+      },
+      "gain_nats": {
+       "improving": 13.006351865926014,
+       "false": 0.5511970692790527
+      }
+     },
+     "agree": true
+    }
+   ],
+   "agree": true
+  },
+  "paper_numbers": {
+   "rows": [
+    {
+     "n_val": 200,
+     "accepted": 4036,
+     "false": 2834,
+     "improving": 1202,
+     "fpr_c1": "0.7022",
+     "agree": true
+    },
+    {
+     "n_val": 2000,
+     "accepted": 3809,
+     "false": 2649,
+     "improving": 1160,
+     "fpr_c1": "0.6955",
+     "agree": true
+    },
+    {
+     "n_val": 20000,
+     "accepted": 4183,
+     "false": 3030,
+     "improving": 1153,
+     "fpr_c1": "0.7244",
+     "agree": true
+    }
+   ],
+   "agree": true
+  }
+ },
+ "readings": [
+  "Edits (Claude's reading): the edits are R23's and the gain split's, taken by their own functions (m4_fpr_slow.select and read_counts; m4_gain_split.load_loop and loop_split). So the counts equal Table 2's and the gain split's.",
+  "Units (Claude's reading): gains are summed in SU, each loop's ΔT over its own σ0_ll / √n, as in the gain split. The nats sums are given beside them.",
+  "δ never entered an acceptance decision (Claude's reading): greedy acceptance reads only V_ll (harness/rules.py:83-92, :144-145; harness/loopscore.py:197-204). So each threshold row relabels the same accepted edits. The rows do not say what the loops would have done under another δ, since δ also decided which proposals were rescored on the full set at once (harness/loop.py:801-802).",
+  "What the SE is (Claude's reading): se_dT_ll is the scorer's paired Monte Carlo SE over the 10⁶ private inputs (PREREG.md:341, :355). \"No detectable change\" means the change is too small to resolve on those inputs, not that it is zero.",
+  "Unit order (Claude's reading): within each n the loops are sorted as R23 sorts them, by (instance, namespace, draw, loop id), before resampling."
+ ],
+ "does_not_show": [
+  "It is no test, and it changes no registered estimand. δ, E4 and Table 2 stand as registered.",
+  "The classes rest on a per-edit 95% band with no correction for multiplicity. Over thousands of edits, an edit with no true change falls in (b) or (d) about 5% of the time.",
+  "\"No detectable change\" is relative to the scorer's Monte Carlo error over 10⁶ inputs.",
+  "The other thresholds are what-ifs on the same accepted edits. They do not say which δ is right, or what the loops would have done under another δ.",
+  "The threshold rows share R23's replicates, but no difference between two rows is given an interval.",
+  "It covers greedy acceptance under full-score feedback by one proposer (gpt-6-luna, D1, K = 100) on this design's SCM tasks. It says nothing about other arms, proposers or real data.",
+  "Its intervals reflect resampling of these instances and loops at B = 2,000, not uncertainty about other instance families."
+ ]
+}

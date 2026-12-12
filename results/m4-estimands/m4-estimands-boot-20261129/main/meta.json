@@ -1,0 +1,740 @@
+{
+ "experiment": "m4-estimands",
+ "run_id": "m4-estimands-boot-20261129",
+ "generated_by": "analysis/m4_estimands.py",
+ "reading": "R30 (and R46's sandbox R_ref)",
+ "role": "descriptive",
+ "exploratory": false,
+ "sensitivity": null,
+ "started_utc": "2026-11-29T06:41:53.314664+00:00",
+ "finished_utc": "2026-11-29T06:52:12.317297+00:00",
+ "exit_reason": "done",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl",
+   "sha256": "e74e5b9a38bf76bd57d977d8d83e72634903d7e7903588ffc14b1eaad1c14307"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl",
+   "sha256": "d883a9637bd381d4e7a7a953df711fef8ec66d8c08bfe456e93d6888dbb5b6df"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+   "sha256": "2ab390edb7fb01fb26e1dcf953b862888be84759484a42ef4949b538b3ffe2a4"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl",
+   "sha256": "3a25a8ef6805c754da6a7173b7457ce49474cc979622da71cc77af918236a881"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl",
+   "sha256": "6b92d6b7609fc12e387683c6e2b14d6171a5fa9308cbe6bc46b73949a2624c27"
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/online/loops.jsonl",
+   "sha256": "a1279105ac2802891e4fcdcfe6d37508de3f0f8b27ae774514f31fa92e5f3818"
+  }
+ ],
+ "loop_runs": [
+  "m2-c5-f0f3",
+  "m2-c5-mixes",
+  "m2-controls",
+  "m2-controls-c3r-2k-20k",
+  "m2-d2",
+  "m2-f0f3",
+  "m2-f0f3-d89",
+  "m2-f1-grid",
+  "m2-k300",
+  "m3-online-confirmation",
+  "m3-second-proposer"
+ ],
+ "namespaces": [
+  "main"
+ ],
+ "instances": [
+  "pool-000",
+  "pool-002",
+  "pool-003",
+  "pool-004",
+  "pool-006",
+  "pool-007",
+  "pool-008",
+  "pool-009",
+  "pool-010",
+  "pool-013",
+  "pool-029",
+  "pool-035"
+ ],
+ "card_hashes": {
+  "pool-000": [
+   "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65"
+  ],
+  "pool-002": [
+   "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3"
+  ],
+  "pool-003": [
+   "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39"
+  ],
+  "pool-004": [
+   "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb"
+  ],
+  "pool-006": [
+   "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0"
+  ],
+  "pool-007": [
+   "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a"
+  ],
+  "pool-008": [
+   "37cd9353638a968cf335e00c9ba664b9d1076508d216fbbccc273433f64fce5c"
+  ],
+  "pool-009": [
+   "a6ac9be3c7af495d2b9c9df69ca7ef2e261d251c5172be92556949cd1ee39fd0"
+  ],
+  "pool-010": [
+   "cc0719b61bcdba0117e850bb20697089e706dd09cb7e74e692d60683d066eb3f"
+  ],
+  "pool-013": [
+   "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de"
+  ],
+  "pool-029": [
+   "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135"
+  ],
+  "pool-035": [
+   "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c"
+  ]
+ },
+ "draws": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "n_val": [
+  200,
+  2000,
+  20000
+ ],
+ "K_reads": [
+  10,
+  30,
+  100,
+  300
+ ],
+ "arms": {
+  "F0/D1/K100/luna-flex": {
+   "loops": 120,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-f0f3",
+    "m2-f0f3-d89"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1-fresh-seed/D1/K100/luna-flex": {
+   "loops": 120,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "68dafbb5f8d63a388ec35f6769f7b1cf93de704749a7d66d5dbd3eadc3fad85f"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-online-confirmation"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1-train-cv/D1/K100/luna-flex": {
+   "loops": 120,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "68dafbb5f8d63a388ec35f6769f7b1cf93de704749a7d66d5dbd3eadc3fad85f"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-online-confirmation"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/c2": {
+   "loops": 360,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "eb4de026d6911cda019f23b37eb6d6521f03512cbdfcff49844bc9fbeaa4d8dc"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-controls"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/c3r": {
+   "loops": 360,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "8110c08644fe935499dd0fac9293cc42b342bf22bf3ca693867673c97c8ab577"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-controls",
+    "m2-controls-c3r-2k-20k"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/c3t": {
+   "loops": 360,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "8110c08644fe935499dd0fac9293cc42b342bf22bf3ca693867673c97c8ab577"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-controls"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/c5": {
+   "loops": 360,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "036430fb62db481787a59af2fc80743fd7cc1e21f56fab27adcc3a590855df92"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-controls"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K100/c5-global": {
+   "loops": 12,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "036430fb62db481787a59af2fc80743fd7cc1e21f56fab27adcc3a590855df92"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-c5-mixes"
+   ],
+   "draws": [
+    0
+   ]
+  },
+  "F1/D1/K100/c5-local": {
+   "loops": 12,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "036430fb62db481787a59af2fc80743fd7cc1e21f56fab27adcc3a590855df92"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-c5-mixes"
+   ],
+   "draws": [
+    0
+   ]
+  },
+  "F1/D1/K100/glm-low": {
+   "loops": 60,
+   "models_requested": [
+    "zai-org/GLM-5.3"
+   ],
+   "models_returned": [
+    "zai-org/GLM-5.3"
+   ],
+   "reasoning_effort": [
+    "low"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "4395d93eb58229df35437bda8421411bd8b94839558d261eaecf43b636e7c059"
+   ],
+   "prereg_version": [
+    "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+   ],
+   "run_ids": [
+    "m3-second-proposer"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "F1/D1/K100/luna-flex": {
+   "loops": 360,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-f1-grid"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F1/D1/K300/luna-flex": {
+   "loops": 24,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-k300"
+   ],
+   "draws": [
+    0,
+    1
+   ]
+  },
+  "F1/D2/K100/luna-flex": {
+   "loops": 40,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-d2"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F3/D1/K100/c5": {
+   "loops": 120,
+   "models_requested": [
+    "None"
+   ],
+   "models_returned": [],
+   "reasoning_effort": [
+    "None"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "036430fb62db481787a59af2fc80743fd7cc1e21f56fab27adcc3a590855df92"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-c5-f0f3"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "F3/D1/K100/luna-flex": {
+   "loops": 120,
+   "models_requested": [
+    "gpt-6-luna"
+   ],
+   "models_returned": [
+    "gpt-6-luna"
+   ],
+   "reasoning_effort": [
+    "medium"
+   ],
+   "machines": [
+    "h285"
+   ],
+   "history_window": [
+    "{'valid': 10, 'failed_lines_max': 10, 'failure_details_max': 5}"
+   ],
+   "accept_precision": [
+    "full"
+   ],
+   "science_hash": [
+    "943dfceb0553371be930941b3a6aa2367b893be851e3eab1dea2c57e9be02c55"
+   ],
+   "prereg_version": [
+    "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c"
+   ],
+   "run_ids": [
+    "m2-f0f3",
+    "m2-f0f3-d89"
+   ],
+   "draws": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261016,
+  "scheme": "percentile two-stage cluster bootstrap (PREREG.md:717): instances with replacement, then loops within each drawn instance (analysis/loop_summary.cluster_indices through inference.weights); 95% interval equal-tailed (np.quantile, linear); SE the SD (ddof 1) of the defined replicates; no SE or interval on fewer than 2 loops",
+  "seed_strings": 558
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "command": "uv run python -m analysis.m4_estimands --run-id m4-estimands-boot-20261129 --loops results/m4-estimands/m4-estimands-20261129/f1-controls/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/f0f3/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/d2/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/glm/loops.jsonl --loops results/m4-estimands/m4-estimands-20261129/online/loops.jsonl --out results/m4-estimands/m4-estimands-boot-20261129/main"
+}

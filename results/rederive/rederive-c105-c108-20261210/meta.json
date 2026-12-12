@@ -1,0 +1,44 @@
+{
+ "run_id": "rederive-c105-c108-20261210",
+ "what": "Blind second implementations of analyses C1 (spec C105), C2 (specs C106, C107) and the A14 counts (spec C108), each written from its dated decisions entry without reading the producing module or its outputs; compare_v2.py matches their texts with the numbers build.",
+ "ran": "2026-12-09 20:22-20:50 EST (2026-12-10 01:22-01:50 UTC), in the scratchpad, before specs C105-C107 were committed (7ef9f52, 21:05 EST) and before the numbers build m4-paper-numbers-20261210 (365eae0, 21:06 EST) filled any of them into a built paper; C108's spec was committed at 2eb34ee (20:05 EST).",
+ "inputs": [
+  "raw per-proposal records of the luna F1 grid (results/raw/loops/m2-f1-grid/loops/*/proposals.jsonl, gitignored)",
+  "results/loops/m2-f1-grid/loops.jsonl",
+  "results/m4-estimands/m4-estimands-20261129/k300/loops.jsonl",
+  "analysis/inference.py (stream_weights only)"
+ ],
+ "output_times": {
+  "C1_v2_out.json": "2026-12-09T20:22:51-05:00",
+  "C2_v2_out.json": "2026-12-09T20:30:00-05:00",
+  "compare_out.json": "2026-12-09T20:44:20-05:00",
+  "c108_v2_out.json": "2026-12-09T20:50:30-05:00"
+ },
+ "filed_at_commit": "a021cda2bde5563964053d95b962b78341507d54",
+ "sha256": {
+  "programs/C1_v2.py": "f87c2e70ee51ab54738a41c94afef756086269121e7d8a2d56d6cce37ed3e720",
+  "programs/C2_v2.py": "6e673e76288bb9445ae0b51b3e96fb5c430fd265b4cec69777ed09d877569500",
+  "programs/c108_v2.py": "c17528fa824037c039c37ca43a6675aadce55ab727157e4b18039d02925846bb",
+  "programs/compare_v2.py": "ab541d3a51a5a0ff65bf5a0f72c5390f5c52747a788ad74ec0177ac98482dc53",
+  "outputs/C1_v2_out.json": "7d48ff0c37d94dbd692535ea66ab8020ff580da63092aefcdcc3e217f0a223dd",
+  "outputs/C2_v2_out.json": "ee694ec5151275a42ea8305f34e6a348aaaf7401d313be56ea0cf61809a14d6a",
+  "outputs/compare_out.json": "32d7a3edbb416585600bf457a9e4fb24dbbabe1d573a64dbfd1078d0c17b3c3c",
+  "outputs/c108_v2_out.json": "422ea81c99db1455ade5ad38b268d31297adca2f91d41e6cd39af32a8d2993e7"
+ },
+ "result": {
+  "C105_C107_compared": 801,
+  "C105_C107_mismatches": 0,
+  "C105_C107_missing_in_v2": 0,
+  "C105_C107_format_only": [
+   {
+    "id": "C107.k300_e1_n2000_p100_300",
+    "ours": "0.00",
+    "v2_text": "+0.00",
+    "v2_value": 0.0002265270448090495
+   }
+  ],
+  "C108_compared": 11,
+  "C108_equal_to_numbers_build": 11
+ },
+ "note": "Outputs hold aggregates only; no program prints or writes a record."
+}

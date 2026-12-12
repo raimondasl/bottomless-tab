@@ -1,0 +1,1 @@
+{"unit": "tpe|pool-029|extratrees", "finished_utc": "2026-10-04T13:06:36.521000+00:00", "records": [{"instance": "pool-029", "climb": "one_step_boosting", "model": "tpe:extratrees", "step": "tpe_trial_20000", "seconds": 5.763967388000019, "all_seconds": [5.764], "n_trials": 100, "total_seconds": 576.3967388000019}]}

@@ -1,0 +1,4 @@
+round-1, hidden bump N=30: P=[0.69146246 0.30853754] err=3.6e-15 warnings=0 truth=[0.69146225 0.30853775] |dP|=2.09e-07
+round-1, hidden bump N=48: P=[0.69146246 0.30853754] err=1.6e-14 warnings=0 truth=[0.04022265 0.95977735] |dP|=6.51e-01
+round-1, precision floor MU=1e+08 S=1e-06: max|dP|=8.42e-06 max err=4.7e-33 warnings=0
+round-1, precision floor MU=1e+14 S=1: max|dP|=4.61e-06 max err=4.7e-33 warnings=0

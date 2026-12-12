@@ -1,0 +1,11 @@
+{
+ "experiment": "xplatform",
+ "run_id": "xplatform-20261004",
+ "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+ "rows": 3000,
+ "replay_tol": 1e-06,
+ "git_commit": "c249d28f7e95853ed38061c038cb009b35c57880",
+ "git_dirty": false,
+ "finished_utc": "2026-10-04T14:38:48.777852+00:00",
+ "exit_reason": "completed"
+}

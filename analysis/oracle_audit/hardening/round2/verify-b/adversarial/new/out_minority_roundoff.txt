@@ -1,0 +1,7 @@
+W0=1e+11 Wk=3e+13 thr=(0.03,) truth P0=0.993450180876: production: |dP|=6.09e-08 err=5.0e-10; finer: |dP|=6.08e-08 err=2.2e-09; round-off free: |dP|=6.66e-08 err=1.7e-09
+W0=1e+11 Wk=3e+13 thr=(0.09,) truth P0=0.996733932672: production: |dP|=5.33e-09 err=1.8e-08; finer: |dP|=4.53e-09 err=1.8e-08; round-off free: |dP|=2.53e-08 err=2.8e-09
+W0=1e+10 Wk=1e+13 thr=(-0.03,) truth P0=0.001983130542: production: |dP|=7.46e-09 err=4.7e-10; finer: |dP|=7.46e-09 err=4.7e-10; round-off free: |dP|=3.79e-09 err=7.3e-10
+W0=3e+10 Wk=1e+13 thr=(0.03,) truth P0=0.994097430636: production: |dP|=3.58e-09 err=9.2e-09; finer: |dP|=3.58e-09 err=9.2e-09; round-off free: |dP|=3.26e-09 err=9.7e-10
+W0=3e+10 Wk=1e+13 thr=(-0.03,) truth P0=0.005902569364: production: |dP|=2.21e-08 err=1.4e-09; finer: |dP|=2.21e-08 err=1.4e-09; round-off free: |dP|=1.12e-08 err=2.2e-09
+W0=1e+11 Wk=2e+13 thr=(0.03,) truth P0=0.990239202770: production: |dP|=6.01e-08 err=2.6e-07; finer: |dP|=6.01e-08 err=2.6e-07; round-off free: |dP|=3.53e-08 err=3.3e-09
+# exit=0 wall=8s

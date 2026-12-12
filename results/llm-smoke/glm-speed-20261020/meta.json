@@ -1,0 +1,48 @@
+{
+ "experiment": "llm-smoke",
+ "suite": "smoke",
+ "parallel": 1,
+ "run_id": "glm-speed-20261020",
+ "milestone": "M1",
+ "provider": "deepinfra",
+ "tier": null,
+ "expected_returned_model": [
+  "zai-org/GLM-5.3"
+ ],
+ "model_requested": "zai-org/GLM-5.3",
+ "price_source_date": "2026-10-07",
+ "approved_usd": 150.0,
+ "milestone_cap_usd": 70.0,
+ "spent_before_usd": 37.226824728,
+ "spent_milestone_before_usd": 37.219204716,
+ "worst_case_usd": 0.0508355,
+ "git_commit": "a8b6d159393850439283e745dcdc8d1e051c0450",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "started_utc": "2026-10-20T19:04:49.765665+00:00",
+ "raw_log": "results/raw/llm-smoke/glm-speed-20261020/calls.jsonl",
+ "calls": [
+  {
+   "name": "echo-low",
+   "tier_requested": "default",
+   "reasoning_effort": "low",
+   "max_tokens": 512,
+   "ok": false,
+   "error": "request to deepinfra failed: TimeoutError: The read operation timed out",
+   "maybe_billed": true
+  },
+  {
+   "name": "proposal-high",
+   "tier_requested": "default",
+   "reasoning_effort": "high",
+   "max_tokens": 12000,
+   "ok": false,
+   "error": "request to deepinfra failed: TimeoutError: The read operation timed out",
+   "maybe_billed": true
+  }
+ ],
+ "exit_reason": "completed",
+ "finished_utc": "2026-10-20T19:24:50.964307+00:00",
+ "spent_after_usd": 37.277660228,
+ "spent_milestone_after_usd": 37.270040216
+}

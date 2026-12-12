@@ -1,0 +1,10 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/numerics/ref_overflow.py 2>&1 | tail -15
+Traceback (most recent call last):
+  File "C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-audit\numerics\ref_overflow.py", line 13, in <module>
+    row = ref.row(ref.latents(X)[0])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\bottomless\tests\reference_oracle.py", line 513, in row
+    tail_bound = math.exp(self.log_cmax - log_z_est) * self.prior.two_sided_tail(w)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: math range error

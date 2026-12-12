@@ -1,0 +1,449 @@
+{
+ "experiment": "machine-calibration",
+ "step": "g1-timing",
+ "script": "analysis/h285_g1_timing.py",
+ "exploratory": true,
+ "prereg_version": null,
+ "git_commit": "730c0f30f90ed6385137b6c81d436d31456ad4aa",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "untracked_code": [],
+ "date": "20261011",
+ "out_dir": "results/machine-calibration/g1-timing-20261011-h285",
+ "rounds": {
+  "d3": {
+   "label": "285H, 3 at once (`timing-20261011-h285-sbx3-*`)",
+   "machine": "285H",
+   "workers": 3,
+   "runs": [
+    "timing-20261011-h285-sbx3-a",
+    "timing-20261011-h285-sbx3-b",
+    "timing-20261011-h285-sbx3-c"
+   ],
+   "present": [
+    "timing-20261011-h285-sbx3-a",
+    "timing-20261011-h285-sbx3-b",
+    "timing-20261011-h285-sbx3-c"
+   ]
+  },
+  "d6": {
+   "label": "285H, 6 at once (`timing-20261011-h285-sbx6-*`)",
+   "machine": "285H",
+   "workers": 6,
+   "runs": [
+    "timing-20261011-h285-sbx6-a",
+    "timing-20261011-h285-sbx6-b",
+    "timing-20261011-h285-sbx6-c",
+    "timing-20261011-h285-sbx6-d",
+    "timing-20261011-h285-sbx6-e",
+    "timing-20261011-h285-sbx6-f"
+   ],
+   "present": [
+    "timing-20261011-h285-sbx6-a",
+    "timing-20261011-h285-sbx6-b",
+    "timing-20261011-h285-sbx6-c",
+    "timing-20261011-h285-sbx6-d",
+    "timing-20261011-h285-sbx6-e",
+    "timing-20261011-h285-sbx6-f"
+   ]
+  },
+  "d8": {
+   "label": "285H, 8 at once (`timing-20261011-h285-sbx8-*`)",
+   "machine": "285H",
+   "workers": 8,
+   "runs": [
+    "timing-20261011-h285-sbx8-a",
+    "timing-20261011-h285-sbx8-b",
+    "timing-20261011-h285-sbx8-c",
+    "timing-20261011-h285-sbx8-d",
+    "timing-20261011-h285-sbx8-e",
+    "timing-20261011-h285-sbx8-f",
+    "timing-20261011-h285-sbx8-g",
+    "timing-20261011-h285-sbx8-h"
+   ],
+   "present": [
+    "timing-20261011-h285-sbx8-a",
+    "timing-20261011-h285-sbx8-b",
+    "timing-20261011-h285-sbx8-c",
+    "timing-20261011-h285-sbx8-d",
+    "timing-20261011-h285-sbx8-e",
+    "timing-20261011-h285-sbx8-f",
+    "timing-20261011-h285-sbx8-g",
+    "timing-20261011-h285-sbx8-h"
+   ]
+  },
+  "n100": {
+   "label": "N100, 3 at once, current image and launch code (`timing-20261009-n100-sbx3-*`)",
+   "machine": "N100",
+   "workers": 3,
+   "runs": [
+    "timing-20261009-n100-sbx3-a",
+    "timing-20261009-n100-sbx3-b",
+    "timing-20261009-n100-sbx3-c"
+   ],
+   "present": [
+    "timing-20261009-n100-sbx3-a",
+    "timing-20261009-n100-sbx3-b",
+    "timing-20261009-n100-sbx3-c"
+   ]
+  },
+  "cal3": {
+   "label": "285H calibration, 3 at once (`timing-20261010-h285-sbx3-*`)",
+   "machine": "285H",
+   "workers": 3,
+   "runs": [
+    "timing-20261010-h285-sbx3-a",
+    "timing-20261010-h285-sbx3-b",
+    "timing-20261010-h285-sbx3-c"
+   ],
+   "present": [
+    "timing-20261010-h285-sbx3-a",
+    "timing-20261010-h285-sbx3-b",
+    "timing-20261010-h285-sbx3-c"
+   ]
+  },
+  "cal8": {
+   "label": "285H calibration, 8 at once (`timing-20261010-h285-sbx8-*`)",
+   "machine": "285H",
+   "workers": 8,
+   "runs": [
+    "timing-20261010-h285-sbx8-a",
+    "timing-20261010-h285-sbx8-b",
+    "timing-20261010-h285-sbx8-c",
+    "timing-20261010-h285-sbx8-d",
+    "timing-20261010-h285-sbx8-e",
+    "timing-20261010-h285-sbx8-f",
+    "timing-20261010-h285-sbx8-g",
+    "timing-20261010-h285-sbx8-h"
+   ],
+   "present": [
+    "timing-20261010-h285-sbx8-a",
+    "timing-20261010-h285-sbx8-b",
+    "timing-20261010-h285-sbx8-c",
+    "timing-20261010-h285-sbx8-d",
+    "timing-20261010-h285-sbx8-e",
+    "timing-20261010-h285-sbx8-f",
+    "timing-20261010-h285-sbx8-g",
+    "timing-20261010-h285-sbx8-h"
+   ]
+  }
+ },
+ "inputs": [
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-a/sessions.jsonl",
+   "sha256": "2da51e0e92842149a74197abedf0aefa87831eab32776ff5a7a62c8d917b0524",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-a/units-sandbox.jsonl",
+   "sha256": "62bd8767cc0ff3fbe863bbf50a9adabe004f87ce09549afdf25a502144746732",
+   "bytes": 1929
+  },
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-b/sessions.jsonl",
+   "sha256": "696f869f6df9d196e527fff9ec6517d450191fd4077c353068ef511bdb9ff941",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-b/units-sandbox.jsonl",
+   "sha256": "ab8fedbc0cfc03c4c6a82bfe7b3a9a270ae48377b29ba718f8e0f0e937b09de5",
+   "bytes": 1936
+  },
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-c/sessions.jsonl",
+   "sha256": "8b6624fb194425aa116d4aa305ae3af361f3c90450586f65ed64167db4335f34",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261009-n100-sbx3-c/units-sandbox.jsonl",
+   "sha256": "6cac1e84d1a4d974352dbd2030307ae53ae1f716f10e449bace4d299d77fa339",
+   "bytes": 1931
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-a/sessions.jsonl",
+   "sha256": "4bb02e189305f7a3245560756b8a45d9f6c478f1f4ce2abb0a86bdfc3ec7a2ab",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-a/units-sandbox.jsonl",
+   "sha256": "8a877d45eb2ba4cb40379d55f829942f74b3d4c139d3bab3f22effe61bf3bd0d",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-b/sessions.jsonl",
+   "sha256": "7a7153a018e6431a725e012a027b4c38fb360cd19d385af6d9aa71486ce6faff",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-b/units-sandbox.jsonl",
+   "sha256": "b64d43f7d0cb7f5b7570a8ba32a054cff8aed48126424c825f65ba947a173769",
+   "bytes": 1912
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-c/sessions.jsonl",
+   "sha256": "eac8185f8896cea324a5ca62aa198f385675f1eb3055aea734f4865b1a4b7cf2",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx3-c/units-sandbox.jsonl",
+   "sha256": "3eed6e60e30a151a740d1a00216bd3ff6df96c630d2eb336d9b44a95afb6c4e5",
+   "bytes": 1920
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-a/sessions.jsonl",
+   "sha256": "e612a765e4aedf53b80658cfb59be02ad6361d3c3a42af8593ae81e46babb11c",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-a/units-sandbox.jsonl",
+   "sha256": "522422e451b9c9320b5b896e08014e1f87091303f9ffe4ca77c7c408edb405d0",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-b/sessions.jsonl",
+   "sha256": "58518be1ca5013af4724b60f7cd2d39d223d3fffef8ef8d9d6603f3ae0b1b476",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-b/units-sandbox.jsonl",
+   "sha256": "dfd75bd02f5af481017f575c30f1ff8b54457655aa3f60555ab364d2e0287e0a",
+   "bytes": 1910
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-c/sessions.jsonl",
+   "sha256": "474cea991c0f42759f10205e0e803f2024fe449900a14fd22bf2a2aa156ec48d",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-c/units-sandbox.jsonl",
+   "sha256": "a8e96669c2b85fc1d13c9577fb5a525672133efa6566db1f3508c0bc25ebcb00",
+   "bytes": 1914
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-d/sessions.jsonl",
+   "sha256": "e85f8a3dd98f5ab65cdef23043806d92f9a7632bbe39169fba81d4090b3609e7",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-d/units-sandbox.jsonl",
+   "sha256": "7e84d35964fca0fa9f157a3986f8e820b4bc154aa720c042c2435d99552de937",
+   "bytes": 1910
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-e/sessions.jsonl",
+   "sha256": "0267232bc54452b8c4b2c32bf426e2df9d0f5a1481e724df2ed11fb517eca2a7",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-e/units-sandbox.jsonl",
+   "sha256": "73b5aa11302017d9416176dd76308cb1f8f6a0a5b45c06a782cf2cd65a72e0be",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-f/sessions.jsonl",
+   "sha256": "5d77b29b8a5ad4319897f0e2b6ae00eab4738fd8d3f0fc9323c3e3afc7f3282b",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-f/units-sandbox.jsonl",
+   "sha256": "d8bb5167fe3d0d9b4f6bd3586e4c86bbc1c1b33db360bcf4c0370f41c8658ece",
+   "bytes": 1914
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-g/sessions.jsonl",
+   "sha256": "b35ce55311884768db123373a30ae1ce16381cbd5ed88259a6562f381175b42c",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-g/units-sandbox.jsonl",
+   "sha256": "57b04eca1031598b5106515edea7b54a284a4874d1c3077ada56f342de160fc4",
+   "bytes": 1908
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-h/sessions.jsonl",
+   "sha256": "2b3af0c1fdee789725d34ba685257bd7e8fa2780b49b9b07a5731cc3482510f4",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261010-h285-sbx8-h/units-sandbox.jsonl",
+   "sha256": "222ec67439825fa1de93be7f6927614f362794a4418e8254104c01f2bae5b3a1",
+   "bytes": 1914
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-a/sessions.jsonl",
+   "sha256": "e93bb0c7779d61dd0527f8ab490476589409f745cfbb499090880e841bc4a356",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-a/units-sandbox.jsonl",
+   "sha256": "163c23d1346f21f058b426a491b93a310d46db1360c5166d0e981d9db46c401c",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-b/sessions.jsonl",
+   "sha256": "83d15740e7765b531779dfed84163304f9739680641d155df06bbd51cf438680",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-b/units-sandbox.jsonl",
+   "sha256": "602a09e0f9ad392be8957702057ab5557f4e3b41ef0bad05964b2a8b41c5b2b9",
+   "bytes": 1918
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-c/sessions.jsonl",
+   "sha256": "eed941d88622b7785f7b390201b063f079c5018267f65ea506a7e4f4a06171cc",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx3-c/units-sandbox.jsonl",
+   "sha256": "2c36d4e9bf32b00bbae6ca82b38b1bc83b4191957748ef92f70c2bdb35aa6c02",
+   "bytes": 1917
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-a/sessions.jsonl",
+   "sha256": "1b71e99dfa4226a1ec02f6c15e8b2a5198dca3325267941874447b17de0fa6ee",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-a/units-sandbox.jsonl",
+   "sha256": "e3e8153e4c4c4e5b3c7e2aa25533ba49a657d5bf7fe43ad0691b8e18d2c8c401",
+   "bytes": 1921
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-b/sessions.jsonl",
+   "sha256": "43524f40cb256cbe33106148fa3eb01b32471170063ddab03e8060686e68efee",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-b/units-sandbox.jsonl",
+   "sha256": "9ee92fb619c3a699fd7f4230028cdcbaad7aaa47cd028aa6147ba4094bd7681c",
+   "bytes": 1917
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-c/sessions.jsonl",
+   "sha256": "0303fc612cbe34992bc579d0b5486c0e6e350dcdc0b3ff2d0fb20cab565c7a18",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-c/units-sandbox.jsonl",
+   "sha256": "1a925c5c30e5909712b845aa7795547d0047047840f3297f3d73664d3063e2e8",
+   "bytes": 1917
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-d/sessions.jsonl",
+   "sha256": "211c4cc9c90c2ffb0e5eb4cc53e4092a28e4e503d03a398becc998fcdd03fa88",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-d/units-sandbox.jsonl",
+   "sha256": "dfcfcea97b7832930726486680133667956df420eed63095e53f76f03b987f5c",
+   "bytes": 1914
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-e/sessions.jsonl",
+   "sha256": "fdeb88f52104a43a5d53e47439b0094a7d599adb8e69a1ac2512b87d29b38cc3",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-e/units-sandbox.jsonl",
+   "sha256": "9eae5bd05e7cefd5efdacf12ae9443290a2f28c61a173f76aa53cc019215f51f",
+   "bytes": 1917
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-f/sessions.jsonl",
+   "sha256": "d21d8033953cb306147238a521a9a32a5a489e62d41403e5dba2a1d5342339e7",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx6-f/units-sandbox.jsonl",
+   "sha256": "4a951657a6d4c0f62e21ed6c3f63320b4591c1abd2c90ce687d0bad51adc96ed",
+   "bytes": 1919
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-a/sessions.jsonl",
+   "sha256": "42afa4cb8a2f495adf71f8bcedd3177927dd58ec5aa4996f54fc092bffcf800a",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-a/units-sandbox.jsonl",
+   "sha256": "b8098e327c99d0b0708af71e9747071e1e01363eadbb166a1e1f247e81d0eda1",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-b/sessions.jsonl",
+   "sha256": "3cabad5b5e64c4979c975000d0f5cdd5e49d82cda112abc77c4f99095579fc14",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-b/units-sandbox.jsonl",
+   "sha256": "19d82a313d73bc311d7cf979c87212ade614609d37d6e074d73098ff2d85bc40",
+   "bytes": 1919
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-c/sessions.jsonl",
+   "sha256": "939a293525361c6d7c69fb81721856b355edf95766bf3c4010dc70a10adcbf44",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-c/units-sandbox.jsonl",
+   "sha256": "69d7f893cbe86550bf035cc356d2514c544b5ee0fc354b3c78eb96c48b68f785",
+   "bytes": 1914
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-d/sessions.jsonl",
+   "sha256": "cdbcb162066b126bda302512bd597f8a7ddde9c1440b96134ddfdbffc3495c1e",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-d/units-sandbox.jsonl",
+   "sha256": "98a91b3945b43316558663a39c0cad0a82c1dfeeaf5e9673637cd2a2ddcf9976",
+   "bytes": 1919
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-e/sessions.jsonl",
+   "sha256": "f38a958cd807a6e11d4d8f10bf443e85ec31d699b2a5aa4176755e20e8018aa6",
+   "bytes": 500
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-e/units-sandbox.jsonl",
+   "sha256": "281b0ac4d29fdc3b957e333ccb97ef1f85ae7f074936d902fb3d977ee01f856a",
+   "bytes": 1916
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-f/sessions.jsonl",
+   "sha256": "60418f2937ca96ed49a3ed7a53457994e6d226a0bf4412d90ee7eda6a026073f",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-f/units-sandbox.jsonl",
+   "sha256": "ac96163d3e4a8e60288b0d7e97af50bf568c2d0c46d8faab9e4275eef5bb52fa",
+   "bytes": 1910
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-g/sessions.jsonl",
+   "sha256": "947628d80a8e1f042f9b387dd72d603840eae346fb403b81c51fc1193b5707c2",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-g/units-sandbox.jsonl",
+   "sha256": "6e34a53f210053332d224747eab9f370a3c72e04316786a8bc6b96fe15d14b7f",
+   "bytes": 1910
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-h/sessions.jsonl",
+   "sha256": "a24d0282b5adbae09372ba66b29cee9f73d5dc2714d7588f6efcc682e8f663c0",
+   "bytes": 502
+  },
+  {
+   "path": "results/timing/timing-20261011-h285-sbx8-h/units-sandbox.jsonl",
+   "sha256": "50031885c2b0ddb476f84d6970ca5f414801207c90d1115a963d9c844b7bfcd4",
+   "bytes": 1910
+  }
+ ],
+ "absent": [],
+ "summary": {
+  "path": "summary.md",
+  "sha256": "0613ab6ba7ba33e385c9bd328e880bb3809df93e6a9a4a80cef5f7487578d4ea"
+ },
+ "created_utc": "2026-10-12T01:13:52.718468+00:00"
+}

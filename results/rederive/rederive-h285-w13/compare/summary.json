@@ -1,0 +1,52 @@
+{
+ "tokens": 1225,
+ "verdicts": {
+  "pass": 1224,
+  "tolerance": 1
+ },
+ "by_group": {
+  "climb": {
+   "pass": 26
+  },
+  "decomp": {
+   "pass": 145
+  },
+  "estimands": {
+   "pass": 129
+  },
+  "f0-screen": {
+   "pass": 10
+  },
+  "failures": {
+   "pass": 84
+  },
+  "g3": {
+   "pass": 249,
+   "tolerance": 1
+  },
+  "gated": {
+   "pass": 28
+  },
+  "gates": {
+   "pass": 188
+  },
+  "loop-aggregates": {
+   "pass": 49
+  },
+  "occam-projection": {
+   "pass": 12
+  },
+  "selection": {
+   "pass": 32
+  },
+  "sonnet": {
+   "pass": 213
+  },
+  "texts": {
+   "pass": 31
+  },
+  "vprime": {
+   "pass": 28
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "experiment": "real-check",
+ "run_id": "real-check-20261004b",
+ "milestone": "G0",
+ "seed_key": "master",
+ "seed_key_fingerprint": "840f0ad0f94bf49f",
+ "params": {
+  "datasets": [
+   "covertype",
+   "MiniBooNE",
+   "higgs",
+   "jannis",
+   "adult",
+   "electricity",
+   "bank-marketing"
+  ],
+  "targets": {
+   "covertype": "type2_vs_rest",
+   "MiniBooNE": "binary",
+   "higgs": "binary",
+   "jannis": "majority_vs_rest",
+   "adult": "binary",
+   "electricity": "binary",
+   "bank-marketing": "binary"
+  },
+  "n_train": 3000,
+  "val_sizes": [
+   200,
+   2000
+  ],
+  "reserved_val": 2000,
+  "v_prime": true,
+  "reserved_val2": 2000,
+  "min_test": 35000,
+  "n_draws": 10,
+  "namespace": "main",
+  "real_version": "0.2.0",
+  "pinned": {
+   "covertype": {
+    "openml_id": 1596,
+    "version": 4,
+    "md5": "521cdee1fd153f0b4e912435633e7ff5"
+   },
+   "MiniBooNE": {
+    "openml_id": 41150,
+    "version": 1,
+    "md5": "400fbfb8eaea0c1165ecedbafd517b98"
+   },
+   "higgs": {
+    "openml_id": 23512,
+    "version": 2,
+    "md5": "1a216f3bb3f6a961b4023179fca78452"
+   },
+   "jannis": {
+    "openml_id": 41168,
+    "version": 1,
+    "md5": "d746ee8959c97962216063096aa3be5f"
+   },
+   "adult": {
+    "openml_id": 1590,
+    "version": 2,
+    "md5": "bb6510925e5d4b23d136715febb2cdf5"
+   },
+   "electricity": {
+    "openml_id": 151,
+    "version": 1,
+    "md5": "8ca97867d960ae029ae3a9ac2c923d34"
+   },
+   "bank-marketing": {
+    "openml_id": 1461,
+    "version": 1,
+    "md5": "b29d2eb78e508569fd41172c97bda00e"
+   }
+  }
+ },
+ "warnings": [],
+ "prereg_version": null,
+ "arm": null,
+ "model_requested": null,
+ "model_returned": null,
+ "reasoning_effort": null,
+ "docker_image": null,
+ "run_location": "host (no sandbox; no model calls)",
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "raw_log": null,
+ "sessions": [
+  {
+   "index": 0,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "electricity"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:11.191984+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:11.526542+00:00",
+   "wall_seconds": 0.3,
+   "cpu_seconds": 0.2
+  },
+  {
+   "index": 1,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "bank-marketing"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:13.167539+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:13.573666+00:00",
+   "wall_seconds": 0.4,
+   "cpu_seconds": 0.3
+  },
+  {
+   "index": 2,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "adult"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:15.238309+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:15.654077+00:00",
+   "wall_seconds": 0.4,
+   "cpu_seconds": 0.4
+  },
+  {
+   "index": 3,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "jannis"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:17.304946+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:18.408114+00:00",
+   "wall_seconds": 1.1,
+   "cpu_seconds": 1.1
+  },
+  {
+   "index": 4,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "higgs"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:20.075271+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:21.067666+00:00",
+   "wall_seconds": 1.0,
+   "cpu_seconds": 0.9
+  },
+  {
+   "index": 5,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "MiniBooNE"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:22.749803+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:24.668845+00:00",
+   "wall_seconds": 1.9,
+   "cpu_seconds": 1.9
+  },
+  {
+   "index": 6,
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false,
+   "datasets_this_session": [
+    "covertype"
+   ],
+   "cache_dir": "data/real",
+   "packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+   },
+   "started_utc": "2026-10-04T04:50:26.743673+00:00",
+   "errors": [],
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-04T04:50:38.026567+00:00",
+   "wall_seconds": 11.3,
+   "cpu_seconds": 10.5
+  }
+ ],
+ "complete": true,
+ "recommendation": {
+  "primary": [
+   "covertype",
+   "MiniBooNE",
+   "higgs",
+   "jannis",
+   "adult",
+   "electricity"
+  ],
+  "spare": "bank-marketing",
+  "spare_reason": "11.7% positives: a 200-row validation set holds about 23 positives, so accuracy deltas are coarse; V12 (call duration) is known only after the outcome; smallest dataset",
+  "failed": {},
+  "note": null,
+  "blocking": []
+ },
+ "all_hard_checks_passed": true,
+ "record_commits": [
+  {
+   "git_commit": "b118023c5f901b5dbd6f12cd06f58209ff12f548",
+   "git_dirty": false
+  }
+ ],
+ "mixed_commits": false,
+ "cpu_seconds_total": 15.2
+}

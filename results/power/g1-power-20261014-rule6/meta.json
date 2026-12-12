@@ -1,0 +1,121 @@
+{
+ "experiment": "power",
+ "run_id": "g1-power-20261014-rule6",
+ "generated_by": "analysis/g1_power.py",
+ "generated_utc": "2026-10-14T19:38:14.973598+00:00",
+ "git": {
+  "commit": "faa76fe48a2247fbc5dc2b56c71f1cdde212430f",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "inputs": [
+  {
+   "path": "results/loops/pilot-luna-20261010/loops.jsonl",
+   "sha256": "3f33b0fe647a059d14b1fcf70acebc4837567e62cc4c6fb2a2634454207670a9",
+   "loops": 32
+  },
+  {
+   "path": "results/loops/pilot-controls-20261010/loops.jsonl",
+   "sha256": "96acc1e045c5acae5bb9d7bebf09d5f2cbe40e35525b0c4f2fb07f258e34c3f1",
+   "loops": 24
+  }
+ ],
+ "command": "uv run python analysis/g1_power.py --run-id g1-power-20261014-rule6 --loops results/loops/pilot-luna-20261010/loops.jsonl --loops results/loops/pilot-controls-20261010/loops.jsonl --exclude-affected results/contention/contention-20261012/attempts.csv",
+ "exclusion": {
+  "what": "a sensitivity reading with loops left out (decisions.md, 2026-10-12 (evening), item 2; not pre-registered)",
+  "loops": [
+   {
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "why": "affected: 9 predict time-outs among its 13 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "why": "affected: 8 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   },
+   {
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "why": "affected: 11 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "why": "affected: 8 predict time-outs among its 15 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   },
+   {
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "why": "affected: 10 predict time-outs among its 10 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   },
+   {
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "why": "affected: 8 predict time-outs among its 14 busy attempts (the rule: at least 5), contention record contention-20261012",
+    "only_run": "pilot-luna-20261010"
+   }
+  ],
+  "sources": [
+   {
+    "kind": "rule",
+    "rule": "affected: at least 5 predict time-outs among the loop's busy attempts (busy: Claude's commands covered >= 50% of the container phase), counted from the contention record's attempts.csv; one of the two readings the researcher decided on 2026-10-12 (decisions.md, 2026-10-12 (night), decision 1, beside the 8 listed loops), the rule written by Claude after reading the record's per-loop table",
+    "path": "results/contention/contention-20261012/attempts.csv",
+    "sha256": "e5ff566a13b48bb8e5a2afcfe2f65deb11093ef1114c74be306875eec96012b8",
+    "record": {
+     "run_id": "contention-20261012",
+     "pilot_run": "pilot-luna-20261010",
+     "coverage_end_utc": "2026-10-12T18:08:34.882+00:00",
+     "busy_share_threshold": 0.5,
+     "csv_matches_meta": true
+    },
+    "loops": [
+     "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+     "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+     "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex"
+    ]
+   }
+  ],
+  "left_out": [
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 9 predict time-outs among its 13 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 8 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 11 predict time-outs among its 12 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d0-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 8 predict time-outs among its 15 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 10 predict time-outs among its 10 busy attempts (the rule: at least 5), contention record contention-20261012"
+   },
+   {
+    "run_id": "pilot-luna-20261010",
+    "loop_id": "pilot-pool-003-d1-n200-F1-D1-K100-luna-flex",
+    "done": true,
+    "why": "affected: 8 predict time-outs among its 14 busy attempts (the rule: at least 5), contention record contention-20261012"
+   }
+  ],
+  "not_found": []
+ }
+}

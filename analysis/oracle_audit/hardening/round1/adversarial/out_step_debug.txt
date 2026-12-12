@@ -1,0 +1,97 @@
+gaussian a=0.3 r=0.0 b=1e+03: 29 positions, max|dP|=1.5e-06, max err=7.1e-07, silent=28 (worst 1.5e-06 with err 3.6e-33)
+gaussian a=0.3 r=0.0 b=1e+06: 29 positions, max|dP|=1.5e-09, max err=3.6e-33, silent=29 (worst 1.5e-09 with err 3.6e-33)
+gaussian a=0.3 r=1.0 b=1e+03: 29 positions, max|dP|=5.7e-07, max err=5.0e-06, silent=1 (worst 9.6e-09 with err 8.0e-09)
+gaussian a=0.3 r=1.0 b=1e+06: 29 positions, max|dP|=1.8e-05, max err=1.1e-05, silent=1 (worst 1.8e-05 with err 1.1e-16)
+gaussian a=0.3 r=2.0 b=1e+03: 29 positions, max|dP|=9.8e-07, max err=8.0e-06, silent=0
+gaussian a=0.3 r=2.0 b=1e+06: 29 positions, max|dP|=3.6e-05, max err=1.9e-05, silent=1 (worst 3.6e-05 with err 5.6e-17)
+gaussian a=0.3 r=3.0 b=1e+03: 29 positions, max|dP|=1.4e-06, max err=1.4e-05, silent=0
+gaussian a=0.3 r=3.0 b=1e+06: 29 positions, max|dP|=5.1e-05, max err=2.9e-05, silent=1 (worst 3.3e-05 with err 2.8e-17)
+gaussian a=0.3 r=4.0 b=1e+03: 29 positions, max|dP|=2.3e-06, max err=2.2e-05, silent=0
+gaussian a=0.3 r=4.0 b=1e+06: 29 positions, max|dP|=6.9e-05, max err=4.8e-05, silent=0
+gaussian a=0.6 r=0.0 b=1e+03: 29 positions, max|dP|=6.0e-06, max err=2.9e-06, silent=27 (worst 6.0e-06 with err 3.7e-33)
+gaussian a=0.6 r=0.0 b=1e+06: 29 positions, max|dP|=6.0e-09, max err=1.1e-16, silent=29 (worst 6.0e-09 with err 3.7e-33)
+gaussian a=0.6 r=1.0 b=1e+03: 29 positions, max|dP|=1.3e-06, max err=8.2e-06, silent=0
+gaussian a=0.6 r=1.0 b=1e+06: 29 positions, max|dP|=3.6e-05, max err=1.9e-05, silent=1 (worst 3.6e-05 with err 2.2e-16)
+gaussian a=0.6 r=2.0 b=1e+03: 29 positions, max|dP|=2.4e-06, max err=2.2e-05, silent=0
+gaussian a=0.6 r=2.0 b=1e+06: 29 positions, max|dP|=6.9e-05, max err=4.8e-05, silent=0
+gaussian a=0.6 r=3.0 b=1e+03: 29 positions, max|dP|=4.5e-06, max err=3.6e-05, silent=0
+gaussian a=0.6 r=3.0 b=1e+06: 29 positions, max|dP|=1.2e-04, max err=1.0e-04, silent=0
+gaussian a=0.6 r=4.0 b=1e+03: 29 positions, max|dP|=6.1e-06, max err=8.1e-05, silent=0
+gaussian a=0.6 r=4.0 b=1e+06: 29 positions, max|dP|=1.8e-04, max err=1.6e-04, silent=2 (worst 9.4e-08 with err 2.2e-16)
+gaussian a=0.9 r=0.0 b=1e+03: 29 positions, max|dP|=1.4e-05, max err=6.8e-06, silent=26 (worst 1.4e-05 with err 1.1e-16)
+gaussian a=0.9 r=0.0 b=1e+06: 29 positions, max|dP|=1.4e-08, max err=2.2e-16, silent=29 (worst 1.4e-08 with err 1.1e-16)
+gaussian a=0.9 r=1.0 b=1e+03: 29 positions, max|dP|=2.3e-06, max err=1.5e-05, silent=0
+gaussian a=0.9 r=1.0 b=1e+06: 29 positions, max|dP|=5.1e-05, max err=2.9e-05, silent=1 (worst 3.3e-05 with err 3.3e-16)
+gaussian a=0.9 r=2.0 b=1e+03: 29 positions, max|dP|=4.3e-06, max err=4.0e-05, silent=0
+gaussian a=0.9 r=2.0 b=1e+06: 29 positions, max|dP|=1.2e-04, max err=1.0e-04, silent=0
+gaussian a=0.9 r=3.0 b=1e+03: 29 positions, max|dP|=7.1e-06, max err=9.0e-05, silent=0
+gaussian a=0.9 r=3.0 b=1e+06: 29 positions, max|dP|=1.7e-04, max err=1.7e-04, silent=0
+gaussian a=0.9 r=4.0 b=1e+03: 29 positions, max|dP|=1.1e-05, max err=9.3e-05, silent=0
+gaussian a=0.9 r=4.0 b=1e+06: 29 positions, max|dP|=1.5e-04, max err=2.7e-04, silent=1 (worst 2.0e-05 with err 1.1e-16)
+gaussian a=0.99 r=0.0 b=1e+03: 29 positions, max|dP|=1.7e-05, max err=8.3e-06, silent=26 (worst 1.7e-05 with err 4.0e-33)
+gaussian a=0.99 r=0.0 b=1e+06: 29 positions, max|dP|=1.7e-08, max err=1.1e-16, silent=29 (worst 1.7e-08 with err 4.0e-33)
+gaussian a=0.99 r=1.0 b=1e+03: 29 positions, max|dP|=2.8e-06, max err=1.8e-05, silent=0
+gaussian a=0.99 r=1.0 b=1e+06: 29 positions, max|dP|=5.7e-05, max err=3.4e-05, silent=1 (worst 3.6e-05 with err 6.3e-33)
+gaussian a=0.99 r=2.0 b=1e+03: 29 positions, max|dP|=5.2e-06, max err=5.8e-05, silent=0
+gaussian a=0.99 r=2.0 b=1e+06: 29 positions, max|dP|=1.3e-04, max err=1.2e-04, silent=1 (worst 5.1e-08 with err 2.8e-17)
+gaussian a=0.99 r=3.0 b=1e+03: 29 positions, max|dP|=6.9e-06, max err=1.0e-04, silent=0
+gaussian a=0.99 r=3.0 b=1e+06: 29 positions, max|dP|=1.8e-04, max err=1.9e-04, silent=0
+gaussian a=0.99 r=4.0 b=1e+03: 29 positions, max|dP|=1.3e-05, max err=8.3e-05, silent=0
+gaussian a=0.99 r=4.0 b=1e+06: 29 positions, max|dP|=1.5e-04, max err=2.8e-04, silent=1 (worst 2.1e-05 with err 6.9e-18)
+laplace a=0.3 r=0.0 b=1e+03: 29 positions, max|dP|=1.7e-06, max err=1.2e-12, silent=29 (worst 1.7e-06 with err 6.7e-16)
+laplace a=0.3 r=0.0 b=1e+06: 29 positions, max|dP|=3.5e-09, max err=6.7e-16, silent=29 (worst 3.5e-09 with err 6.7e-16)
+laplace a=0.3 r=1.0 b=1e+03: 29 positions, max|dP|=1.7e-05, max err=1.7e-05, silent=0
+laplace a=0.3 r=1.0 b=1e+06: 29 positions, max|dP|=6.0e-05, max err=3.8e-05, silent=0
+laplace a=0.3 r=2.0 b=1e+03: 29 positions, max|dP|=4.6e-05, max err=4.6e-05, silent=0
+laplace a=0.3 r=2.0 b=1e+06: 29 positions, max|dP|=1.1e-04, max err=6.4e-05, silent=1 (worst 2.6e-09 with err 6.7e-16)
+laplace a=0.3 r=3.0 b=1e+03: 29 positions, max|dP|=7.6e-05, max err=7.9e-05, silent=0
+laplace a=0.3 r=3.0 b=1e+06: 29 positions, max|dP|=1.5e-04, max err=1.0e-04, silent=1 (worst 9.5e-09 with err 7.1e-16)
+laplace a=0.3 r=4.0 b=1e+03: 29 positions, max|dP|=9.4e-05, max err=1.3e-04, silent=0
+laplace a=0.3 r=4.0 b=1e+06: 29 positions, max|dP|=1.8e-04, max err=1.4e-04, silent=1 (worst 1.9e-08 with err 8.3e-16)
+laplace a=0.6 r=0.0 b=1e+03: 29 positions, max|dP|=6.8e-06, max err=4.9e-12, silent=29 (worst 6.8e-06 with err 6.7e-16)
+laplace a=0.6 r=0.0 b=1e+06: 29 positions, max|dP|=8.6e-09, max err=6.7e-16, silent=29 (worst 8.6e-09 with err 6.7e-16)
+laplace a=0.6 r=1.0 b=1e+03: 29 positions, max|dP|=4.7e-05, max err=4.8e-05, silent=1 (worst 4.5e-09 with err 4.4e-09)
+laplace a=0.6 r=1.0 b=1e+06: 29 positions, max|dP|=1.1e-04, max err=6.4e-05, silent=1 (worst 2.2e-09 with err 6.4e-16)
+laplace a=0.6 r=2.0 b=1e+03: 29 positions, max|dP|=9.5e-05, max err=1.3e-04, silent=0
+laplace a=0.6 r=2.0 b=1e+06: 29 positions, max|dP|=1.8e-04, max err=1.4e-04, silent=1 (worst 1.4e-08 with err 8.5e-16)
+laplace a=0.6 r=3.0 b=1e+03: 29 positions, max|dP|=1.4e-04, max err=2.4e-04, silent=0
+laplace a=0.6 r=3.0 b=1e+06: 29 positions, max|dP|=3.0e-04, max err=2.6e-04, silent=1 (worst 4.3e-08 with err 8.2e-16)
+laplace a=0.6 r=4.0 b=1e+03: 29 positions, max|dP|=2.3e-04, max err=3.9e-04, silent=0
+laplace a=0.6 r=4.0 b=1e+06: 29 positions, max|dP|=4.8e-04, max err=4.3e-04, silent=2 (worst 6.3e-06 with err 1.1e-16)
+laplace a=0.9 r=0.0 b=1e+03: 29 positions, max|dP|=1.5e-05, max err=1.1e-11, silent=29 (worst 1.5e-05 with err 6.7e-16)
+laplace a=0.9 r=0.0 b=1e+06: 29 positions, max|dP|=1.7e-08, max err=6.7e-16, silent=29 (worst 1.7e-08 with err 6.7e-16)
+laplace a=0.9 r=1.0 b=1e+03: 29 positions, max|dP|=7.8e-05, max err=8.6e-05, silent=0
+laplace a=0.9 r=1.0 b=1e+06: 29 positions, max|dP|=1.5e-04, max err=1.0e-04, silent=1 (worst 2.8e-09 with err 6.7e-16)
+laplace a=0.9 r=2.0 b=1e+03: 29 positions, max|dP|=1.4e-04, max err=2.4e-04, silent=0
+laplace a=0.9 r=2.0 b=1e+06: 29 positions, max|dP|=3.0e-04, max err=2.6e-04, silent=1 (worst 3.5e-08 with err 7.8e-16)
+laplace a=0.9 r=3.0 b=1e+03: 29 positions, max|dP|=2.9e-04, max err=5.1e-04, silent=0
+laplace a=0.9 r=3.0 b=1e+06: 29 positions, max|dP|=4.1e-04, max err=5.7e-04, silent=1 (worst 7.6e-06 with err 1.1e-16)
+laplace a=0.9 r=4.0 b=1e+03: 29 positions, max|dP|=3.7e-04, max err=8.2e-04, silent=0
+laplace a=0.9 r=4.0 b=1e+06: 29 positions, max|dP|=6.8e-04, max err=8.3e-04, silent=1 (worst 1.2e-05 with err 1.1e-16)
+laplace a=0.99 r=0.0 b=1e+03: 29 positions, max|dP|=1.9e-05, max err=1.3e-11, silent=29 (worst 1.9e-05 with err 7.8e-16)
+laplace a=0.99 r=0.0 b=1e+06: 29 positions, max|dP|=2.1e-08, max err=7.8e-16, silent=29 (worst 2.1e-08 with err 7.8e-16)
+laplace a=0.99 r=1.0 b=1e+03: 29 positions, max|dP|=8.0e-05, max err=1.1e-04, silent=0
+laplace a=0.99 r=1.0 b=1e+06: 29 positions, max|dP|=1.7e-04, max err=1.1e-04, silent=3 (worst 1.1e-04 with err 2.8e-17)
+laplace a=0.99 r=2.0 b=1e+03: 29 positions, max|dP|=1.7e-04, max err=2.8e-04, silent=0
+laplace a=0.99 r=2.0 b=1e+06: 29 positions, max|dP|=3.6e-04, max err=3.2e-04, silent=1 (worst 4.4e-08 with err 8.0e-16)
+laplace a=0.99 r=3.0 b=1e+03: 29 positions, max|dP|=2.6e-04, max err=5.7e-04, silent=0
+laplace a=0.99 r=3.0 b=1e+06: 29 positions, max|dP|=6.0e-04, max err=5.8e-04, silent=1 (worst 1.4e-04 with err 1.1e-16)
+laplace a=0.99 r=4.0 b=1e+03: 29 positions, max|dP|=3.4e-04, max err=6.9e-04, silent=0
+laplace a=0.99 r=4.0 b=1e+06: 29 positions, max|dP|=6.8e-04, max err=7.0e-04, silent=2 (worst 3.4e-04 with err 1.1e-16)
+{'rows': 2320, 'silent': np.int64(487), 'flagged': 1832, 'ok': np.int64(1474)}
+worst silent: (0.0003370331111957059, {'prior': 'laplace', 'a': 0.99, 'r': 4.0, 'b': 1000000.0, 'c': np.float64(0.3), 'err': np.float64(1.1102230246251565e-16), 'P': [0.007924504832120637, 0.7871076621182539, 0.20496783304962551], 'T': [0.007937050293919922, 0.7867706290070582, 0.20529232069902195]})
+laplace a=0.99 r=4.0 b=1e+06 c=0.3000: P=[0.0079245  0.78710766 0.20496783] T=[0.00793705 0.78677063 0.20529232] |dP|=3.4e-04 err=1.1e-16 panels=128
+   hull [-51.6000,57.3000] m=-8.525 refined edges: None
+   step panel [0.29766,1.14844] width 0.8508; step offset from nodes in step widths (1/b): min |z-c|*b = 1291.1
+   that panel: K=7.91699824e-01 G=7.91699824e-01 true=7.88855174e-01  |K-T|/T=3.6e-03 |K-G|/T=0.0e+00
+   log post around the step: [-3.747, -3.737, -1.645, 0.204, 0.211]
+gaussian a=0.6 r=4.0 b=1e+06 c=0.3000: P=[0.04185928 0.74303364 0.21510708] T=[0.04185928 0.7430336  0.21510712] |dP|=4.9e-08 err=1.1e-16 panels=32
+   hull [-17.4000,18.0000] m=-9.392 refined edges: None
+   step panel [-0.80625,0.30000] width 1.1062; step offset from nodes in step widths (1/b): min |z-c|*b = 4726.2
+   that panel: K=9.99271396e-02 G=9.99271396e-02 true=9.99271396e-02  |K-T|/T=2.2e-15 |K-G|/T=2.8e-16
+   log post around the step: [-2.395, -2.389, -1.15, -0.001, 0.005]
+gaussian a=0.99 r=0.0 b=1e+03 c=0.8000: P=[0.22662735 0.66772287 0.10564977] T=[0.2266167  0.6677385  0.10564481] |dP|=1.6e-05 err=2.2e-11 panels=32
+   hull [-18.0000,18.0000] m=-2.654 refined edges: None
+   step panel [0.00000,1.12500] width 1.1250; step offset from nodes in step widths (1/b): min |z-c|*b = 9.2
+   that panel: K=1.06838663e+00 G=1.06838663e+00 true=1.06862236e+00  |K-T|/T=2.2e-04 |K-G|/T=4.6e-10
+   log post around the step: [-0.028, -0.078, 0.043, -0.079, -0.029]

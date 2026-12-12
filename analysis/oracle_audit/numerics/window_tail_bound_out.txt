@@ -1,0 +1,4 @@
+# Recovered from the audit:numerics session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): inline python -c in the auditor's session; now analysis/oracle_audit/numerics/window_tail_bound.py
+Gaussian P(|eps|>12sd)=3.553e-33  Laplace P(|eps|>30sd)=3.754e-19
+Markov: P(row missed mass > 1e-10) <= 3.6e-23 (Gaussian), 3.8e-09 (Laplace); per 1e6 rows: 3.8e-03

@@ -1,0 +1,8 @@
+child params [('product', {'w': [-3.233649298596027, 0.5602226287297403], 'b': 0.7916184937767027, 'pairs': [[0, 0, 97.52554499588732], [0, 1, 0.4148226141791404]]}, Noise(family='gaussian', sd=0.014091699745197169, nu=None))]
+child 0: f = 0.21872 + -3.65786 z + 97.5255 z^2, observed 284.587; discriminant 110946
+   root -1.688931961, |f'| 333.1, likelihood width 4.23e-05
+   root 1.726438625, |f'| 333.1, likelihood width 4.23e-05
+production [0.50067406 0.         0.49932594] err 9.479372842235989e-11
+quad truth (split at roots) [0.50067406 0.         0.49932594] |prod - quad| 3.347322419244847e-14
+sharp_fuzz GL truth [2.81228068e-12 0.00000000e+00 1.00000000e+00]
+EXIT 0 after 2 s

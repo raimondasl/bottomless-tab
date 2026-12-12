@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\USER\bottomless\tests\reference_oracle.py", line 458, in row
+    raise AssertionError(f"scalar and vector log densities disagree by {dev.max():.3g}")
+                                                                        ^^^^^^^^^
+  File "C:\Users\USER\bottomless\.venv\Lib\site-packages\numpy\_core\_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zero-size array to reduction operation maximum which has no identity
+row 526 F_child_beyond_range P_prod [0.9999999999999283, 7.172040739078511e-14] P_brute [0.9999999999999284, 7.160303870393427e-14]

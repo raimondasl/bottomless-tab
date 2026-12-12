@@ -1,0 +1,577 @@
+{
+ "design_version": "0.4",
+ "family": "interactions",
+ "feature_nodes": [
+  9,
+  2,
+  4,
+  14,
+  19,
+  18,
+  0,
+  10,
+  6,
+  8,
+  7,
+  17,
+  3,
+  1,
+  16,
+  11,
+  12,
+  13,
+  5
+ ],
+ "generator_version": "0.2.0",
+ "instance_id": "pool-009",
+ "meta": {
+  "admission": {
+   "attempt": 1,
+   "card_hash": "a6ac9be3c7af495d2b9c9df69ca7ef2e261d251c5172be92556949cd1ee39fd0",
+   "environment": {
+    "packages": {
+     "lightgbm": "4.7.0",
+     "numpy": "2.5.3",
+     "optuna": "5.0.0",
+     "python": "3.12.13",
+     "scikit-learn": "1.9.1",
+     "scipy": "1.18.1",
+     "threadpoolctl": "3.7.0"
+    },
+    "threadpool": [
+     {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.34.106.0"
+     },
+     {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.31.dev"
+     },
+     {
+      "architecture": null,
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+     }
+    ],
+    "threads": 1
+   },
+   "h_over_se_paired": 7.284451279700011,
+   "max_closure_plan": 0.3517184899479903,
+   "max_single_family_closure": 0.6212290441081275,
+   "measured_climb": "two_step",
+   "run_id": "admission-20261002",
+   "seed_label": "instance/pool-009/structure/attempt1"
+  },
+  "attempt": 1,
+  "climb_type": "one_step_poly2",
+  "design": "interactions_dense",
+  "design_version": "0.4",
+  "family": "interactions",
+  "family_source": "round2/interactions_dense",
+  "generator_version": "0.2.0",
+  "in_band": true,
+  "pool_index": 9,
+  "seed_label": "instance/pool-009/structure/attempt1",
+  "stats": {
+   "calib_r2_lin": 0.7954,
+   "coparents": 2,
+   "distractors": 0,
+   "n_nodes": 20,
+   "n_pairs": 2,
+   "n_squares": 1,
+   "share_int": 0.4144,
+   "share_sq": 0.0496,
+   "target_children": 4,
+   "target_noise": "laplace",
+   "target_parents": 11,
+   "warped": 4
+  }
+ },
+ "n_classes": 2,
+ "nodes": [
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "student_t",
+    "nu": 7.650240092893199,
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "student_t",
+    "nu": 5.058151191363976,
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.7489823684571879,
+    "shift": -0.002087501094834258
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.6658418720097286
+   },
+   "parents": [
+    1
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.771150585945653,
+    "shift": -0.002087501094834258
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.6402392280004734
+   },
+   "parents": [
+    1
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "student_t",
+    "nu": 5.806391403449719,
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 0.6886982901885961,
+    "b": 0.0,
+    "kind": "sinh"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.7064342606576458,
+    "shift": 0.005078930031671234
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.7105160548334544
+   },
+   "parents": [
+    0
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.6022247716841823,
+    "shift": -0.002087501094834258
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.8000738911382987
+   },
+   "parents": [
+    1
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.6598645603185318,
+    "shift": 0.005078930031671234
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.7536353139027478
+   },
+   "parents": [
+    0
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "laplace",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "student_t",
+    "nu": 8.877604262322432,
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.355728283705715,
+    "b": 0.0,
+    "kind": "sinh"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.5305427168556351,
+    "shift": 0.005078930031671234
+   },
+   "noise": {
+    "family": "laplace",
+    "sd": 0.8489488834525449
+   },
+   "parents": [
+    0
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": -1.8581819968587245,
+    "b": -0.5460876351991927,
+    "kind": "affine"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 1,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0
+     ]
+    },
+    "scale": 0.7529183123688651,
+    "shift": -0.002087501094834258
+   },
+   "noise": {
+    "family": "laplace",
+    "sd": 0.6614223495773288
+   },
+   "parents": [
+    1
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "gaussian",
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 0.37160655643736107,
+    "b": 0.0,
+    "kind": "exp"
+   }
+  },
+  {
+   "mechanism": null,
+   "noise": {
+    "family": "student_t",
+    "nu": 7.160925828371171,
+    "sd": 1.0
+   },
+   "parents": [],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "product",
+    "n_inputs": 11,
+    "params": {
+     "b": 0.0,
+     "pairs": [
+      [
+       1,
+       4,
+       1.1906903323745262
+      ],
+      [
+       3,
+       3,
+       -0.4599183638538505
+      ],
+      [
+       3,
+       9,
+       -1.1600690918690293
+      ]
+     ],
+     "w": [
+      -0.6217537569727984,
+      0.9791876091849161,
+      -0.6993264450805354,
+      0.7352300224717712,
+      -0.7775380258733575,
+      -0.7007781270483755,
+      0.702620940741601,
+      -0.9015916488641107,
+      0.8915429570627433,
+      -0.5572283833413575,
+      -0.8834147084321027
+     ]
+    },
+    "scale": 0.29200705912313674,
+    "shift": 0.08964200748804109
+   },
+   "noise": {
+    "family": "laplace",
+    "sd": 0.329317529930553
+   },
+   "parents": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 2,
+    "params": {
+     "b": 0.0,
+     "w": [
+      0.8520596376008518,
+      1.3825760128433693
+     ]
+    },
+    "scale": 0.5719041962451975,
+    "shift": 0.0067129524894144876
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.5458096618674415
+   },
+   "parents": [
+    15,
+    4
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 3,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0043214579381576,
+      1.1580133424152574,
+      -1.1818222926786333
+     ]
+    },
+    "scale": 0.3676208095066373,
+    "shift": 0.010148529681730635
+   },
+   "noise": {
+    "family": "student_t",
+    "nu": 8.994303443700392,
+    "sd": 0.6637979444758685
+   },
+   "parents": [
+    15,
+    11,
+    12
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 3,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0091574993142896,
+      1.0548934078763286,
+      -1.026326163017024
+     ]
+    },
+    "scale": 0.561218641477013,
+    "shift": 0.0054704605314043605
+   },
+   "noise": {
+    "family": "student_t",
+    "nu": 8.435095179342646,
+    "sd": 0.5964252003704579
+   },
+   "parents": [
+    15,
+    2,
+    12
+   ],
+   "warp": {
+    "a": 0.5045746820738718,
+    "b": 0.0,
+    "kind": "sinh"
+   }
+  },
+  {
+   "mechanism": {
+    "kind": "linear",
+    "n_inputs": 2,
+    "params": {
+     "b": 0.0,
+     "w": [
+      1.0262049570044287,
+      -1.0815170586812668
+     ]
+    },
+    "scale": 0.5518844333527102,
+    "shift": -0.0035555528646171756
+   },
+   "noise": {
+    "family": "gaussian",
+    "sd": 0.5652878369636537
+   },
+   "parents": [
+    15,
+    14
+   ],
+   "warp": {
+    "a": 1.0,
+    "b": 0.0,
+    "kind": "identity"
+   }
+  }
+ ],
+ "numpy_version": "2.5.3",
+ "schema_version": 2,
+ "target": 15,
+ "task": "classification",
+ "thresholds": [
+  -0.02669869954256826
+ ]
+}

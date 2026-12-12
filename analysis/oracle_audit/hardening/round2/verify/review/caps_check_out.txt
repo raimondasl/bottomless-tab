@@ -1,0 +1,8 @@
+kinks default: err [1.57154911e-12] warned False
+kinks max_kink_cells=2: err [inf] warned True
+kinks max_kink_depth=3: err [inf] warned True
+zones default: err [1.02140518e-14] warned False
+zones max_refine_points=5: err [inf] warned True
+resolve default: err [2.64355204e-12] warned False
+resolve max_refine_depth=3: err [inf] warned True
+resolve max_refine_points=3: err [inf] warned True

@@ -1,0 +1,153 @@
+{
+ "unit": "occam-projection",
+ "label": "official",
+ "git": {
+  "commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "dirty": false,
+  "dirty_note": "tracked files only; the module's own status is module_git_status",
+  "module": "analysis/rederive/occam_projection.py",
+  "module_sha256": "d10cc3cc8647f5c21e2f4f33977491ab44427f74269eea925c3758724772d7d1",
+  "module_git_status": ""
+ },
+ "command": "python.exe -m analysis.rederive.occam_projection --out results/rederive/rederive-h285-w13/occam-projection --edits results/raw/rederive/h285-w12/edits --pins results/m4-occam-projection/m4-occam-projection-20261129/meta.json",
+ "options": {
+  "out": "results\\rederive\\rederive-h285-w13\\occam-projection",
+  "edits": "results\\raw\\rederive\\h285-w12\\edits",
+  "table": "scm",
+  "raw_root": "results\\raw\\loops",
+  "copies_root": "results\\raw\\gates-eval\\m2-eval-scm\\inputs",
+  "occam_run_dir": "results\\raw\\gates\\m2-occam",
+  "design_config": "harness\\configs\\m2-f1-grid.json",
+  "pins": [
+   "results\\m4-occam-projection\\m4-occam-projection-20261129\\meta.json"
+  ],
+  "also_B": [
+   0,
+   16,
+   64
+  ],
+  "try_table": null,
+  "decisions": null,
+  "results": null
+ },
+ "skipped": [],
+ "inputs": {
+  "decisions_copy": {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-occam/decisions.jsonl",
+   "sha256": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd",
+   "pinned": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd"
+  },
+  "results_copy": {
+   "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-occam/results.jsonl",
+   "sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+   "pinned": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb"
+  },
+  "run_meta": {
+   "path": "results/raw/gates/m2-occam/meta.json",
+   "sha256": "8b86a6eef7a0f3113aad349af546c15c989f2250043aedb28832a3d878828592",
+   "pinned": "8b86a6eef7a0f3113aad349af546c15c989f2250043aedb28832a3d878828592"
+  },
+  "run_units": {
+   "path": "results/raw/gates/m2-occam/units.jsonl",
+   "sha256": "7f132be0df68bdd19519d35c4105ff974268fab83edc8983b2cbf065333bb8cc",
+   "pinned": "7f132be0df68bdd19519d35c4105ff974268fab83edc8983b2cbf065333bb8cc"
+  },
+  "run_decisions": {
+   "path": "results/raw/gates/m2-occam/decisions.jsonl",
+   "sha256": "10bae738dc5af98bcee221388caeacc24886d86ff41b80dbbda850814d7475bd"
+  },
+  "design_config": {
+   "path": "harness/configs/m2-f1-grid.json",
+   "sha256": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353",
+   "pinned": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353"
+  },
+  "edits_output": {
+   "folder": "results/raw/rederive/h285-w12/edits/scm",
+   "files": {
+    "edits.jsonl": "76b4e6f6dfdcbfdaef1f834f8ecc262b82c3ecc7decc63905ef7458dd2f11777",
+    "loops.jsonl": "04aa0e09e34f89c1ee37a6eb56c3aa5cd575277ef7c07e63327c92b22c7d6cde",
+    "table.json": "051cafdc1b1259d3311e01c23753d03de9a0914ecc5f81a93816826cc7e42479",
+    "sample.json": "61f4d181c63f06fb9b4d5bb25751b89784c5cf35ea3675cef489a2d07aec3523"
+   }
+  },
+  "other_copies": {
+   "m2-judge/results.jsonl": {
+    "sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+    "pinned": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+    "matched": true
+   },
+   "m2-fresh-seed/results.jsonl": {
+    "sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+    "pinned": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+    "matched": true
+   },
+   "m2-train-cv/results.jsonl": {
+    "sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+    "pinned": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+    "matched": true
+   }
+  },
+  "inputs_jsonl_sha256": "0101e52a2f03a7eb7d4cfe9fb93ca0f3eb5c801d54e276caf33d27f890ae3432",
+  "files_read": 6099
+ },
+ "checks": {
+  "edits_settings": "pass",
+  "design_config": "pass",
+  "frame_vs_sample": "pass",
+  "frame": "pass",
+  "edits_occam_results_pin": "pass",
+  "P3.1_copies_pinned": "pass",
+  "P3.2_one_decide": "pass",
+  "P3.3_run_folder": "pass",
+  "P3.4_run_decisions": "pass (sha256 equal to the copy)"
+ },
+ "pins": {
+  "checked": 2438,
+  "matched": 2438,
+  "files": [
+   {
+    "path": "results/m4-occam-projection/m4-occam-projection-20261129/meta.json",
+    "sha256": "629cac327815504f2e3b9f9c61fffe571fae2d863aa5317b8eb8dc4f7d85b40a"
+   }
+  ],
+  "entries": 2443,
+  "ignored_entries": 0
+ },
+ "loop_list": {
+  "status": "matched",
+  "edits_loop_states_sha256": "cd1c55f8d4775f6823132af7b5627309560b63415bfcdb3ea9a845d55580b4b4",
+  "runlist_loop_list_sha256": "cd1c55f8d4775f6823132af7b5627309560b63415bfcdb3ea9a845d55580b4b4"
+ },
+ "consistency_counts": {
+  "subsample_edit_n_differs_from_loop_n": 0,
+  "subsample_edit_not_in_loop_edits_list": 0
+ },
+ "versions": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "settings": {
+  "B_main": 32,
+  "also_B": [
+   0,
+   16,
+   64
+  ],
+  "replicates": 2000,
+  "base_seed": 20261016,
+  "seed_prefix": [
+   "inference",
+   "occam-projection"
+  ],
+  "quantiles": [
+   0.025,
+   0.975
+  ],
+  "seed_scheme": "reproduced (docs/g3-interface.md section 6; sheet section 6)"
+ },
+ "start_utc": "2026-12-06T13:59:59.448054+00:00",
+ "end_utc": "2026-12-06T14:01:53.013228+00:00",
+ "cpu_seconds": 48.515625,
+ "exit_reason": "ok"
+}

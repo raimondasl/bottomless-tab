@@ -1,0 +1,86 @@
+{
+ "comment": "Frontier pilot (approved 2026-10-04; design §7.3): gpt-6.1-sol on OpenAI, tier flex, effort medium, max_tokens 16,000; F1, D1, K = 100, pilot draw 0; pool-000 at n = 200 and pool-007 at n = 2,000. Pinned on 2026-10-08 in harness/providers.py (researcher's decision): returned model gpt-6.1-sol from its smoke call (results/llm-smoke/sol-smoke-20261008c), and reasoning tokens counted within max_tokens from OpenAI's reasoning guide (https://developers.openai.com/api/docs/guides/reasoning). Each loop reserves $20.73 at Flex prices. The two run one at a time (m1-frontier-loop1.txt, then m1-frontier-loop2.txt), last in M1 as approved on 2026-10-04 (the M1 order the researcher approved on 2026-10-08: the gpt-6-luna pilot, the GLM-5.3 smoke, then these two loops). max_usd 50: set at the M1 cap (design, 2026-10-05), and moved from 40 to 50 when the researcher raised the M1 cap from $40 to $50 on 2026-10-08, so the $50 piece and the $50 M1 cap are the binding limits: one loop's reservation fits with up to $29.27 of recorded spend before it; both at once ($41.46) only with up to $8.54, which recorded spend passes before them in the approved order. accept_predict_headroom 0.8 (the predict headroom rule, design §4.6): the researcher's decision of 2026-10-09, so that this frontier pilot keeps the primary pilot's design (the restarted gpt-6-luna pilot, m1-pilot-luna-h80.json): a valid proposal is accepted only if its predict used at most 80% of its time limit, and the prompt states the rule in one fixed line. The rule costs no call, so the reservations above are unchanged; the setting is left out of the experiment key (design §5.9), so these loops share cells with the luna pilot's and the controls'.",
+ "milestone": "M1",
+ "loops_in_flight": 1,
+ "max_usd": 50.0,
+ "experiment": "m1-frontier",
+ "namespace": "pilot",
+ "draws": [
+  0
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "sol-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "instances": [
+    "pool-000"
+   ],
+   "n_val": [
+    200
+   ]
+  },
+  {
+   "instances": [
+    "pool-007"
+   ],
+   "n_val": [
+    2000
+   ]
+  }
+ ]
+}

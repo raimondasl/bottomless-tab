@@ -1,0 +1,42 @@
+{
+ "unit": "loops",
+ "counts": {
+  "equal": 95811,
+  "not compared": 3600,
+  "differs": 89,
+  "not in target": 184
+ },
+ "by_target": {
+  "dryrun-20261006": {
+   "differs": 11,
+   "not in target": 138
+  },
+  "m2-f1-grid": {
+   "not compared": 3600
+  },
+  "pilot-controls-20261010": {
+   "differs": 24
+  },
+  "pilot-luna-20261009": {
+   "not in target": 2
+  },
+  "pilot-luna-20261009 summary loops": {
+   "not in target": 6
+  },
+  "sens-listed8-pilot-luna-20261010": {
+   "differs": 24
+  },
+  "sens-rule6-pilot-luna-20261010": {
+   "differs": 26
+  },
+  "shakedown-20261006": {
+   "differs": 4,
+   "not in target": 38
+  }
+ },
+ "fields_differing": {
+  "T_0_minus_T_start": 7,
+  "ref.status": 8,
+  "raw_path": 74
+ }
+}

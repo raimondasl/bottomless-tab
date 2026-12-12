@@ -1,0 +1,4 @@
+{"session": "timing-20261003-s", "event": "start", "utc": "2026-10-04T03:34:33+00:00", "git_commit": "be946e89", "cards": ["pool-000"], "sandbox": false, "workers": 3}
+{"session": "timing-20261003-s", "event": "finish", "utc": "2026-10-04T03:34:33+00:00", "exit_reason": "ok"}
+{"session": "timing-20261003-s", "event": "start", "utc": "2026-10-04T03:59:41+00:00", "git_commit": "ccd66f59", "cards": ["pool-000"], "sandbox": true, "workers": 1, "image_id": "sha256:cd990bf71c989577d5f278fd9d3042ec3c21325873771c8304b3b6a3ba96481d"}
+{"session": "timing-20261003-s", "event": "finish", "utc": "2026-10-04T03:59:41+00:00", "exit_reason": "ok"}

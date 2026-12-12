@@ -1,0 +1,39 @@
+pool-000 child 12 linear   h=None noise=gaussian  sd=0.705  global_bound_slope=0.532  sd/global=1.325  emp_slope(z in +-10, 200 rows)=0.532 sd/emp=1.325 monotone_all_rows=True
+pool-000 child 14 linear   h=None noise=gaussian  sd=0.662  global_bound_slope=0.459  sd/global=1.444  emp_slope(z in +-10, 200 rows)=0.459 sd/emp=1.444 monotone_all_rows=True
+pool-002 child 16 linear   h=None noise=gaussian  sd=0.641  global_bound_slope=0.61  sd/global=1.051  emp_slope(z in +-10, 200 rows)=0.610 sd/emp=1.051 monotone_all_rows=True
+pool-002 child 17 linear   h=None noise=gaussian  sd=0.663  global_bound_slope=0.363  sd/global=1.825  emp_slope(z in +-10, 200 rows)=0.363 sd/emp=1.825 monotone_all_rows=True
+pool-002 child 18 linear   h=None noise=gaussian  sd=0.706  global_bound_slope=0.535  sd/global=1.32  emp_slope(z in +-10, 200 rows)=0.535 sd/emp=1.320 monotone_all_rows=True
+pool-003 child 11 linear   h=None noise=laplace   sd=0.656  global_bound_slope=0.377  sd/global=1.739  emp_slope(z in +-10, 200 rows)=0.377 sd/emp=1.739 monotone_all_rows=True  laplace roots per row on [-10,10]: max=1
+pool-003 child 12 linear   h=None noise=gaussian  sd=0.601  global_bound_slope=0.512  sd/global=1.176  emp_slope(z in +-10, 200 rows)=0.512 sd/emp=1.176 monotone_all_rows=True
+pool-003 child 13 linear   h=None noise=student_t sd=0.545  global_bound_slope=0.528  sd/global=1.032  emp_slope(z in +-10, 200 rows)=0.528 sd/emp=1.032 monotone_all_rows=True
+pool-003 child 14 linear   h=None noise=gaussian  sd=0.636  global_bound_slope=0.354  sd/global=1.799  emp_slope(z in +-10, 200 rows)=0.354 sd/emp=1.799 monotone_all_rows=True
+pool-003 child 15 linear   h=None noise=gaussian  sd=0.614  global_bound_slope=0.416  sd/global=1.476  emp_slope(z in +-10, 200 rows)=0.416 sd/emp=1.476 monotone_all_rows=True
+pool-004 child 15 linear   h=None noise=gaussian  sd=0.611  global_bound_slope=0.594  sd/global=1.029  emp_slope(z in +-10, 200 rows)=0.594 sd/emp=1.029 monotone_all_rows=True
+pool-006 child 14 linear   h=None noise=gaussian  sd=0.711  global_bound_slope=0.3  sd/global=2.37  emp_slope(z in +-10, 200 rows)=0.300 sd/emp=2.370 monotone_all_rows=True
+pool-006 child 15 linear   h=None noise=gaussian  sd=0.670  global_bound_slope=0.438  sd/global=1.529  emp_slope(z in +-10, 200 rows)=0.438 sd/emp=1.529 monotone_all_rows=True
+pool-006 child 16 linear   h=None noise=student_t sd=0.561  global_bound_slope=0.589  sd/global=0.953  emp_slope(z in +-10, 200 rows)=0.589 sd/emp=0.953 monotone_all_rows=True
+pool-006 child 17 linear   h=None noise=student_t sd=0.762  global_bound_slope=0.304  sd/global=2.507  emp_slope(z in +-10, 200 rows)=0.304 sd/emp=2.507 monotone_all_rows=True
+pool-006 child 18 linear   h=None noise=student_t sd=0.632  global_bound_slope=0.565  sd/global=1.117  emp_slope(z in +-10, 200 rows)=0.565 sd/emp=1.117 monotone_all_rows=True
+pool-007 child 15 mlp      h=5 noise=student_t sd=0.613  global_bound_slope=0.492  sd/global=1.246  emp_slope(z in +-10, 200 rows)=0.492 sd/emp=1.246 monotone_all_rows=True
+pool-007 child 16 product  h=None noise=laplace   sd=0.581  global_bound_slope=None  sd/global=None  emp_slope(z in +-10, 200 rows)=0.645 sd/emp=0.901 monotone_all_rows=True pairs_with_t=[]  laplace roots per row on [-10,10]: max=1
+pool-007 child 17 product  h=None noise=laplace   sd=0.530  global_bound_slope=None  sd/global=None  emp_slope(z in +-10, 200 rows)=0.757 sd/emp=0.699 monotone_all_rows=True pairs_with_t=[]  laplace roots per row on [-10,10]: max=1
+pool-007 child 18 mlp      h=5 noise=gaussian  sd=0.566  global_bound_slope=0.864  sd/global=0.654  emp_slope(z in +-10, 200 rows)=0.864 sd/emp=0.654 monotone_all_rows=True
+pool-007 child 19 mlp      h=3 noise=gaussian  sd=0.557  global_bound_slope=1.164  sd/global=0.478  emp_slope(z in +-10, 200 rows)=1.164 sd/emp=0.478 monotone_all_rows=True
+pool-008 child 16 linear   h=None noise=gaussian  sd=0.588  global_bound_slope=0.524  sd/global=1.121  emp_slope(z in +-10, 200 rows)=0.524 sd/emp=1.121 monotone_all_rows=True
+pool-009 child 16 linear   h=None noise=gaussian  sd=0.546  global_bound_slope=0.487  sd/global=1.12  emp_slope(z in +-10, 200 rows)=0.487 sd/emp=1.120 monotone_all_rows=True
+pool-009 child 17 linear   h=None noise=student_t sd=0.664  global_bound_slope=0.369  sd/global=1.798  emp_slope(z in +-10, 200 rows)=0.369 sd/emp=1.798 monotone_all_rows=True
+pool-009 child 18 linear   h=None noise=student_t sd=0.596  global_bound_slope=0.566  sd/global=1.053  emp_slope(z in +-10, 200 rows)=0.566 sd/emp=1.053 monotone_all_rows=True
+pool-009 child 19 linear   h=None noise=gaussian  sd=0.565  global_bound_slope=0.566  sd/global=0.998  emp_slope(z in +-10, 200 rows)=0.566 sd/emp=0.998 monotone_all_rows=True
+pool-010 child 16 linear   h=None noise=gaussian  sd=0.759  global_bound_slope=0.52  sd/global=1.458  emp_slope(z in +-10, 200 rows)=0.520 sd/emp=1.458 monotone_all_rows=True
+pool-010 child 17 linear   h=None noise=gaussian  sd=0.728  global_bound_slope=0.554  sd/global=1.314  emp_slope(z in +-10, 200 rows)=0.554 sd/emp=1.314 monotone_all_rows=True
+pool-010 child 18 linear   h=None noise=gaussian  sd=0.633  global_bound_slope=0.386  sd/global=1.639  emp_slope(z in +-10, 200 rows)=0.386 sd/emp=1.639 monotone_all_rows=True
+pool-010 child 19 linear   h=None noise=gaussian  sd=0.760  global_bound_slope=0.385  sd/global=1.975  emp_slope(z in +-10, 200 rows)=0.385 sd/emp=1.975 monotone_all_rows=True
+pool-013 child 8 mlp      h=1 noise=laplace   sd=0.654  global_bound_slope=0.765  sd/global=0.855  emp_slope(z in +-10, 200 rows)=0.765 sd/emp=0.855 monotone_all_rows=True  laplace roots per row on [-10,10]: max=1
+pool-013 child 9 mlp      h=1 noise=student_t sd=0.529  global_bound_slope=0.858  sd/global=0.617  emp_slope(z in +-10, 200 rows)=0.858 sd/emp=0.617 monotone_all_rows=True
+pool-013 child 10 product  h=None noise=gaussian  sd=0.658  global_bound_slope=None  sd/global=None  emp_slope(z in +-10, 200 rows)=0.653 sd/emp=1.007 monotone_all_rows=True pairs_with_t=[]
+pool-029 child 20 mlp      h=5 noise=gaussian  sd=0.527  global_bound_slope=0.592  sd/global=0.89  emp_slope(z in +-10, 200 rows)=0.592 sd/emp=0.890 monotone_all_rows=True
+pool-029 child 22 mlp      h=5 noise=gaussian  sd=0.605  global_bound_slope=0.547  sd/global=1.106  emp_slope(z in +-10, 200 rows)=0.547 sd/emp=1.106 monotone_all_rows=True
+pool-029 child 23 linear   h=None noise=gaussian  sd=0.727  global_bound_slope=0.535  sd/global=1.359  emp_slope(z in +-10, 200 rows)=0.535 sd/emp=1.359 monotone_all_rows=True
+pool-035 child 21 mlp      h=5 noise=gaussian  sd=0.467  global_bound_slope=0.651  sd/global=0.718  emp_slope(z in +-10, 200 rows)=0.651 sd/emp=0.718 monotone_all_rows=True
+pool-035 child 23 mlp      h=5 noise=gaussian  sd=0.579  global_bound_slope=0.536  sd/global=1.08  emp_slope(z in +-10, 200 rows)=0.536 sd/emp=1.080 monotone_all_rows=True
+pool-035 child 24 product  h=None noise=gaussian  sd=0.838  global_bound_slope=None  sd/global=None  emp_slope(z in +-10, 200 rows)=0.980 sd/emp=0.855 monotone_all_rows=True pairs_with_t=[(1, 2, -1.29864214098692)]

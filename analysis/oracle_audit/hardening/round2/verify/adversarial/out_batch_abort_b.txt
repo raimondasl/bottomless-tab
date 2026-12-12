@@ -1,0 +1,7 @@
+pool-008: 20 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 105, bad row returned within budget 75
+pool-009: 19 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 120, bad row returned within budget 51
+pool-010: 20 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 64, bad row returned within budget 116
+pool-013: 13 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 36, bad row returned within budget 81
+pool-029: 23 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 126, bad row returned within budget 81
+pool-035: 24 features x 9 values: batch RAISED 0, normal rows changed 0, bad row flagged 126, bad row returned within budget 90
+EXIT 0 after 68 s

@@ -1,0 +1,726 @@
+[
+ {
+  "id": "C41.fprr_n200",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "point"
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.fpr_random"
+ },
+ {
+  "id": "C41.fprr_n2000",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "point"
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.fpr_random"
+ },
+ {
+  "id": "C41.fprr_n20000",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "point"
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.fpr_random"
+ },
+ {
+  "id": "C41.fprr_n20000_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.fpr_random; 95% interval, upper"
+ },
+ {
+  "id": "C41.fprr_n20000_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.fpr_random; 95% interval, lower"
+ },
+ {
+  "id": "C41.fprr_n2000_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.fpr_random; 95% interval, upper"
+ },
+ {
+  "id": "C41.fprr_n2000_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.fpr_random; 95% interval, lower"
+ },
+ {
+  "id": "C41.fprr_n200_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.fpr_random; 95% interval, upper"
+ },
+ {
+  "id": "C41.fprr_n200_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "fpr_random",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 FPR random, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.fpr_random; 95% interval, lower"
+ },
+ {
+  "id": "C41.fresh_sq",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-fresh-seed/D1/K100/luna-flex, n = 200 (line 41); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.fresh_sq_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-fresh-seed/D1/K100/luna-flex, n = 200 (line 41); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.fresh_sq_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-fresh-seed/D1/K100/luna-flex, n = 200 (line 41); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.range_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 draft sentence '0.86-<value>', upper end: SQ at n = 20,000 unsigned (SQ line 59; summary.json rows[].selection.SQ)"
+ },
+ {
+  "id": "C41.range_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 draft sentence '<value>-0.95', lower end: SQ at n = 200 unsigned (SQ line 57; summary.json rows[].selection.SQ)"
+ },
+ {
+  "id": "C41.sq_n200",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.sq_n2000",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.sq_n20000",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.sq_n20000_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.sq_n20000_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 20000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 20000 (line 59); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.sq_n2000_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.sq_n2000_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 58); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.sq_n200_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.sq_n200_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, luna F1 SCM, SQ 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 57); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.traincv_sq",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-train-cv/D1/K100/luna-flex, n = 200 (line 43); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.traincv_sq_hi",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-train-cv/D1/K100/luna-flex, n = 200 (line 43); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.traincv_sq_lo",
+  "file": "results/m4-selection/m4-selection-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "namespace": "main",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, gated arm (SCM, n = 200), SQ 'Rows: all loops' row F1-train-cv/D1/K100/luna-flex, n = 200 (line 43); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.real_sq_n200",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 42); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.real_sq_n2000",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "point"
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 43); summary.json rows[].selection.SQ"
+ },
+ {
+  "id": "C41.real_sq_n2000_hi",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 43); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.real_sq_n2000_lo",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 2000,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 2000 (line 43); summary.json rows[].selection.SQ; 95% interval, lower"
+ },
+ {
+  "id": "C41.real_sq_n200_hi",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 42); summary.json rows[].selection.SQ; 95% interval, upper"
+ },
+ {
+  "id": "C41.real_sq_n200_lo",
+  "file": "results/m4-selection/m4-selection-real-20261129/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "arm": "F1/D1/K100/luna-flex",
+      "namespace": "real",
+      "n_val": 200,
+      "subset": "all"
+     }
+    },
+    "selection",
+    "SQ",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C41 SQ, luna F1 real, SQR 'Rows: all loops' row F1/D1/K100/luna-flex, n = 200 (line 42); summary.json rows[].selection.SQ; 95% interval, lower"
+ }
+]

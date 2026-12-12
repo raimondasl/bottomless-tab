@@ -1,0 +1,10 @@
+# The 8 loops results/decisions.md (2026-10-12 evening) listed as the most affected by Claude's load: reading (a) of
+# the 2026-10-12 (night) entry. The researcher chose (c): this list and the rule's 6 (contention_rules), side by side.
+pilot-pool-000-d1-n200-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-000-d1-n2000-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-000-d1-n20000-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-003-d0-n200-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-003-d1-n200-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-003-d0-n20000-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-007-d0-n20000-F1-D1-K100-luna-flex  # listed 2026-10-12 evening
+pilot-pool-029-d0-n200-F1-D1-K100-luna-flex  # listed 2026-10-12 evening

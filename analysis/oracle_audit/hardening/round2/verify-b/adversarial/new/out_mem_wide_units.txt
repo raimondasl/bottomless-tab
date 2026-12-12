@@ -1,0 +1,8 @@
+laplace smooth H=20000: P=[0.55625169 0.44374831] err=2.6e-15 warnings=0; peak traced 78 MiB (point_budget = 15 MiB of float64), 8.5 s CPU
+laplace smooth H=100000: P=[0.55634164 0.44365836] err=3.2e-15 warnings=0; peak traced 392 MiB (point_budget = 15 MiB of float64), 60.3 s CPU
+gaussian smooth (control) H=100000: P=[0.55623149 0.44376851] err=2.7e-15 warnings=0; peak traced 31 MiB (point_budget = 15 MiB of float64), 1.7 s CPU
+gaussian sharp H=2000: P=[0.55623147 0.44376853] err=inf warnings=1; peak traced 18 MiB (point_budget = 15 MiB of float64), 0.1 s CPU
+gaussian sharp H=20000: P=[0.55623143 0.44376857] err=inf warnings=1; peak traced 46 MiB (point_budget = 15 MiB of float64), 0.7 s CPU
+gaussian sharp H=2000, 64 rows: flagged 64/64; peak traced 120 MiB, 3.7 s CPU
+gaussian sharp H=2000, 256 rows: flagged 256/256; peak traced 478 MiB, 14.9 s CPU
+# exit=0 wall=92s

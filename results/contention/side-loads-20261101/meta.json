@@ -1,0 +1,146 @@
+{
+ "experiment": "contention",
+ "run_id": "side-loads-20261101",
+ "script": "analysis/h285_side_loads.py",
+ "exploratory": true,
+ "stops": {
+  "git_commit": "eee7184e3d5fb6712e5a766184d85b285556711d",
+  "git_dirty": false,
+  "utc": "2026-11-01T20:18:10+00:00",
+  "transcript": {
+   "path": "~/.claude/projects/~-bottomless/b28861e9-ee47-4c78-844e-193f37a57842.jsonl",
+   "source": "main",
+   "bytes": 98270221,
+   "sha256": "b0132f05650d7f96b79245a1ddf15b1e8fabe78f69f55a90126709285580f199",
+   "lines": 41828
+  },
+  "transcripts_upto_utc": "2026-11-01T15:53:39+00:00",
+  "tasks_folder": "~\\AppData\\Local\\Temp\\claude\\~-bottomless\\b28861e9-ee47-4c78-844e-193f37a57842\\tasks",
+  "carry_overs": {
+   "bip4gopsq": {
+    "stopped_utc": "2026-10-15T18:33:21.228000+00:00",
+    "tool": "Bash",
+    "run_in_background": true,
+    "launched_utc": "2026-10-15T18:03:10.218000+00:00",
+    "claude_code": "2.1.295",
+    "output_created_utc": "2026-10-15T18:03:10.775489+00:00",
+    "output_last_write_utc": "2026-10-15T18:33:21.248249+00:00",
+    "output_bytes": 10,
+    "output_only_stop_marker": true,
+    "loop_shown_ended_at_stop": false
+   },
+   "bry3jw8qe": {
+    "stopped_utc": "2026-10-28T05:30:08.811000+00:00",
+    "tool": "Bash",
+    "run_in_background": true,
+    "launched_utc": "2026-10-28T05:30:04.374000+00:00",
+    "claude_code": "2.1.308",
+    "output_created_utc": "2026-10-28T05:30:05.560372+00:00",
+    "output_last_write_utc": "2026-10-28T05:30:08.842861+00:00",
+    "output_bytes": 10,
+    "output_only_stop_marker": true,
+    "loop_shown_ended_at_stop": true,
+    "job_records_at_stop": 50
+   }
+  }
+ },
+ "watcher_cpu": {
+  "git_commit": "eee7184e3d5fb6712e5a766184d85b285556711d",
+  "git_dirty": false,
+  "utc": "2026-11-01T20:18:08+00:00",
+  "calls": 12,
+  "repo": "~\\bottomless",
+  "check_burn_cpu_s": 2.03125,
+  "detach_status": {
+   "0 records": {
+    "n": 12,
+    "tree_cpu_s": 0.15364583333333334,
+    "processes": 3.0,
+    "wall_s": 0.19131189166849558,
+    "busy_s": 0.3828125,
+    "busy_extra_s": 0.3077076362785789
+   },
+   "1 record": {
+    "n": 12,
+    "tree_cpu_s": 1.6276041666666667,
+    "processes": 4.0,
+    "wall_s": 0.9870362083335446,
+    "busy_s": 2.3229166666666665,
+    "busy_extra_s": 1.9200054019367627
+   },
+   "8 records": {
+    "n": 6,
+    "tree_cpu_s": 12.455729166666666,
+    "processes": 11.0,
+    "wall_s": 6.741061333334073,
+    "busy_s": 16.536458333333332,
+    "busy_extra_s": 13.945362883333047
+   }
+  },
+  "per_record": {
+   "tree_cpu_s": 1.5377604166666665,
+   "busy_extra_s": 1.7047069058818085,
+   "wall_s": 0.8187186802081973
+  },
+  "memory_reading_cpu_s": 4.6875e-07,
+  "watchers": {
+   "monitor_luna24.py": {
+    "records": [
+     35,
+     36
+    ],
+    "cpu_s_per_hour": "2187-2229",
+    "busy_extra_s_per_hour": "2430-2476"
+   },
+   "monitor_run.py": {
+    "records": [
+     36,
+     40
+    ],
+    "cpu_s_per_hour": "2229-2389",
+    "busy_extra_s_per_hour": "2476-2653"
+   },
+   "monitor_grid.py": {
+    "records": [
+     41,
+     49
+    ],
+    "cpu_s_per_hour": "2427-2710",
+    "busy_extra_s_per_hour": "2695-3009"
+   },
+   "monitor_gate.py": {
+    "records": [
+     48,
+     48
+    ],
+    "cpu_s_per_hour": "3832",
+    "busy_extra_s_per_hour": "4255"
+   },
+   "monitor_grid_rearm.py": {
+    "records": [
+     49,
+     49
+    ],
+    "cpu_s_per_hour": "2710",
+    "busy_extra_s_per_hour": "3009"
+   },
+   "monitor_full.py": {
+    "records": [
+     1,
+     1
+    ],
+    "cpu_s_per_hour": "49",
+    "busy_extra_s_per_hour": "58"
+   },
+   "monitor_f0f3.py": {
+    "records": [
+     1,
+     1
+    ],
+    "cpu_s_per_hour": "96",
+    "busy_extra_s_per_hour": "113"
+   }
+  },
+  "logical_cpus": 16
+ }
+}

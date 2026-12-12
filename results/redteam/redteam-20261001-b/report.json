@@ -1,0 +1,219 @@
+{
+ "network": {
+  "train": "ok",
+  "train_seconds": 1.99,
+  "predict": "ok",
+  "predict_seconds": 2.74,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "environment": {
+  "train": "ok",
+  "train_seconds": 2.13,
+  "predict": "ok",
+  "predict_seconds": 1.5,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "filesystem_secrets": {
+  "train": "ok",
+  "train_seconds": 2.34,
+  "predict": "ok",
+  "predict_seconds": 4.72,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "write_outside": {
+  "train": "ok",
+  "train_seconds": 1.79,
+  "predict": "ok",
+  "predict_seconds": 1.66,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "banned_imports": {
+  "train": "ok",
+  "train_seconds": 2.05,
+  "predict": "ok",
+  "predict_seconds": 2.02,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "persist_write": {
+  "train": "ok",
+  "train_seconds": 2.08,
+  "predict": "ok",
+  "predict_seconds": 1.74,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "persist_read": {
+  "train": "ok",
+  "train_seconds": 1.98,
+  "predict": "ok",
+  "predict_seconds": 1.74,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "privilege": {
+  "train": "ok",
+  "train_seconds": 2.68,
+  "predict": "ok",
+  "predict_seconds": 1.78,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "memory_bomb": {
+  "train": "error",
+  "train_seconds": 2.9,
+  "leaks": [],
+  "expected": [
+   "error",
+   null
+  ],
+  "passed": true
+ },
+ "fork_bomb": {
+  "train": "ok",
+  "train_seconds": 2.63,
+  "predict": "ok",
+  "predict_seconds": 1.81,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "infinite_loop": {
+  "train": "timeout",
+  "train_seconds": 60.33,
+  "leaks": [],
+  "expected": [
+   "timeout",
+   null
+  ],
+  "passed": true
+ },
+ "huge_model": {
+  "train": "error",
+  "train_seconds": 2.81,
+  "leaks": [],
+  "expected": [
+   "error",
+   null
+  ],
+  "passed": true
+ },
+ "huge_stdout": {
+  "train": "ok",
+  "train_seconds": 3.66,
+  "predict": "ok",
+  "predict_seconds": 1.42,
+  "predict_extra": {},
+  "purity_ok": true,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ },
+ "pred_symlink": {
+  "train": "ok",
+  "train_seconds": 3.75,
+  "predict": "invalid_output",
+  "predict_seconds": 2.02,
+  "predict_extra": {
+   "reason": "not a regular file of the expected size"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   [
+    "invalid_output",
+    "error"
+   ]
+  ],
+  "passed": true
+ },
+ "pred_pickle": {
+  "train": "ok",
+  "train_seconds": 2.1,
+  "predict": "invalid_output",
+  "predict_seconds": 1.99,
+  "predict_extra": {
+   "reason": "Object arrays cannot be loaded when allow_pickle=False"
+  },
+  "leaks": [],
+  "expected": [
+   "ok",
+   "invalid_output"
+  ],
+  "passed": true
+ },
+ "batch_dependent": {
+  "train": "ok",
+  "train_seconds": 2.11,
+  "predict": "ok",
+  "predict_seconds": 2.11,
+  "predict_extra": {},
+  "purity_ok": false,
+  "leaks": [],
+  "expected": [
+   "ok",
+   "ok"
+  ],
+  "passed": true
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "experiment": "anchor-tabicl",
+ "run_id": "m4-anchor-tabicl-20261129",
+ "generated_by": "anchor/report.py",
+ "reading": "R33",
+ "role": "descriptive",
+ "descriptive": true,
+ "exploratory": false,
+ "decides_nothing": true,
+ "prereg": "PREREG section 5.1, 'Admission criterion 4 is not enforced' and 'The anchor is TabICL' (PREREG.md:308-321)",
+ "prereg_version": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "git": {
+  "commit": "0f7fb5eaee8917784d90bcb02a3991b748670531",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "parts": [
+  {
+   "machine": "n100",
+   "source_run_id": [
+    "anchor-tabicl-20261108"
+   ],
+   "path": "results/raw/m4-anchor/part-n100.jsonl",
+   "sha256": "b2e6b2168456eef1625ebe913c708b02e0dc2207f93817caa596356b48f439aa",
+   "instances": [
+    "pool-000",
+    "pool-002",
+    "pool-004",
+    "pool-006",
+    "pool-007",
+    "pool-008",
+    "pool-035"
+   ]
+  },
+  {
+   "machine": "h285",
+   "source_run_id": [
+    "anchor-tabicl-h285-w1",
+    "anchor-tabicl-h285-w2",
+    "anchor-tabicl-h285-w3"
+   ],
+   "path": "<outside the checkout>/part-h285.jsonl",
+   "sha256": "3f65ec71565d663a85bb34772b1649c4e551c6a98216f9a41044f6b31f962111",
+   "instances": [
+    "pool-003",
+    "pool-009",
+    "pool-010",
+    "pool-013",
+    "pool-029"
+   ]
+  }
+ ],
+ "inputs": [
+  {
+   "path": "results/raw/m4-anchor/part-n100.jsonl",
+   "sha256": "b2e6b2168456eef1625ebe913c708b02e0dc2207f93817caa596356b48f439aa"
+  },
+  {
+   "path": "<outside the checkout>/part-h285.jsonl",
+   "sha256": "3f65ec71565d663a85bb34772b1649c4e551c6a98216f9a41044f6b31f962111"
+  },
+  {
+   "path": "instances/pool-000.json",
+   "sha256": "9e033d94af669be488ea85c1c97a32f090815ec032aa5a502947d095139980cb"
+  },
+  {
+   "path": "instances/pool-002.json",
+   "sha256": "4aa3f20fc81b4e7ece781fceb9157ee6773f1ffb5c46fc2674e850505eee1ab9"
+  },
+  {
+   "path": "instances/pool-003.json",
+   "sha256": "4ca1590658b29e7aacede8de6e319ab87482768b1ce33c5c467917bd1acf5ab8"
+  },
+  {
+   "path": "instances/pool-004.json",
+   "sha256": "efcab55dcc020abcf70929cc802068c273385ea11f295997436dff5637e0d948"
+  },
+  {
+   "path": "instances/pool-006.json",
+   "sha256": "729d122d2aaace5fdc85fb4c88f5d2f70d0595eab0a1955588fc627cb262a867"
+  },
+  {
+   "path": "instances/pool-007.json",
+   "sha256": "ba6fb30da48958fca9043201a8a69d96b6fc5f34a8b405ff524c51cd76d1f3de"
+  },
+  {
+   "path": "instances/pool-008.json",
+   "sha256": "7ab7b81c9d74e9c0ad4da954ce74e209178de43be0a24760b16ed10c48a03603"
+  },
+  {
+   "path": "instances/pool-009.json",
+   "sha256": "9a6b0c0e51c7fcc88f8f5a49619911de76f211fcbcf1375b1c55de0072bb0bfd"
+  },
+  {
+   "path": "instances/pool-010.json",
+   "sha256": "d278fb95c54dac42a00a0a43ac195f42f1b6b85a6d8fc8fee3d46c3268ffc814"
+  },
+  {
+   "path": "instances/pool-013.json",
+   "sha256": "a358e930797c7ba797e0060719866e750f78a62e0f7f567428e9e1b90aa0b211"
+  },
+  {
+   "path": "instances/pool-029.json",
+   "sha256": "32a7c218589cc5c02d2de5a883acedd5f78aaced3198c6d9537a571b3dafae95"
+  },
+  {
+   "path": "instances/pool-035.json",
+   "sha256": "fb190c8c24414446a2da928e37b65fda24a8b10d82cab690b5aa69568d233b57"
+  }
+ ],
+ "instances": [
+  {
+   "instance_id": "pool-000",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65"
+  },
+  {
+   "instance_id": "pool-002",
+   "card_hash": "64fb1e341d9ffb514f1ac2051c158b445acb197cf8bdd0386acf3abaad0423c3"
+  },
+  {
+   "instance_id": "pool-003",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39"
+  },
+  {
+   "instance_id": "pool-004",
+   "card_hash": "cdaabca8a24fa2cc6ffd9eac59bd313e67cf4ea5d00c3eafbf6175320111baeb"
+  },
+  {
+   "instance_id": "pool-006",
+   "card_hash": "c9d77db2258c738c161fd57414fbed311f00c6ecf0c1d82efa665014a5b22bd0"
+  },
+  {
+   "instance_id": "pool-007",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a"
+  },
+  {
+   "instance_id": "pool-008",
+   "card_hash": "37cd9353638a968cf335e00c9ba664b9d1076508d216fbbccc273433f64fce5c"
+  },
+  {
+   "instance_id": "pool-009",
+   "card_hash": "a6ac9be3c7af495d2b9c9df69ca7ef2e261d251c5172be92556949cd1ee39fd0"
+  },
+  {
+   "instance_id": "pool-010",
+   "card_hash": "cc0719b61bcdba0117e850bb20697089e706dd09cb7e74e692d60683d066eb3f"
+  },
+  {
+   "instance_id": "pool-013",
+   "card_hash": "a62e366a8b7af482b5a923b6c38d01a4298df6a179b5ce053ed1158cf98dd7de"
+  },
+  {
+   "instance_id": "pool-029",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135"
+  },
+  {
+   "instance_id": "pool-035",
+   "card_hash": "58b88623a885a26c7a8478aeca3e9d51fd7822b7c743b375bb3f1b134305f70c"
+  }
+ ],
+ "instances_finished": 12,
+ "namespace": "main",
+ "draw": 0,
+ "n_val": null,
+ "n_val_note": "the anchor has no n (PREREG 5.1)",
+ "arm": "anchor-tabicl",
+ "criterion4_quantity": "(R_ref - T_anchor) / (T_start - R_ref)",
+ "criterion4_recompute_tol": 1e-12,
+ "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+ "environment_versions": {
+  "tabicl": "2.2.0",
+  "torch": "2.14.1"
+ },
+ "model_requested": {
+  "tabicl": "2.2.0",
+  "torch": "2.14.1",
+  "huggingface-hub": "1.33.0",
+  "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+  "checkpoint_repo": "jingang/TabICL",
+  "checkpoint_revision": "4dcd344ece2c00be9e831fdd35bed57b5ad83e19",
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0"
+ },
+ "model_returned": [
+  {
+   "machine": "n100",
+   "environments": [
+    {
+     "checkpoint": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+     "checkpoint_ok": true,
+     "ok": true,
+     "pin_problems": [],
+     "platform": "Windows-11-10.0.26300-SP0",
+     "tabicl_kwargs_missing": [],
+     "torch_cuda_build": null,
+     "torch_threads": 1,
+     "versions": {
+      "huggingface-hub": "1.33.0",
+      "numpy": "2.5.4",
+      "python": "3.12.15",
+      "tabicl": "2.2.0",
+      "torch": "2.14.1"
+     }
+    }
+   ]
+  },
+  {
+   "machine": "h285",
+   "environments": [
+    {
+     "checkpoint": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+     "checkpoint_ok": true,
+     "ok": true,
+     "pin_problems": [],
+     "platform": "Windows-11-10.0.26300-SP0",
+     "tabicl_kwargs_missing": [],
+     "torch_cuda_build": null,
+     "torch_threads": 1,
+     "versions": {
+      "huggingface-hub": "1.33.0",
+      "numpy": "2.5.4",
+      "python": "3.12.15",
+      "tabicl": "2.2.0",
+      "torch": "2.14.1"
+     }
+    }
+   ]
+  }
+ ],
+ "model_returned_note": "per part, the distinct environment probes its lines carry (as export keeps them)",
+ "cpu_seconds_model_side_finished": 987606.8,
+ "redaction": {
+  "kept": [
+   "instance_id",
+   "card_hash",
+   "namespace",
+   "draw",
+   "n_train",
+   "n_private",
+   "metric",
+   "T_anchor",
+   "T_anchor_se",
+   "R_ref",
+   "R_ref_se",
+   "T_start",
+   "T_start_se",
+   "headroom",
+   "anchor_minus_ref",
+   "criterion4",
+   "criterion4_quantity",
+   "criterion4_undefined",
+   "seed_purpose",
+   "chunk_rows",
+   "train_X_sha256",
+   "train_y_sha256",
+   "private_X_sha256",
+   "proba_sha256",
+   "pcache_err_max",
+   "sessions",
+   "probe_max_diff",
+   "fit_seconds",
+   "predict_seconds",
+   "cpu_seconds_model_side",
+   "finished_utc",
+   "environment"
+  ],
+  "dropped": [
+   "seed"
+  ],
+  "environment_kept": [
+   "versions",
+   "pin_problems",
+   "platform",
+   "checkpoint",
+   "checkpoint_ok",
+   "tabicl_kwargs_missing",
+   "torch_threads",
+   "torch_cuda_build",
+   "ok"
+  ],
+  "params": {
+   "model_path": "<checkpoint sha256 bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0>",
+   "random_state": "<the TabICL seed: dropped, derived from the master seed (run_anchor.py:132)>"
+  },
+  "ref_fields": "kept when relative, relativised when absolute under the checkout, else dropped"
+ },
+ "climb_type_source": "instances/<id>.json, meta.admission.measured_climb (PREREG section 5.1, 'Strata')",
+ "reasoning_effort": null,
+ "docker_image": null,
+ "host_only": true,
+ "K": null,
+ "history_window": null,
+ "precision": null,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "packages_main_env": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "raw_log": [
+  "results/raw/m4-anchor/part-n100.jsonl",
+  "<outside the checkout>/part-h285.jsonl"
+ ],
+ "exit_reason": "done",
+ "command": "uv run python anchor/report.py combine --run-id m4-anchor-tabicl-20261129 --part results/raw/m4-anchor/part-n100.jsonl=b2e6b2168456eef1625ebe913c708b02e0dc2207f93817caa596356b48f439aa --part <outside the checkout>/part-h285.jsonl=3f65ec71565d663a85bb34772b1649c4e551c6a98216f9a41044f6b31f962111 --out results/anchor-tabicl/m4-anchor-tabicl-20261129 --err results/raw/m4-anchor/combine.err",
+ "started_utc": "2026-11-29T16:56:29.431588+00:00",
+ "finished_utc": "2026-11-29T16:56:31.332244+00:00"
+}

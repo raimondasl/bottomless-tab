@@ -1,0 +1,19 @@
+pool-029 child 20 mu=-8.0: 47 rows, max|dP| unflagged so far 3.22e-15, P1 range [0, 1], flagged=0, max finite err=2.7e-15
+pool-029 child 20 mu=-12.0: 47 rows, max|dP| unflagged so far 3.22e-15, P1 range [0, 1], flagged=0, max finite err=2.0e-13
+pool-029 child 20 mu=-16.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=4.8e-13
+pool-029 child 20 mu=8.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=6.6e-15
+pool-029 child 20 mu=12.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=1.4e-14
+pool-029 child 20 mu=16.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=4.6e-11
+pool-035 child 23 mu=-8.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=6.7e-15
+pool-035 child 23 mu=-12.0: 47 rows, max|dP| unflagged so far 7.02e-14, P1 range [0, 1], flagged=0, max finite err=1.1e-11
+pool-035 child 23 mu=-16.0: 47 rows, max|dP| unflagged so far 8.44e-14, P1 range [0, 1], flagged=0, max finite err=2.0e-11
+pool-035 child 23 mu=8.0: 47 rows, max|dP| unflagged so far 8.44e-14, P1 range [0, 1], flagged=0, max finite err=8.8e-15
+pool-035 child 23 mu=12.0: 47 rows, max|dP| unflagged so far 8.44e-14, P1 range [0, 1], flagged=0, max finite err=8.0e-14
+pool-035 child 23 mu=16.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=2.6e-11
+pool-035 child 21 mu=-8.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [1.03e-14, 1], flagged=0, max finite err=3.1e-15
+pool-035 child 21 mu=-12.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=2.3e-13
+pool-035 child 21 mu=-16.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=1.7e-13
+pool-035 child 21 mu=8.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=3.0e-15
+pool-035 child 21 mu=12.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=6.9e-14
+pool-035 child 21 mu=16.0: 47 rows, max|dP| unflagged so far 1.06e-13, P1 range [0, 1], flagged=0, max finite err=5.6e-16
+rows=846 silent=0 flagged=0 raised=0 worst unflagged |dP|=1.06e-13

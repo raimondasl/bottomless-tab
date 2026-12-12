@@ -1,0 +1,2 @@
+{"session": "20261004T043543-18956", "event": "start", "utc": "2026-10-04T04:35:43.398646+00:00", "git_commit": "f868bbe1a1825302b3e4dbd20e6215320de59594", "git_dirty": false, "cards": ["pool-000", "pool-003", "pool-007", "pool-029"], "sandbox": true, "workers": 3, "repeats": 3, "image_id": "sha256:cd990bf71c989577d5f278fd9d3042ec3c21325873771c8304b3b6a3ba96481d"}
+{"session": "20261004T043543-18956", "event": "finish", "utc": "2026-10-04T04:42:34.938064+00:00", "exit_reason": "ok"}

@@ -1,0 +1,1016 @@
+{
+ "format": "bottomless-m4-failures-v1",
+ "kind": "part",
+ "run_id": "m4-failures-n100-20261129",
+ "reading": "R28",
+ "script": "analysis/m4_failures.py",
+ "machine": "n100",
+ "role": "descriptive (PREREG.md:1061: each replay gate's and Occam's failure and time-out shares, by n and by (source machine, replay machine), reported beside the gates' readings, Claude's choice, section 11; PREREG.md:180, :968, :978, :1208); not exploratory, except the Occam B = 16 and B = 64 rows (exploratory gates, PREREG \u00a77.2) and Occam's pooled rows that include them (labelled 'includes exploratory B = ...')",
+ "exploratory": false,
+ "exploratory_parts": [
+  "the Occam B = 16 and B = 64 rows (exploratory gates, PREREG \u00a77.2)",
+  "Occam's pooled rows (by_pair, failed, time-outs, their shares and the edit counts) where pooled_label says they include exploratory B = 16 or 64"
+ ],
+ "blinding": "The researcher's decision of 2026-10-23 limited analysis/replay_ops.py to run totals, with no per-n or per-batch counts, because those follow the accepted edits (analysis/replay_ops.py:8-15, :41-45). Claude's reading: that blinding reason lapsed once G3's results were read (G3 decided 2026-11-28), so this reading writes counts by n; stated for the run-id entry, and the researcher may object.",
+ "statistics": {
+  "unit_per_n": "A unit counts in each (namespace, n) of the decided edits that list it, once per (namespace, n): a unit shared across n (a parent's or a starter's replay used by loops at several n) counts once in each n that uses it (Claude's choice, stated in the M4 build spec), and once in the run totals. A unit listed by no decided edit is counted only in totals.units_unlisted and totals.units_unlisted_failed, not in any by_pair row.",
+  "by_pair": "By (source_machine, machine) as each unit records them (gates/common.py UnitLimits.record): units, failed units (status 'failed'), failed_share = failed / units, failed units by kind (train_timeout, predict_timeout, cv_timeout, other), timeouts = failed units whose failure_kind is in analysis/timeout_sensitivity.py TIMEOUT_KINDS (train_timeout, predict_timeout, cv_timeout), and timeout_share = timeouts / units. The judge's units and Occam's describe units run no sandbox and record no machine, so their pair is (null, null).",
+  "edits_with_failure": "Decided edits with at least one failed unit (edits_with_failure) or at least one time-out unit (edits_with_timeout): by side (child, parent, any) for fresh-seed replay and training CV; for Occam each decision (one edit at one B) counts as an edit, in 'edits' too, and only 'any' is counted, as for the judge. Per n, and within each by_pair row on that pair's units only: the row's edits are the decided edits listing a unit of the pair, and its edits_with_failure and edits_with_timeout test only the pair's units, by side. An edit whose units span pairs (edits_in_more_than_one_pair: e.g. a child and a shared starter recorded under different source machines, or an Occam describe unit beside its reproductions) counts in each pair it lists a unit of, so the rows' edit counts can sum to more than the n's.",
+  "cv_reject": "Training CV: decided edits whose decision's why is gates/replay.py's 'a CV failed (on_failure reject)' (cv_reject), split by the side whose CV unit failed (cv_reject_child, cv_reject_parent; an edit whose child and parent CVs both failed counts in both). cv_reject_parent is PREREG.md:968's count of edits rejected because their parent's CV failed.",
+  "occam": "Occam: describe and reproduce units by B, with failed units by failure stage/kind, the reply failures (failure_stage 'reply', gates/occam.py:356) and the headroom block (failure_kind 'predict_headroom', gates/occam.py:272), and the reproductions' failed and time-out shares; decisions and decisions with a failed unit by B. Occam's by_pair rows, failed and time-out counts, shares and edit counts pool every B (pooled_B); the per-B counts split them. B = 16 and 64 are exploratory gates (PREREG \u00a77.2): where the pool includes one, pooled_label is 'includes exploratory B = ...' and summary.md labels the rows.",
+  "unparsable": "The judge: decided edits whose unit's parse is 'unparsable' (gates/judge.py:181), and unparsable_share = unparsable / decided edits at n (PREREG.md:978).",
+  "loop_sample": "The loop sample at decide time, from decisions.meta.json: sampled, done, not_done (started but not done: abandoned or pending; PREREG.md:1208) and not_started, the lists as their lengths. The judge runs on every accepted edit of the grid and records no loop sample (null)."
+ },
+ "not_shown": [
+  "Nothing about any gate's performance: no score, label, acceptance or evaluator output is read.",
+  "The counts follow the accepted edits (an edit's units exist only if it was accepted), so they are not design facts.",
+  "A failure share says how often a unit failed on that machine pair, not why: it does not separate the machines' known train mismatch from load (PREREG.md:1059).",
+  "A unit's source machine is its own record of the source spec's machine; the judge's and Occam's describe units record none.",
+  "The units of an edit the decide left pending (decide_pending) are not in the per-n counts; they are in units_unlisted."
+ ],
+ "gate_runs": [
+  "m2-fresh-seed",
+  "m2-train-cv",
+  "m3-real-fresh-seed",
+  "m3-real-train-cv"
+ ],
+ "runs": {
+  "m2-fresh-seed": {
+   "gate": "fresh-seed",
+   "namespace": "main",
+   "machine": "n100",
+   "session_machines": [
+    "n100"
+   ],
+   "results_sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+   "units_sha256": "60a79e1bd30fafbf1d18d5e71497dd18f4fd7f76caef42bb71de0146558f4482",
+   "decisions_sha256": "5ede7c26ee5e957a9bee1575913be63ef03284ca26919549d9d7ea0b7da2b7ff",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 180,
+    "done": 180,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "main",
+     "n": 200,
+     "edits": 1893,
+     "units": 5859,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 5859,
+       "failed": 43,
+       "failed_share": 0.007339136371394436,
+       "timeouts": 43,
+       "timeout_share": 0.007339136371394436,
+       "failed_by_kind": {
+        "train_timeout": 43,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 5859,
+       "other_status": 0,
+       "edits": 1893,
+       "edits_with_failure": {
+        "child": 19,
+        "parent": 16,
+        "any": 22
+       },
+       "edits_with_timeout": {
+        "child": 19,
+        "parent": 16,
+        "any": 22
+       }
+      }
+     ],
+     "failed": 43,
+     "failed_share": 0.007339136371394436,
+     "timeouts": 43,
+     "timeout_share": 0.007339136371394436,
+     "edits_with_failure": {
+      "child": 19,
+      "parent": 16,
+      "any": 22
+     },
+     "edits_with_timeout": {
+      "child": 19,
+      "parent": 16,
+      "any": 22
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "main",
+     "n": 2000,
+     "edits": 1901,
+     "units": 5883,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 5883,
+       "failed": 1,
+       "failed_share": 0.00016998130205677376,
+       "timeouts": 1,
+       "timeout_share": 0.00016998130205677376,
+       "failed_by_kind": {
+        "train_timeout": 1,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 5883,
+       "other_status": 0,
+       "edits": 1901,
+       "edits_with_failure": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       },
+       "edits_with_timeout": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       }
+      }
+     ],
+     "failed": 1,
+     "failed_share": 0.00016998130205677376,
+     "timeouts": 1,
+     "timeout_share": 0.00016998130205677376,
+     "edits_with_failure": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_with_timeout": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "20000": {
+     "namespace": "main",
+     "n": 20000,
+     "edits": 2172,
+     "units": 6696,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 6696,
+       "failed": 392,
+       "failed_share": 0.05854241338112306,
+       "timeouts": 392,
+       "timeout_share": 0.05854241338112306,
+       "failed_by_kind": {
+        "train_timeout": 188,
+        "predict_timeout": 204,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 6696,
+       "other_status": 0,
+       "edits": 2172,
+       "edits_with_failure": {
+        "child": 239,
+        "parent": 231,
+        "any": 329
+       },
+       "edits_with_timeout": {
+        "child": 239,
+        "parent": 231,
+        "any": 329
+       }
+      }
+     ],
+     "failed": 392,
+     "failed_share": 0.05854241338112306,
+     "timeouts": 392,
+     "timeout_share": 0.05854241338112306,
+     "edits_with_failure": {
+      "child": 239,
+      "parent": 231,
+      "any": 329
+     },
+     "edits_with_timeout": {
+      "child": 239,
+      "parent": 231,
+      "any": 329
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 5966,
+    "units": 18213,
+    "by_pair": [
+     {
+      "source_machine": "h285",
+      "machine": "n100",
+      "units": 18213,
+      "failed": 436,
+      "failed_share": 0.023938944709822656,
+      "timeouts": 436,
+      "timeout_share": 0.023938944709822656,
+      "failed_by_kind": {
+       "train_timeout": 232,
+       "predict_timeout": 204,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 18213,
+      "other_status": 0,
+      "edits": 5966,
+      "edits_with_failure": {
+       "child": 259,
+       "parent": 247,
+       "any": 352
+      },
+      "edits_with_timeout": {
+       "child": 259,
+       "parent": 247,
+       "any": 352
+      }
+     }
+    ],
+    "failed": 436,
+    "failed_share": 0.023938944709822656,
+    "timeouts": 436,
+    "timeout_share": 0.023938944709822656,
+    "edits_with_failure": {
+     "child": 259,
+     "parent": 247,
+     "any": 352
+    },
+    "edits_with_timeout": {
+     "child": 259,
+     "parent": 247,
+     "any": 352
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": null,
+    "units_recorded": 18213,
+    "units_listed": 18213,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 183,
+    "unit_counts_over_n": 18438,
+    "failure_kinds": {
+     "predict/predict_timeout": 204,
+     "train/train_timeout": 232
+    }
+   },
+   "problems": []
+  },
+  "m2-train-cv": {
+   "gate": "train-cv",
+   "namespace": "main",
+   "machine": "n100",
+   "session_machines": [
+    "n100"
+   ],
+   "results_sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+   "units_sha256": "a085ba31d57c8e3a3efe1fc3bd71f5c06ccba02c3677b2a7cc1481cf5c6e5af0",
+   "decisions_sha256": "8e2558161b0ca260dfdd240a18a8375d4b1cff720e8527fe60c9d1da71b2110d",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 180,
+    "done": 180,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "main",
+     "n": 200,
+     "edits": 1893,
+     "units": 1953,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 1953,
+       "failed": 1,
+       "failed_share": 0.0005120327700972862,
+       "timeouts": 1,
+       "timeout_share": 0.0005120327700972862,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 1,
+        "other": 0
+       },
+       "rescaled_units": 1953,
+       "other_status": 0,
+       "edits": 1893,
+       "edits_with_failure": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       },
+       "edits_with_timeout": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       }
+      }
+     ],
+     "failed": 1,
+     "failed_share": 0.0005120327700972862,
+     "timeouts": 1,
+     "timeout_share": 0.0005120327700972862,
+     "edits_with_failure": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_with_timeout": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": 1,
+     "cv_reject_child": 1,
+     "cv_reject_parent": 0,
+     "cv_reject_unexplained": 0,
+     "cv_failed_not_rejected": 0,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "main",
+     "n": 2000,
+     "edits": 1901,
+     "units": 1961,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 1961,
+       "failed": 1,
+       "failed_share": 0.0005099439061703213,
+       "timeouts": 1,
+       "timeout_share": 0.0005099439061703213,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 1,
+        "other": 0
+       },
+       "rescaled_units": 1961,
+       "other_status": 0,
+       "edits": 1901,
+       "edits_with_failure": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       },
+       "edits_with_timeout": {
+        "child": 1,
+        "parent": 0,
+        "any": 1
+       }
+      }
+     ],
+     "failed": 1,
+     "failed_share": 0.0005099439061703213,
+     "timeouts": 1,
+     "timeout_share": 0.0005099439061703213,
+     "edits_with_failure": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_with_timeout": {
+      "child": 1,
+      "parent": 0,
+      "any": 1
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": 1,
+     "cv_reject_child": 1,
+     "cv_reject_parent": 0,
+     "cv_reject_unexplained": 0,
+     "cv_failed_not_rejected": 0,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "20000": {
+     "namespace": "main",
+     "n": 20000,
+     "edits": 2172,
+     "units": 2232,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 2232,
+       "failed": 45,
+       "failed_share": 0.020161290322580645,
+       "timeouts": 45,
+       "timeout_share": 0.020161290322580645,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 45,
+        "other": 0
+       },
+       "rescaled_units": 2232,
+       "other_status": 0,
+       "edits": 2172,
+       "edits_with_failure": {
+        "child": 45,
+        "parent": 44,
+        "any": 45
+       },
+       "edits_with_timeout": {
+        "child": 45,
+        "parent": 44,
+        "any": 45
+       }
+      }
+     ],
+     "failed": 45,
+     "failed_share": 0.020161290322580645,
+     "timeouts": 45,
+     "timeout_share": 0.020161290322580645,
+     "edits_with_failure": {
+      "child": 45,
+      "parent": 44,
+      "any": 45
+     },
+     "edits_with_timeout": {
+      "child": 45,
+      "parent": 44,
+      "any": 45
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": 45,
+     "cv_reject_child": 45,
+     "cv_reject_parent": 44,
+     "cv_reject_unexplained": 0,
+     "cv_failed_not_rejected": 0,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 5966,
+    "units": 6071,
+    "by_pair": [
+     {
+      "source_machine": "h285",
+      "machine": "n100",
+      "units": 6071,
+      "failed": 47,
+      "failed_share": 0.00774172294514907,
+      "timeouts": 47,
+      "timeout_share": 0.00774172294514907,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 47,
+       "other": 0
+      },
+      "rescaled_units": 6071,
+      "other_status": 0,
+      "edits": 5966,
+      "edits_with_failure": {
+       "child": 47,
+       "parent": 44,
+       "any": 47
+      },
+      "edits_with_timeout": {
+       "child": 47,
+       "parent": 44,
+       "any": 47
+      }
+     }
+    ],
+    "failed": 47,
+    "failed_share": 0.00774172294514907,
+    "timeouts": 47,
+    "timeout_share": 0.00774172294514907,
+    "edits_with_failure": {
+     "child": 47,
+     "parent": 44,
+     "any": 47
+    },
+    "edits_with_timeout": {
+     "child": 47,
+     "parent": 44,
+     "any": 47
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": 47,
+    "cv_reject_child": 47,
+    "cv_reject_parent": 44,
+    "cv_reject_unexplained": 0,
+    "cv_failed_not_rejected": 0,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": null,
+    "units_recorded": 6071,
+    "units_listed": 6071,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 61,
+    "unit_counts_over_n": 6146,
+    "failure_kinds": {
+     "cv/cv_timeout": 47
+    }
+   },
+   "problems": []
+  },
+  "m3-real-fresh-seed": {
+   "gate": "fresh-seed",
+   "namespace": "real",
+   "machine": "n100",
+   "session_machines": [
+    "n100"
+   ],
+   "results_sha256": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba",
+   "units_sha256": "f85c9d7babc820a65a66b723e5e0bd764113c6e37b18570d4131311d5f5629d0",
+   "decisions_sha256": "b8de99a0304930ce603524fc54a929d581a5468301f488831260c0d4bbb19183",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 60,
+    "done": 60,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "real",
+     "n": 200,
+     "edits": 1039,
+     "units": 3207,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 3207,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 3207,
+       "other_status": 0,
+       "edits": 1039,
+       "edits_with_failure": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "real",
+     "n": 2000,
+     "edits": 1130,
+     "units": 3480,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 3480,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 3480,
+       "other_status": 0,
+       "edits": 1130,
+       "edits_with_failure": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": null,
+     "cv_reject_child": null,
+     "cv_reject_parent": null,
+     "cv_reject_unexplained": null,
+     "cv_failed_not_rejected": null,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 2169,
+    "units": 6642,
+    "by_pair": [
+     {
+      "source_machine": "h285",
+      "machine": "n100",
+      "units": 6642,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 6642,
+      "other_status": 0,
+      "edits": 2169,
+      "edits_with_failure": {
+       "child": 0,
+       "parent": 0,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": 0,
+       "parent": 0,
+       "any": 0
+      }
+     }
+    ],
+    "failed": 0,
+    "failed_share": 0.0,
+    "timeouts": 0,
+    "timeout_share": 0.0,
+    "edits_with_failure": {
+     "child": 0,
+     "parent": 0,
+     "any": 0
+    },
+    "edits_with_timeout": {
+     "child": 0,
+     "parent": 0,
+     "any": 0
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": null,
+    "cv_reject_child": null,
+    "cv_reject_parent": null,
+    "cv_reject_unexplained": null,
+    "cv_failed_not_rejected": null,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": null,
+    "units_recorded": 6642,
+    "units_listed": 6642,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 45,
+    "unit_counts_over_n": 6687,
+    "failure_kinds": {}
+   },
+   "problems": []
+  },
+  "m3-real-train-cv": {
+   "gate": "train-cv",
+   "namespace": "real",
+   "machine": "n100",
+   "session_machines": [
+    "n100"
+   ],
+   "results_sha256": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61",
+   "units_sha256": "58f446957a3287193383afd7ac4901e35856d83babf2d08e4bf9dd45e1ede951",
+   "decisions_sha256": "806c0a67f80383e0968b80134948d2da27a65a4433c949a83991187265e89983",
+   "decide_pending": 0,
+   "loop_sample": {
+    "sampled": 60,
+    "done": 60,
+    "not_done": 0,
+    "not_started": 0
+   },
+   "by_n": {
+    "200": {
+     "namespace": "real",
+     "n": 200,
+     "edits": 1039,
+     "units": 1069,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 1069,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 1069,
+       "other_status": 0,
+       "edits": 1039,
+       "edits_with_failure": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": 0,
+     "cv_reject_child": 0,
+     "cv_reject_parent": 0,
+     "cv_reject_unexplained": 0,
+     "cv_failed_not_rejected": 0,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    },
+    "2000": {
+     "namespace": "real",
+     "n": 2000,
+     "edits": 1130,
+     "units": 1160,
+     "by_pair": [
+      {
+       "source_machine": "h285",
+       "machine": "n100",
+       "units": 1160,
+       "failed": 0,
+       "failed_share": 0.0,
+       "timeouts": 0,
+       "timeout_share": 0.0,
+       "failed_by_kind": {
+        "train_timeout": 0,
+        "predict_timeout": 0,
+        "cv_timeout": 0,
+        "other": 0
+       },
+       "rescaled_units": 1160,
+       "other_status": 0,
+       "edits": 1130,
+       "edits_with_failure": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       },
+       "edits_with_timeout": {
+        "child": 0,
+        "parent": 0,
+        "any": 0
+       }
+      }
+     ],
+     "failed": 0,
+     "failed_share": 0.0,
+     "timeouts": 0,
+     "timeout_share": 0.0,
+     "edits_with_failure": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_with_timeout": {
+      "child": 0,
+      "parent": 0,
+      "any": 0
+     },
+     "edits_in_more_than_one_pair": 0,
+     "pooled_B": null,
+     "pooled_label": null,
+     "cv_reject": 0,
+     "cv_reject_child": 0,
+     "cv_reject_parent": 0,
+     "cv_reject_unexplained": 0,
+     "cv_failed_not_rejected": 0,
+     "unparsable": null,
+     "unparsable_share": null,
+     "parse_unrecognised": null,
+     "occam": null
+    }
+   },
+   "totals": {
+    "edits": 2169,
+    "units": 2214,
+    "by_pair": [
+     {
+      "source_machine": "h285",
+      "machine": "n100",
+      "units": 2214,
+      "failed": 0,
+      "failed_share": 0.0,
+      "timeouts": 0,
+      "timeout_share": 0.0,
+      "failed_by_kind": {
+       "train_timeout": 0,
+       "predict_timeout": 0,
+       "cv_timeout": 0,
+       "other": 0
+      },
+      "rescaled_units": 2214,
+      "other_status": 0,
+      "edits": 2169,
+      "edits_with_failure": {
+       "child": 0,
+       "parent": 0,
+       "any": 0
+      },
+      "edits_with_timeout": {
+       "child": 0,
+       "parent": 0,
+       "any": 0
+      }
+     }
+    ],
+    "failed": 0,
+    "failed_share": 0.0,
+    "timeouts": 0,
+    "timeout_share": 0.0,
+    "edits_with_failure": {
+     "child": 0,
+     "parent": 0,
+     "any": 0
+    },
+    "edits_with_timeout": {
+     "child": 0,
+     "parent": 0,
+     "any": 0
+    },
+    "edits_in_more_than_one_pair": 0,
+    "pooled_B": null,
+    "pooled_label": null,
+    "cv_reject": 0,
+    "cv_reject_child": 0,
+    "cv_reject_parent": 0,
+    "cv_reject_unexplained": 0,
+    "cv_failed_not_rejected": 0,
+    "unparsable": null,
+    "unparsable_share": null,
+    "parse_unrecognised": null,
+    "occam": null,
+    "units_recorded": 2214,
+    "units_listed": 2214,
+    "units_unlisted": 0,
+    "units_unlisted_failed": 0,
+    "units_in_more_than_one_n": 15,
+    "unit_counts_over_n": 2229,
+    "failure_kinds": {}
+   },
+   "problems": []
+  }
+ }
+}

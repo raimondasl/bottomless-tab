@@ -1,0 +1,10 @@
+N=1 pairs (2 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=1.67e-15
+N=2 pairs (4 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=3.50e-15
+N=3 pairs (6 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=3.66e-15
+N=5 pairs (10 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=8.66e-15
+N=10 pairs (20 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=2.03e-14
+N=15 pairs (30 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=1.99e-14
+N=20 pairs (40 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=2.52e-14
+N=24 pairs (48 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=4.78e-13
+N=26 pairs (52 children): rows=1800 SILENT(>1e-8)=0 worst unflagged |dP|=3.42e-12
+# exit=0 wall=184s

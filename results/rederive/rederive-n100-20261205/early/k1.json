@@ -1,0 +1,10 @@
+{
+ "argmax": {
+  "instance": "pool-000",
+  "n": 20000
+ },
+ "argmin": {
+  "instance": "pool-029",
+  "n": 200
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "experiment": "proposer-costs",
+ "run_id": "proposer-costs-20261004",
+ "prices_checked": "2026-10-04",
+ "git_commit": "1e3fda7b531da76cb262b44ed9685a7bd918b5f2",
+ "git_dirty": false,
+ "finished_utc": "2026-10-04T19:45:54.939174+00:00",
+ "exit_reason": "completed"
+}

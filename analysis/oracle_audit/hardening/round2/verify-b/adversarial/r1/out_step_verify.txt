@@ -1,0 +1,8 @@
+laplace a=0.5 r=0.0 b=80 c=0.4200 (child sd/max slope = 0.05):
+   production P=[0.17307769 0.74158313 0.08533919] err=1.8e-11 warnings=0 | GL truth [0.17307769 0.74158313 0.08533919] (GL res 2e-16) | |dP|=2.22e-16
+   ref P=[0.17307769 0.74158313 0.08533919] rel_err=2e-14 |ref-GL|=1.1e-16; checked_class_probs ACCEPTS (err_max 1.8e-11); production panels=512: |dP|=2.2e-16 err=1.8e-11
+laplace a=0.99 r=4.0 b=1e+06 c=0.3000 (child sd/max slope = 2.02e-06):
+   production P=[0.00793705 0.78677063 0.20529232] err=1.3e-14 warnings=0 | GL truth [0.00793705 0.78677063 0.20529232] (GL res 0e+00) | |dP|=1.11e-16
+   ref P=[0.00793709 0.78676958 0.20529333] rel_err=1e-14 |ref-GL|=1.0e-06; checked_class_probs ACCEPTS (err_max 1.3e-14); production panels=512: |dP|=1.9e-16 err=1.3e-14
+gaussian a=0.99 r=1.0 b=1e+06: no silent position among 29 (the round-1 search found one)
+# exit=0 wall=14s

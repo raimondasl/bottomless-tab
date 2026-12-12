@@ -1,0 +1,12 @@
+{
+ "experiment": "redteam",
+ "run_id": "redteam-20261003b",
+ "image": "bottomless-sandbox:dev",
+ "image_id": "sha256:cd990bf71c989577d5f278fd9d3042ec3c21325873771c8304b3b6a3ba96481d",
+ "git_commit": "bb6c8de38b7d96a5ac93e46342fe4ad27b7c38e5",
+ "git_dirty": false,
+ "started_utc": "2026-10-04T03:54:51.218590+00:00",
+ "finished_utc": "2026-10-04T03:57:23.312174+00:00",
+ "passed": true,
+ "exit_reason": "completed"
+}

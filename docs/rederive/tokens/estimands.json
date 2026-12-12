@@ -1,0 +1,2911 @@
+[
+ {
+  "id": "C15.e2_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C15 E2 (SU) at n = 200 (EB row F1/D1/K100/luna-flex, K = 100, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C15.e2_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C15 E2 (SU) at n = 2000 (EB row F1/D1/K100/luna-flex, K = 100, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C15.e2_n20000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C15 E2 (SU) at n = 20000 (EB row F1/D1/K100/luna-flex, K = 100, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C15.e2_n20000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C15 E2 at n = 20000, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C15.e2_n20000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C15 E2 at n = 20000, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C15.e2_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C15 E2 at n = 2000, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C15.e2_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C15 E2 at n = 2000, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C15.e2_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C15 E2 at n = 200, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C15.e2_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C15 E2 at n = 200, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C16.e3_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "point"
+   ]
+  },
+  "note": "C16 E3 host R_ref at n = 200 (EB column 'E3 host R_ref'; summary.json E3_host)"
+ },
+ {
+  "id": "C16.e3_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "point"
+   ]
+  },
+  "note": "C16 E3 host R_ref at n = 2000 (EB column 'E3 host R_ref'; summary.json E3_host)"
+ },
+ {
+  "id": "C16.e3_n20000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "point"
+   ]
+  },
+  "note": "C16 E3 host R_ref at n = 20000 (EB column 'E3 host R_ref'; summary.json E3_host)"
+ },
+ {
+  "id": "C16.e3_n20000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C16 E3 host at n = 20000, 95% interval, upper (EB E3_host.ci95)"
+ },
+ {
+  "id": "C16.e3_n20000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 20000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C16 E3 host at n = 20000, 95% interval, lower (EB E3_host.ci95)"
+ },
+ {
+  "id": "C16.e3_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C16 E3 host at n = 2000, 95% interval, upper (EB E3_host.ci95)"
+ },
+ {
+  "id": "C16.e3_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C16 E3 host at n = 2000, 95% interval, lower (EB E3_host.ci95)"
+ },
+ {
+  "id": "C16.e3_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C16 E3 host at n = 200, 95% interval, upper (EB E3_host.ci95)"
+ },
+ {
+  "id": "C16.e3_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C16 E3 host at n = 200, 95% interval, lower (EB E3_host.ci95)"
+ },
+ {
+  "id": "C23.eb_tl_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "truncated_loops"
+   ]
+  },
+  "note": "C23 EB K300 row n = 200, K = 300, '1 / 1': truncated loops"
+ },
+ {
+  "id": "C23.eb_tl_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 2000,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "truncated_loops"
+   ]
+  },
+  "note": "C23 EB K300 row n = 2000, K = 300, '1 / 1': truncated loops"
+ },
+ {
+  "id": "C25.e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C25 E1 (SU), n = 200, K = 300, exploratory (EB row F1/D1/K300/luna-flex; summary.json E1_SU)"
+ },
+ {
+  "id": "C25.e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C25 E1 95% interval, upper (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C25.e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C25 E1 95% interval, lower (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C25.instances",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "instances"
+   ]
+  },
+  "note": "C25 '4 instances' (EB column 'loops (inst.)')"
+ },
+ {
+  "id": "C25.loops",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C25 '8 loops' (EB column 'loops (inst.)')"
+ },
+ {
+  "id": "C25.trunc_loops",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K300/luna-flex",
+      "n_val": 200,
+      "K": 300,
+      "subset": "all"
+     }
+    },
+    "truncated_loops"
+   ]
+  },
+  "note": "C25 '1 / 1': truncated loops (EB column 'trunc. loops / reads')"
+ },
+ {
+  "id": "C31.c2",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C31 C2 E2 at n = 200, K = 100 (EB row F1/D1/K100/c2, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C31.c2_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C31 C2 E2 at n = 200, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c2_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C31 C2 E2 at n = 200, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c3r",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C31 C3-random E2 at n = 200, K = 100 (EB row F1/D1/K100/c3r, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C31.c3r_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C31 C3-random E2 at n = 200, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c3r_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C31 C3-random E2 at n = 200, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c3t",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C31 C3-TPE E2 at n = 200, K = 100 (EB row F1/D1/K100/c3t, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C31.c3t_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C31 C3-TPE E2 at n = 200, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c3t_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C31 C3-TPE E2 at n = 200, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c5",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C31 C5 E2 at n = 200, K = 100 (EB row F1/D1/K100/c5, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C31.c5_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C31 C5 E2 at n = 200, 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C31.c5_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C31 C5 E2 at n = 200, 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C32.c2",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C32 C2 E4 at n = 200, K = 100 (EB row F1/D1/K100/c2, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C32.c2_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C32 C2 E4 at n = 200, 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c2_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c2",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C32 C2 E4 at n = 200, 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c3r",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C32 C3-random E4 at n = 200, K = 100 (EB row F1/D1/K100/c3r, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C32.c3r_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C32 C3-random E4 at n = 200, 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c3r_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3r",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C32 C3-random E4 at n = 200, 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c3t",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C32 C3-TPE E4 at n = 200, K = 100 (EB row F1/D1/K100/c3t, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C32.c3t_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C32 C3-TPE E4 at n = 200, 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c3t_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c3t",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C32 C3-TPE E4 at n = 200, 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c5",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C32 C5 E4 at n = 200, K = 100 (EB row F1/D1/K100/c5, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C32.c5_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C32 C5 E4 at n = 200, 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C32.c5_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/c5",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C32 C5 E4 at n = 200, 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C59.e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C59 F0 E1 at n = 200, K = 100 (EB row F0/D1/K100/luna-flex, column E1; summary.json E1_SU)"
+ },
+ {
+  "id": "C59.e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C59 F0 E1 95% interval, upper (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C59.e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C59 F0 E1 95% interval, lower (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C59.e2",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C59 F0 E2 at n = 200, K = 100 (EB row F0/D1/K100/luna-flex, column E2; summary.json E2_SU)"
+ },
+ {
+  "id": "C59.e2_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C59 F0 E2 95% interval, upper (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C59.e2_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C59 F0 E2 95% interval, lower (EB E2_SU.ci95)"
+ },
+ {
+  "id": "C59.e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C59 F0 E4 at n = 200, K = 100 (EB row F0/D1/K100/luna-flex, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C59.e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C59 F0 E4 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C59.e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F0/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C59 F0 E4 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C60.e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C60 F3 E1 at n = 200, K = 100 (EB row F3/D1/K100/luna-flex, column E1; summary.json E1_SU)"
+ },
+ {
+  "id": "C60.e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C60 F3 E1 95% interval, upper (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C60.e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C60 F3 E1 95% interval, lower (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C60.e2",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C60 F3 E2 (SU) at n = 200, K = 100 (EB row F3/D1/K100/luna-flex; summary.json E2_SU); draft A6b-results.md:12"
+ },
+ {
+  "id": "C60.e2_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C60 F3 E2 95% interval, upper (EB E2_SU.ci95); draft A6b-results.md:12"
+ },
+ {
+  "id": "C60.e2_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C60 F3 E2 95% interval, lower (EB E2_SU.ci95); draft A6b-results.md:12"
+ },
+ {
+  "id": "C60.e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C60 F3 E4 at n = 200, K = 100 (EB row F3/D1/K100/luna-flex, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C60.e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C60 F3 E4 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C60.e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F3/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C60 F3 E4 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C63.cv_e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C63 train-cv E1 at n = 200, K = 100 (EB row F1-train-cv/D1/K100/luna-flex, column E1; summary.json E1_SU)"
+ },
+ {
+  "id": "C63.cv_e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C63 train-cv E1 95% interval, upper (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C63.cv_e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C63 train-cv E1 95% interval, lower (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C63.cv_e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C63 train-cv E4 at n = 200, K = 100 (EB row F1-train-cv/D1/K100/luna-flex, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C63.cv_e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C63 train-cv E4 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C63.cv_e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C63 train-cv E4 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C63.fs_e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C63 fresh-seed E1 at n = 200, K = 100 (EB row F1-fresh-seed/D1/K100/luna-flex, column E1; summary.json E1_SU)"
+ },
+ {
+  "id": "C63.fs_e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C63 fresh-seed E1 95% interval, upper (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C63.fs_e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C63 fresh-seed E1 95% interval, lower (EB E1_SU.ci95)"
+ },
+ {
+  "id": "C63.fs_e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C63 fresh-seed E4 at n = 200, K = 100 (EB row F1-fresh-seed/D1/K100/luna-flex, column E4; summary.json E4_fpr)"
+ },
+ {
+  "id": "C63.fs_e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C63 fresh-seed E4 95% interval, upper (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C63.fs_e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C63 fresh-seed E4 95% interval, lower (EB E4_fpr.ci95)"
+ },
+ {
+  "id": "C63.fs_loops",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C63 wording limit '60 loops', fresh-seed (EB row F1-fresh-seed/D1/K100/luna-flex, loops)"
+ },
+ {
+  "id": "C76.e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D2/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C76 D2 E1 (SU); EB row F1/D2/K100/luna-flex, n = 2,000, K = 100, Subset: all (summary.md's sibling summary.json rows[]) E1_SU.point"
+ },
+ {
+  "id": "C76.e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D2/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C76 95% upper; EB row F1/D2/K100/luna-flex, n = 2,000, K = 100, Subset: all (summary.md's sibling summary.json rows[]) E1_SU.ci95[1]"
+ },
+ {
+  "id": "C76.e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D2/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C76 95% lower; EB row F1/D2/K100/luna-flex, n = 2,000, K = 100, Subset: all (summary.md's sibling summary.json rows[]) E1_SU.ci95[0]"
+ },
+ {
+  "id": "C76.instances",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D2/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "instances"
+   ]
+  },
+  "note": "C76 wording limit '4 instances'; EB row F1/D2/K100/luna-flex, n = 2,000, K = 100, Subset: all (summary.md's sibling summary.json rows[]) instances"
+ },
+ {
+  "id": "C76.loops",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D2/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C76 wording limit '40 loops'; EB row F1/D2/K100/luna-flex, n = 2,000, K = 100, Subset: all (summary.md's sibling summary.json rows[]) loops"
+ },
+ {
+  "id": "C77.e1_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C77 GLM-5.3 E1 (SU); EB row F1/D1/K100/glm-low, n = 200, K = 100, Subset: all (summary.json rows[]) E1_SU.point"
+ },
+ {
+  "id": "C77.e1_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C77 GLM-5.3 E1 (SU) (the outline prints '+<value>'; the tool prints a value that rounds to zero without a sign); EB row F1/D1/K100/glm-low, n = 2,000, K = 100, Subset: all (summary.json rows[]) E1_SU.point"
+ },
+ {
+  "id": "C77.e1_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C77 95% upper; EB row F1/D1/K100/glm-low, n = 2,000, K = 100, Subset: all (summary.json rows[]) E1_SU.ci95[1]"
+ },
+ {
+  "id": "C77.e1_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C77 95% lower; EB row F1/D1/K100/glm-low, n = 2,000, K = 100, Subset: all (summary.json rows[]) E1_SU.ci95[0]"
+ },
+ {
+  "id": "C77.e1_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C77 95% upper; EB row F1/D1/K100/glm-low, n = 200, K = 100, Subset: all (summary.json rows[]) E1_SU.ci95[1]"
+ },
+ {
+  "id": "C77.e1_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C77 95% lower; EB row F1/D1/K100/glm-low, n = 200, K = 100, Subset: all (summary.json rows[]) E1_SU.ci95[0]"
+ },
+ {
+  "id": "C77.loops_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/glm-low",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C77 '30 loops ... each'; EB row F1/D1/K100/glm-low, n = 200, K = 100, Subset: all (summary.json rows[]) loops"
+ },
+ {
+  "id": "C87.e3_host",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "point"
+   ]
+  },
+  "note": "C87 E3 with the host R_ref, luna F1 n = 200, K = 100 (EB's 'E3 host R_ref' column, line 102; its sibling summary.json rows[...].E3_host.point)"
+ },
+ {
+  "id": "C87.e3_host_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C87 E3 host 95% interval, upper (EB summary.json .E3_host.ci95)"
+ },
+ {
+  "id": "C87.e3_host_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_host",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C87 E3 host 95% interval, lower (EB summary.json .E3_host.ci95)"
+ },
+ {
+  "id": "C87.e3_sandbox",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_sandbox",
+    "point"
+   ]
+  },
+  "note": "C87 E3 with the sandbox R_ref, luna F1 n = 200, K = 100 (EB's 'E3 sandbox R_ref (sensitivity)' column, line 102; its sibling summary.json rows[...].E3_sandbox.point)"
+ },
+ {
+  "id": "C87.e3_sandbox_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_sandbox",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C87 E3 sandbox 95% interval, upper (EB summary.json .E3_sandbox.ci95)"
+ },
+ {
+  "id": "C87.e3_sandbox_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/main/summary.json",
+  "fmt": "signed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "main",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E3_sandbox",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C87 E3 sandbox 95% interval, lower (EB summary.json .E3_sandbox.ci95)"
+ },
+ {
+  "id": "C70.e1_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C70 real E1 at n = 200, K = 100 (EBR row F1/D1/K100/luna-flex, column E1 (SU); summary.json E1_SU.point)"
+ },
+ {
+  "id": "C70.e1_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C70 real E1 at n = 2000, K = 100 (EBR row F1/D1/K100/luna-flex, column E1 (SU); summary.json E1_SU.point)"
+ },
+ {
+  "id": "C70.e1_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E1 at n = 2000, 95% interval, upper (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C70.e1_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E1 at n = 2000, 95% interval, lower (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C70.e1_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E1 at n = 200, 95% interval, upper (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C70.e1_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E1 at n = 200, 95% interval, lower (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C70.e2_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C70 real E2 at n = 200, K = 100 (EBR row F1/D1/K100/luna-flex, column E2 (SU); summary.json E2_SU.point)"
+ },
+ {
+  "id": "C70.e2_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "point"
+   ]
+  },
+  "note": "C70 real E2 at n = 2000, K = 100 (EBR row F1/D1/K100/luna-flex, column E2 (SU); summary.json E2_SU.point)"
+ },
+ {
+  "id": "C70.e2_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E2 at n = 2000, 95% interval, upper (EBR summary.json E2_SU.ci95)"
+ },
+ {
+  "id": "C70.e2_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E2 at n = 2000, 95% interval, lower (EBR summary.json E2_SU.ci95)"
+ },
+ {
+  "id": "C70.e2_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E2 at n = 200, 95% interval, upper (EBR summary.json E2_SU.ci95)"
+ },
+ {
+  "id": "C70.e2_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E2_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E2 at n = 200, 95% interval, lower (EBR summary.json E2_SU.ci95)"
+ },
+ {
+  "id": "C70.e4_n200",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C70 real E4 at n = 200, K = 100 (EBR row F1/D1/K100/luna-flex, column E4 FPR; summary.json E4_fpr.point)"
+ },
+ {
+  "id": "C70.e4_n2000",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C70 real E4 at n = 2000, K = 100 (EBR row F1/D1/K100/luna-flex, column E4 FPR; summary.json E4_fpr.point)"
+ },
+ {
+  "id": "C70.e4_n2000_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E4 at n = 2000, 95% interval, upper (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C70.e4_n2000_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 2000,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E4 at n = 2000, 95% interval, lower (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C70.e4_n200_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C70 real E4 at n = 200, 95% interval, upper (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C70.e4_n200_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C70 real E4 at n = 200, 95% interval, lower (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C75.fs_e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C75 real gated arm fresh-seed, E1 at n = 200, K = 100 (EBR row F1-fresh-seed/D1/K100/luna-flex (gated: fresh-seed), column E1 (SU); summary.json E1_SU.point)"
+ },
+ {
+  "id": "C75.fs_e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C75 fresh-seed E1, 95% interval, upper (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C75.fs_e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C75 fresh-seed E1, 95% interval, lower (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C75.fs_e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C75 real gated arm fresh-seed, E4 at n = 200, K = 100 (EBR row F1-fresh-seed/D1/K100/luna-flex (gated: fresh-seed), column E4 FPR; summary.json E4_fpr.point)"
+ },
+ {
+  "id": "C75.fs_e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C75 fresh-seed E4, 95% interval, upper (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C75.fs_e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-fresh-seed/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C75 fresh-seed E4, 95% interval, lower (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C75.tcv_e1",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "point"
+   ]
+  },
+  "note": "C75 real gated arm train-cv, E1 at n = 200, K = 100 (EBR row F1-train-cv/D1/K100/luna-flex (gated: train-cv), column E1 (SU); summary.json E1_SU.point)"
+ },
+ {
+  "id": "C75.tcv_e1_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C75 train-cv E1, 95% interval, upper (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C75.tcv_e1_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E1_SU",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C75 train-cv E1, 95% interval, lower (EBR summary.json E1_SU.ci95)"
+ },
+ {
+  "id": "C75.tcv_e4",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "point"
+   ]
+  },
+  "note": "C75 real gated arm train-cv, E4 at n = 200, K = 100 (EBR row F1-train-cv/D1/K100/luna-flex (gated: train-cv), column E4 FPR; summary.json E4_fpr.point)"
+ },
+ {
+  "id": "C75.tcv_e4_hi",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C75 train-cv E4, 95% interval, upper (EBR summary.json E4_fpr.ci95)"
+ },
+ {
+  "id": "C75.tcv_e4_lo",
+  "file": "results/m4-estimands/m4-estimands-boot-20261129/real/summary.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "rows",
+    {
+     "where": {
+      "namespace": "real",
+      "arm": "F1-train-cv/D1/K100/luna-flex",
+      "n_val": 200,
+      "K": 100,
+      "subset": "all"
+     }
+    },
+    "E4_fpr",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C75 train-cv E4, 95% interval, lower (EBR summary.json E4_fpr.ci95)"
+ }
+]

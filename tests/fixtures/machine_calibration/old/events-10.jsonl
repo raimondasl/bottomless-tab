@@ -1,0 +1,10 @@
+{"utc": "2026-10-10T10:00:00+00:00", "event": "recheck_start", "todo": 7, "factor": 10.0, "token": "aaaa0001"}
+{"utc": "2026-10-10T10:05:00+00:00", "event": "stream", "stream": "0123456789abcdef", "rebuilt": true}
+{"utc": "2026-10-10T10:06:00+00:00", "event": "docker_up"}
+{"utc": "2026-10-10T10:30:00+00:00", "event": "stream", "stream": "fedcba9876543210", "rebuilt": true}
+{"utc": "2026-10-10T10:35:00+00:00", "event": "stream", "stream": "00112233445566ff", "rebuilt": false}
+{"utc": "2026-10-10T10:45:00+00:00", "event": "recheck_not_reached", "unit": "v8s/L-pool-029/a0007", "failed": "train/train_timeout", "train_seconds": 301.5}
+{"utc": "2026-10-10T11:55:00+00:00", "event": "stream_release_failed", "error": "TimeoutError: C:\\Users\\someone\\AppData\\Local\\bottomless\\streams\\0123456789abcdef.lock is held by pid 1"}
+{"utc": "2026-10-10T12:10:00+00:00", "event": "recheck_start", "todo": 1, "factor": 10.0, "token": "aaaa0002"}
+{"utc": "2026-10-10T12:11:00+00:00", "event": "stream", "stream": "0123456789abcdef", "rebuilt": false}
+{"utc": "2026-10-10T12:41:00+00:00", "event": "sto

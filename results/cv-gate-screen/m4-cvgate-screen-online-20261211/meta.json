@@ -1,0 +1,25 @@
+{
+  "run_id": "m4-cvgate-screen-online-20261211",
+  "experiment": "cv-gate-screen",
+  "script": "analysis/cv_gate_screen_online.py",
+  "script_sha256": "b52a0e475ba656c4009b3eb5ca3806e8aa8ae4991ef201d05343d248ad8c6bf4",
+  "run_as": "extracted from a commit by git show (decisions.md, 2026-12-11 (evening), window 14)",
+  "checkout_head": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "checkout_dirty_tracked": false,
+  "python": "3.12.15",
+  "started_utc": "2026-12-11T19:48:10.585543+00:00",
+  "finished_utc": "2026-12-11T19:48:19.659398+00:00",
+  "inputs": {
+    "m3-online-confirmation": {
+      "partition_sha256": "66f7434e945aad7d2f48f06f88755edafa4f33765ef858025371fe480e7dadc1",
+      "records_sha256": "24fef393d17cc61801f84cd522d8d0bba8442ab11010eb8f9675d2b891df71f2"
+    },
+    "m3-real-online": {
+      "partition_sha256": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e",
+      "records_sha256": "e8e8b5e796234deb32c88413b85609666e73aaa3736a046e7631dae5378a5afe"
+    }
+  },
+  "design": "results/decisions.md, 2026-12-11 (evening)",
+  "paid_calls": 0,
+  "exit_reason": "done"
+}

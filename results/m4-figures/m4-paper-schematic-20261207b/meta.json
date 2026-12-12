@@ -1,0 +1,107 @@
+{
+ "experiment": "m4-figures",
+ "figure": "schematic",
+ "run_id": "m4-paper-schematic-20261207b",
+ "run_id_rule": "the --out folder's name",
+ "generated_by": "analysis/figures/schematic.py",
+ "draws_data": false,
+ "script_sha256": "54376863873a030a3b9f60f0ce894f0d3911f99076477abe0d8bda8e69308aa9",
+ "figdata_sha256": "c10e4ea274135a22c4d7385ea2c542053fcd4dd8f898602bac9d968c88a0576f",
+ "environment": {
+  "pyproject_sha256": "af6ff660f90c9811b660145136ad909adf01be3f865cd0aaad8cd7629db25484",
+  "uv_lock_sha256": "610a7bf931a080d24d863aa72b7c7bfd6a8021f47ad0f28a04456676f422b336"
+ },
+ "outputs": {
+  "schematic.png": "15fdf8a041230829167a75389d6454a09b9e9ca77564edcd5308817c3904771d",
+  "schematic.svg": "f9858d89d33385031215f9a8dda787db21ab1735ac53d393e0a1c14a7f77575b"
+ },
+ "matplotlib": "3.11.2",
+ "packages": {
+  "python": "3.12.15",
+  "matplotlib": "3.11.2",
+  "numpy": "2.5.3",
+  "contourpy": "1.4.0",
+  "cycler": "0.12.1",
+  "fonttools": "4.68.0",
+  "kiwisolver": "1.5.1",
+  "pillow": "13.0.0",
+  "pyparsing": "3.3.3",
+  "python-dateutil": "4.0.0",
+  "packaging": "26.3",
+  "tzdata": "2026.6"
+ },
+ "settings": {
+  "size_in": [
+   6.5,
+   3.15
+  ],
+  "png_dpi": 300,
+  "png_metadata": {
+   "Software": null
+  },
+  "svg_metadata": {
+   "Date": null,
+   "Creator": null
+  },
+  "svg.fonttype": "path",
+  "svg.hashsalt": "bottomless-fig1",
+  "backend": "Agg"
+ },
+ "layout_check": "passed: every text inside the figure and its own box, no two texts overlapping, no text touching another box, an arrow or a bracket",
+ "texts": [
+  "(a) One loop step and the trust boundary",
+  "trust boundary",
+  "proposer",
+  "prompt: incumbent script,",
+  "last 10 proposals with",
+  "decisions and feedback",
+  "train sandbox",
+  "training rows only",
+  "predict sandbox",
+  "unlabelled",
+  "mixed stream",
+  "proposal",
+  "acceptance rule",
+  "greedy or a gate",
+  "scorer",
+  "V on validation labels",
+  "T from exact P(y|x)",
+  "on 10⁶ private inputs",
+  "logged only,",
+  "never shown",
+  "V",
+  "updates incumbent",
+  "feedback",
+  "hidden SCM",
+  "training rows",
+  "validation rows and\nprivate inputs, no labels",
+  "validation labels,\nexact P(y|x)",
+  "outside the loop: gates scored offline;",
+  "30 shadow validation sets per proposal",
+  "(b) The accounting of the gain",
+  "validation gain",
+  "drop in V",
+  "optimism",
+  "loop adaptivity",
+  "the rest",
+  "selection on noise",
+  "rule replayed on",
+  "shadow validation sets",
+  "true gain",
+  "drop in T"
+ ],
+ "git": {
+  "commit": "2f0c1307f38a21344717516ab27125d6526d6101",
+  "dirty_tracked": false,
+  "untracked_code": false,
+  "untracked_code_files": 0,
+  "rule": "harness/gitstate.py's rules, restated: dirty_tracked, git status --porcelain --untracked-files=no lists a path outside results/; untracked_code, its git_untracked_code"
+ },
+ "command": "uv run --project analysis/figures python analysis/figures/schematic.py --out results/m4-figures/m4-paper-schematic-20261207b",
+ "started_utc": "2026-12-07T03:42:10.153566+00:00",
+ "finished_utc": "2026-12-07T03:42:11.848208+00:00",
+ "exit_reason": "done",
+ "paid_calls": 0,
+ "cost_usd": 0.0,
+ "containers": 0
+}

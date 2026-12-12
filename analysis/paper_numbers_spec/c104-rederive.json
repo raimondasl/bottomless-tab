@@ -1,0 +1,7 @@
+{"format": "bottomless-paper-numbers-spec-v1", "section": "C104 (the re-derivation's outcome; S6.8 and §3.6)", "entries": [
+ {"id": "C104.tokens", "file": "results/rederive/summary-20261206/summary.json", "json": ["tokens"], "fmt": "int_commas", "expect": "1,411", "note": "C104 the re-derivation: numbers re-derived and compared (every token of the 20261205 drafts; analysis/rederive/summarize.py)"},
+ {"id": "C104.groups", "file": "results/rederive/summary-20261206/summary.json", "json": ["groups"], "fmt": "int", "expect": "18", "note": "C104 the re-derivation's groups"},
+ {"id": "C104.printed", "file": "results/rederive/summary-20261206/summary.json", "json": ["printed_match"], "fmt": "int_commas", "expect": "1,407", "note": "C104 numbers whose second value prints as the paper prints it"},
+ {"id": "C104.tolerance", "file": "results/rederive/summary-20261206/summary.json", "json": ["within_tolerance"], "fmt": "int", "expect": "4", "note": "C104 numbers within an approved tolerance (three simulation means by rule S, one refitted mixed-model slope by rule M)"},
+ {"id": "C104.not_passed", "file": "results/rederive/summary-20261206/summary.json", "json": ["not_passed"], "fmt": "int", "expect": "0", "note": "C104 numbers that missed"}
+]}

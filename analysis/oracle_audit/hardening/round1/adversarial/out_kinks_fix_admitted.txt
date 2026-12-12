@@ -1,0 +1,3 @@
+pool-003 kinks identical: True flags identical: True P identical: True max|dP| 0.0e+00
+pool-007 kinks identical: True flags identical: True P identical: True max|dP| 0.0e+00
+pool-013 kinks identical: True flags identical: True P identical: True max|dP| 0.0e+00

@@ -1,0 +1,5 @@
+pool-000 rows 510 build 4.1 s
+  production done 4.2 s; exceptions 0 batch dev 1.1102230246251565e-16
+  reference done 6.1 s; exceptions 4
+  brute done 59.0 s; exceptions 0
+  wrote 59.1 s

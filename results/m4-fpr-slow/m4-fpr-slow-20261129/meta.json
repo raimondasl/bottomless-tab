@@ -1,0 +1,86 @@
+{
+ "experiment": "m4-fpr-slow",
+ "run_id": "m4-fpr-slow-20261129",
+ "reading": "R23",
+ "format": "bottomless-m4-fpr-slow-v1",
+ "generated_by": "analysis/m4_fpr_slow.py",
+ "role": "descriptive (no test; not in Holm or BH)",
+ "exploratory": false,
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "prereg": {
+  "path": "PREREG.md",
+  "sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d"
+ },
+ "code_sha256": {
+  "analysis/m4_fpr_slow.py": "0888f6fb9366215ba8ea9bac437579c09040efd2b61a8422f0a5983afe50aa24"
+ },
+ "command": "uv run python -m analysis.m4_fpr_slow --run-id m4-fpr-slow-20261129 --loops results/loops/m2-f1-grid/loops.jsonl --K 100 --B 2000 --out results/m4-fpr-slow/m4-fpr-slow-20261129 --eval-summary results/gates/m2-eval-scm/summary.json",
+ "command_form": "effective: rebuilt from the parsed arguments, with defaults filled in and paths relative to the repository root; argv holds the arguments as typed, each path value relative to the repository root",
+ "argv": [
+  "--run-id",
+  "m4-fpr-slow-20261129",
+  "--loops",
+  "results/loops/m2-f1-grid/loops.jsonl",
+  "--out",
+  "results/m4-fpr-slow/m4-fpr-slow-20261129"
+ ],
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": [
+  {
+   "role": "loops",
+   "path": "results/loops/m2-f1-grid/loops.jsonl",
+   "sha256": "11bd3411b8d3b2154f114657af804060402c3552289995a89606944968ee905a",
+   "lines": 360,
+   "committed_unchanged": true
+  },
+  {
+   "role": "eval_summary",
+   "path": "results/gates/m2-eval-scm/summary.json",
+   "sha256": "0a5c674a9dd37f6a5201748bba99bbed39fe74e0e3cd480632b37c04a38e918c",
+   "committed_unchanged": true
+  }
+ ],
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "proposers_seen": [
+  [
+   "llm",
+   "gpt-6-luna"
+  ]
+ ],
+ "settings": {
+  "setting": "F1/D1/K100/luna-flex",
+  "namespace": "main",
+  "n_values": [
+   200,
+   2000,
+   20000
+  ],
+  "K": 100,
+  "B": 2000,
+  "seed": 20261016,
+  "seed_strings": {
+   "200": "20261016/fpr-slow/n200",
+   "2000": "20261016/fpr-slow/n2000",
+   "20000": "20261016/fpr-slow/n20000"
+  }
+ },
+ "out": "results/m4-fpr-slow/m4-fpr-slow-20261129",
+ "started_utc": "2026-11-29T06:52:41.688704+00:00",
+ "finished_utc": "2026-11-29T06:52:43.445592+00:00",
+ "cpu_seconds": 1.03125,
+ "exit_reason": "completed",
+ "outputs_sha256": {
+  "summary.json": "25a8871b51880f34ebcfdb6d70b72dea3a4064c6c011d9a0e4844b941e04a35e",
+  "summary.md": "a435d0d2d941ed0ab091a9e565859a5367586e006e5f54fffd76ed5a2b0a5880"
+ }
+}

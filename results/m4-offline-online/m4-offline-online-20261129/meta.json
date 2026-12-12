@@ -1,0 +1,211 @@
+{
+ "B": 2000,
+ "K": 100,
+ "command": "uv run python -m analysis.offline_online --run-id m4-offline-online-20261129 --prereg-version df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d --runlist results/g3-runlist/g3-runlist-20261127/runlist.json --runlist-sha256 2ac47b1f5860922ecd9fb8a373dd4e46dff48bcf0f720754918b52da162e48db --real-eval results/g3-runlist/g3-real-eval-20261127/real_eval.json --real-eval-sha256 20f2a8d6bad7dbb310c80690178c96627271b3b7dd3694379af1fcda54e1c3bf --scm-eval-out results/gates/m2-eval-scm --scm-replicates results/raw/gates-eval/m2-eval-scm --real-eval-out results/gates/m3-eval-real --real-replicates results/raw/gates-eval/m3-eval-real --raw-root results/raw/loops --committed-root results/loops --out results/m4-offline-online/m4-offline-online-20261129",
+ "containers": 0,
+ "cost_usd": 0.0,
+ "cpu_seconds": 49.265625,
+ "exit_reason": "done",
+ "experiment": "offline-online",
+ "finished_utc": "2026-11-29T07:07:34.203798+00:00",
+ "git": {
+  "commit": "64463eac4b76cb493c2d0899ac2612e42febc691",
+  "dirty_tracked": false,
+  "untracked_code": false
+ },
+ "inputs": {
+  "committed_root": "results/loops",
+  "design_configs": {
+   "real": {
+    "path": "harness/configs/m3-real-greedy.json",
+    "sha256": "e58f44bd2c70971a444a32984978a0c7a7685f9d162824a2338c157a3c320fa9"
+   },
+   "scm": {
+    "path": "harness/configs/m2-f1-grid.json",
+    "sha256": "046922206098e99538fad6161571ced54b9bbf104504bae17d81116395615353"
+   }
+  },
+  "excluded": [],
+  "exports": {
+   "real": {
+    "B": 20000,
+    "copies": {
+     "m3-real-fresh-seed/results.jsonl": {
+      "path": "results/raw/gates-eval/m3-eval-real/inputs/m3-real-fresh-seed/results.jsonl",
+      "recorded_sha256": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba",
+      "sha256": "4eb719fde624cc33082fb71573c7d7b1e04a2f01cc873fe3c87047e60d2c9cba"
+     },
+     "m3-real-judge/results.jsonl": {
+      "path": "results/raw/gates-eval/m3-eval-real/inputs/m3-real-judge/results.jsonl",
+      "recorded_sha256": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758",
+      "sha256": "b3ddbec6fead21caabc85e6eaa037582f5e0ffd60dca8b906d56e136161b8758"
+     },
+     "m3-real-occam/results.jsonl": {
+      "path": "results/raw/gates-eval/m3-eval-real/inputs/m3-real-occam/results.jsonl",
+      "recorded_sha256": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71",
+      "sha256": "41a28918be2e4d22c78e2c54ebb1aa61a3f83f73a2fb5008082f168a351dfc71"
+     },
+     "m3-real-train-cv/results.jsonl": {
+      "path": "results/raw/gates-eval/m3-eval-real/inputs/m3-real-train-cv/results.jsonl",
+      "recorded_sha256": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61",
+      "sha256": "02160cdc45ddf02242dc2c62d52f2563bd8b0ab2624a98a88944786a1514ab61"
+     }
+    },
+    "fingerprint": "b56fa3757fbeabbcf863e007c3bd58bce43326741cf12ab9efaca5229628c206",
+    "input_runs": [
+     "m3-real-greedy"
+    ],
+    "meta_sha256": "a8de7b5be5f7336049970dd3a1f0b1c5dee4a9c7cf9e18ec3cf0194415e3c25d",
+    "out_dir": "results/gates/m3-eval-real",
+    "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+    "replicates_dir": "results/raw/gates-eval/m3-eval-real",
+    "replicates_json_sha256": "5d2d46e89709ac2b8ded86cbd2fe86f52cf07523d386ccaa7af8fcccb5e6c724",
+    "replicates_npz_sha256": "2e7ace8e21c910f8b419289f57a555eaee4db1fa7ab3781ae3eafec02399d0c8",
+    "run_id": "m3-eval-real",
+    "summary_sha256": "72cd0a679657284427ea499dd014e8aeb11ace1ea20ffc4d7bc250c47f4a5c6b"
+   },
+   "scm": {
+    "B": 20000,
+    "copies": {
+     "m2-fresh-seed/results.jsonl": {
+      "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-fresh-seed/results.jsonl",
+      "recorded_sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66",
+      "sha256": "95fb6f622b8a3a22b7b2fc0cf2203cfef76b47b645833645fbf184bed3653f66"
+     },
+     "m2-judge/results.jsonl": {
+      "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-judge/results.jsonl",
+      "recorded_sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2",
+      "sha256": "c7d5f1e69bfbbfe10a03b92d719771ef2d47e7255c23a6e57f1cabb98c84a3e2"
+     },
+     "m2-occam/results.jsonl": {
+      "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-occam/results.jsonl",
+      "recorded_sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb",
+      "sha256": "80c2e896dbf4b8e02271e0a281b11575c8bf6d13712f4492aaae3ea46c3e8afb"
+     },
+     "m2-train-cv/results.jsonl": {
+      "path": "results/raw/gates-eval/m2-eval-scm/inputs/m2-train-cv/results.jsonl",
+      "recorded_sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c",
+      "sha256": "7f1fd8d18e5976563940d76463b3779760b6056263976a8c61d5cb4a71aaad4c"
+     }
+    },
+    "fingerprint": "980018331071d90bb6af6f6d803b7a67c722480f8d80b846c0fdf222dba7eb58",
+    "input_runs": [
+     "m2-f1-grid"
+    ],
+    "meta_sha256": "53b964e7cd072e9cad82bdef8db72e65b61bedef68f0d54079c0b83ac3d58527",
+    "out_dir": "results/gates/m2-eval-scm",
+    "prereg_sha256": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+    "replicates_dir": "results/raw/gates-eval/m2-eval-scm",
+    "replicates_json_sha256": "464af49bb6d63fa1b6f78571b3ed2aebfcdcb5360c0d75ee9d06d275244c423b",
+    "replicates_npz_sha256": "91f34e0bf9eab769cf0abaf64fae02fd2d79e9976d7bcd05e4647e043b72fcfd",
+    "run_id": "m2-eval-scm",
+    "summary_sha256": "0a5c674a9dd37f6a5201748bba99bbed39fe74e0e3cd480632b37c04a38e918c"
+   }
+  },
+  "loop_runs": [
+   "m2-f1-grid",
+   "m3-online-confirmation",
+   "m3-real-greedy",
+   "m3-real-online"
+  ],
+  "loop_sample_seeds": {
+   "real": "bottomless-gates-loop-sample-real-v1",
+   "scm": "bottomless-gates-loop-sample-v1"
+  },
+  "raw_root": "results/raw/loops",
+  "real_eval": {
+   "path": "results/g3-runlist/g3-real-eval-20261127/real_eval.json",
+   "sha256": "20f2a8d6bad7dbb310c80690178c96627271b3b7dd3694379af1fcda54e1c3bf"
+  },
+  "runlist": {
+   "path": "results/g3-runlist/g3-runlist-20261127/runlist.json",
+   "sha256": "2ac47b1f5860922ecd9fb8a373dd4e46dff48bcf0f720754918b52da162e48db"
+  },
+  "selections": {
+   "luna": {
+    "keys_sha256": "0d16df83236f0703cd9121a0bff1e23f2d42dc0c39817ab1b1cfcf5834139fc2",
+    "lines_sha256": "426a8dbaa96dc958ca85d09f2b636b800025bd81fe9f6c26302b2e7346cf2a89",
+    "loops": 360
+   },
+   "online_rank1": {
+    "keys_sha256": "aa1ef6f25daf86996a3cd5094226ea57f2f119eecbe4c6c63f5906e302edec85",
+    "lines_sha256": "f912d9116e922d8fd0d3239987727bff8cb774e181b3f993085e8f369f1167e3",
+    "loops": 120
+   },
+   "online_rank2": {
+    "keys_sha256": "09ca3a8057c92b8004767a39771b03f6b9c4165e31a1a978f978a7cca97563ae",
+    "lines_sha256": "9cfa8e4186ddee50fcd5db4c9968ef98aada96ba497f65a66b3ef2e2fbae1347",
+    "loops": 120
+   },
+   "real_greedy": {
+    "keys_sha256": "728747c9c1ac61c7ac0b0e7041bf68eeb5d93b32bdd0bd24ef91e699bf8ce547",
+    "lines_sha256": "d02cd94dd21767c2cb686b9161b49fd2cacfbf4a76c6a26a1bb33727742d5743",
+    "loops": 120
+   },
+   "real_online_rank1": {
+    "keys_sha256": "5780d5aa25b52d4efcc920c5df3783e06c19dd49ca40091197a02c2d84758346",
+    "lines_sha256": "7213dedd4bdb74ee13bd41729b6471115824071f7ec206d1bed99b4c5d2a7c88",
+    "loops": 60
+   },
+   "real_online_rank2": {
+    "keys_sha256": "4c8c6d92ac2f7be69dde739793861ee6e0f110ecdd50e32aa8cbacddafa20974",
+    "lines_sha256": "057443968dddc5db0b790610679a8c8c2db4e1ef910a216dd09e3f34c2863ea8",
+    "loops": 60
+   }
+  }
+ },
+ "out": "results/m4-offline-online/m4-offline-online-20261129",
+ "outputs_sha256": {
+  "summary.json": "7b5cd6a14baaaf40e2ebe1a00a0e1af3845dad7c84c2d615f6422372a99d6e49",
+  "summary.md": "5f66910233f28c585f1861500e635cf4209ba4cc1fe0d4d001654f12dad7bc77"
+ },
+ "packages": {
+  "numpy": "2.5.3",
+  "python": "3.12.15",
+  "scipy": "1.18.1",
+  "threadpoolctl": "3.7.0"
+ },
+ "paid_calls": 0,
+ "prereg_path": "PREREG.md",
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "reading": "R26",
+ "run_id": "m4-offline-online-20261129",
+ "script": "analysis/offline_online.py",
+ "script_sha256": "cbd6f9974402dfa3f3f52df824cfadf1b9038e00caf4fd4fcef71501e193b869",
+ "seed": 20261016,
+ "seed_strings": [
+  "20261016/inference/offline-online/scm/fresh-seed/n200",
+  "20261016/inference/offline-online/scm/fresh-seed/n2000",
+  "20261016/inference/offline-online/real/fresh-seed/n200",
+  "20261016/inference/offline-online/scm/train-cv/n200",
+  "20261016/inference/offline-online/scm/train-cv/n2000",
+  "20261016/inference/offline-online/real/train-cv/n200"
+ ],
+ "started_utc": "2026-11-29T07:05:29.794810+00:00",
+ "threads": {
+  "env": {
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpoolctl": [
+   {
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "user_api": "blas",
+    "version": "0.3.31.dev"
+   },
+   {
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "user_api": "blas",
+    "version": "0.3.34.106.0"
+   }
+  ]
+ },
+ "tokens": 0,
+ "wall_seconds": 124.41169129998889
+}

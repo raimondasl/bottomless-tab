@@ -1,0 +1,87 @@
+{
+ "comment": "A 285H trial loop config, to run after G1 and before PREREG (results/decisions.md, 2026-10-14 (late night), items 7 and 9 and the correction to proposal 9; docs/h285-support-design.md section 11, the runbook): gpt-6.1-sol never ran on the N100, so it measures cost, errors, logging and memory and its own failure and time-out rates, with no same-proposer N100 counterpart; one loop at a time. Run order: luna, then GLM-5.3, then sol (decisions 2026-10-14 (late night), item 7; issue #67), one config at a time with nothing else running on the 285H and no paid call on the N100 until the trials' costs.csv rows are merged. machine h285 (factor 0.303, 6 slots, decided at G1; the researcher's OK on Claude's correction to proposal 9, given 2026-10-14 (\"#66 merged; OK on the correction.\", relayed on issue #67)). accept_predict_headroom 0.8 (the researcher's decision of 2026-10-09; for the GLM-5.3 smoke and the sol frontier loops, of 2026-10-09 later). max_usd 50.664: the recorded spend `uv run python -m harness.runner budget --config <this file>` printed on the 285H on 2026-10-14 ($9.204), plus this config's planning reservation as its allowance ($41.46; decisions 2026-10-14 (late night), item 7: each max_usd is its planning reservation). max_usd caps total recorded spend, not a run's own (docs/m2-arms-proposal.md section 6.4), and M1's own $50 cap (harness/budget.py) still binds. The milestone label stays the source config's. The 2 gpt-6.1-sol frontier loops of m1-frontier.json (approved 2026-10-04; moved to right after G1 on 2026-10-10), unchanged but for the machine, max_usd and the experiment name: pool-000 at n = 200 and pool-007 at n = 2,000, pilot draw 0, one at a time.",
+ "milestone": "M1",
+ "loops_in_flight": 1,
+ "max_usd": 50.664,
+ "experiment": "h285-trial-sol",
+ "namespace": "pilot",
+ "draws": [
+  0
+ ],
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "sol-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "instances": [
+    "pool-000"
+   ],
+   "n_val": [
+    200
+   ]
+  },
+  {
+   "instances": [
+    "pool-007"
+   ],
+   "n_val": [
+    2000
+   ]
+  }
+ ],
+ "machine": "h285"
+}

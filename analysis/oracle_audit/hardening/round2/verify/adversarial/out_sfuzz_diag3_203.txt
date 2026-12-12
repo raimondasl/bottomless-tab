@@ -1,0 +1,10 @@
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\new\sfuzz_diag3.py:46: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = np.array([integrate.quad(f, e0, e1, limit=500, epsabs=0.0, epsrel=1e-13)[0] for e0, e1 in zip(cuts[:-1], cuts[1:])])
+roots []
+production [0.87723691 0.         0.12276309] err 3.164490891549576e-11
+quad truth [8.77236909e-001 3.96165620e-146 1.22763091e-001] |prod - quad| 3.469446951953614e-16
+GL truth   [9.99973001e-001 4.51593999e-146 2.69986018e-005] |GL - quad| 0.12273609248804862
+reference  [8.77236909e-001 3.96166130e-146 1.22763091e-001]
+EXIT 0 after 7 s

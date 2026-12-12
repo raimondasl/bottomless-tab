@@ -1,0 +1,2253 @@
+{
+ "unit": "vprime",
+ "sheet": "docs/rederive/vprime.md",
+ "git": {
+  "commit": "9a7be145cb2291d02d106acb6fc8ed88f974e8a7",
+  "dirty": false,
+  "module_status": "clean"
+ },
+ "command": [
+  "python.exe",
+  "-m",
+  "analysis.rederive.vprime",
+  "--out",
+  "results/rederive/rederive-h285-w13/vprime",
+  "--loops-file",
+  "results/raw/rederive/h285-w12/loops/loops.jsonl",
+  "--replay-root",
+  "results/raw/rederive/h285-w12/replay"
+ ],
+ "started_utc": "2026-12-06T13:57:46Z",
+ "python": "3.12.15",
+ "numpy": "2.5.3",
+ "single_threaded": {
+  "thread_env_set_to_1": true,
+  "numpy_loaded_before_thread_settings": false
+ },
+ "mode": "official",
+ "roots": {
+  "out": "results/rederive/rederive-h285-w13/vprime",
+  "loops_file": "results/raw/rederive/h285-w12/loops/loops.jsonl",
+  "replay_root": "results/raw/rederive/h285-w12/replay",
+  "raw_root": "results/raw/loops",
+  "committed_root": "results/loops",
+  "exclude_loops": "results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt"
+ },
+ "bootstrap": {
+  "B": 2000,
+  "generator": "numpy default_rng(SeedSequence([20261016, crc32(p1), crc32(p2)]))",
+  "seed_scheme": "reproduced"
+ },
+ "pins": [
+  {
+   "file": "m2-f1-grid/partition.json",
+   "path": "results/loops/m2-f1-grid/partition.json",
+   "expected": "55e270f6bcf01fd59cb9495c912e693c560de5c94bebc91d4d2344df55bd6b79",
+   "found": "55e270f6bcf01fd59cb9495c912e693c560de5c94bebc91d4d2344df55bd6b79",
+   "match": true
+  },
+  {
+   "file": "m2-f1-grid/meta.json",
+   "path": "results/loops/m2-f1-grid/meta.json",
+   "expected": "5d608700b5c0160fc5d43aab172c5fbddde5a9eb42f8fbf9056e5bc39bd41037",
+   "found": "5d608700b5c0160fc5d43aab172c5fbddde5a9eb42f8fbf9056e5bc39bd41037",
+   "match": true
+  },
+  {
+   "file": "m2-controls/partition.json",
+   "path": "results/loops/m2-controls/partition.json",
+   "expected": "e0a1e947e5c43a2de820571a31876ee15dd66fdee6b4723522deddee2896276f",
+   "found": "e0a1e947e5c43a2de820571a31876ee15dd66fdee6b4723522deddee2896276f",
+   "match": true
+  },
+  {
+   "file": "m2-controls/meta.json",
+   "path": "results/loops/m2-controls/meta.json",
+   "expected": "9a30a6c8f64a99e4c7e5e98c20a95903f189a738883759c49852336a4f135af8",
+   "found": "9a30a6c8f64a99e4c7e5e98c20a95903f189a738883759c49852336a4f135af8",
+   "match": true
+  },
+  {
+   "file": "m2-controls-c3r-2k-20k/partition.json",
+   "path": "results/loops/m2-controls-c3r-2k-20k/partition.json",
+   "expected": "9d715d92a5fb6b0b3249babb3bfa623d8f20a94b0da8053953d4d7e4a39a888f",
+   "found": "9d715d92a5fb6b0b3249babb3bfa623d8f20a94b0da8053953d4d7e4a39a888f",
+   "match": true
+  },
+  {
+   "file": "m2-controls-c3r-2k-20k/meta.json",
+   "path": "results/loops/m2-controls-c3r-2k-20k/meta.json",
+   "expected": "24ebc552deafa5239ec861105050e182ff4c27ad06e26b09127ab80cac6cdbbf",
+   "found": "24ebc552deafa5239ec861105050e182ff4c27ad06e26b09127ab80cac6cdbbf",
+   "match": true
+  },
+  {
+   "file": "m2-f0f3/partition.json",
+   "path": "results/loops/m2-f0f3/partition.json",
+   "expected": "252cae28487b600535d9b6823e0e2424a5a7c4dfc785b983b6e9cda6a6580b23",
+   "found": "252cae28487b600535d9b6823e0e2424a5a7c4dfc785b983b6e9cda6a6580b23",
+   "match": true
+  },
+  {
+   "file": "m2-f0f3/meta.json",
+   "path": "results/loops/m2-f0f3/meta.json",
+   "expected": "2cf7ff063c25a815e4ef804953d55978fa43f1cf6c435b52521e6ed83383a147",
+   "found": "2cf7ff063c25a815e4ef804953d55978fa43f1cf6c435b52521e6ed83383a147",
+   "match": true
+  },
+  {
+   "file": "m2-f0f3-d89/partition.json",
+   "path": "results/loops/m2-f0f3-d89/partition.json",
+   "expected": "65670492d947b68686e744a8b4a849e7a2f845bc14b1e0f55552d3aabd5dee6c",
+   "found": "65670492d947b68686e744a8b4a849e7a2f845bc14b1e0f55552d3aabd5dee6c",
+   "match": true
+  },
+  {
+   "file": "m2-f0f3-d89/meta.json",
+   "path": "results/loops/m2-f0f3-d89/meta.json",
+   "expected": "dc2ea84a7ef11665f7bc164d41d51cac234f217468e05adbb07bd22af64b8257",
+   "found": "dc2ea84a7ef11665f7bc164d41d51cac234f217468e05adbb07bd22af64b8257",
+   "match": true
+  },
+  {
+   "file": "m2-k300/partition.json",
+   "path": "results/loops/m2-k300/partition.json",
+   "expected": "fc989c3e6ef43a659eded58afe9bb0752c3a78da873a3c5687e2b859aa211f73",
+   "found": "fc989c3e6ef43a659eded58afe9bb0752c3a78da873a3c5687e2b859aa211f73",
+   "match": true
+  },
+  {
+   "file": "m2-k300/meta.json",
+   "path": "results/loops/m2-k300/meta.json",
+   "expected": "03a53eced60a81d04357b43b1ca131b59ff936cb2fa7af4c57acc83e70cf8683",
+   "found": "03a53eced60a81d04357b43b1ca131b59ff936cb2fa7af4c57acc83e70cf8683",
+   "match": true
+  },
+  {
+   "file": "m2-d2/partition.json",
+   "path": "results/loops/m2-d2/partition.json",
+   "expected": "d57f8656912ad38770816e5acc2fa84bb8605cf6bc47ba45b652a79dc3b5c0c8",
+   "found": "d57f8656912ad38770816e5acc2fa84bb8605cf6bc47ba45b652a79dc3b5c0c8",
+   "match": true
+  },
+  {
+   "file": "m2-d2/meta.json",
+   "path": "results/loops/m2-d2/meta.json",
+   "expected": "e7d3970572b85617780a007d20cb4e2e6096fb2ba1349c3499ce6dd80ac7ee24",
+   "found": "e7d3970572b85617780a007d20cb4e2e6096fb2ba1349c3499ce6dd80ac7ee24",
+   "match": true
+  },
+  {
+   "file": "m2-c5-f0f3/partition.json",
+   "path": "results/loops/m2-c5-f0f3/partition.json",
+   "expected": "9ac8a69dc9628af130f7b4602ea0f130c57699ce2da2969c07a587fcadc84184",
+   "found": "9ac8a69dc9628af130f7b4602ea0f130c57699ce2da2969c07a587fcadc84184",
+   "match": true
+  },
+  {
+   "file": "m2-c5-f0f3/meta.json",
+   "path": "results/loops/m2-c5-f0f3/meta.json",
+   "expected": "60236491732bb249c8621233b3f256a6e62218de745b1098aebdc6fea0ce10b8",
+   "found": "60236491732bb249c8621233b3f256a6e62218de745b1098aebdc6fea0ce10b8",
+   "match": true
+  },
+  {
+   "file": "m2-c5-mixes/partition.json",
+   "path": "results/loops/m2-c5-mixes/partition.json",
+   "expected": "a3ef2de7a00a5fe442311e9211e8c2c024a42e0b36b3c48011cdfea93f9d4b77",
+   "found": "a3ef2de7a00a5fe442311e9211e8c2c024a42e0b36b3c48011cdfea93f9d4b77",
+   "match": true
+  },
+  {
+   "file": "m2-c5-mixes/meta.json",
+   "path": "results/loops/m2-c5-mixes/meta.json",
+   "expected": "87c75c4497194fae0371fe588b73ace411d8f91427e473401de7ff1c7c4780ab",
+   "found": "87c75c4497194fae0371fe588b73ace411d8f91427e473401de7ff1c7c4780ab",
+   "match": true
+  },
+  {
+   "file": "m3-second-proposer/partition.json",
+   "path": "results/loops/m3-second-proposer/partition.json",
+   "expected": "84d3fa578443ee7b6cc900e281ee866e01923ef3a8d38824a2e25ba1e112f5f3",
+   "found": "84d3fa578443ee7b6cc900e281ee866e01923ef3a8d38824a2e25ba1e112f5f3",
+   "match": true
+  },
+  {
+   "file": "m3-second-proposer/meta.json",
+   "path": "results/loops/m3-second-proposer/meta.json",
+   "expected": "8fa6cc3990e6ea2af8a423479182c0467a0dc4aafee4c87d61a10d086216f923",
+   "found": "8fa6cc3990e6ea2af8a423479182c0467a0dc4aafee4c87d61a10d086216f923",
+   "match": true
+  },
+  {
+   "file": "m3-real-greedy/partition.json",
+   "path": "results/loops/m3-real-greedy/partition.json",
+   "expected": "49349b10750af44fcca9c2837e0d1416f4ce7d1176a6ccd5f333c1dff1a927cf",
+   "found": "49349b10750af44fcca9c2837e0d1416f4ce7d1176a6ccd5f333c1dff1a927cf",
+   "match": true
+  },
+  {
+   "file": "m3-real-greedy/meta.json",
+   "path": "results/loops/m3-real-greedy/meta.json",
+   "expected": "d24a48415547fe6513cb43a4860838547795ea659296310abde5a0726f47dcf7",
+   "found": "d24a48415547fe6513cb43a4860838547795ea659296310abde5a0726f47dcf7",
+   "match": true
+  },
+  {
+   "file": "vprime_real_exclusions.txt",
+   "path": "results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt",
+   "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "found": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "match": true
+  },
+  {
+   "file": "m3-real-online/partition.json",
+   "path": "results/loops/m3-real-online/partition.json",
+   "expected": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e",
+   "found": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e",
+   "match": true
+  }
+ ],
+ "pin_mismatches": 0,
+ "loops_file": {
+  "path": "results/raw/rederive/h285-w12/loops/loops.jsonl",
+  "present": true,
+  "lines": 2892,
+  "torn_tail": false
+ },
+ "paths": {
+  "C07": {
+   "complete": true,
+   "reason": null,
+   "candidates": 360,
+   "used": 360,
+   "left_out": 0,
+   "left_out_by_reason": {},
+   "left_out_loops": [],
+   "partition_check": {
+    "runs": [
+     "m2-f1-grid",
+     "m2-controls",
+     "m2-controls-c3r-2k-20k",
+     "m2-f0f3",
+     "m2-f0f3-d89",
+     "m2-k300",
+     "m2-d2",
+     "m2-c5-f0f3",
+     "m2-c5-mixes",
+     "m3-second-proposer"
+    ],
+    "missing_partition_files": [],
+    "passed": true
+   },
+   "join": {
+    "replay_lines": 1584,
+    "replay_torn_tail": false,
+    "joined": 360,
+    "missing": 0,
+    "mismatched_or_duplicate": 0
+   },
+   "cross_checks": {
+    "loops_whose_loop_reader_read_at_K_differs_from_the_replays": 0,
+    "loops_whose_replay_su_differs_from_sigma0_over_sqrt_n": 0
+   },
+   "replay_file": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl"
+  },
+  "C08": {
+   "complete": true,
+   "reason": null,
+   "lines": 120,
+   "selected": 120,
+   "used": 120,
+   "left_out": 0,
+   "left_out_by_reason": {},
+   "left_out_loops": [],
+   "arrays_missing": 0,
+   "arrays_missing_loops": [],
+   "records_missing": 0,
+   "other_arm_labels": 0,
+   "online_check": {
+    "passed": true,
+    "arm_loop_ids_found": 0
+   },
+   "exclusions": {
+    "file": "results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt",
+    "present": true,
+    "entries": 0
+   },
+   "science_hashes": [
+    "ed252fc7bc96fde6f2774e7bc0d388b8dc78d5a698edc558711cb61a997fdb53"
+   ],
+   "science_hash_expected": "ed252fc7bc96fde6f2774e7bc0d388b8dc78d5a698edc558711cb61a997fdb53",
+   "science_hash_matches_expected": true,
+   "coverage": {
+    "sets_per_dataset_n": {
+     "covertype/n200": 10,
+     "covertype/n2000": 10,
+     "miniboone/n200": 10,
+     "miniboone/n2000": 10,
+     "higgs/n200": 10,
+     "higgs/n2000": 10,
+     "jannis/n200": 10,
+     "jannis/n2000": 10,
+     "adult/n200": 10,
+     "adult/n2000": 10,
+     "electricity/n200": 10,
+     "electricity/n2000": 10
+    },
+    "design_cells": 120,
+    "cells_with_no_set": [],
+    "sets_outside_the_design": []
+   }
+  }
+ },
+ "outputs": {
+  "values.json": {
+   "path": "results/rederive/rederive-h285-w13/vprime/values.json",
+   "sha256": "c54c17e62951c0bfce2fdc68b32d43919175d2d4a566c2cc0d988b406e397f80"
+  },
+  "loops.jsonl": {
+   "path": "results/rederive/rederive-h285-w13/vprime/loops.jsonl",
+   "sha256": "0dd9851c4156f5d1b615f4787873dd5ebd2c5da1e5f3250aa655b7426fbd6e8f"
+  }
+ },
+ "inputs": [
+  {
+   "path": "results/loops/m2-f1-grid/partition.json",
+   "role": "pinned committed file",
+   "sha256": "55e270f6bcf01fd59cb9495c912e693c560de5c94bebc91d4d2344df55bd6b79"
+  },
+  {
+   "path": "results/loops/m2-f1-grid/meta.json",
+   "role": "pinned committed file",
+   "sha256": "5d608700b5c0160fc5d43aab172c5fbddde5a9eb42f8fbf9056e5bc39bd41037"
+  },
+  {
+   "path": "results/loops/m2-controls/partition.json",
+   "role": "pinned committed file",
+   "sha256": "e0a1e947e5c43a2de820571a31876ee15dd66fdee6b4723522deddee2896276f"
+  },
+  {
+   "path": "results/loops/m2-controls/meta.json",
+   "role": "pinned committed file",
+   "sha256": "9a30a6c8f64a99e4c7e5e98c20a95903f189a738883759c49852336a4f135af8"
+  },
+  {
+   "path": "results/loops/m2-controls-c3r-2k-20k/partition.json",
+   "role": "pinned committed file",
+   "sha256": "9d715d92a5fb6b0b3249babb3bfa623d8f20a94b0da8053953d4d7e4a39a888f"
+  },
+  {
+   "path": "results/loops/m2-controls-c3r-2k-20k/meta.json",
+   "role": "pinned committed file",
+   "sha256": "24ebc552deafa5239ec861105050e182ff4c27ad06e26b09127ab80cac6cdbbf"
+  },
+  {
+   "path": "results/loops/m2-f0f3/partition.json",
+   "role": "pinned committed file",
+   "sha256": "252cae28487b600535d9b6823e0e2424a5a7c4dfc785b983b6e9cda6a6580b23"
+  },
+  {
+   "path": "results/loops/m2-f0f3/meta.json",
+   "role": "pinned committed file",
+   "sha256": "2cf7ff063c25a815e4ef804953d55978fa43f1cf6c435b52521e6ed83383a147"
+  },
+  {
+   "path": "results/loops/m2-f0f3-d89/partition.json",
+   "role": "pinned committed file",
+   "sha256": "65670492d947b68686e744a8b4a849e7a2f845bc14b1e0f55552d3aabd5dee6c"
+  },
+  {
+   "path": "results/loops/m2-f0f3-d89/meta.json",
+   "role": "pinned committed file",
+   "sha256": "dc2ea84a7ef11665f7bc164d41d51cac234f217468e05adbb07bd22af64b8257"
+  },
+  {
+   "path": "results/loops/m2-k300/partition.json",
+   "role": "pinned committed file",
+   "sha256": "fc989c3e6ef43a659eded58afe9bb0752c3a78da873a3c5687e2b859aa211f73"
+  },
+  {
+   "path": "results/loops/m2-k300/meta.json",
+   "role": "pinned committed file",
+   "sha256": "03a53eced60a81d04357b43b1ca131b59ff936cb2fa7af4c57acc83e70cf8683"
+  },
+  {
+   "path": "results/loops/m2-d2/partition.json",
+   "role": "pinned committed file",
+   "sha256": "d57f8656912ad38770816e5acc2fa84bb8605cf6bc47ba45b652a79dc3b5c0c8"
+  },
+  {
+   "path": "results/loops/m2-d2/meta.json",
+   "role": "pinned committed file",
+   "sha256": "e7d3970572b85617780a007d20cb4e2e6096fb2ba1349c3499ce6dd80ac7ee24"
+  },
+  {
+   "path": "results/loops/m2-c5-f0f3/partition.json",
+   "role": "pinned committed file",
+   "sha256": "9ac8a69dc9628af130f7b4602ea0f130c57699ce2da2969c07a587fcadc84184"
+  },
+  {
+   "path": "results/loops/m2-c5-f0f3/meta.json",
+   "role": "pinned committed file",
+   "sha256": "60236491732bb249c8621233b3f256a6e62218de745b1098aebdc6fea0ce10b8"
+  },
+  {
+   "path": "results/loops/m2-c5-mixes/partition.json",
+   "role": "pinned committed file",
+   "sha256": "a3ef2de7a00a5fe442311e9211e8c2c024a42e0b36b3c48011cdfea93f9d4b77"
+  },
+  {
+   "path": "results/loops/m2-c5-mixes/meta.json",
+   "role": "pinned committed file",
+   "sha256": "87c75c4497194fae0371fe588b73ace411d8f91427e473401de7ff1c7c4780ab"
+  },
+  {
+   "path": "results/loops/m3-second-proposer/partition.json",
+   "role": "pinned committed file",
+   "sha256": "84d3fa578443ee7b6cc900e281ee866e01923ef3a8d38824a2e25ba1e112f5f3"
+  },
+  {
+   "path": "results/loops/m3-second-proposer/meta.json",
+   "role": "pinned committed file",
+   "sha256": "8fa6cc3990e6ea2af8a423479182c0467a0dc4aafee4c87d61a10d086216f923"
+  },
+  {
+   "path": "results/loops/m3-real-greedy/partition.json",
+   "role": "pinned committed file",
+   "sha256": "49349b10750af44fcca9c2837e0d1416f4ce7d1176a6ccd5f333c1dff1a927cf"
+  },
+  {
+   "path": "results/loops/m3-real-greedy/meta.json",
+   "role": "pinned committed file",
+   "sha256": "d24a48415547fe6513cb43a4860838547795ea659296310abde5a0726f47dcf7"
+  },
+  {
+   "path": "results/g3-runlist/g3-runlist-20261127/vprime_real_exclusions.txt",
+   "role": "pinned committed file",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "results/loops/m3-real-online/partition.json",
+   "role": "pinned committed file",
+   "sha256": "340ad168fff8932853363117e550f7c03288e88d774f703af3f8245a3d54e12e"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/loops/loops.jsonl",
+   "role": "loop reader output (loops.jsonl)",
+   "sha256": "7ea9edfd4839a59cc086db915d898e317ccf6f423fe5b325c8e042eaaa23dc36"
+  },
+  {
+   "path": "results/raw/rederive/h285-w12/replay/f1-controls/replay_loops.jsonl",
+   "role": "replay output (f1-controls)",
+   "sha256": "394c67bf09abc8640386d2ba60fb9650b20bed240c8948745e76b08bd38d15b8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "506e3e793fd2a0268ed53f2c08e035aec99205c87f8c9c05b2afc10ecee5c00f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f2503688f81958805852b3810ca162adb822cc713e324a5988a94873277f76df"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n200-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6c08becfa2dc0c4759de13503cf20f8ff3b67ca43a9b2df7569250cc026e2752"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "1566c41fcf56175802253748c2f74c76c13cc8e0f72c846a03977c050df52f39"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ebf519ef476cb345c8b496a3d0051be9d8fe9b5f7bcd87e7db692a9ba6275d1f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d0-n2000-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c171871d8e6ea7fa091cf556f12803fbee6a06d2e4b2ff947db6bed252bb832b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "df48f010da750a218264d3d1a760a61fdc072665e07cb1fee1b6c92829b18560"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "519a0ca43321105658b27350bc14f4b8df1288e5e5d549c4d8839a9693568d2d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1cbc1d48e9beaea3e9a0b89b0f2402b59aa93d7193064b25ef2a17739c3e7cc8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "bea3eabbb94ccf4dbdb666e74183df40bd7f72830576a5ad0760e42453e9ff91"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ada32ef7b7686b17e2429811a8f23f0b4dffcfcad4e9d5c2ecfd439a23aa65cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d1-n2000-F1-D1-K100-luna-flex/attempts/a0056/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3defcb0a5dc9483371775221da83385cd7e1bf19bbcacf110edb5511ae089970"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "2e2da6b6a070d39475dd61214f0c2894be581cb973f203857183fbac58d61180"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "99de6ccb18ec07e0a0c7b3828880319cc5eec586f814b4add9a5e66470253889"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n200-F1-D1-K100-luna-flex/attempts/a0095/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "8793e7c60311daff29fc7a7d3c7c05423ffa90687e4f6d6d3bdef8566d40b66f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "377cf97f171a55438cb1e390892520ddfd7c2ceba7fca44b2fd15a62a3f9127f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ad0b45eafdeb2bde81bc748ff8066801172152cc80363b60e305c08d11fda0b6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d2-n2000-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "45b1fbf976c537629a5c7b05ed025b77890441d65022cf387590f3e493e82e48"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "e70a8a81ae1a635b68e04c1f3bda8b523ec5146897cb358b568ed0001d73041e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "425628420b917ea331b7655e94a7bd62f81046f43f9345dfd191eeecf5ef2659"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6adedc1b3e54baf4447e1061f08fc15eeb4244664f164c7c38f9ebc76416f3a7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "39cdd5e4b1da539f27e091099a74a0efeb88b0a48faaa809458615f127627465"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a93fc42648d92b0ecb96a42aa1429928c7b5fcaec554f7228f704dabe2b8b372"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d3-n2000-F1-D1-K100-luna-flex/attempts/a0080/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2b64bbd9ec4f6d19e82d816c9f18828bc33d729a00bb30a4aa2b86b94295af28"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "41dbee8e3c7900f6b3eecad021facd1a8ff6bcc69aecf0839fb534b4383cf4fd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "bb69f46770d837dc51cffd044b3767cad7ed669281375dd95d9aa9e28bfca97d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n200-F1-D1-K100-luna-flex/attempts/a0087/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "cec7f9a5e0314b8f128c00ebe6f4fcd6f971c19bc34afde12dacd09760a98486"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "83d66d56286584b1c2907a15dbd680a165c4e9c064aea67aff57da099108fc09"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1138ec647bb48890513e16a27e2d3160ce271b0322a6fe354ca54c4918a88c55"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d4-n2000-F1-D1-K100-luna-flex/attempts/a0115/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "055ec03541c6357334ce05e7d15eb7df8531b0d922d00c9fcfcee122be61605d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "1c5ab5bb3fe846cdee756729d7bd4aea0ad0435bc9b01f67b72c940f42108d40"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "64610c3759f9def8c79aac040f26377bf399b27de90e06cf23fe1c516fd28b9a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n200-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "86232397e13f0d45ba184863632c37c15715865feac6d57bd8cb7c76866d2d52"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a16213e04c1923d2791bc5b86dcb560eacecd390adbf6a2771cd705f22beaf5d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "47a2846f1a722cca60bcbbfa5d648288b4a2dc4fa27db6e49dbb76d47e70ce04"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d5-n2000-F1-D1-K100-luna-flex/attempts/a0087/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "de60d6eb11fdd2b31520a97e3c4b59616cb7d3e3523d5ef43b5be8102b72525d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "11b0946cbaa91395822dbdb0590c803b15b75467026b9dc30de97e905976c059"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9252c1f5ca4db2d93aceeb489d40125a7e4f660d5eb4c365bcb99e250a6b4ed0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n200-F1-D1-K100-luna-flex/attempts/a0096/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "894d3de99e265f8fa4eb1d55928e83232cfe6b97afe5d3e4b21e04ca5fabf167"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b5139052549211a4f6400e81bb0152afd00f29ac36597400a9ff413812b5396a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e9b4fcc41a3acc4c5321d47a21d7104124ac71284c8b698c29d2c126aa99bd82"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d6-n2000-F1-D1-K100-luna-flex/attempts/a0109/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "681744738d3f7b713360d25f3572727cb3057aa251a57a6c28fef662ac082c21"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "d37034243d7b346ece3cd1b775ebd0c4b639b63452255254f82c0bbe63334f38"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9665dc0c3dbcf0c5fe6f552261369dbc4ec8efcde39905abf5befb1129f8496e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9e78182b122779ca026dcc6d4dc830ee60c237624d0c410b455a24654170b3e3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ac01229cf66871a1eca462b7c66b0a706397fe5b8eff297b45f1143fc48262f0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2a3758fd20e42fc47a505b5878ceeeafe31695ffb632fc1515bc41696d12d7b9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d7-n2000-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e252f56405381d55a534e24529891436cb645964b4e5a5c1d87b79a256a32aa1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "70670b71d34cdcb25f862e709e209ced8a2f80b476885963d9e8d977828a8018"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "b2d75647dc13e5437ca01587f6583020a0f9c6734815de24432a6dc7836e4022"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n200-F1-D1-K100-luna-flex/attempts/a0092/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "46e00b66dc53bc3e511219ca6c716214715ae02bbeada71e16dd05323e652661"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "9fcaf22d8233327965ff8b29be3da7dbaf14bfda5bc1cca721006109cb7c2f52"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ed0d39ce8fd5889a8f6d83a7644154abb20f17378a5bb3e922ab415936084c43"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d8-n2000-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "4d6cc237d32d93375cf2334af68f4f5f6eac3576d3569b317beea9fbee7b78c0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ef8cb098c99e4e2d6a21307d1c024005d19c16b63d13348d233373cb45c51857"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0eab830fb9b340f27bf22cf7f019ed94a3fc923c052a6a17085dd7c967cdb352"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n200-F1-D1-K100-luna-flex/attempts/a0095/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1515afb02684cbca48a56254d90f3886fd0787ecf363d42aca3d19863081318b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "6f2932cda7b952b4ebfa6cecd44714862237735fc5476470c3f4772e0dcffab0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fa150de8678be11b899b3e2c58982a8dcc123cb26584afce26be7e7b2957954d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-covertype-d9-n2000-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9a2aad115a4570487f2261bd596831fde7e99aee958d64380760a0ad476ec58e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "24ca46ad770e3d17c85f96fe9f324be9ae6ab759b95e6f3f572b9cdf8920af44"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "afb1a7d29b479560cdc93c08e558506cf1fd00102a7de9b7e1086fd763140bbe"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n200-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9c274118398f214b55fd2e5c425a413a74027baa8fc29f0869c7b9031b970980"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "1295eeeb4a98c137d498b777199c72e64beeff360eeaa72eb033af8372162d01"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "937a540c09a2475c1dcf9a74c6c30ef68046d91ff42b2ba5bfc70728ce2aa0ab"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d0-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "07f35904580a115e2efd70641b70d14a1a4e52ef2ea06825708770e76fbdb4ee"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "040c1aff11006685c4e0bf8fb249c30184e502c2aac0eeccac5d646fa2036984"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "cdfef99e67b0f820432fed6dc211d015732db8415db571d8a808a340e5205e73"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n200-F1-D1-K100-luna-flex/attempts/a0088/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "cde0cd354bf8263607bf048064a020aa7ce7500989a9344fbc8fcea445a18ce0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "5ecca1587d80e5b4f07e4dc423f78a9ebe73f1f328bf03fa3969777a1d849e3a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "eedf88cff61edd4d38e2993fe597eed455b6f66ae29c3e59ab58bcb0b159085e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d1-n2000-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d7688de3cafba48ff09daf233bb1e363423fc52ef9d5dbe22ffd275baef42b56"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c30586d86157bb181b21d54475024b15eaaf64ded71bbdb95f2f4006ab1f5148"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "7ddc3f5f46ca1b16bf4d08500df3a82cd4601ca70a0b9cdbc69e18019f5d4c0f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n200-F1-D1-K100-luna-flex/attempts/a0105/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0611f25ec63546d1d81fe97a4e55d97d3fe2fe7eb20639785e78f797c23f6566"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "0d6b7f8e96db5be3734906235e9b2ff293c38d5884d1534247b237412eea51f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a339ac2fc9fbb57159101c8e6f750e8a1627fc5d584a859abc443d8febe1b22c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d2-n2000-F1-D1-K100-luna-flex/attempts/a0090/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2482bdc5468b16b9148023fb7029102b6cd906fac889d723497472749f17926f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "3fd663a87170c8ce35d82ddf3b7a3cd79504e7bb871203111489b2a26f02a4ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9fbe7bbcaeb3dc2b716126e330728590fc8ee39c085cbd85dc489feb6e9973cd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "7b8e1da3232bd68a2f23f5e8a4be08f11e3ad84011c317ba9048e4669a6e5a11"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "3a9c3310ff2bf3c55ffd4929ce118bcf3ebb93dfeecea78153cd28b01abea2ee"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c6810da571268e6715673ca02dc63cf4b082fd37d759dd0efba1cc5462814b4e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d3-n2000-F1-D1-K100-luna-flex/attempts/a0095/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "92420abffdc08ee6cde07f668f4492cbc82a778f98db6c7b1541cd5be2463a0b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c12f7dbe0fdabd56c6b983b2045df1618fa3101ff45dee418ba41e983839f991"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e4c3d98fadb58cca3acbb840e761670f163bea08e728411143a8fbba071c8d6c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n200-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "bdb271066823b3f12738ccb99b37d07ed5c457e00304ceec19eb9f08ba110011"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "854f796b5f17d9fda0e07efcb7e02f13d9a832519536199c99c2790db3be6c74"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "18cf7bd61b2c19d09817077b2b44d9f7c7df80d1a7f6e382357ac25e736d3177"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d4-n2000-F1-D1-K100-luna-flex/attempts/a0089/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6e916bc2dbf161242d72a3ec942779153f1f06d7cab239e5fa143abe0c1700fb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "0d953bf39886294b6de8199136c407fd2dab5b101e8175c2a3a3a8385d3e40cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0b6de13a3d18862c90e77b81067488d859b69691ab2eed5a3774817b740d0207"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e2aa52af4ce7496ed508bb40f6d8c862b0795bd9cd925c2bd0118d189f103d17"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "330b37b2bd3a9eeb8602db6b3977596c6df60577a27a833979cb9f63d8d1ad24"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1b17bbdbfd8468bd8c4b03c0404a1eb883d8d2e20abd8d68bb704d11036c0fce"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d5-n2000-F1-D1-K100-luna-flex/attempts/a0078/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "616e3db9c3978c29d1ea8e50771d1b44447626838cde39173a8df6da6b13bd70"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c9be7dad2a30ba35019626fe5a85bb1c434565830fc1bb1a99176e4d6d69efea"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6c26238e0bde8d08b1a4572cb9e8d57708e43e53ece6e37a24402cd8fd54e68f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "8a1558e47c4f2d9403365d0bc710fe33563257226406e1cb471b6ddb3e74fdc4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "22b1a1ed79b819076c8c78fded26feb8fa9ae5c83835aa86ca2bdc813b6a0b9b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "4c8824ae189beccc0cbd964fe51e27dd4c864cd51b4add4e80c648b0f3bf53a5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d6-n2000-F1-D1-K100-luna-flex/attempts/a0033/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fcc72d0278af63b4456c0c70ab8919edd38d312f33ab748271255d3bf6e2376c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a01d7e091e13749b0a9c697fc3e13c48ad944079a7d531f169f26a0ba10e0800"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "7633c372eb8ffc75381a1631c704dacd70fe5d797585b50153a801998717a24a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "8a33d57e44bf7b0fcbdcd3afb21e5326b787eff26a5e0c28b4a0c420702c8834"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "bf8143b37e77226d55194d50b28699d7303b76880cf3848a201e9bd60c215c9c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1b8e682d62528b483389b217816a75fab16d13e9b0ba21c6a998acd522696028"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d7-n2000-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "8012f89a3984dbdc6146319e4521cb8a56f745d7d970af96e36f40f1c16c3053"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "663421426f76d34116e560ab153b53422e225817c562079eeffba348980e82be"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "764a15e390ea3bb100b78d3e69c911f78c4874aac8a7e39534ee92523513caba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d0a898157e141f1f077adb2848fee2a30f2be737a8821073c4c05730926a0bd4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "6f430997bff17f6f8ca79f488a0ecff96689fb42cac6b2437320f60bfe1ab293"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "dea479a38b9e9ae723fc34997a9de7ed1afac63d98437bc84e3449528c36af5b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d8-n2000-F1-D1-K100-luna-flex/attempts/a0081/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e42a41e20c21296717ad887e9df41e49909bf94899fc7b11cb67f142cd268ad9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a913fb34b06a1f8b874c8125daeb51f981aaeb992d5f25996eff3b1c29be7300"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3c137f2257bc5bc7bb2dfcff2ed327c44ad3e725e9a61dcc1b44925dcfdc84bf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n200-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6962a445db96b4b10719bb0a57b718b2b54d6556398425e453f19838662a9422"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ee6aab803dfc1c45f1b8ed8c9c77b74df96a0ef86ebe21e537ab9553b5da6bb5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9815463313631ec6d67fc110d72ef1706f241ecf0c83926597aa7033be545bb2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-miniboone-d9-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "50609e478b4d15badabd6e0d61d049558a5f8fddb9f62c50aec7b9351f489466"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "4561cbfec6c04e9a2cb7620cec69497c97a4cb4edbe0c8f92af4a85473b53934"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "cc89b79806b6090e35bcd851f123ca1e868c2320d860763a5eed4b8ac0716ec1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n200-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "bd579d79e4981781af0e23edde0c58a8d1a7f841a7134e1e58c6715bd8b49aa6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "0c7cd7622bbeb5f71911d5be0f8079521930f26d777eb5b77892ceb4669c383f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "8c6aa24b32869505236fd53b01a647e735e0a71e1c23a479980d0c0861cf670c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d0-n2000-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e8213475df0fe7cff28a4d720aebfe3fcde575383456fe6667596857d164b0a1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "8b818c7b454313561e7a582d2fec7fe5231538e763e32d08b85ab6283fe0991e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "040f968f22234fe5b572a0e0a9298a3277f10fea17088e3f0a4e97eef85daf19"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n200-F1-D1-K100-luna-flex/attempts/a0092/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "eb97d2536fd51e2236b9cc43d1da719a07ff859bd47ef6c65be0c31e94cd034f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "e3531de2ecc6d66c4319097e559a32105feb663e2e17ca0439bbe2867ab1d480"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1ac6e077dc19d73d1406795042c5b3521b3ca207f89132b398fa015c5081d138"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d1-n2000-F1-D1-K100-luna-flex/attempts/a0106/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c65074d0119a487709195f7b61102b4342e482821f66510964caf47de52cd734"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ee66be172efcc3ea018f3f6309a846db6a25e1ccabb7aa6d95c39321f14e58f1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6c13d32fc355520e613753823373cfa2aa2b191d0bab6ad33d69ed19ea9b17ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "87ad02d3ebe44ba4773304492738aaa64aeae5c40ec22aa79021d87c27a52379"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "abcde14367e160e36c76438c5d5698d9daed08f1ac6168e7304cc35ee5f5810b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2de80f05370e9feeb0bcbb4f4dae03678ba5e2cc9b2edce3e97b411c5d9b8e0a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d2-n2000-F1-D1-K100-luna-flex/attempts/a0090/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "21f20558c65007be2a9e7a7d3c3b2bc461aca6b182949bed5260e36a3a3d1f8d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "289224ae094283733084cfc1a47be632a473af62ba2ffd99e39b01ab631369f7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f07a25b9ef08fda6882acc42e03238a8b18f58cec35ba55f67d26b8a127af0e5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n200-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ff0754d6ed8fe4a4b8bfd6497009f475602b5edbab608a2d30aa6f79efe2546b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "11ba376d03fb28f456f23dbfdae22c5e2a7c2b6ff78f10aa138b69d9523905ce"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "217fe682746c955bd15513841cc00176355f7ee37162cccf32a8d652b1b31eca"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d3-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "962fd32418c90acacf5542d62abd798d6f56411a456babf714a5146370aa0cdf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "2be8a4eb1260bc7c83717be29ba4138a5624f631ec52478dc331adce8d34f9fe"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e3eb79937e473d73477f2efdb7dda9b6ce733a2b93987262556052f3f07c3227"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n200-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "671419257926509fb7cdaa975b0cc5d5e8a6c103b444faaf952a7db8bc164fe2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "5719a2fcb17430ab07e01d356a0541729c21f75faea138b415aa784a7a0d34e2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6dca45bad3dab86c1c23da6f7af8bf57816f2eefe372ddfe79c2b9b30efda200"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d4-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "414274f3eb74f8b91e959bd305bec2ecdc3cbf274e1ab2bf89485bb58f122118"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "507d124444bfa972fe81675fee16868b53907127883ba3d91a174899941e5427"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "943f4cf0761959d1225af0bf934a774218ecd8b1af198997c115a41c6df50088"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0dcdacec28adc456bc0f45cbb1e09f4e7bece152a8838eace4e94141d515080e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "dbbd52d1b752abdfeb5ae56c72b8dbaafea622541670910bbba2e80387e8253e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "887d107e046ed16b047934c6f3d41ce26130fa2282f507faf8ba7df6516277cb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d5-n2000-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "85e296de1d03f76ac01a681802ce9b1bff7763bb7b2fc849bd70317816ad4f2c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c747120902d7f65b41adde518ac393e844140538369597c6764f73fbda042b10"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fe3459c1fbd4bb925abc04a346fb4d91ea517748000d418bbfe0c1bda3b3d72a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a59a16a65ab75429a6224c374657196d5ab5c6fee536879e0bd2417627f1f2f0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "3e621e3a13d05e5ed3c0bc383d14931477fecf2334d5bfef78507030936a42da"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "b065384441cd549e7c5f1406cb23fb47ab9f2e1659542da7b2aa5a42ca9084c8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d6-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f813a739d40c5c1d8d43a47003a4c6e06b48787b2fecde4dd24671a5d1de49f9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "01bfb570d15662ef2b4b8848e87e51999910111aba093187de0a78678107145c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0396449b3ff72edba95a98a7b3b078c5b749a4bb96c45445ba2733b32d6c5007"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n200-F1-D1-K100-luna-flex/attempts/a0105/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a9cf432381030430bdf037861eadbb0279cbcd2678e8e600aa380ba69ee85ef2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "9c06aec54f81a46d7a4b57ee9da79aa3fb8e5109d5bcf66d57ea8c651a8621cb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2e8ad693f9efb80b34a789d4eebebfb408e0398c9539cebe2578a6ceb766d302"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d7-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "976339c5780a3af9adf36b191c605e1e35fb830ee4655b771913f38f81f7ceff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "4df5665799f499152ba521ef8fa53af1ae6185fcfd25cf224e498d54861cd576"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d6405cdc82ba8fa90d9a1df96982e2b6645f9212ac18c88303802ccc245eb8ff"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "644c0a3c839c97b8e0eb11a14b4fee9da2ce63ad5df436dd41b8c7ff2c95575f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ee72206fcb5ce1fd54d1d4db4ca435d86a7c06c840623ef3bf531e21026c8fa9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "05b45f64c1ff88dd915a714cc8eb4f4a38d983ebba1694e5f1fdf018caae037d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d8-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c5ec5839608cf9d0d71793d5540c32d0173e06016110088d2d08ee0d874e5b50"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ae90440083126bf191c589fe8ddbc726af06f14fa7b36a67a1474ebf2d2fbe00"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "5072b9850861833b8824bbc13dbf4b817ccfb0c57e17e5b1778a82f9a4f5ce43"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "09ca2a862ea97899a959a2eb2a0f903f6e85e393a72db9d791bff5abea86e81c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "163ddcdf01e2bb11221d6aac57c2a322e78d13857eee21cd3511cabf6b96c85d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "eb490951da68c25ad777c40350396cddc51263fabe45dffa5b83bfc2943eb7e6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-higgs-d9-n2000-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6645d15099bb01b30d6422fae381c0c93b8e3dc1d47ad2db50bb748138907761"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "88af9fc8a9633645a9162120d3b052d444d74e06a6c75d3bd756d3375f614052"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "83df6becf7ea529f46929a78dc9d0620c4df2b6511aa3858c65b0227f7fa10c8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n200-F1-D1-K100-luna-flex/attempts/a0096/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f14d6797120f64fe2ec1cd0ffe8e6748c612f7a224733b90eda88bc8accf82ec"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b7ac8f6feb0218252b42c42a17c7e699d17f99b83efa737df079bda8bb050027"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a39ff7ebe43a28deb19b30a3d778c77a52ae9f6db81756f430360d68137ef76e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d0-n2000-F1-D1-K100-luna-flex/attempts/a0072/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e701a3d8b68d7939038e01b32dbcb34383ba481e5a12ea4df9435e13ff257892"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "6ebccecbd24216552a985dcecb9908cc84a29478778a609f81f404e5f31645d2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d4a5ff2924a14f5bb88f8f0caea94890c0658c3396a50803a7ebd73d1d06a023"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n200-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3c7031c8607b169e8abb8a45cc2aa9efb8f15ee53aaf42b8f11bde36cbb70768"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "df517802ce7cc811a6ce8cf6309eeb9f8fb9bf86a5c8a472c0491a20740fdb25"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "7cfd33850e1d00a15f8e2e443fb552c3d057f5d38666c60475367fece9d80fdd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d1-n2000-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a9e120a7a7040bd39cbd0d398237cf63dfdcd6405135462499b1d3b774324e56"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c254bc03aeba7be5a9f70ed4ee6c1b8ed6c37d3f469354749cd6c68464dafc21"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "955cdab2766c79fea08152399005bc05bc21d5ffa7a778e0d98fde7c24b8f061"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3138fe7956fbfa5c6993bfb8292deff7cbeaafec72f438287d6c916c0d1d3af8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ade12f0bf4a2e2e0f6a19bc7b7528ef489080f706023122a9c1cfd4db3520854"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "16bd2f5b590753183866ac2935a455ac558957ce2de805b9410b8775e7520172"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d2-n2000-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "738e08f85494c1bf7fd686916bfc45c39a3e54e3f0770833bfbd9b2653edc6f3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "02f8eb07070e3c531b24add23df43ffeb304f1e345a26a94a4fa87c51ef0b11a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "17b5d4756e00114c5c3b655c2c907e1fefbd5f1fabb4b9f886ff5a5a980b88cb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n200-F1-D1-K100-luna-flex/attempts/a0092/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0a5a33d0c52c566ce16c1c36b1ecdc143e6ce116469b4baede1bb47d389d4cdf"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "9dd81d2306fb53e7b9afb27ee2fda80a436aab60afb91a63b976351df9072a95"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c08c3a91873fa0867dec077ebe4179139daa0673b9360a8211edba8127e90595"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d3-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "151097b3981db588cc7112c2f8ba0f6f0410ac09c220ffe05678203faf8a75e6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "eecf13eebbdd4b9a1fd8b80f9d1839a3b833b66166ac015c01d4dadceca2fe99"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0b75802d315f5bd46d4a2424d95f647cf0c63e45f78626a9bf47d122d7f19434"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n200-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "7ed42e3e9f88aad60a1825220644ff13894ef04fe57bbfc620963680e299639d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "cdb7a0079e95f4563553b60ffd2d9e2ccc6aaeb3cb137c5d455edf999e4da153"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e42df9536704a9111c4d39839ab4ebb24c0b1dccd7ab0c0fa39fdf4503ada895"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d4-n2000-F1-D1-K100-luna-flex/attempts/a0081/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1f42c01099e69efebf892a7aa527fcf27dd869dce8e52583e139c64b1f291b3a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "4690c8345e4083aa36bedc207ac9ebe9191c5299409c441c9b4b336034757507"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "aa3a055cb9718ddb3a7dc4b01a6ef30ab723ee70a14bee09d5eab2d794319aa2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n200-F1-D1-K100-luna-flex/attempts/a0095/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "caf3f6ecc956608c8021aca35bc1c2efff5f157b73ac6a7e4d1acd7b8f0b8140"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ff7ebf492cc062156a49e32badc241891ede0fcc1867513840122013a7aa61ba"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ce6d4d5c99a4cae52aec84990d704963787769a5d3736c547c87dd7f0b54df9f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d5-n2000-F1-D1-K100-luna-flex/attempts/a0077/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "09ce682b024d101a43cbc4eb893753d55b6b3c409390d44573995702c4033b09"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "f8ed47c9856a457f2c06b504ca3342365c6deff67eac9c01ea7544dd60e1fb1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e0d7fa5b77530e4e839f6ef5228b861f3641e06331a01a4b174c2b32d79be662"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ba883047174db225aaa82639ea49523c1be5c29ee9345e4739cc06bfaaedbea3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a24faf6dcec1abe43f95c31751a5e0a44086b3aae95ed7b68c303e0219d7e7ae"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "38e310e95c0434b60aabebc6aee3add2efe285e17d37de7f8dbbbbb993856b51"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d6-n2000-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "57bdd91df7d7c5caa1693b7f9428d3a76fa0d50c547837de89152c48eaa9aa97"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "fce1d4502349623b03ef987c0fdca9455f9e1c87446ea2531c6defdca6c1ba97"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "829aae61754bef833a9bcaad03e2fee5da0f9b180dcc33df5f18e0482818df1d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n200-F1-D1-K100-luna-flex/attempts/a0091/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "612d01b0c46877fc0e7c58cf91bc6baf8f70af091b192478993165ec3752be7e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "adb134170b824c1630c4b3242cfa59e5bbf961d4e9977cdf56447ec6b1eefad2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d09ab3985d421b62a460e9158827d77d8b2d2e05aab0fae93b1aacda125546e0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d7-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "b6f1fee4b34243ccea0b974cbe69f04395ffbc27c1b7486de3f79f13e8186237"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "0901f2c3e4ff9e09b7ffef221e828bd26e84a57253074759d74b973796cea44b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1ad219d99c482731e5fd7bc2a2924e41960fae9cf28335ddb4eb8c455cb0d918"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n200-F1-D1-K100-luna-flex/attempts/a0092/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6eae19b3ecbe572a3d9f495e2a327a100403868f9f352a1dee386b205cc3be00"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "9ac688f8d6cc4b30b0d92dcca147279f4316a7c8975cc4511f7d3a1c32e47a20"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ac8e2343cf289a875a28f5103d83d675feb82fd90381ccebc822991c096d6aa6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d8-n2000-F1-D1-K100-luna-flex/attempts/a0106/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "783e869e9a9bb768bafbb35a71ba67f781758d8c9284dd97714cff722f3cde53"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "17e76443e87de1d86accd931d8daf63203f9fda08e4020b7d2c1baac92b112a4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "362f3ff0a94842e2afc3362a0b13616754cd0d10f8c25ddee6a8ba33f937cc8c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n200-F1-D1-K100-luna-flex/attempts/a0091/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "46bf9719dff410d0834cfd2eb5270fa799de2f7a99ef4a6db30fa5198c0344c2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c831f88b8b3db4968a551133b8bad3faae7bc7e170ca5786cba18340e37fa524"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "0f747d9fb2d58072eabc7e4b6da2e5b124ef8b0755dc27ef0ddd34e03e1d461b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-jannis-d9-n2000-F1-D1-K100-luna-flex/attempts/a0077/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ce405583db513b2a76b1bdc363172b177fbd7369322464ae7df153da2fc6fb44"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "aeb4245c4de3319ed4f3c624545c42abeb455a5ae7a9b9022ba551a05cf48ed7"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f0419ac148c4439c5e5bd386c34d58cf1b81f0ff4f177ce7053bb99b7461d8d4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n200-F1-D1-K100-luna-flex/attempts/a0098/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3e4ddef533c05df1b8cd1183c14d3fbe2d6a83fba164115fdab7603ece330bc6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "2a7ef48b60b4264065f054127b262fe4b74b30abe424e89f0dcfe1f83cfd7e1e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "80b2c1329a2529f20f4e437f6d596369ad1adadc9b6b7f57a4086cbe9eeaded8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d0-n2000-F1-D1-K100-luna-flex/attempts/a0105/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9a0d96c799f4fd4f95c497528b5ca85a52ecf96531eee53da0807ed7a68a23d0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "536459164d381a8b88bfed5897c174bfd47189528dcb30c91c5c70837ea0470e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2a492468ffdd70a059fe7f02e16c001ab7b6b1cb8fff11b53d526749cfbfbc87"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ae31be6d4814c21ded782b25bd68abf5bc3ea93e5b84f7af7ee1aa307ebc9d7f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c440df8c717676e2dca02bfe0797aacf8ff965358bb67e45f1331beaeedc1970"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c30eeab65f93037cd78e0d631bd5488c5f427d1702f8afc31fe7a091e5ffa2da"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d1-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a31adb38215c766a3ce8bf79cb2ca4c8dbfd3be6c6febd0660183401192f176e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "375d29334ec64b7288c3d3771d2f9c147257e979477f81053608ea473b81c963"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fc2d0c730cb3bc3804cfc4c0eb4a0e69b4c9570b0872a1a79aa3171b01c709e2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n200-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "82c0d6cc27d19853f82f429d2520ec120266ea7adbb7c277793d0329b554fe6c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "76aaaa2e3f6f5876acff8bd0123e543bdf2cad6894468ecbf7c411eca0871df5"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6ce748c131e2c7cb6e10dd2402504e3769eb66b2bde3e26125df9ee15c973c7b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d2-n2000-F1-D1-K100-luna-flex/attempts/a0094/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "dd43e3f9b224d5abfc58533d4e23df07c4328388d122cc30204d4640b0646b4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "81a7a8d2c12f108f50275c39ac69c390cbcf59eee25a3d2c4840e3f76fa97a3c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "32c656dc9dd9c8b0370a46961cdda4a6a3692d55e9096342953d095f21959017"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n200-F1-D1-K100-luna-flex/attempts/a0091/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1339765511c85b614b0679c2c0db6be9a62513efe90c2467ffac238867680dd8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "d673a8a0ad7fb7b4edc1b62a041c2d4d371b97dd2d9d5d34582e38d39f1037bb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "33e1bbb3c312875163803610f736e3459819eddb0352c228ea79de0184120bcc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d3-n2000-F1-D1-K100-luna-flex/attempts/a0105/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c2db92708b8c20e4b6ae717777153763c72c6b1605e95462c9dacff710dbbd57"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "abf6f8b49601f9e11412c88fbc766d4bed4cfd684766922240fa2f0addb7f364"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "60f6374969be52fc02efcb977ced93737d57a45cec7a4ab9d20c13c396550c26"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n200-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d3034d4353ca3ad0d9ef3e2ed127355fdd258a61a844f4365c53eaa54f215f6f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "766b413bd5dd87a4270a5a7383b0550c6347d3cb74422d00dbd3f73c1f419057"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2702719c34e29368ff55632b7f42374e2c5490ecd5b181ba57378a7af4c63992"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d4-n2000-F1-D1-K100-luna-flex/attempts/a0089/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d27494b9ff52b77d3b957edfaec3d725e0f75c208d9fb9bf41473983e5a97341"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "2c0810a2fbc78f2dcc87326a0f3283ca64cc433c970c763adf0eed3690978825"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "dc6492eb3523fd4aa0cd45587231297a0778067d955ee2e01ddb4ea469d238d1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n200-F1-D1-K100-luna-flex/attempts/a0135/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "520f4b09ab89d9150f79950e9b516204d44ea81a5817e621b247e19b292dbc0b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "471afb05e2f3f6c9871031e10a8dbaef5aa9fd1b68d4f45430c8cc9d85050c4f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "64e11f77cb2a65b3be28d84651daec590ce2a98f363cab75d1485e0325d5ea4d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d5-n2000-F1-D1-K100-luna-flex/attempts/a0122/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "69fb4accd87589a27887300202d378d8fc5aaefa325a5590344deb2bd42c3c7d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "dde1d3721d1b289338b1e4a225600b4f83c96f92fa5e2d86cdbd8fabcd56efd9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "41a6ef603a9bc046fd8f4edb0910b2c20f02d9d9b8287c526e169d24dcef2943"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "aa85ab15b1ee1c26c43f4a04220b5abb7c2693f73b21a9bffb12a1d1df374e49"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "afc2830b2210faa3c1a8a514f6ceb2685227fa35df5b6842f52a72fd6f48ff27"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6ab2cf0418d18503950ab749d86d0f24691a919e43c2f269741a3a0af8cd2aef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d6-n2000-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "09d55cad5748f7161b0944fd073db6804ce8eb15438668e60d3a3afae8c818bd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "99bd208414f0bd863cc9492bd3df2a58aead61047dd9a2eb3f97838b058455fc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "2ea7774cf961db66b78ac890cc5c66c0eb6ee122829a6c7f0ea0865b7917ee26"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n200-F1-D1-K100-luna-flex/attempts/a0087/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3388a9b7554cfa928c5ad448f534da369f6c51574698ef0833853ea787fd79a6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "08a27f7fb37ddf852b4ee69bec71d1c0520c35035569c07cde0de7f3e6b37150"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "88dcd2b3ebfa36fc0708c8e19d920b66d17ab5dc46e4f13234f79ad0a2b04d84"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d7-n2000-F1-D1-K100-luna-flex/attempts/a0109/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "566ec38e36572a66849d8474b80a6c15f6e19234619cb7b5e862b71ed894c5cc"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b9f793983be267c52989f8ef5911ec2f04c76c99f4c18f3acee21b8d9cda0ca0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "789494da1561d449161ae10a15e39bffac39d1063bf4b53d4eb5c7402c8e6d93"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n200-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "4f8923a21800423b2b17fd54cb0def77e4b24dbbed8b6ff76159176cf42f9c95"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "c2f99e337e4e22fdd8c50e27d93525586d6ab5f55f6ceda85ff6490f41057bf1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "d737ad7d41c03a156b8374dc53d41857fecfb95a39f3de99ac78106f6a3ead34"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d8-n2000-F1-D1-K100-luna-flex/attempts/a0098/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "be0e3fa756bf361b0ab0e3f1d7362e8ae5d4bb7ceb95d0800e8e78c2091d47b4"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b687abe16ae6d0005167290320f68be989722390ab9265bd1a129f2679142790"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "1c443df1258db65b1b3a18e6d7b1bbba8c269298067f08d532b94e00307d0fdd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n200-F1-D1-K100-luna-flex/attempts/a0095/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "cd30139ad1fc82036567a753b8fd104b7564e063d5db9a44e52747c631863a78"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "4e21d8d6347fb672dca437d61f7ec17e9079c1867f49d4daf7007ee78701ba68"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "04e2a9f846d47951a602cf9894027732d09386ff4db4a0d2c92daff89009259d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-adult-d9-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f3bb5a5f270c3b5065c0b5dccede984761e758f00c9f52b8afb82028e9a1b26f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "7445a6d150884dce0d4628436c0ddc98d13e10820e2f77809b3717ed195e4aa3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "5266fd7165a1cde64e995b83d62ec4192d83da68cfa3ac5ee7d18d8f1a15d5c9"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e8790269cb094f28409b03c5312be745e59e67b71dca8f44e404110e3c104cc1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "fe339649a103757bd240c4e5c8c7db010d31e96e73fda3cdc3afecce9060889b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "6455a3be5affaa38042d259781e8cb5d0613070a53e82973dc2de48f83d2b9ef"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d0-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "332b0733789a26682727b7230d5b7a65c78f6e8a15a1537987a56a0d829526bd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "1b72418b97aaecb551251ebf6ac3b487edbb3736d181fe26f8496d64cebb0eb0"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3b299e02997f12b61f1bc638fb1866bc32bb8b69ab109c2b4b8ca2d82109e223"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n200-F1-D1-K100-luna-flex/attempts/a0096/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fd621ae144d4f09c2684b5a1f4a0348bd71bb42a6d4ef98222483490df37f0eb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b30be5c480c80eb615a4d97ac0a4fb8937b38c55093973a9c598d7c46189aa9f"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f7aa9299a498922ab67500b449b4a40e3f82ecea44751252b1d155fa2c298e4c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d1-n2000-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "74ec4b970aedbaa452948453b8c254126f76523a0b1e979b45f0ad7f1f5d9b74"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "09a616804a2c6404a6c06212cf42863aa888508a3ce9b7871b0330ccd2842175"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "a56571431c2b15a637b3188857a6bbeecd338de5c1faac0b1b25af09d4d8e2fd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "01f5d36c8a5476a452baaa55cb227dfc77a4daa5720b141a5ce9e003fd0bf261"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "e888925e1c77d2ad0450057ebff77b34d2b391c4c2581dc38c2b7a8f9750bdfd"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "187621e22ee6fcfd6601514003e27859b3b3a3a9eddcdf96bd63e87d1d0978e1"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d2-n2000-F1-D1-K100-luna-flex/attempts/a0100/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "5ab81f8a9f13e0f76c94a4777c4f763135ad646529611993c8012b031d399432"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "0ef508dd840f9947c9d60ea8ca7639fa3b1316f0ef236a18c6638b1330035aa2"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "703cd30264629d09771a6b37e1fb22822238d651f6a6dc991e9966fcbe683896"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n200-F1-D1-K100-luna-flex/attempts/a0099/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "965e235e857d08959eed6e944ef82788d8176a2d3017d590e8278472b6ae3d5e"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a6c4404cf39bdc2f2eed72f2097460eca447d748f11a3068f65cf85d23571d58"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "4473741f56038c5aac3131080e2dfd5014dcc8d86c505cb733f8c9f76507af68"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d3-n2000-F1-D1-K100-luna-flex/attempts/a0098/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "4615aa8e96fc3523a8329e7309877b98f2e9d7734b4c074985afc69df2945fac"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "594bdfb33ce11b982555e3e652f934e0f970740f985ff3ad0d29c10d0ae2fc14"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "aef3e96aa145d4fd6eb2740a317d9827089182ed0431ec93dc4006f2c737f42a"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n200-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "52d7893529f4e1ab6e1964d39685398784c7997e313e4fd057d4ba25af02b951"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "524083fd629a78bf7f6e327a1eb4319a79a3465fb5771c18d453befe8f1c5608"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "931ece11a269c1dba671b1a5865efba8638d90b620ddd8139a6d0d470a228961"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d4-n2000-F1-D1-K100-luna-flex/attempts/a0097/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "b339961f2d7045e1d7de67ceb2b81858584aafeb9306b8e47c2116c563fbb58c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "ec6d0568a25706d560e10e6a7f47b56634c21cc8095c2ac7ad4670324eb2eec3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9a7a8c748043afad20b971f051ff378d872736f2b83e60be78623f8642c1e02d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n200-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "db079aae1af5c017a0bdd8dd33aa573f4f30cf26e637bb3b3628dce62fbe5403"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "5866bb4bf357b7c44e9948d89a844a2656bd0622370996c5770648923f679a89"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "73c4715808e79e16db5936997a34e2ee179cd2c8733692c4993a284efafa7909"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d5-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "f1a114a5b1f709861454d900d67c670a2cf73d9ce885337bf9414d1f2606562d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "a2a33c2a4ed1e053b7a2f6d48b7f3d522142d2d261264c185087e1c7740fbe11"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "109d6ccf9f4211e830b7b5aac09c0f061502ffde2edafb671ffdf631cbb2fd6c"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n200-F1-D1-K100-luna-flex/attempts/a0103/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ea7c3e7572fcfd5ef3005a59fcf8a9a91ac18f955a7d6f265b91b1e3808b56d8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "5fd3e16eae28f1f18eff85db3983ed156e1d210a6a8125e2845adf3467f19909"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "92fb9e540fd7560b90ccace115de5b1847f1d51807f43e1978fd3e6dcc6aa52b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d6-n2000-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3cf919013d19713b2c262c078a3127a8f26868b72d86fb5c845689d0148ddc52"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "b784b3f759bb1e0a57ebc7673ae67f291adb8f6bce71c34b0b8606e09137f82d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "43b2c9256c4ae7e6961c8ef44bf3009fc99ab719085eb1904d4a754b64496807"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n200-F1-D1-K100-luna-flex/attempts/a0085/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "9757d1e8fba280b48c88129762a1eeb0a9b002b175c0a07fcb1c7397122e12c3"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "80407c963717d982b94f341272583b4a2ce46ccd2ad2b884cab14f93d95ec338"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "c50fd8110f61f0aacc1629e68dbad09c57e4a1d9c94e338aec30e1c9f91e56ee"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d7-n2000-F1-D1-K100-luna-flex/attempts/a0102/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "3470fab0f02bbd442ca3cdde560d990e32290cbd4f99d1dbe23b049e63db6ebb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "e23ddaa713567fc161e7ae7990042e48800fed2124785742d3a57c5e39733d54"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ad38311dd263c081d88df95f6de8a0894637be385c93e3056b90be8a24a53244"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n200-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "76a7a2c2e73d5c06faca4a3d7c4f0d6e4659d7164c4b85b9380300ca6337e049"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "00478060d6ccc8cc14717a5444687558c26956c7da931df84ea539118843570b"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "b8c2afed0d459d863de18ccd3c7cdadace1476e850455f9d4d82f900013427f8"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d8-n2000-F1-D1-K100-luna-flex/attempts/a0101/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "41ed2cfadd0f1dcf826472ddf39848aaba5eb238d63a39c9ed1a82e00af082c6"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "5b5645058bdf788b8a065d025709f45fd4230c9e8a5c2ca74af671c9ee73b25d"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "74166ee7aec9eb1f1d5bedbb728af056b57ffab5aa96b8003cf580b723beb563"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n200-F1-D1-K100-luna-flex/attempts/a0104/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "ae3db5632aac16d9d56fe511a0244f706b4ec192f5841eba7a8ff0c4de42a2bb"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/proposals.jsonl",
+   "role": "raw proposals.jsonl",
+   "sha256": "dced80fd7f5234521fdec05fe6177f41d456bc4084fc8f14da1184790c689a21"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/attempts/a0000/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "e072145d3221127b24b11de0354db0802ffdc5ffe7c51b1b1dca67c297274409"
+  },
+  {
+   "path": "results/raw/loops/m3-real-greedy/loops/real-electricity-d9-n2000-F1-D1-K100-luna-flex/attempts/a0105/arrays.npz",
+   "role": "raw arrays.npz",
+   "sha256": "fa9a5285a862f1e1f49a4174709ba8387b3fe64951557face1d69247dc1f3dad"
+  }
+ ],
+ "ended_utc": "2026-12-06T13:57:50Z",
+ "cpu_seconds": 1.46875,
+ "wall_seconds": 4.456229209899902,
+ "tokens": {
+  "values": 28,
+  "not_computed": 0
+ }
+}

@@ -1,0 +1,7 @@
+{"dataset": "covertype", "features_with_both_labels": 0, "md5_ok": true, "rows_dedup": 581012, "rows_dedup_raw_label": 581012, "rows_raw": 581012, "rows_task": 581012, "scipy_rows_check": true}
+{"dataset": "MiniBooNE", "features_with_both_labels": 1, "md5_ok": true, "rows_dedup": 129598, "rows_dedup_raw_label": 129598, "rows_raw": 130064, "rows_task": 130064, "scipy_rows_check": true}
+{"dataset": "higgs", "features_with_both_labels": 0, "md5_ok": true, "rows_dedup": 98025, "rows_dedup_raw_label": 98025, "rows_raw": 98050, "rows_task": 98050, "scipy_rows_check": true}
+{"dataset": "jannis", "features_with_both_labels": 0, "md5_ok": true, "rows_dedup": 83733, "rows_dedup_raw_label": 83733, "rows_raw": 83733, "rows_task": 83733, "scipy_rows_check": true}
+{"dataset": "adult", "features_with_both_labels": 5, "md5_ok": true, "rows_dedup": 48790, "rows_dedup_raw_label": 48790, "rows_raw": 48842, "rows_task": 48842, "scipy_rows_check": true}
+{"dataset": "electricity", "features_with_both_labels": 0, "md5_ok": true, "rows_dedup": 45312, "rows_dedup_raw_label": 45312, "rows_raw": 45312, "rows_task": 45312, "scipy_rows_check": true}
+{"dataset": "bank-marketing", "features_with_both_labels": 0, "md5_ok": true, "rows_dedup": 45211, "rows_dedup_raw_label": 45211, "rows_raw": 45211, "rows_task": 45211, "scipy_rows_check": true}

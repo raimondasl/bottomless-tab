@@ -1,0 +1,3 @@
+strict NaN-floor row: OracleError rows [7]
+checked_class_probs: OracleError rows [7]
+probe row 8 via checked_class_probs: P0 0.3896048500834, err 4.91e-12 (accepted; exact-offset truth 0.3895981692490)

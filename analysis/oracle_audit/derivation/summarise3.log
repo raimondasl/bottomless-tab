@@ -1,0 +1,30 @@
+cards primary 12 replicate 12
+primary
+  pit_mean_z               n=12 stouffer=-1.92  min=-3.06 max=+1.54
+  calib_z                  n=12 stouffer=+1.18  min=-1.22 max=+2.98
+  z_oracle_P_log_loss      n=12 stouffer=-2.19  min=-1.75 max=+0.40
+  z_oracle_P_error         n=12 stouffer=-3.12  min=-2.40 max=+0.15
+  z_oracle_P_brier         n=12 stouffer=-2.46  min=-1.97 max=+0.18
+  z_noisy_log_loss         n=10 stouffer=-1.10  min=-1.41 max=+0.84
+  z_noisy_error            n=12 stouffer=-2.54  min=-2.51 max=+0.93
+  z_noisy_brier            n=10 stouffer=-2.20  min=-1.87 max=+0.43
+  z_half_error             n=12 stouffer=+1.18  min=-1.22 max=+2.98
+  z_hard_error             n=12 stouffer=-3.12  min=-2.40 max=+0.15
+  min pit_ks_p 0.0028383084770817746  min calib_chi2_p 0.0025494015135482254  max |P - class_probs| 5.551115123125783e-16  max oracle err 1.887379141862766e-15
+replicate
+  pit_mean_z               n=12 stouffer=+0.11  min=-1.67 max=+0.98
+  calib_z                  n=12 stouffer=-0.03  min=-1.32 max=+1.54
+  z_oracle_P_log_loss      n=12 stouffer=-0.63  min=-1.68 max=+1.52
+  z_oracle_P_error         n=12 stouffer=-0.65  min=-2.48 max=+1.70
+  z_oracle_P_brier         n=12 stouffer=-0.54  min=-1.82 max=+1.58
+  z_noisy_log_loss         n=12 stouffer=-0.77  min=-1.22 max=+1.50
+  z_noisy_error            n=12 stouffer=-0.90  min=-1.12 max=+0.90
+  z_noisy_brier            n=12 stouffer=-1.43  min=-1.57 max=+1.54
+  z_half_error             n=12 stouffer=-0.03  min=-1.32 max=+1.54
+  z_hard_error             n=12 stouffer=-0.65  min=-2.48 max=+1.70
+  min pit_ks_p 0.07036526542979382  min calib_chi2_p 0.09521323824443106  max |P - class_probs| 5.551115123125783e-16  max oracle err 2.1371793224034263e-15
+pooled (sqrt-N weighted Stouffer over both samples)
+  pit_mean_z               -1.02
+  calib_z                  +0.66
+  z_oracle_P_error         -2.34
+  z_oracle_P_log_loss      -1.78

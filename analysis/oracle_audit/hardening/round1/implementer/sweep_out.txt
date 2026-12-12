@@ -1,0 +1,9 @@
+# Recovered from the implementer's session transcript; the script printed to the terminal only. Final round-1 code and final sweep.py.
+# Command: uv run python $R/implementer/sweep.py 1:2,2:2,2:4,2:8,1:8
+tv_frac=1.0 panel_tv=2.0: sharp 4.34s (max|dP| vs refined 1.9e-15), heavy 1.67s | narrow peaks: max|dP| 6.4e-12, rows with |dP| > err: 0
+tv_frac=2.0 panel_tv=2.0: sharp 2.84s (max|dP| vs refined 1.4e-15), heavy 1.58s | narrow peaks: max|dP| 6.4e-12, rows with |dP| > err: 0
+    under-reported: b=64 c=0.01 |dP|=1.4e-10 err=9.2e-11
+tv_frac=2.0 panel_tv=4.0: sharp 2.59s (max|dP| vs refined 1.4e-15), heavy 1.42s | narrow peaks: max|dP| 1.4e-10, rows with |dP| > err: 1
+tv_frac=2.0 panel_tv=8.0: sharp 2.31s (max|dP| vs refined 1.6e-15), heavy 0.80s | narrow peaks: max|dP| 3.5e-13, rows with |dP| > err: 0
+    under-reported: b=128 c=0.01 |dP|=3.7e-10 err=9.9e-11
+tv_frac=1.0 panel_tv=8.0: sharp 4.17s (max|dP| vs refined 1.9e-15), heavy 0.86s | narrow peaks: max|dP| 3.7e-10, rows with |dP| > err: 1

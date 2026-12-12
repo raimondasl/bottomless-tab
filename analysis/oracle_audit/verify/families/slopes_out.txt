@@ -1,0 +1,36 @@
+# Recovered from the verify:families session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/verify/families/slopes.py 1000000 analysis/oracle_audit/verify/families/slopes.json
+pool-000 zmax=7.52 worst child 12 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.5318, 'slope_max_first50k': 0.5318, 'slope_min': 0.5318, 'fd_max_slope_first50k': 0.5318, 'sd_over_max': 1.325, 'scale_over_max': 1.325}
+
+pool-002 zmax=11.16 worst child 16 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.6103, 'slope_max_first50k': 0.6103, 'slope_min': 0.6103, 'fd_max_slope_first50k': 0.6103, 'sd_over_max': 1.0506, 'scale_over_max': 1.0506}
+
+pool-003 zmax=12.93 worst child 13 {'kind': 'linear', 'noise': 'student_t', 'slope_max': 0.5285, 'slope_max_first50k': 0.5285, 'slope_min': 0.5285, 'fd_max_slope_first50k': 0.5285, 'sd_over_max': 1.032, 'scale_over_max': 0.9182}
+
+pool-004 zmax=9.84 worst child 15 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.5942, 'slope_max_first50k': 0.5942, 'slope_min': 0.5942, 'fd_max_slope_first50k': 0.5942, 'sd_over_max': 1.0292, 'scale_over_max': 1.0292}
+
+pool-006 zmax=9.82 worst child 16 {'kind': 'linear', 'noise': 'student_t', 'slope_max': 0.5887, 'slope_max_first50k': 0.5887, 'slope_min': 0.5887, 'fd_max_slope_first50k': 0.5887, 'sd_over_max': 0.953, 'scale_over_max': 0.8325}
+
+pool-007 zmax=11.60 worst child 19 {'kind': 'mlp', 'noise': 'gaussian', 'slope_max': 1.1643, 'slope_max_first50k': 1.1643, 'slope_min': 0.0014, 'fd_max_slope_first50k': 1.1643, 'sd_over_max': 0.4781, 'scale_over_max': 0.4781}
+
+pool-008 zmax=10.90 worst child 16 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.5245, 'slope_max_first50k': 0.5245, 'slope_min': 0.5245, 'fd_max_slope_first50k': 0.5245, 'sd_over_max': 1.121, 'scale_over_max': 1.121}
+
+pool-009 zmax=61.28 worst child 19 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.5663, 'slope_max_first50k': 0.5663, 'slope_min': 0.5663, 'fd_max_slope_first50k': 0.5663, 'sd_over_max': 0.9981, 'scale_over_max': 0.9981}
+
+pool-010 zmax=15.46 worst child 17 {'kind': 'linear', 'noise': 'gaussian', 'slope_max': 0.5543, 'slope_max_first50k': 0.5543, 'slope_min': 0.5543, 'fd_max_slope_first50k': 0.5543, 'sd_over_max': 1.3139, 'scale_over_max': 1.3139}
+
+pool-013 zmax=11.66 worst child 9 {'kind': 'mlp', 'noise': 'student_t', 'slope_max': 0.8577, 'slope_max_first50k': 0.8577, 'slope_min': 0.7279, 'fd_max_slope_first50k': 0.8577, 'sd_over_max': 0.6171, 'scale_over_max': 0.5476}
+
+pool-029 zmax=6.58 worst child 20 {'kind': 'mlp', 'noise': 'gaussian', 'slope_max': 0.5915, 'slope_max_first50k': 0.5915, 'slope_min': 0.1243, 'fd_max_slope_first50k': 0.5915, 'sd_over_max': 0.8904, 'scale_over_max': 0.8904}
+
+pool-035 zmax=10.23 worst child 21 {'kind': 'mlp', 'noise': 'gaussian', 'slope_max': 0.651, 'slope_max_first50k': 0.651, 'slope_min': 0.1533, 'fd_max_slope_first50k': 0.651, 'sd_over_max': 0.7177, 'scale_over_max': 0.7177}
+
+min sd/max: ('pool-007', 19, 0.4781280054749683, 0.4781280054749683)
+
+min scale/max: ('pool-007', 19, 0.4781280054749683, 0.4781280054749683)
+
+children whose max slope on all rows exceeds the first-50k max: [('pool-007', 19, 1.1643359927911379, 1.1643359912140807), ('pool-035', 24, 1.13482961489079, 1.1225198164367858)]
+
+
+real	0m57.557s
+user	0m0.031s
+sys	0m0.030s

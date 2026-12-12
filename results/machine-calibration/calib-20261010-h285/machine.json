@@ -1,0 +1,471 @@
+{
+ "step": "record",
+ "script": "analysis/machine_calibration.py",
+ "recorded_utc": "2026-10-11T06:00:00.150561+00:00",
+ "platform": {
+  "node": "A-Zen",
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "python": {
+  "version": "3.12.15 (main, Oct  9 2026, 15:21:55) [MSC v.1944 64 bit (AMD64)]",
+  "base_prefix": "C:\\Users\\raimo\\.uv-python\\cpython-3.12.15-windows-x86_64-none"
+ },
+ "uv_version": {
+  "cmd": "uv --version",
+  "rc": 0,
+  "out": "uv 0.13.0 (4ecd0eff2 2026-10-09 x86_64-pc-windows-msvc)",
+  "err": ""
+ },
+ "docker": {
+  "NCPU": {
+   "cmd": "docker info --format {{.NCPU}}",
+   "rc": 0,
+   "out": "16",
+   "err": ""
+  },
+  "MemTotal": {
+   "cmd": "docker info --format {{.MemTotal}}",
+   "rc": 0,
+   "out": "20974219264",
+   "err": ""
+  },
+  "DriverStatus": {
+   "cmd": "docker info --format {{json .DriverStatus}}",
+   "rc": 0,
+   "out": "[[\"driver-type\",\"io.containerd.snapshotter.v1\"]]",
+   "err": ""
+  },
+  "ServerVersion": {
+   "cmd": "docker info --format {{.ServerVersion}}",
+   "rc": 0,
+   "out": "29.8.2",
+   "err": ""
+  }
+ },
+ "image": {
+  "name": "bottomless-sandbox:dev",
+  "id": {
+   "cmd": "docker image inspect --format {{.Id}} bottomless-sandbox:dev",
+   "rc": 0,
+   "out": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "err": ""
+  }
+ },
+ "wslconfig": {
+  "path": "~\\.wslconfig",
+  "text": "[wsl2]\nmemory=20GB"
+ },
+ "wsl_version": {
+  "cmd": "wsl --version",
+  "rc": 0,
+  "out": "WSL version: 3.0.1.0\nKernel version: 6.18.40.1-1\nWSLg version: 1.0.79\nMSRDC version: 1.2.7214\nDirect3D version: 1.611.1-81528511\nDXCore version: 10.0.26100.1-240331-1435.ge-release\nWindows version: 10.0.26300.9550",
+  "err": ""
+ },
+ "power_plan": {
+  "cmd": "powercfg /getactivescheme",
+  "rc": 0,
+  "out": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "err": ""
+ },
+ "power_mode": "Best performance",
+ "git": {
+  "clone": {
+   "path": ".",
+   "head": {
+    "cmd": "git rev-parse HEAD",
+    "rc": 0,
+    "out": "6a24cffe141b6023832cabdf44f6770441f54ad2",
+    "err": ""
+   }
+  },
+  "old_checkout": {
+   "path": "~\\bll-recheck-2614af9",
+   "expected": "2614af9",
+   "head": {
+    "cmd": "git rev-parse HEAD",
+    "rc": 0,
+    "out": "2614af9e8a09703821aad2611a909a8880f49998",
+    "err": ""
+   }
+  }
+ },
+ "runs": {
+  "recheck": {
+   "R1": {
+    "run_id": "loops-recheck-r1",
+    "raw_log": "results/raw/runs/loops-recheck-r1/output.log",
+    "exists": true,
+    "relative_to": "the old checkout",
+    "factor": 10.0,
+    "workers": 3,
+    "variants": "v4,v5,v7,v8,v4s,v5s,v7s,v8s",
+    "events": "results/raw/diag/diag-20261007/recheck-10/events.jsonl"
+   },
+   "R2": {
+    "run_id": "loops-recheck-r2",
+    "raw_log": "results/raw/runs/loops-recheck-r2/output.log",
+    "exists": true,
+    "relative_to": "the old checkout",
+    "factor": 9.5,
+    "workers": 1,
+    "variants": "v4,v8,v8s",
+    "events": "results/raw/diag/diag-20261007/recheck-9.5/events.jsonl"
+   },
+   "R3": {
+    "run_id": "loops-recheck-r3",
+    "raw_log": "results/raw/runs/loops-recheck-r3/output.log",
+    "exists": true,
+    "relative_to": "the old checkout",
+    "factor": 9.0,
+    "workers": 3,
+    "variants": "v4,v8,v8s",
+    "events": "results/raw/diag/diag-20261007/recheck-9/events.jsonl"
+   }
+  },
+  "clone": {
+   "loops-redteam": {
+    "run_id": "loops-redteam",
+    "raw_log": "results/raw/runs/loops-redteam/output.log",
+    "exists": true,
+    "relative_to": "the clone"
+   },
+   "loops-slowtest": {
+    "run_id": "loops-slowtest",
+    "raw_log": "results/raw/runs/loops-slowtest/output.log",
+    "exists": true,
+    "relative_to": "the clone"
+   }
+  },
+  "typeperf": {
+   "r1": {
+    "path": "results/raw/typeperf/r1.csv",
+    "exists": true
+   },
+   "r3": {
+    "path": "results/raw/typeperf/r3.csv",
+    "exists": true
+   }
+  },
+  "timing": {
+   "timing-20261010-h285": true,
+   "timing-20261010-h285-sbx1": true,
+   "timing-20261010-h285-sbx3-a": true,
+   "timing-20261010-h285-sbx3-b": true,
+   "timing-20261010-h285-sbx3-c": true,
+   "timing-20261010-h285-sbx8-a": true,
+   "timing-20261010-h285-sbx8-b": true,
+   "timing-20261010-h285-sbx8-c": true,
+   "timing-20261010-h285-sbx8-d": true,
+   "timing-20261010-h285-sbx8-e": true,
+   "timing-20261010-h285-sbx8-f": true,
+   "timing-20261010-h285-sbx8-g": true,
+   "timing-20261010-h285-sbx8-h": true,
+   "timing-20261010-h285-solo": true
+  },
+  "redteam": {
+   "clone": [
+    "redteam-20261010-h285"
+   ],
+   "old_checkout": []
+  }
+ },
+ "cpu_sets": [
+  {
+   "id": 256,
+   "group": 0,
+   "logical_processor_index": 0,
+   "core_index": 0,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 257,
+   "group": 0,
+   "logical_processor_index": 1,
+   "core_index": 1,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 258,
+   "group": 0,
+   "logical_processor_index": 2,
+   "core_index": 2,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 259,
+   "group": 0,
+   "logical_processor_index": 3,
+   "core_index": 3,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 260,
+   "group": 0,
+   "logical_processor_index": 4,
+   "core_index": 4,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 261,
+   "group": 0,
+   "logical_processor_index": 5,
+   "core_index": 5,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 262,
+   "group": 0,
+   "logical_processor_index": 6,
+   "core_index": 6,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 263,
+   "group": 0,
+   "logical_processor_index": 7,
+   "core_index": 7,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 264,
+   "group": 0,
+   "logical_processor_index": 8,
+   "core_index": 8,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 265,
+   "group": 0,
+   "logical_processor_index": 9,
+   "core_index": 9,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 1
+  },
+  {
+   "id": 266,
+   "group": 0,
+   "logical_processor_index": 10,
+   "core_index": 10,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 267,
+   "group": 0,
+   "logical_processor_index": 11,
+   "core_index": 11,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 268,
+   "group": 0,
+   "logical_processor_index": 12,
+   "core_index": 12,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 269,
+   "group": 0,
+   "logical_processor_index": 13,
+   "core_index": 13,
+   "last_level_cache_index": 0,
+   "numa_node_index": 0,
+   "efficiency_class": 1,
+   "flags": 0,
+   "parked": false,
+   "scheduling_class": 2
+  },
+  {
+   "id": 270,
+   "group": 0,
+   "logical_processor_index": 14,
+   "core_index": 14,
+   "last_level_cache_index": 14,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 0
+  },
+  {
+   "id": 271,
+   "group": 0,
+   "logical_processor_index": 15,
+   "core_index": 15,
+   "last_level_cache_index": 14,
+   "numa_node_index": 0,
+   "efficiency_class": 0,
+   "flags": 1,
+   "parked": true,
+   "scheduling_class": 0
+  }
+ ],
+ "cpu_sets_error": null,
+ "notes": {
+  "python": "uv-managed CPython 3.12.15 installed in C:\\Users\\raimo\\.uv-python (--no-bin --no-registry), both venvs built on it with copied packages: the researcher's decision of 2026-10-10, because the Claude desktop app redirects this session's APPDATA and LOCALAPPDATA writes into its private store, which detached (WMI) jobs cannot see",
+  "docker_desktop": "start at sign-in on; Resource Saver off; containerd image store on (as the researcher reports)",
+  "conditions": "plugged in; sleep and hibernate off; Windows Update paused; machine otherwise idle during the runs (as the researcher reports)",
+  "power_overlay_ac": "ded574b5-45a0-4f42-8737-46345c09c238 (ActiveOverlayAcPowerScheme; powercfg plan Balanced 381b4222-f694-41f0-9685-ff5bb260df2e); Win32_Battery BatteryStatus 2 at 100 percent",
+  "old_checkout_redteam_gate": "redteam-20261006b-loops (the N100's record; decision 2)",
+  "tests_3_6": "1079 of 1081 non-slow tests passed; 2 intermittent PermissionError WinError 5 at the CV work-folder rename in tests/test_loop_redteam.py, in and outside the app; recorded as a finding at the researcher's decision",
+  "typeperf": "r1 and r3 sampled every 10 s from the clone (loops-typeperf-r1, loops-typeperf-r3); r2 not sampled (decision 5 covers R1 and R3)"
+ },
+ "files": [
+  {
+   "name": "recheck-10.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-10.jsonl",
+   "result": "copied",
+   "sha256": "c35e95c69b69d95d882a2ade4455fc64a18b9239d53d6a6b4e028b42db476555",
+   "bytes": 109923
+  },
+  {
+   "name": "recheck-10-meta.json",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-10-meta.json",
+   "result": "copied",
+   "sha256": "cbc38e6ab2dc85e85033eb9fdbd8752875e4f4389a6ccfbb6de9cf5573892381",
+   "bytes": 3249
+  },
+  {
+   "name": "recheck-9.5.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-9.5.jsonl",
+   "result": "copied",
+   "sha256": "968e00f55e70a6e502fd5aaf0b2b6fc099c36f2ea192ff2115d1c1941109c427",
+   "bytes": 33048
+  },
+  {
+   "name": "recheck-9.5-meta.json",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-9.5-meta.json",
+   "result": "copied",
+   "sha256": "dcdf1afd1271389a447385fc32f1bc03ed3d3f69cc09d8fd0e4fa1da0308e758",
+   "bytes": 3154
+  },
+  {
+   "name": "recheck-9.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-9.jsonl",
+   "result": "copied",
+   "sha256": "46f7cd4be59f5c0a43a94da6001d4b7a0d43d715c1083273556e7eec4229f03c",
+   "bytes": 32986
+  },
+  {
+   "name": "recheck-9-meta.json",
+   "source": "~\\bll-recheck-2614af9\\results\\diag\\diag-20261007\\recheck-9-meta.json",
+   "result": "copied",
+   "sha256": "78c03e5b48c36421fae5b16ae275b58288ed50790a53c29c265dbff7593b0fd9",
+   "bytes": 3150
+  },
+  {
+   "name": "redteam-20261010-h285/meta.json",
+   "source": "results/redteam/redteam-20261010-h285/meta.json",
+   "result": "copied",
+   "sha256": "01181f4590f9ebb6aedd29c723324786e83ba46151b2b338d6fd8c6c15edf597",
+   "bytes": 2750
+  },
+  {
+   "name": "redteam-20261010-h285/report.json",
+   "source": "results/redteam/redteam-20261010-h285/report.json",
+   "result": "copied",
+   "sha256": "100a0a6c8edf2c887e380a3189c60d673261d0da9085fddfb867a2341f804434",
+   "bytes": 12337
+  },
+  {
+   "name": "events-10.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\raw\\diag\\diag-20261007\\recheck-10\\events.jsonl",
+   "source_sha256": "f309f7a0edd6222e2f715137f1591c1eefba1ca55e4f7f0ec07c6e470285658a",
+   "result": "extracted 5 events"
+  },
+  {
+   "name": "events-9.5.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\raw\\diag\\diag-20261007\\recheck-9.5\\events.jsonl",
+   "source_sha256": "f9eaad727705a631fd7d29b0c004d0de8f60e68a678d2b7e405dcea6169c3da4",
+   "result": "extracted 5 events"
+  },
+  {
+   "name": "events-9.jsonl",
+   "source": "~\\bll-recheck-2614af9\\results\\raw\\diag\\diag-20261007\\recheck-9\\events.jsonl",
+   "source_sha256": "be52757dae17fdbaee9adca8789c59151a30b5e8c7ad908beb0044484add5906",
+   "result": "extracted 5 events"
+  },
+  {
+   "name": "events-n100-2.jsonl",
+   "source": "~\\bll-transfer\\n100-recheck-2-events.jsonl",
+   "source_sha256": "6447392776e01881de23c086b43ccda4720b9b1644fca23a55a13c8d91170acc",
+   "result": "extracted 11 events"
+  },
+  {
+   "name": "typeperf-r1.json",
+   "source": "results/raw/typeperf/r1.csv",
+   "source_sha256": "4fa0a13a41e17b4be7565fe38364f23a55cc11577ce98f38f271e6241d5b5602",
+   "result": "summarised 301 samples of 16 processors"
+  },
+  {
+   "name": "typeperf-r3.json",
+   "source": "results/raw/typeperf/r3.csv",
+   "source_sha256": "f110c433ec264926939e1050c3703082a36eab0e00670fd7fb1ce2dc7c1829c6",
+   "result": "summarised 90 samples of 16 processors"
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "args": {
+  "source_run": "pilot-f1-20261006",
+  "per_loop": 1,
+  "variants": [
+   "v4s",
+   "v5s",
+   "v7s",
+   "v8s"
+  ],
+  "frontier_prompts": 20
+ },
+ "prompts": [
+  {
+   "id": "pilot-pool-000-d0-n200-F1-D1-K100-ds/a0058",
+   "loop_id": "pilot-pool-000-d0-n200-F1-D1-K100-ds",
+   "a": 58,
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 16,
+   "prompt_sha256": "3258e41f4dc0753ff87db8407f937843550ae6d911fe4e4f90becd4ce4629612",
+   "prompt_bytes": 13430,
+   "fit_seed": 1512761278,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 20,
+    "V_ll": 0.25488346910337895,
+    "T_ll": 0.32570143196968887,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.268072372154612,
+    "T_ll": 0.3282304317122523,
+    "accepted": false
+   },
+   "b_refused": null,
+   "s_refused": null,
+   "rank": 0
+  },
+  {
+   "id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds/a0070",
+   "loop_id": "pilot-pool-003-d0-n2000-F1-D1-K100-ds",
+   "a": 70,
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "t_next": 21,
+   "prompt_sha256": "66a09da2db3ad56cc45fa640c922903916357366dcf2ce5fd387b164555fcab0",
+   "prompt_bytes": 13175,
+   "fit_seed": 1621113204,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 14,
+    "V_ll": 0.29395750358980594,
+    "T_ll": 0.3033684960744984,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "valid",
+    "failure_stage": null,
+    "failure_kind": null,
+    "cause": null,
+    "lib_error": false,
+    "V_ll": 0.2950064253446142,
+    "T_ll": 0.303848220781598,
+    "accepted": false
+   },
+   "b_refused": null,
+   "s_refused": null,
+   "rank": 1
+  },
+  {
+   "id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds/a0065",
+   "loop_id": "pilot-pool-007-d0-n20000-F1-D1-K100-ds",
+   "a": 65,
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "t_next": 29,
+   "prompt_sha256": "8d82f396e730bf8501eacdeb9bb71783236ae5c575076909e088118caa65981c",
+   "prompt_bytes": 13137,
+   "fit_seed": 570731217,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 35,
+    "V_ll": 0.2190211232128565,
+    "T_ll": 0.21624076370806172,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "reply",
+    "failure_kind": "no_code",
+    "cause": "reply",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "s_refused": null,
+   "rank": 2
+  },
+  {
+   "id": "pilot-pool-029-d0-n200-F1-D1-K100-ds/a0063",
+   "loop_id": "pilot-pool-029-d0-n200-F1-D1-K100-ds",
+   "a": 63,
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "t_next": 15,
+   "prompt_sha256": "ecb52eaad6c27d42a87f75bdf2dcf5f90f4a7264a3f6f679e51591c164d23056",
+   "prompt_bytes": 19669,
+   "fit_seed": 1752028953,
+   "params": {
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "tier": "default",
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "temperature": null
+   },
+   "parent": {
+    "a": 60,
+    "V_ll": 0.3352211556927353,
+    "T_ll": 0.36615436561538334,
+    "cv_ll": null
+   },
+   "orig": {
+    "status": "failed",
+    "failure_stage": "predict",
+    "failure_kind": "predict_timeout",
+    "cause": "predict_timeout",
+    "lib_error": false,
+    "V_ll": null,
+    "T_ll": null,
+    "accepted": false
+   },
+   "b_refused": null,
+   "s_refused": null,
+   "rank": 3
+  }
+ ],
+ "specs": {
+  "pilot-pool-000-d0-n200-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-000",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "46cf0c0a7d4ca8719b59a5f8766e5949c4aee1bd6e9b48c02e33af200278cc65",
+   "delta_headroom": 0.00156053,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-003-d0-n2000-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-003",
+   "draw": 0,
+   "n_val": 2000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "8f2438ce8197bca93a18e2b6522531e22698cae02d9dbdbf3243d3e21f8cbf39",
+   "delta_headroom": 0.00105678,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-007-d0-n20000-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-007",
+   "draw": 0,
+   "n_val": 20000,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "6afea074b32c37e78b71dffb109e1ad6dc2cfd6bd0ac8921e32415ee6219556a",
+   "delta_headroom": 0.00043164,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  },
+  "pilot-pool-029-d0-n200-F1-D1-K100-ds": {
+   "experiment": "m1-pilot",
+   "namespace": "pilot",
+   "instance_id": "pool-029",
+   "draw": 0,
+   "n_val": 200,
+   "arm": "F1",
+   "disclosure": "D1",
+   "K": 100,
+   "proposer": {
+    "label": "ds",
+    "kind": "llm",
+    "eval_mode": "sandbox",
+    "provider": "deepinfra",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "expected_returned_model": [
+     "deepseek-ai/DeepSeek-V4-Flash-0731"
+    ],
+    "reasoning_effort": "medium",
+    "max_tokens": 16000,
+    "tier": "default",
+    "temperature": null,
+    "params": {}
+   },
+   "failures_count_toward_K": false,
+   "max_attempts": 150,
+   "truncated_K_rule": "carry_forward",
+   "timeout_policy": "fail",
+   "predict_time": {
+    "overhead_s": 30.0,
+    "per_million_rows_s": 270.0,
+    "floor_s": 60.0
+   },
+   "f3_eta_mult": 1.0,
+   "cv_seconds": 1500.0,
+   "prefix_rows": 200000,
+   "shadow_R": 30,
+   "full_scoring": "all",
+   "purity": {
+    "accepted": true,
+    "sample_rate": 0.1,
+    "rows": 500,
+    "tol": 1e-05,
+    "chunk_rows": 137,
+    "on_fail": "fail"
+   },
+   "history_window": {
+    "valid": 10,
+    "failed_lines_max": 10,
+    "failure_details_max": 5
+   },
+   "feedback_digits": 4,
+   "code_max_bytes": 50000,
+   "code_size_policy": "fail",
+   "cv_layout": "one_container",
+   "truncated_reply_valid": true,
+   "accept_precision": "full",
+   "fit_seed_policy": "per_draw",
+   "epilogue": true,
+   "failure_display": "lines_and_details",
+   "store_predictions": "llm",
+   "card_hash": "0da7ad14a32ba44e652f72fe6c1f08f8e29afdeac51dd7191d05f8e1e4d47135",
+   "delta_headroom": 0.0006366900000000001,
+   "key_fingerprint": "840f0ad0f94bf49f",
+   "image_id": "sha256:e18dbe7d7c6501be4ee2631862084c66ab950fe788ed0351f2a53c0f9e961478",
+   "limits": {
+    "cpus": 1.0,
+    "memory": "3g",
+    "pids": 128,
+    "train_seconds": 300.0,
+    "predict_seconds": 300.0,
+    "tmpfs": "512m"
+   },
+   "template_version": "366712b4d20f376c7d4b36836a3940e4ed8777d8177e4e6b39f1095d4dc736b0",
+   "science_hash": "461463bfd9f355cae6cde6df8f681094679709f1f457704ef36b91738d3f1110",
+   "host_packages": {
+    "python": "3.12.15",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "optuna": "5.0.0",
+    "pandas": null
+   },
+   "prereg_version": null
+  }
+ },
+ "source_root": "results/raw/loops"
+}

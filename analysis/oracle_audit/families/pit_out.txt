@@ -1,0 +1,14 @@
+# Recovered from the audit:families session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/families/pit.py 40000  (PIT section; noise section disabled)
+pool-000 skew_interact KS D 0.00272 p 0.928 | mean u 0.4999 (z -0.07) | P(u<0.01) 0.0096 P(u>0.99) 0.0102 | err max 5.6e-16
+pool-002 warp_interact KS D 0.00544 p 0.187 | mean u 0.4973 (z -1.90) | P(u<0.01) 0.0099 P(u>0.99) 0.0097 | err max 5.6e-16
+pool-003 interactions  KS D 0.00460 p 0.365 | mean u 0.5010 (z 0.70) | P(u<0.01) 0.0098 P(u>0.99) 0.0104 | err max 6.7e-16
+pool-004 skew_interact KS D 0.00248 p 0.966 | mean u 0.5004 (z 0.25) | P(u<0.01) 0.0096 P(u>0.99) 0.0103 | err max 4.4e-16
+pool-006 warp_interact KS D 0.00359 p 0.679 | mean u 0.4998 (z -0.16) | P(u<0.01) 0.0095 P(u>0.99) 0.0092 | err max 5.6e-16
+pool-007 additive      KS D 0.00381 p 0.605 | mean u 0.5010 (z 0.69) | P(u<0.01) 0.0101 P(u>0.99) 0.0097 | err max 5.6e-16
+pool-008 skew_interact KS D 0.00426 p 0.461 | mean u 0.5006 (z 0.43) | P(u<0.01) 0.0104 P(u>0.99) 0.0101 | err max 4.4e-16
+pool-009 interactions  KS D 0.00337 p 0.753 | mean u 0.4997 (z -0.20) | P(u<0.01) 0.0100 P(u>0.99) 0.0107 | err max 1.1e-15
+pool-010 warp_interact KS D 0.00310 p 0.835 | mean u 0.5005 (z 0.35) | P(u<0.01) 0.0097 P(u>0.99) 0.0089 | err max 5.6e-16
+pool-013 additive      KS D 0.00588 p 0.126 | mean u 0.4984 (z -1.13) | P(u<0.01) 0.0106 P(u>0.99) 0.0106 | err max 5.6e-16
+pool-029 regime        KS D 0.00472 p 0.335 | mean u 0.4981 (z -1.33) | P(u<0.01) 0.0103 P(u>0.99) 0.0095 | err max 4.4e-16
+pool-035 regime        KS D 0.00547 p 0.181 | mean u 0.5015 (z 1.01) | P(u<0.01) 0.0098 P(u>0.99) 0.0097 | err max 4.4e-16

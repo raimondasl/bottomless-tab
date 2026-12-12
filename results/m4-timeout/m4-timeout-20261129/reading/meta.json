@@ -1,0 +1,101 @@
+{
+ "experiment": "timeout-sensitivity",
+ "reading": "TIMEOUT",
+ "run_id": "m4-timeout-20261129",
+ "script": "analysis/m4_filtered.py",
+ "command": "uv run python -m analysis.m4_filtered read --kind timeout --run-id m4-timeout-20261129 --all m4-eval-scm-all-20261129 --without m4-eval-scm-notimeout-20261129 --without-json results/raw/m4/m4-timeout-20261129/without.json --out results/m4-timeout/m4-timeout-20261129/reading",
+ "git_commit": "f739afeab0c7dff39b1d334fdd66f1e187217567",
+ "git_dirty_tracked": false,
+ "git_untracked_code": false,
+ "prereg_sha256": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "inputs": [
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/meta.json",
+   "sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  },
+  {
+   "path": "results/gates/m4-eval-scm-all-20261129/summary.json",
+   "sha256": "868bd1461676f612cb66ea386bc6c4eb2d8a4cba0136aad6921a05b19403ee7b"
+  },
+  {
+   "path": "results/raw/gates-eval/m4-eval-scm-all-20261129/replicates.json",
+   "sha256": "79a6472165996dd49a85a894e9657e4175f387436d85a760acedac64e7a3b84c"
+  },
+  {
+   "path": "results/raw/gates-eval/m4-eval-scm-all-20261129/replicates.npz",
+   "sha256": "b2afd69562e05420f416add442bfdfea3fed8f65a1273bf29ca8d0dc02d4afa9"
+  },
+  {
+   "path": "results/gates/m4-eval-scm-notimeout-20261129/meta.json",
+   "sha256": "28bc86403106666a936c9cc1d18e420b535d019567c62944bc6315953f07a383"
+  },
+  {
+   "path": "results/gates/m4-eval-scm-notimeout-20261129/summary.json",
+   "sha256": "d95bf7ecf99af7f9669c78f66ee831001cad7d8193414f6fc12aa4be734ccfc0"
+  },
+  {
+   "path": "results/raw/gates-eval/m4-eval-scm-notimeout-20261129/replicates.json",
+   "sha256": "697da93ff57deb46a8a398279fdd73b652c971ce77ee09f4c9ae8dce779c4673"
+  },
+  {
+   "path": "results/raw/gates-eval/m4-eval-scm-notimeout-20261129/replicates.npz",
+   "sha256": "d4a2ad7d6d9dfdff4eb83872ee26363c76520a8a720a85bb134ae4c0b5df9e8f"
+  },
+  {
+   "path": "results/raw/m4/m4-timeout-20261129/without.json",
+   "sha256": "10658a276b2244a2b5a70f1b85dc532ee261d153841875e8a5b2292e99120090"
+  }
+ ],
+ "scripts_sha256": {
+  "analysis/m4_filtered.py": "edf2dea6c7495f8ee8ddd8cf1baf28a71228d7b3f8b764b6bcdcb1b04031d9ff",
+  "analysis/post_freeze.py": "6586f9226d9d304a57bf7d6431f26f97b591a5958fbdceff465384b377094835",
+  "analysis/timeout_sensitivity.py": "6554a853baabf126a83c9fbb6dad3b69ed6fc3accce93eff9d7b10523992e544",
+  "analysis/b1_check.py": "59a65c0d1655bdb622c6a44161b5234f3488f349e9bbeefb94678cfea1e172fc",
+  "gates/common.py": "92e70320a337b9eee37d98c6f826b4883ca8cfa27f416e80a3a36aa2a20c8feb",
+  "gates/evaluate.py": "a29db78f7cb861cb93f86e3df9e348b951e9ffba7001081c59c6035ddd609e46"
+ },
+ "packages": {
+  "python": "3.12.15",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "uv_lock_sha256": "4da9caef42eb07ca359ad4fa0ed6324116ce68669f85aa061a5148e9570e3378"
+ },
+ "kind": "timeout",
+ "exploratory": true,
+ "evaluator_runs": {
+  "all": {
+   "run_id": "m4-eval-scm-all-20261129",
+   "meta_sha256": "a4574d67b49e1c81d11afec022e3e8c7947affcf1945ae4059fef5470c465c58"
+  },
+  "without": {
+   "run_id": "m4-eval-scm-notimeout-20261129",
+   "meta_sha256": "28bc86403106666a936c9cc1d18e420b535d019567c62944bc6315953f07a383"
+  }
+ },
+ "prereg_sha256_runs": "e15508966955fb8ef08b2086d384ef60479112be2425d2e75ba047da5d30b99c",
+ "input_runs": [
+  "m2-f1-grid"
+ ],
+ "raw_logs": [
+  "results/gates/m4-eval-scm-all-20261129/meta.json",
+  "results/gates/m4-eval-scm-all-20261129/summary.json",
+  "results/raw/gates-eval/m4-eval-scm-all-20261129/replicates.json",
+  "results/raw/gates-eval/m4-eval-scm-all-20261129/replicates.npz",
+  "results/gates/m4-eval-scm-notimeout-20261129/meta.json",
+  "results/gates/m4-eval-scm-notimeout-20261129/summary.json",
+  "results/raw/gates-eval/m4-eval-scm-notimeout-20261129/replicates.json",
+  "results/raw/gates-eval/m4-eval-scm-notimeout-20261129/replicates.npz"
+ ],
+ "started_utc": "2026-11-29T15:55:24.002996+00:00",
+ "finished_utc": "2026-11-29T15:55:24.477210+00:00",
+ "exit_reason": "done",
+ "cpu_seconds": 0.297,
+ "paid_calls": 0,
+ "tokens": 0,
+ "cost_usd": 0.0,
+ "containers": 0,
+ "outputs_sha256": {
+  "summary.json": "23f33ed52d5da06c03f204fe0a432854c024c65eebd410b0897427616f6fa920",
+  "summary.md": "3b5d4270a5e8e33e558839f485bccdd8d9df657f77c4daec160d6880e7c1f3da"
+ }
+}

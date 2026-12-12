@@ -1,0 +1,14 @@
+# Recovered from the audit:families session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/families/warps.py 1000000 analysis/oracle_audit/families/warps.json
+pool-000 skew_interact max|z| 7.90 max |a z| exp/sinh 7.16 max x 1.29e+03 min |x| exp 0.00141 max inversion err 8.88e-16
+pool-002 warp_interact max|z| 10.89 max |a z| exp/sinh 17.31 max x 3.28e+07 min |x| exp 9.12e-06 max inversion err 8.88e-16
+pool-003 interactions max|z| 10.68 max |a z| exp/sinh 11.9 max x 5.28e+04 min |x| exp 0.00627 max inversion err 1.78e-15
+pool-004 skew_interact max|z| 5.98 max |a z| exp/sinh 7.04 max x 1.14e+03 min |x| exp 0.00145 max inversion err 6.66e-16
+pool-006 warp_interact max|z| 12.29 max |a z| exp/sinh 17.41 max x 3.64e+07 min |x| exp 2.35e-05 max inversion err 1.78e-15
+pool-007 additive max|z| 19.59 max |a z| exp/sinh 2.87 max x 24.8 min |x| exp 0.0621 max inversion err 8.88e-16
+pool-008 skew_interact max|z| 6.34 max |a z| exp/sinh 7.11 max x 491 min |x| exp 0.000818 max inversion err 8.88e-16
+pool-009 interactions max|z| 48.07 max |a z| exp/sinh 24.25 max x 3.38e+10 min |x| exp 0.168 max inversion err 1.78e-15
+pool-010 warp_interact max|z| 11.68 max |a z| exp/sinh 16.3 max x 1.2e+07 min |x| exp 3.67e-05 max inversion err 1.78e-15
+pool-013 additive max|z| 18.05 max |a z| exp/sinh 5.34 max x 114 min |x| exp None max inversion err 8.88e-16
+pool-029 regime max|z| 5.51 max |a z| exp/sinh None max x 15.4 min |x| exp None max inversion err 8.88e-16
+pool-035 regime max|z| 10.46 max |a z| exp/sinh 8.59 max x 3.05e+03 min |x| exp None max inversion err 1.78e-15

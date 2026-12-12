@@ -1,0 +1,85 @@
+{
+ "comment": "The 285H's load trial (issue #67; docs/h285-support-design.md section 11): the researcher's decision of 2026-10-16, \"option (a) for the factor\", relayed on issue #67 at 04:49 UTC. The 12-loop luna trial's factor rule fired below (results/h285-trials/h285-factor-rule-20261015) while it kept only about 4.2 of the 6 slots busy, and a post hoc what-if projected the other direction at 6 (h285-factor-whatif-20261015). So this trial runs the same pilot settings at the grid's load: 24 gpt-6-luna loops, all in flight at once, on the pilot cells with N100 quiet counterparts (pool-000, pool-003, pool-007 and pool-029, each at n = 200, 2,000 and 20,000, draws 0 and 1; results/contention/contention-20261014/attempts.csv). The 12-loop trial's 4.2 busy slots were held by the OpenAI provider's limit of 4 requests at once, not by its loops in flight, so that limit (providers.OPENAI.max_concurrency) goes to 24 with config.MAX_LOOPS_IN_FLIGHT; about 12 loops keep 6 slots busy once that limit is lifted (compute_g1), and 24 give about 2x margin (the researcher approved the limit with #89 on 2026-10-16, permanently). Its rule (analysis/h285_load_trial.py) is committed and approved before it runs (#89), and is read once after every loop has ended, by 2026-10-18 12:00 UTC, with at most one resume of all loops together; it runs alone on the 285H, before GLM-5.3's remaining loops (issue #67) and before sol's second loop (the researcher in the 285H session, 2026-10-16: sol's second loop before any GLM-5.3 loop, and this order). machine h285 (factor 0.303, 6 slots, decided at G1). accept_predict_headroom 0.8 (the researcher's decision of 2026-10-09). max_usd 48.698: the recorded spend `uv run python -m harness.runner budget --config <this file>` printed on the 285H on 2026-10-16 after sol's first trial loop ($23.818), plus this config's planning reservation as its allowance ($24.88; decisions 2026-10-14 (late night), item 7: each max_usd is its planning reservation; issue #67). max_usd caps total recorded spend, not a run's own (docs/m2-arms-proposal.md section 6.4), and M1's own $50 cap (harness/budget.py) still binds: its room then was $26.19, so the trial fits with $1.31 to spare and runs before any other paid loop. After it (about $3 actual), sol's second loop ($20.73 reserved) fits, and then about one GLM-5.3 loop ($15.98 reserved); when the cap refuses a loop, the 285H stops and asks. The milestone label stays the source config's. The pilot's settings (m1-pilot-luna-h80.json) are unchanged.",
+ "milestone": "M1",
+ "loops_in_flight": 24,
+ "max_usd": 48.698,
+ "namespace": "pilot",
+ "arms": [
+  "F1"
+ ],
+ "disclosure": "D1",
+ "K": 100,
+ "failures_count_toward_K": false,
+ "truncated_K_rule": "carry_forward",
+ "timeout_policy": "fail",
+ "predict_time": {
+  "overhead_s": 30,
+  "per_million_rows_s": 270,
+  "floor_s": 60
+ },
+ "f3_eta_mult": 1.0,
+ "cv_seconds": 1500,
+ "prefix_rows": 200000,
+ "shadow_R": 30,
+ "full_scoring": {
+  "F1": "all",
+  "controls": "near_delta",
+  "default": "near_delta"
+ },
+ "purity": {
+  "accepted": true,
+  "sample_rate": 0.1,
+  "rows": 500,
+  "tol": 1e-05,
+  "chunk_rows": 137,
+  "on_fail": "fail"
+ },
+ "history_window": {
+  "valid": 10,
+  "failed_lines_max": 10,
+  "failure_details_max": 5
+ },
+ "feedback_digits": 4,
+ "code_max_bytes": 50000,
+ "code_size_policy": "fail",
+ "cv_layout": "one_container",
+ "truncated_reply_valid": true,
+ "accept_precision": "full",
+ "fit_seed_policy": "per_draw",
+ "epilogue": true,
+ "failure_display": "lines_and_details",
+ "store_predictions": "llm",
+ "accept_predict_headroom": 0.8,
+ "max_attempts": 150,
+ "proposer": {
+  "label": "luna-flex",
+  "kind": "llm",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "max_tokens": 16000,
+  "tier": "flex",
+  "temperature": null
+ },
+ "groups": [
+  {
+   "experiment": "h285-trial-luna-load",
+   "instances": [
+    "pool-000",
+    "pool-003",
+    "pool-007",
+    "pool-029"
+   ],
+   "n_val": [
+    200,
+    2000,
+    20000
+   ],
+   "draws": [
+    0,
+    1
+   ]
+  }
+ ],
+ "machine": "h285"
+}

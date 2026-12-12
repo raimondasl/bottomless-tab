@@ -1,0 +1,5 @@
+delta=1e-03 (root gap 2e-03, kink-grid cell 1.0e+00): rows=40, roots missed=40, max true err (missed)=3.33e-16, max est (missed)=1.4e-15, true>est & >1e-12: 0, true>1e-10 & est<=1e-10: 0; rows with roots found: max true err 0.0e+00; warnings=0
+delta=2e-03 (root gap 4e-03, kink-grid cell 1.0e+00): rows=40, roots missed=40, max true err (missed)=3.33e-16, max est (missed)=1.3e-15, true>est & >1e-12: 0, true>1e-10 & est<=1e-10: 0; rows with roots found: max true err 0.0e+00; warnings=0
+delta=3e-03 (root gap 6e-03, kink-grid cell 1.0e+00): rows=40, roots missed=40, max true err (missed)=4.44e-16, max est (missed)=1.4e-15, true>est & >1e-12: 0, true>1e-10 & est<=1e-10: 0; rows with roots found: max true err 0.0e+00; warnings=0
+delta=4e-03 (root gap 8e-03, kink-grid cell 1.0e+00): rows=40, roots missed=40, max true err (missed)=4.44e-16, max est (missed)=1.3e-15, true>est & >1e-12: 0, true>1e-10 & est<=1e-10: 0; rows with roots found: max true err 0.0e+00; warnings=0
+EXIT 0 after 9 s

@@ -1,0 +1,3 @@
+round-1, pool-035 col 6 = 1.7e+308: returned; bad row P=[1. 0.] err=9.5e-32; normal rows max err 2.2e-16
+round-1, pool-035 col 6 = -1.7e+308: returned; bad row P=[1. 0.] err=9.5e-32; normal rows max err 2.2e-16
+round-1, pool-035 col 6 = 1e+308: returned; bad row P=[1. 0.] err=9.5e-32; normal rows max err 2.2e-16

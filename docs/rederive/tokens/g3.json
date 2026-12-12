@@ -1,0 +1,4717 @@
+[
+ {
+  "id": "C13.e1_4dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C13 E1 at n = 200, 4 dp (G .point; D:10169)"
+ },
+ {
+  "id": "C13.e1_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C13 E1 95% interval, upper (G .ci95; D:10169)"
+ },
+ {
+  "id": "C13.e1_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C13 E1 95% interval, lower (G .ci95; D:10169)"
+ },
+ {
+  "id": "C14.e1_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "2000",
+    "point"
+   ]
+  },
+  "note": "C14 E1 at n = 2000 (G descriptive.e1.arms[F1/D1/K100/luna-flex][2000].point; D:10169)"
+ },
+ {
+  "id": "C14.e1_n20000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "20000",
+    "point"
+   ]
+  },
+  "note": "C14 E1 at n = 20000 (G descriptive.e1.arms[F1/D1/K100/luna-flex][20000].point; D:10169)"
+ },
+ {
+  "id": "C14.e1_n20000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "20000",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C14 E1 at n = 20000, 95% interval, upper (G .ci95)"
+ },
+ {
+  "id": "C14.e1_n20000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "20000",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C14 E1 at n = 20000, 95% interval, lower (G .ci95)"
+ },
+ {
+  "id": "C14.e1_n2000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "2000",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C14 E1 at n = 2000, 95% interval, upper (G .ci95)"
+ },
+ {
+  "id": "C14.e1_n2000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "2000",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C14 E1 at n = 2000, 95% interval, lower (G .ci95)"
+ },
+ {
+  "id": "C15.e1_nats_n20000_6dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "extra",
+    "bootstrap",
+    "per_n",
+    {
+     "where": {
+      "n_val": 20000
+     }
+    },
+    "mean_O"
+   ]
+  },
+  "note": "C15 E1 in nats at n = 20000, 6 dp (same field as C15.e1_nats_n20000); draft 06a-results.md:27"
+ },
+ {
+  "id": "C15.e1_nats_n2000_6dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "extra",
+    "bootstrap",
+    "per_n",
+    {
+     "where": {
+      "n_val": 2000
+     }
+    },
+    "mean_O"
+   ]
+  },
+  "note": "C15 E1 in nats at n = 2000, 6 dp (same field as C15.e1_nats_n2000); draft 06a-results.md:26"
+ },
+ {
+  "id": "C15.e1_nats_n200_6dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:6",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "extra",
+    "bootstrap",
+    "per_n",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "mean_O"
+   ]
+  },
+  "note": "C15 E1 in nats at n = 200, 6 dp (same field as C15.e1_nats_n200); draft 06a-results.md:25"
+ },
+ {
+  "id": "C18.boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C18 h2_share (SU), bootstrap point (G .bootstrap.point)"
+ },
+ {
+  "id": "C18.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C18 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C18.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C18 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C18.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C18 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C18.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C18 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C18.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C18 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C18.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C18 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C18.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C18 role 'Holm rank 7', bootstrap (G .bootstrap.rank)"
+ },
+ {
+  "id": "C18.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h2_share"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C18 role 'Holm rank 7', mixed (G .mixed.rank)"
+ },
+ {
+  "id": "C19.band_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "claim",
+    "hi"
+   ]
+  },
+  "note": "C19 draft sentence 'H1's 1-4 SU', upper end (G .claim.hi)"
+ },
+ {
+  "id": "C19.band_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "claim",
+    "lo"
+   ]
+  },
+  "note": "C19 draft sentence 'H1's 1-4 SU', lower end (G .claim.lo)"
+ },
+ {
+  "id": "C19.m01",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C19 m01 (SU), pooled over n (G .evidence.point)"
+ },
+ {
+  "id": "C19.m01_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C19 m01 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C19.m01_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C19 m01 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C19.p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m01"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C19 m01 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C20.boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C20 h1_slope bootstrap point (G .bootstrap.point)"
+ },
+ {
+  "id": "C20.mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "mixed",
+    "point"
+   ]
+  },
+  "note": "C20 h1_slope mixed-model point (G .mixed.point)"
+ },
+ {
+  "id": "C20.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C20 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C20.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C20 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C20.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C20 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C20.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C20 role 'bootstrap rank 6' (G .bootstrap.rank)"
+ },
+ {
+  "id": "C20.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C20 role 'mixed rank 4' (G .mixed.rank)"
+ },
+ {
+  "id": "C20.undef_share",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "raw",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "extra",
+    "bootstrap",
+    "undefined_share"
+   ]
+  },
+  "note": "C20 bootstrap undefined share (G .extra.bootstrap.undefined_share)"
+ },
+ {
+  "id": "C21.loops_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h1_slope"
+     }
+    },
+    "extra",
+    "bootstrap",
+    "per_n",
+    {
+     "where": {
+      "n_val": 200
+     }
+    },
+    "loops"
+   ]
+  },
+  "note": "C21 '<value> loops each', n = 200 (G h1_slope .extra.bootstrap.per_n[].loops)"
+ },
+ {
+  "id": "C23.instances",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "extra",
+    "instances"
+   ]
+  },
+  "note": "C23 'on 4 instances': m02's own instance count (G primary.members[name=m02].extra.instances); OPS holds no instance count"
+ },
+ {
+  "id": "C23.m02",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C23 m02 (G .evidence.point)"
+ },
+ {
+  "id": "C23.m02_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C23 m02 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C23.m02_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C23 m02 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C23.p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C23 m02 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C24.k10",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "10",
+    "point"
+   ]
+  },
+  "note": "C24 pooled optimism at K = 10 (G descriptive.per_n.h1_logk_per_k.pooled[10].point; D:10188)"
+ },
+ {
+  "id": "C24.k100",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "100",
+    "point"
+   ]
+  },
+  "note": "C24 pooled optimism at K = 100 (G descriptive.per_n.h1_logk_per_k.pooled[100].point; D:10188)"
+ },
+ {
+  "id": "C24.k100_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "100",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C24 K = 100, 95% interval, upper (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k100_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "100",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C24 K = 100, 95% interval, lower (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k10_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "10",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C24 K = 10, 95% interval, upper (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k10_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "10",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C24 K = 10, 95% interval, lower (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k30",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "30",
+    "point"
+   ]
+  },
+  "note": "C24 pooled optimism at K = 30 (G descriptive.per_n.h1_logk_per_k.pooled[30].point; D:10188)"
+ },
+ {
+  "id": "C24.k300",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "300",
+    "point"
+   ]
+  },
+  "note": "C24 pooled optimism at K = 300 (G descriptive.per_n.h1_logk_per_k.pooled[300].point; D:10188)"
+ },
+ {
+  "id": "C24.k300_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "300",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C24 K = 300, 95% interval, upper (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k300_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "300",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C24 K = 300, 95% interval, lower (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k30_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "30",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C24 K = 30, 95% interval, upper (G .ci95; D:10188)"
+ },
+ {
+  "id": "C24.k30_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h1_logk_per_k",
+    "pooled",
+    "30",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C24 K = 30, 95% interval, lower (G .ci95; D:10188)"
+ },
+ {
+  "id": "C26.c2",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c2",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C26 C2 E1 (SU) at n = 200 (G descriptive.e1.arms[F1/D1/K100/c2][200].point; D:10170)"
+ },
+ {
+  "id": "C26.c2_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c2",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C26 C2 E1 at n = 200, 95% interval, upper (G .ci95; D:10170)"
+ },
+ {
+  "id": "C26.c2_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c2",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C26 C2 E1 at n = 200, 95% interval, lower (G .ci95; D:10170)"
+ },
+ {
+  "id": "C26.c3r",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3r",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C26 C3-random E1 (SU) at n = 200 (G descriptive.e1.arms[F1/D1/K100/c3r][200].point; D:10172)"
+ },
+ {
+  "id": "C26.c3r_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3r",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C26 C3-random E1 at n = 200, 95% interval, upper (G .ci95; D:10172)"
+ },
+ {
+  "id": "C26.c3r_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3r",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C26 C3-random E1 at n = 200, 95% interval, lower (G .ci95; D:10172)"
+ },
+ {
+  "id": "C26.c3t",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3t",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C26 C3-TPE E1 (SU) at n = 200 (G descriptive.e1.arms[F1/D1/K100/c3t][200].point; D:10171)"
+ },
+ {
+  "id": "C26.c3t_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3t",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C26 C3-TPE E1 at n = 200, 95% interval, upper (G .ci95; D:10171)"
+ },
+ {
+  "id": "C26.c3t_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c3t",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C26 C3-TPE E1 at n = 200, 95% interval, lower (G .ci95; D:10171)"
+ },
+ {
+  "id": "C26.c5",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c5",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C26 C5 E1 (SU) at n = 200 (G descriptive.e1.arms[F1/D1/K100/c5][200].point; D:10173)"
+ },
+ {
+  "id": "C26.c5_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c5",
+    "200",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C26 C5 E1 at n = 200, 95% interval, upper (G .ci95; D:10173)"
+ },
+ {
+  "id": "C26.c5_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/c5",
+    "200",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C26 C5 E1 at n = 200, 95% interval, lower (G .ci95; D:10173)"
+ },
+ {
+  "id": "C28.band_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "claim",
+    "hi"
+   ]
+  },
+  "note": "C28 draft sentence 'parity within ±<value> SU', upper end of the band (G .claim.hi)"
+ },
+ {
+  "id": "C28.band_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "claim",
+    "lo"
+   ]
+  },
+  "note": "C28 draft sentence 'parity within ±<value> SU', lower end of the band (G .claim.lo)"
+ },
+ {
+  "id": "C28.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C28 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C28.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C28 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C28.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C28 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C28.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C28 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C28.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C28 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C28.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C28 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C28.point",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C28 tpe_contrast (luna − C3-TPE, SU, n = 200), bootstrap point (G .bootstrap.point; the mixed point is the same value)"
+ },
+ {
+  "id": "C28.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C28 role 'bootstrap rank 4' (G .bootstrap.rank)"
+ },
+ {
+  "id": "C28.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tpe_contrast"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C28 role 'mixed rank 3' (G .mixed.rank)"
+ },
+ {
+  "id": "C29.m03",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m03"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C29 m03 (luna − C2 optimism, SU) (G .evidence.point)"
+ },
+ {
+  "id": "C29.m03_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m03"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C29 m03 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C29.m03_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m03"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C29 m03 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C29.p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m03"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C29 m03 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C30.m04",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m04"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C30 m04 (luna − C3-TPE true gain, SU) (G .evidence.point)"
+ },
+ {
+  "id": "C30.m04_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m04"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C30 m04 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C30.m04_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m04"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C30 m04 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C30.p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m04"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C30 m04 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C33.adj_c3r",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3r",
+    "adjusted",
+    "point"
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-random (G descriptive.e1_adjusted.by_n[200].arms[F1/D1/K100/c3r].adjusted.point; D:10176)"
+ },
+ {
+  "id": "C33.adj_c3r_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3r",
+    "adjusted",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-random, 95% interval, upper (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_c3r_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3r",
+    "adjusted",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-random, 95% interval, lower (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_c3t",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3t",
+    "adjusted",
+    "point"
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-TPE (G descriptive.e1_adjusted.by_n[200].arms[F1/D1/K100/c3t].adjusted.point; D:10176)"
+ },
+ {
+  "id": "C33.adj_c3t_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3t",
+    "adjusted",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-TPE, 95% interval, upper (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_c3t_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c3t",
+    "adjusted",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C3-TPE, 95% interval, lower (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_c5",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c5",
+    "adjusted",
+    "point"
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C5 (G descriptive.e1_adjusted.by_n[200].arms[F1/D1/K100/c5].adjusted.point; D:10176)"
+ },
+ {
+  "id": "C33.adj_c5_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c5",
+    "adjusted",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C5, 95% interval, upper (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_c5_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/c5",
+    "adjusted",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, C5, 95% interval, lower (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_luna",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "adjusted",
+    "point"
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, luna (G descriptive.e1_adjusted.by_n[200].arms[F1/D1/K100/luna-flex].adjusted.point; D:10176)"
+ },
+ {
+  "id": "C33.adj_luna_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "adjusted",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, luna, 95% interval, upper (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.adj_luna_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "adjusted",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 adjusted E1 at n = 200, luna, 95% interval, lower (G .adjusted.ci95; D:10176)"
+ },
+ {
+  "id": "C33.pair_c3r_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3r",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C3-random at n = 200, a descriptive difference (G descriptive.e1_adjusted.by_n[200].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c3r].point; D:10180)"
+ },
+ {
+  "id": "C33.pair_c3r_n200_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3r",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C3-random at n = 200, 95% interval, upper (G .pairs[...].ci95; D:10180)"
+ },
+ {
+  "id": "C33.pair_c3r_n200_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3r",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C3-random at n = 200, 95% interval, lower (G .pairs[...].ci95; D:10180)"
+ },
+ {
+  "id": "C33.pair_c3t_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 2000, a descriptive difference (G descriptive.e1_adjusted.by_n[2000].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c3t].point; D:10181)"
+ },
+ {
+  "id": "C33.pair_c3t_n20000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 20000, a descriptive difference (G descriptive.e1_adjusted.by_n[20000].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c3t].point; D:10181)"
+ },
+ {
+  "id": "C33.pair_c3t_n20000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 20000, 95% interval, upper (G .pairs[...].ci95; D:10181)"
+ },
+ {
+  "id": "C33.pair_c3t_n20000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 20000, 95% interval, lower (G .pairs[...].ci95; D:10181)"
+ },
+ {
+  "id": "C33.pair_c3t_n2000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 2000, 95% interval, upper (G .pairs[...].ci95; D:10181)"
+ },
+ {
+  "id": "C33.pair_c3t_n2000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c3t",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C3-TPE at n = 2000, 95% interval, lower (G .pairs[...].ci95; D:10181)"
+ },
+ {
+  "id": "C33.pair_c5_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 200, a descriptive difference (G descriptive.e1_adjusted.by_n[200].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c5].point; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 2000, a descriptive difference (G descriptive.e1_adjusted.by_n[2000].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c5].point; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n20000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "point"
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 20000, a descriptive difference (G descriptive.e1_adjusted.by_n[20000].pairs[F1/D1/K100/luna-flex - F1/D1/K100/c5].point; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n20000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 20000, 95% interval, upper (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n20000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "20000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 20000, 95% interval, lower (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n2000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 2000, 95% interval, upper (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n2000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "2000",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 2000, 95% interval, lower (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n200_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 200, 95% interval, upper (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C33.pair_c5_n200_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1_adjusted",
+    "by_n",
+    "200",
+    "pairs",
+    "F1/D1/K100/luna-flex - F1/D1/K100/c5",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C33 pair luna − C5 at n = 200, 95% interval, lower (G .pairs[...].ci95; D:10182)"
+ },
+ {
+  "id": "C43.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C43 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C43.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C43 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C43.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C43 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C43.gain",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C43 h3_n2000plus, the best gate's (split_validation) FPR gain over effect-size k = 1 at n >= 2,000, bootstrap point (G .bootstrap.point; the mixed point is the same value)"
+ },
+ {
+  "id": "C43.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C43 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C43.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C43 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C43.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C43 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C43.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C43 role 'bootstrap rank 0' (G .bootstrap.rank)"
+ },
+ {
+  "id": "C43.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n2000plus"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C43 role 'mixed rank 1' (G .mixed.rank)"
+ },
+ {
+  "id": "C44.alpha",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "step_alpha"
+   ]
+  },
+  "note": "C44 role 'against alpha <value>': the bootstrap Holm step's alpha (G .bootstrap.step_alpha)"
+ },
+ {
+  "id": "C44.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C44 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C44.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C44 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C44.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C44 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C44.gain",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C44 h3_n200, fresh-seed replay's FPR gain over effect-size k = 1 at n = 200, bootstrap point (G .bootstrap.point; the mixed point is the same value)"
+ },
+ {
+  "id": "C44.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C44 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C44.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C44 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C44.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C44 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C44.p_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "p"
+   ]
+  },
+  "note": "C44 role 'p <value>': the bootstrap p-value where bootstrap Holm stops (G .bootstrap.p)"
+ },
+ {
+  "id": "C44.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C44 h3_n200's Holm rank on the bootstrap method, counted from 0 (G .bootstrap.rank); Table S6.4"
+ },
+ {
+  "id": "C44.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C44 h3_n200's Holm rank on the mixed method, counted from 0 (G .mixed.rank); Table S6.4"
+ },
+ {
+  "id": "C44.sel_share",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:5",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h3_n200"
+     }
+    },
+    "extra",
+    "selected_share",
+    "fresh_seed"
+   ]
+  },
+  "note": "C44 'selected share <value>': the bootstrap replicates' share choosing fresh_seed (G .extra.selected_share)"
+ },
+ {
+  "id": "C45.m05",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m05"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C45 m05 (H3 within n = 2,000: best gate's FPR gain over k = 1) (G .evidence.point)"
+ },
+ {
+  "id": "C45.m05_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m05"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C45 m05 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C45.m05_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m05"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C45 m05 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C45.m05_p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m05"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C45 m05 BH-adjusted p ('p_bh <value> each') (G .p_bh)"
+ },
+ {
+  "id": "C45.m06",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m06"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C45 m06 (H3 within n = 20,000: best gate's FPR gain over k = 1) (G .evidence.point)"
+ },
+ {
+  "id": "C45.m06_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m06"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C45 m06 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C45.m06_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m06"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C45 m06 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C45.m06_p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m06"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C45 m06 BH-adjusted p ('p_bh <value> each') (G .p_bh)"
+ },
+ {
+  "id": "C46.band_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m07"
+     }
+    },
+    "claim",
+    "hi"
+   ]
+  },
+  "note": "C46 draft sentence 'within +-<value>', upper end of the band (G .claim.hi)"
+ },
+ {
+  "id": "C46.m07",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m07"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C46 m07 (Occam's AUC minus fresh-seed replay's) (G .evidence.point)"
+ },
+ {
+  "id": "C46.m07_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m07"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C46 m07 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C46.m07_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m07"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C46 m07 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C46.p_bh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m07"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C46 m07 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C58.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C58 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C58.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C58 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C58.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C58 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C58.f0_f1",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C58 f0_f1 (F0 true gain minus 0.7 x F1's, nats, n = 200, K = 100), bootstrap point (G primary.tests[name=f0_f1].bootstrap.point; the mixed point is the same to 4 dp)"
+ },
+ {
+  "id": "C58.instances",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "extra",
+    "instances"
+   ]
+  },
+  "note": "C58 '12 instances' (G .extra.instances)"
+ },
+ {
+  "id": "C58.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C58 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C58.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C58 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C58.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C58 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C58.pairs",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "extra",
+    "n_pairs"
+   ]
+  },
+  "note": "C58 '<value> pairs' and the draft sentence's '<value> shared cells' (G .extra.n_pairs)"
+ },
+ {
+  "id": "C58.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C58 role 'bootstrap rank 1' (G .bootstrap.rank)"
+ },
+ {
+  "id": "C58.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "f0_f1"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C58 role 'mixed rank 0' (G .mixed.rank)"
+ },
+ {
+  "id": "C61.instances_m12",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "extra",
+    "instances"
+   ]
+  },
+  "note": "C61 wording limit '6 instances': m12 (G .extra.instances)"
+ },
+ {
+  "id": "C61.m12",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C61 m12 (gated minus greedy FPR, probability units) (G primary.members[name=m12].evidence.point)"
+ },
+ {
+  "id": "C61.m12_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C61 m12 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m12_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C61 m12 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m13",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m13"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C61 m13 (gated minus greedy FPR, probability units) (G primary.members[name=m13].evidence.point)"
+ },
+ {
+  "id": "C61.m13_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m13"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C61 m13 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m13_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m13"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C61 m13 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m14",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m14"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C61 m14 (gated minus greedy FPR, probability units) (G primary.members[name=m14].evidence.point)"
+ },
+ {
+  "id": "C61.m14_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m14"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C61 m14 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m14_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m14"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C61 m14 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m15",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m15"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C61 m15 (gated minus greedy FPR, probability units) (G primary.members[name=m15].evidence.point)"
+ },
+ {
+  "id": "C61.m15_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m15"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C61 m15 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.m15_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m15"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C61 m15 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C61.p_bh_m12",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C61 '`p_bh` <value> each': m12 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C61.p_bh_m13",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m13"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C61 '`p_bh` <value> each': m13 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C61.p_bh_m14",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m14"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C61 '`p_bh` <value> each': m14 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C61.p_bh_m15",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m15"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C61 '`p_bh` <value> each': m15 BH-adjusted p (G .p_bh)"
+ },
+ {
+  "id": "C62.m08",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C62 m08 (gated minus greedy true gain, SU) (G primary.members[name=m08].evidence.point)"
+ },
+ {
+  "id": "C62.m08_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C62 m08 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m08_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C62 m08 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m09",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m09"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C62 m09 (gated minus greedy true gain, SU) (G primary.members[name=m09].evidence.point)"
+ },
+ {
+  "id": "C62.m09_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m09"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C62 m09 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m09_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m09"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C62 m09 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m10",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m10"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C62 m10 (gated minus greedy true gain, SU) (G primary.members[name=m10].evidence.point)"
+ },
+ {
+  "id": "C62.m10_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m10"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C62 m10 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m10_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m10"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C62 m10 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m11",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m11"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C62 m11 (gated minus greedy true gain, SU) (G primary.members[name=m11].evidence.point)"
+ },
+ {
+  "id": "C62.m11_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m11"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C62 m11 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.m11_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m11"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C62 m11 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C62.pairs_m08",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "extra",
+    "n_pairs"
+   ]
+  },
+  "note": "C62 wording limit '60 pairs each': m08 (G .extra.n_pairs)"
+ },
+ {
+  "id": "C62.unpaired_m08",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "extra",
+    "only_b"
+   ]
+  },
+  "note": "C62 wording limit 'with 60 greedy cells unpaired': m08 (G .extra.only_b)"
+ },
+ {
+  "id": "C66.ci95_hi_3dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C66 exploratory 95% bootstrap interval, upper, 3 dp (same field as C66.ci95_hi); draft A6b-results.md:33"
+ },
+ {
+  "id": "C66.ci95_lo_3dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:3",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C66 exploratory 95% bootstrap interval, lower, 3 dp (same field as C66.ci95_lo); draft A6b-results.md:33"
+ },
+ {
+  "id": "C66.claim_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "claim",
+    "lo"
+   ]
+  },
+  "note": "C66 draft sentence 'tau >= <value>', the test's claim (G primary.tests[name=tau].claim.lo)"
+ },
+ {
+  "id": "C66.hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C66 Holm-level bootstrap interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C66.hi_2dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C66 Holm-level bootstrap interval, upper, 2 dp (G .bootstrap.interval; C66.hi at 4 dp); draft 00-front.md:7, 01-introduction.md:37"
+ },
+ {
+  "id": "C66.level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C66 Holm-level interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C66.lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C66 Holm-level bootstrap interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C66.lo_2dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C66 Holm-level bootstrap interval, lower, 2 dp (G .bootstrap.interval; C66.lo at 4 dp); draft 00-front.md:7, 01-introduction.md:37"
+ },
+ {
+  "id": "C66.rank",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C66 role 'rank 5' (G .bootstrap.rank)"
+ },
+ {
+  "id": "C66.tau",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C66 tau, mean of the per-stratum tau_b (G primary.tests[name=tau].bootstrap.point; FIG4 tau_mean holds the same)"
+ },
+ {
+  "id": "C66.tau_2dp",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "tau"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C66 tau, 2 dp (G primary.tests[name=tau].bootstrap.point; C66.tau at 4 dp); draft 00-front.md:7, 01-introduction.md:37"
+ },
+ {
+  "id": "C67.acc_share",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "extra",
+    "acceptance_share"
+   ]
+  },
+  "note": "C67 the gate's acceptance share (G .extra.acceptance_share)"
+ },
+ {
+  "id": "C67.boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C67 H4's relative cut in real false promotions, bootstrap point (G primary.tests[name=h4_cut].bootstrap.point)"
+ },
+ {
+  "id": "C67.boot_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "interval",
+    1
+   ]
+  },
+  "note": "C67 bootstrap Holm-level interval, upper (G .bootstrap.interval)"
+ },
+ {
+  "id": "C67.boot_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "interval_level"
+   ]
+  },
+  "note": "C67 bootstrap interval's level (G .bootstrap.interval_level)"
+ },
+ {
+  "id": "C67.boot_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "interval",
+    0
+   ]
+  },
+  "note": "C67 bootstrap Holm-level interval, lower (G .bootstrap.interval)"
+ },
+ {
+  "id": "C67.boot_pct",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:1",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C67 draft sentence '<value> relative' (G .bootstrap.point as a percentage; D:10002 prints <value>)"
+ },
+ {
+  "id": "C67.claim_pct",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:0",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "claim",
+    "point_at_least"
+   ]
+  },
+  "note": "C67 draft sentence 'the claimed <value>' (G .claim.point_at_least)"
+ },
+ {
+  "id": "C67.fpr_gate",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "extra",
+    "fpr_gate"
+   ]
+  },
+  "note": "C67 FPR_gate on the pooled real stratum (G .extra.fpr_gate)"
+ },
+ {
+  "id": "C67.fpr_greedy",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "extra",
+    "fpr_greedy"
+   ]
+  },
+  "note": "C67 FPR_greedy on the pooled real stratum (G .extra.fpr_greedy)"
+ },
+ {
+  "id": "C67.mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "mixed",
+    "point"
+   ]
+  },
+  "note": "C67 mixed-model point (G .mixed.point)"
+ },
+ {
+  "id": "C67.mixed_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "mixed",
+    "interval",
+    1
+   ]
+  },
+  "note": "C67 mixed Holm-level interval, upper (G .mixed.interval)"
+ },
+ {
+  "id": "C67.mixed_level",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "pct:2",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "mixed",
+    "interval_level"
+   ]
+  },
+  "note": "C67 mixed interval's level (G .mixed.interval_level)"
+ },
+ {
+  "id": "C67.mixed_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "mixed",
+    "interval",
+    0
+   ]
+  },
+  "note": "C67 mixed Holm-level interval, lower (G .mixed.interval)"
+ },
+ {
+  "id": "C67.rank_boot",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "bootstrap",
+    "rank"
+   ]
+  },
+  "note": "C67 h4_cut's Holm rank on the bootstrap method, counted from 0 (G .bootstrap.rank); Table S6.4"
+ },
+ {
+  "id": "C67.rank_mixed",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "tests",
+    {
+     "where": {
+      "name": "h4_cut"
+     }
+    },
+    "mixed",
+    "rank"
+   ]
+  },
+  "note": "C67 h4_cut's Holm rank on the mixed method, counted from 0 (G .mixed.rank); Table S6.4"
+ },
+ {
+  "id": "C68.cut_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=200",
+    "cut",
+    "point"
+   ]
+  },
+  "note": "C68 H4's cut at n = 200 (G descriptive.per_n.h4_cut_per_n[n=200].cut.point; D:10193)"
+ },
+ {
+  "id": "C68.cut_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=2000",
+    "cut",
+    "point"
+   ]
+  },
+  "note": "C68 H4's cut at n = 2000 (G descriptive.per_n.h4_cut_per_n[n=2000].cut.point; D:10193)"
+ },
+ {
+  "id": "C68.cut_n2000_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=2000",
+    "cut",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C68 cut at n = 2000, 95% interval, upper (G .cut.ci95; D:10193)"
+ },
+ {
+  "id": "C68.cut_n2000_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=2000",
+    "cut",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C68 cut at n = 2000, 95% interval, lower (G .cut.ci95; D:10193)"
+ },
+ {
+  "id": "C68.cut_n200_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=200",
+    "cut",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C68 cut at n = 200, 95% interval, upper (G .cut.ci95; D:10193)"
+ },
+ {
+  "id": "C68.cut_n200_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=200",
+    "cut",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C68 cut at n = 200, 95% interval, lower (G .cut.ci95; D:10193)"
+ },
+ {
+  "id": "C68.share_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=200",
+    "acceptance_share"
+   ]
+  },
+  "note": "C68 acceptance share at n = 200 (G descriptive.per_n.h4_cut_per_n[n=200].acceptance_share; D:10193)"
+ },
+ {
+  "id": "C68.share_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "descriptive",
+    "per_n",
+    "h4_cut_per_n",
+    "n=2000",
+    "acceptance_share"
+   ]
+  },
+  "note": "C68 acceptance share at n = 2000 (G descriptive.per_n.h4_cut_per_n[n=2000].acceptance_share; D:10193)"
+ },
+ {
+  "id": "C69.m16",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m16"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C69 m16 (online gated minus greedy real FPR) (G primary.members[name=m16].evidence.point)"
+ },
+ {
+  "id": "C69.m16_datasets",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m16"
+     }
+    },
+    "extra",
+    "instances"
+   ]
+  },
+  "note": "C69 wording limit '6 datasets': m16 (G .extra.instances)"
+ },
+ {
+  "id": "C69.m16_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m16"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C69 m16 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C69.m16_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m16"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C69 m16 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C69.m16_pbh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m16"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "C69 m16's BH-adjusted p, 'p_bh <value>' (G primary.members[name=m16].p_bh)"
+ },
+ {
+  "id": "C69.m17",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m17"
+     }
+    },
+    "evidence",
+    "point"
+   ]
+  },
+  "note": "C69 m17 (online gated minus greedy real FPR) (G primary.members[name=m17].evidence.point)"
+ },
+ {
+  "id": "C69.m17_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m17"
+     }
+    },
+    "evidence",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C69 m17 95% interval, upper (G .evidence.ci95)"
+ },
+ {
+  "id": "C69.m17_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m17"
+     }
+    },
+    "evidence",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C69 m17 95% interval, lower (G .evidence.ci95)"
+ },
+ {
+  "id": "C70.scm_e1_n200",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "200",
+    "point"
+   ]
+  },
+  "note": "C70 draft sentence, the SCM grid's E1 at n = 200 (G descriptive.e1.arms[F1/D1/K100/luna-flex][200].point; the same field as C13.e1, printed with its sign)"
+ },
+ {
+  "id": "C70.scm_e1_n2000",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "signed:2",
+  "locator": {
+   "json": [
+    "descriptive",
+    "e1",
+    "arms",
+    "F1/D1/K100/luna-flex",
+    "2000",
+    "point"
+   ]
+  },
+  "note": "C70 draft sentence, the SCM grid's E1 at n = 2,000 (G descriptive.e1.arms[F1/D1/K100/luna-flex][2000].point; the same field as C14.e1_n2000, at 2 dp with its sign)"
+ },
+ {
+  "id": "C86.m02",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C86 m02 without truncated loops, point (G sensitivity.without_truncated_loops.members[name=m02].bootstrap.point; D:10155)"
+ },
+ {
+  "id": "C86.m02_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C86 m02 95% interval, upper (G .bootstrap.ci95)"
+ },
+ {
+  "id": "C86.m02_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C86 m02 95% interval, lower (G .bootstrap.ci95)"
+ },
+ {
+  "id": "C86.m02_loops",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m02"
+     }
+    },
+    "extra",
+    "n_loops"
+   ]
+  },
+  "note": "C86 m02's '22 loops' (G .extra.n_loops)"
+ },
+ {
+  "id": "C86.m08",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C86 m08 without truncated loops, point (G sensitivity.without_truncated_loops.members[name=m08].bootstrap.point; D:10156)"
+ },
+ {
+  "id": "C86.m08_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C86 m08 95% interval, upper (G .bootstrap.ci95)"
+ },
+ {
+  "id": "C86.m08_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C86 m08 95% interval, lower (G .bootstrap.ci95)"
+ },
+ {
+  "id": "C86.m08_pairs",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "extra",
+    "n_pairs"
+   ]
+  },
+  "note": "C86 m08's '59 pairs' (G .extra.n_pairs)"
+ },
+ {
+  "id": "C86.m12",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "bootstrap",
+    "point"
+   ]
+  },
+  "note": "C86 m12 without truncated loops, point (G sensitivity.without_truncated_loops.members[name=m12].bootstrap.point; D:10157)"
+ },
+ {
+  "id": "C86.m12_cells",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "int",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "extra",
+    "usable_cells"
+   ]
+  },
+  "note": "C86 m12's '59 cells' (G .extra.usable_cells; .extra.shared_cells is 59 too)"
+ },
+ {
+  "id": "C86.m12_hi",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    1
+   ]
+  },
+  "note": "C86 m12 95% interval, upper (G .bootstrap.ci95)"
+ },
+ {
+  "id": "C86.m12_lo",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "sensitivity",
+    "without_truncated_loops",
+    "members",
+    {
+     "where": {
+      "name": "m12"
+     }
+    },
+    "bootstrap",
+    "ci95",
+    0
+   ]
+  },
+  "note": "C86 m12 95% interval, lower (G .bootstrap.ci95)"
+ },
+ {
+  "id": "G.m08_pbh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m08"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "Secondary family member m08, BH-adjusted p (G primary.members[name=m08].p_bh); draft 06b-results.md:19"
+ },
+ {
+  "id": "G.m09_pbh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m09"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "Secondary family member m09, BH-adjusted p (G primary.members[name=m09].p_bh); draft 06b-results.md:20"
+ },
+ {
+  "id": "G.m10_pbh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m10"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "Secondary family member m10, BH-adjusted p (G primary.members[name=m10].p_bh); draft 06b-results.md:21"
+ },
+ {
+  "id": "G.m11_pbh",
+  "file": "results/g3/g3-confirmatory/g3.json",
+  "fmt": "fixed:4",
+  "locator": {
+   "json": [
+    "primary",
+    "members",
+    {
+     "where": {
+      "name": "m11"
+     }
+    },
+    "p_bh"
+   ]
+  },
+  "note": "Secondary family member m11, BH-adjusted p (G primary.members[name=m11].p_bh); draft 06b-results.md:22"
+ }
+]

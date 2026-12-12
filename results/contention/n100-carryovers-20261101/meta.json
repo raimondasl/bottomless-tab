@@ -1,0 +1,46 @@
+{
+ "experiment": "contention",
+ "run_id": "n100-carryovers-20261101",
+ "exploratory": true,
+ "prereg": "not pre-registered (exploratory)",
+ "script": "analysis/n100_carryovers.py",
+ "script_sha256": "69dc71fdb67a9a1f0cec470fc3237c9e4792461242545236d6e580d1b2795aa3",
+ "script_sha256_basis": "the script's bytes with LF line endings (as git stores it)",
+ "git_commit": "169a76c1ef5b5b4454155ad068962d39416c7ed0",
+ "git_dirty": false,
+ "repo_git_commit": "a7d9a0655f52b43e5c0bac06866c65f32e91b4b9",
+ "until_utc": "2026-11-01T14:00:00+00:00",
+ "since_utc": "2026-10-04T01:37:21+00:00",
+ "since_basis": "the first transcript record read (the earliest date covered)",
+ "windows_from_utc": "2026-10-11T00:00:00+00:00",
+ "windows_from_basis": "timed-run windows that ended before this are not checked",
+ "run_started_utc": "2026-11-01T19:35:30+00:00",
+ "run_finished_utc": "2026-11-01T19:35:53+00:00",
+ "run_seconds": 22.5,
+ "inputs": {
+  "projects": "~\\.claude\\projects",
+  "temp": "~\\AppData\\Local\\Temp\\claude",
+  "repo": "~\\bottomless"
+ },
+ "transcripts": {
+  "read": 473,
+  "bytes_read": 678446583,
+  "list_sha256": "056861610f026982805b7ef980ea1a1239871347249be8a21b0b010c3dfd901a",
+  "list_basis": "sha256 over UTF-8 lines '<path relative to --projects, forward slashes>\\t<bytes read up to the first record stamped after the cut-off>\\n', sorted by path; no file contents"
+ },
+ "cutoff_effects": {
+  "task_output_files_ignored": 0,
+  "progress_files_ignored": 0,
+  "launch_files_ignored": 0,
+  "run_sessions_dropped": 0,
+  "run_sessions_open_at_cutoff": 0
+ },
+ "outputs": {
+  "committed": [
+   "summary.md",
+   "meta.json"
+  ],
+  "machine_local": "results/raw/contention/n100-carryovers-20261101/ (gitignored): report.txt, n100_carryovers.json, n100_jobs.csv"
+ },
+ "python": "3.12.15"
+}

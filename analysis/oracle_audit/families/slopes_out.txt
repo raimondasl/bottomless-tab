@@ -1,0 +1,53 @@
+# Recovered from the audit:families session transcript: the script printed this to stdout and the auditor saved no file.
+# Command (run from the repo root): uv run python analysis/oracle_audit/families/slopes.py 1000000 analysis/oracle_audit/families/slopes.json
+pool-000 skew_interact min ratio rows 1.3250  min ratio sup-z 1.3250 vary err 3.74e-16 5s
+   child 12 linear gaussian sd 0.7046 slope rows [0.5318, 0.5318] sup 0.5318 ratio 1.3250
+   child 14 linear gaussian sd 0.6625 slope rows [0.4588, 0.4588] sup 0.4588 ratio 1.4438
+pool-002 warp_interact min ratio rows 1.0506  min ratio sup-z 1.0506 vary err 6.34e-16 7s
+   child 16 linear gaussian sd 0.6412 slope rows [0.6103, 0.6103] sup 0.6103 ratio 1.0506
+   child 17 linear gaussian sd 0.6626 slope rows [0.3630, 0.3630] sup 0.3630 ratio 1.8254
+   child 18 linear gaussian sd 0.7065 slope rows [0.5352, 0.5352] sup 0.5352 ratio 1.3199
+pool-003 interactions min ratio rows 1.0320  min ratio sup-z 1.0320 vary err 8.27e-16 8s
+   child 11 linear laplace sd 0.6559 slope rows [0.3772, 0.3772] sup 0.3772 ratio 1.7387
+   child 12 linear gaussian sd 0.6014 slope rows [0.5116, 0.5116] sup 0.5116 ratio 1.1756
+   child 13 linear student_t sd 0.5454 slope rows [0.5285, 0.5285] sup 0.5285 ratio 1.0320
+   child 14 linear gaussian sd 0.6360 slope rows [0.3536, 0.3536] sup 0.3536 ratio 1.7988
+   child 15 linear gaussian sd 0.6142 slope rows [0.4161, 0.4161] sup 0.4161 ratio 1.4760
+pool-004 skew_interact min ratio rows 1.0292  min ratio sup-z 1.0292 vary err 3.02e-16 2s
+   child 15 linear gaussian sd 0.6115 slope rows [0.5942, 0.5942] sup 0.5942 ratio 1.0292
+pool-006 warp_interact min ratio rows 0.9530  min ratio sup-z 0.9530 vary err 6.55e-16 8s
+   child 14 linear gaussian sd 0.7106 slope rows [0.2999, 0.2999] sup 0.2999 ratio 2.3697
+   child 15 linear gaussian sd 0.6699 slope rows [0.4381, 0.4381] sup 0.4381 ratio 1.5292
+   child 16 linear student_t sd 0.5610 slope rows [0.5887, 0.5887] sup 0.5887 ratio 0.9530
+   child 17 linear student_t sd 0.7616 slope rows [0.3038, 0.3038] sup 0.3038 ratio 2.5067
+   child 18 linear student_t sd 0.6315 slope rows [0.5654, 0.5654] sup 0.5654 ratio 1.1170
+pool-007 additive min ratio rows 0.4781  min ratio sup-z 0.4781 vary err 6.58e-16 25s
+   child 15 mlp student_t sd 0.6132 slope rows [0.4212, 0.4923] sup 0.4923 ratio 1.2455
+   child 16 product laplace sd 0.5814 slope rows [0.6454, 0.6454] sup 0.6454 ratio 0.9008
+   child 17 product laplace sd 0.5297 slope rows [0.7574, 0.7574] sup 0.7574 ratio 0.6994
+   child 18 mlp gaussian sd 0.5657 slope rows [0.7396, 0.8644] sup 0.8644 ratio 0.6544
+   child 19 mlp gaussian sd 0.5567 slope rows [0.0009, 1.1643] sup 1.1643 ratio 0.4781
+pool-008 skew_interact min ratio rows 1.1210  min ratio sup-z 1.1210 vary err 3.54e-16 3s
+   child 16 linear gaussian sd 0.5879 slope rows [0.5245, 0.5245] sup 0.5245 ratio 1.1210
+pool-009 interactions min ratio rows 0.9981  min ratio sup-z 0.9981 vary err 5.00e-16 9s
+   child 16 linear gaussian sd 0.5458 slope rows [0.4873, 0.4873] sup 0.4873 ratio 1.1201
+   child 17 linear student_t sd 0.6638 slope rows [0.3692, 0.3692] sup 0.3692 ratio 1.7979
+   child 18 linear student_t sd 0.5964 slope rows [0.5664, 0.5664] sup 0.5664 ratio 1.0531
+   child 19 linear gaussian sd 0.5653 slope rows [0.5663, 0.5663] sup 0.5663 ratio 0.9981
+pool-010 warp_interact min ratio rows 1.3139  min ratio sup-z 1.3139 vary err 7.52e-16 8s
+   child 16 linear gaussian sd 0.7586 slope rows [0.5204, 0.5204] sup 0.5204 ratio 1.4578
+   child 17 linear gaussian sd 0.7283 slope rows [0.5543, 0.5543] sup 0.5543 ratio 1.3139
+   child 18 linear gaussian sd 0.6326 slope rows [0.3861, 0.3861] sup 0.3861 ratio 1.6386
+   child 19 linear gaussian sd 0.7604 slope rows [0.3851, 0.3851] sup 0.3851 ratio 1.9748
+pool-013 additive min ratio rows 0.6171  min ratio sup-z 0.6171 vary err 7.96e-16 8s
+   child 8 mlp laplace sd 0.6540 slope rows [0.6342, 0.7648] sup 0.7648 ratio 0.8551
+   child 9 mlp student_t sd 0.5293 slope rows [0.7112, 0.8577] sup 0.8577 ratio 0.6171
+   child 10 product gaussian sd 0.6575 slope rows [0.6528, 0.6528] sup 0.6528 ratio 1.0072
+pool-029 regime min ratio rows 0.8904  min ratio sup-z 0.8904 vary err 2.18e-16 14s
+   child 20 mlp gaussian sd 0.5267 slope rows [0.1293, 0.5915] sup 0.5915 ratio 0.8904
+   child 22 mlp gaussian sd 0.6048 slope rows [0.0843, 0.5470] sup 0.5470 ratio 1.1057
+   child 23 linear gaussian sd 0.7267 slope rows [0.5346, 0.5346] sup 0.5346 ratio 1.3593
+pool-035 regime min ratio rows 0.7158  min ratio sup-z 0.7158 vary err 5.34e-16 14s
+   child 21 mlp gaussian sd 0.4672 slope rows [0.0877, 0.6510] sup 0.6510 ratio 0.7177
+   child 23 mlp gaussian sd 0.5793 slope rows [0.0349, 0.5363] sup 0.5363 ratio 1.0802
+   child 24 product gaussian sd 0.8377 slope rows [0.0000, 1.1703] sup 1.1363 ratio 0.7158

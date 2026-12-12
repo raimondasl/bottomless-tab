@@ -1,0 +1,494 @@
+{
+ "format": "bottomless-m4-sensitivity-v1",
+ "run_id": "m4-sensitivity-20261129",
+ "reading": "R45 (part a)",
+ "role": "check",
+ "exploratory": false,
+ "summaries": [
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json",
+   "sha256": "26083d9512c9ea5d13ef7b3002eda1de930cc6dca7323e4e2913836251ceaeaf",
+   "run_ids": [
+    "m2-f1-grid",
+    "m2-controls",
+    "m2-controls-c3r-2k-20k",
+    "m2-c5-mixes"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/f0f3/summary.json",
+   "sha256": "88784e6d974085cbd107d84ad1c7961f1224d843f13fac9bccb3404312ed119d",
+   "run_ids": [
+    "m2-f0f3",
+    "m2-f0f3-d89",
+    "m2-c5-f0f3"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/k300/summary.json",
+   "sha256": "cb7594af5f3cb143f0b1a5690f6cf8685c0f3f72d0e4c515f2ed1eabb0346a16",
+   "run_ids": [
+    "m2-k300"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/d2/summary.json",
+   "sha256": "2aeac80577ed5c97096ef39144a6dd8e69ac1a3dd60993d157af1f4817b22558",
+   "run_ids": [
+    "m2-d2"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/glm/summary.json",
+   "sha256": "0e349de6836326af901f776067a3d2d94889059fb0ca14c7653fc9effc839df4",
+   "run_ids": [
+    "m3-second-proposer"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/online/summary.json",
+   "sha256": "a2057649a181dccfccdd224891a4a50e14ccbe045ac62978c9bf1e54624745b0",
+   "run_ids": [
+    "m3-online-confirmation"
+   ],
+   "namespaces": [
+    "main"
+   ],
+   "exploratory": false
+  },
+  {
+   "path": "results/m4-estimands/m4-estimands-20261129/real/summary.json",
+   "sha256": "d0e0a873851493666e3f23178c945e5e4b8381e1f7308c9183f42dec61f9470e",
+   "run_ids": [
+    "m3-real-greedy",
+    "m3-real-online"
+   ],
+   "namespaces": [
+    "real"
+   ],
+   "exploratory": false
+  }
+ ],
+ "runlist": {
+  "path": "results/g3-runlist/g3-runlist-20261127/runlist.json",
+  "sha256": "2ac47b1f5860922ecd9fb8a373dd4e46dff48bcf0f720754918b52da162e48db"
+ },
+ "per_run": {
+  "m2-c5-f0f3": {
+   "config": 240,
+   "started": 120,
+   "done": 120,
+   "pending": [],
+   "not_started": [
+    "main-pool-000-d0-n200-F0-D1-K100-c5",
+    "main-pool-000-d1-n200-F0-D1-K100-c5",
+    "main-pool-000-d2-n200-F0-D1-K100-c5",
+    "main-pool-000-d3-n200-F0-D1-K100-c5",
+    "main-pool-000-d4-n200-F0-D1-K100-c5",
+    "main-pool-000-d5-n200-F0-D1-K100-c5",
+    "main-pool-000-d6-n200-F0-D1-K100-c5",
+    "main-pool-000-d7-n200-F0-D1-K100-c5",
+    "main-pool-000-d8-n200-F0-D1-K100-c5",
+    "main-pool-000-d9-n200-F0-D1-K100-c5",
+    "main-pool-002-d0-n200-F0-D1-K100-c5",
+    "main-pool-002-d1-n200-F0-D1-K100-c5",
+    "main-pool-002-d2-n200-F0-D1-K100-c5",
+    "main-pool-002-d3-n200-F0-D1-K100-c5",
+    "main-pool-002-d4-n200-F0-D1-K100-c5",
+    "main-pool-002-d5-n200-F0-D1-K100-c5",
+    "main-pool-002-d6-n200-F0-D1-K100-c5",
+    "main-pool-002-d7-n200-F0-D1-K100-c5",
+    "main-pool-002-d8-n200-F0-D1-K100-c5",
+    "main-pool-002-d9-n200-F0-D1-K100-c5",
+    "main-pool-003-d0-n200-F0-D1-K100-c5",
+    "main-pool-003-d1-n200-F0-D1-K100-c5",
+    "main-pool-003-d2-n200-F0-D1-K100-c5",
+    "main-pool-003-d3-n200-F0-D1-K100-c5",
+    "main-pool-003-d4-n200-F0-D1-K100-c5",
+    "main-pool-003-d5-n200-F0-D1-K100-c5",
+    "main-pool-003-d6-n200-F0-D1-K100-c5",
+    "main-pool-003-d7-n200-F0-D1-K100-c5",
+    "main-pool-003-d8-n200-F0-D1-K100-c5",
+    "main-pool-003-d9-n200-F0-D1-K100-c5",
+    "main-pool-004-d0-n200-F0-D1-K100-c5",
+    "main-pool-004-d1-n200-F0-D1-K100-c5",
+    "main-pool-004-d2-n200-F0-D1-K100-c5",
+    "main-pool-004-d3-n200-F0-D1-K100-c5",
+    "main-pool-004-d4-n200-F0-D1-K100-c5",
+    "main-pool-004-d5-n200-F0-D1-K100-c5",
+    "main-pool-004-d6-n200-F0-D1-K100-c5",
+    "main-pool-004-d7-n200-F0-D1-K100-c5",
+    "main-pool-004-d8-n200-F0-D1-K100-c5",
+    "main-pool-004-d9-n200-F0-D1-K100-c5",
+    "main-pool-006-d0-n200-F0-D1-K100-c5",
+    "main-pool-006-d1-n200-F0-D1-K100-c5",
+    "main-pool-006-d2-n200-F0-D1-K100-c5",
+    "main-pool-006-d3-n200-F0-D1-K100-c5",
+    "main-pool-006-d4-n200-F0-D1-K100-c5",
+    "main-pool-006-d5-n200-F0-D1-K100-c5",
+    "main-pool-006-d6-n200-F0-D1-K100-c5",
+    "main-pool-006-d7-n200-F0-D1-K100-c5",
+    "main-pool-006-d8-n200-F0-D1-K100-c5",
+    "main-pool-006-d9-n200-F0-D1-K100-c5",
+    "main-pool-007-d0-n200-F0-D1-K100-c5",
+    "main-pool-007-d1-n200-F0-D1-K100-c5",
+    "main-pool-007-d2-n200-F0-D1-K100-c5",
+    "main-pool-007-d3-n200-F0-D1-K100-c5",
+    "main-pool-007-d4-n200-F0-D1-K100-c5",
+    "main-pool-007-d5-n200-F0-D1-K100-c5",
+    "main-pool-007-d6-n200-F0-D1-K100-c5",
+    "main-pool-007-d7-n200-F0-D1-K100-c5",
+    "main-pool-007-d8-n200-F0-D1-K100-c5",
+    "main-pool-007-d9-n200-F0-D1-K100-c5",
+    "main-pool-008-d0-n200-F0-D1-K100-c5",
+    "main-pool-008-d1-n200-F0-D1-K100-c5",
+    "main-pool-008-d2-n200-F0-D1-K100-c5",
+    "main-pool-008-d3-n200-F0-D1-K100-c5",
+    "main-pool-008-d4-n200-F0-D1-K100-c5",
+    "main-pool-008-d5-n200-F0-D1-K100-c5",
+    "main-pool-008-d6-n200-F0-D1-K100-c5",
+    "main-pool-008-d7-n200-F0-D1-K100-c5",
+    "main-pool-008-d8-n200-F0-D1-K100-c5",
+    "main-pool-008-d9-n200-F0-D1-K100-c5",
+    "main-pool-009-d0-n200-F0-D1-K100-c5",
+    "main-pool-009-d1-n200-F0-D1-K100-c5",
+    "main-pool-009-d2-n200-F0-D1-K100-c5",
+    "main-pool-009-d3-n200-F0-D1-K100-c5",
+    "main-pool-009-d4-n200-F0-D1-K100-c5",
+    "main-pool-009-d5-n200-F0-D1-K100-c5",
+    "main-pool-009-d6-n200-F0-D1-K100-c5",
+    "main-pool-009-d7-n200-F0-D1-K100-c5",
+    "main-pool-009-d8-n200-F0-D1-K100-c5",
+    "main-pool-009-d9-n200-F0-D1-K100-c5",
+    "main-pool-010-d0-n200-F0-D1-K100-c5",
+    "main-pool-010-d1-n200-F0-D1-K100-c5",
+    "main-pool-010-d2-n200-F0-D1-K100-c5",
+    "main-pool-010-d3-n200-F0-D1-K100-c5",
+    "main-pool-010-d4-n200-F0-D1-K100-c5",
+    "main-pool-010-d5-n200-F0-D1-K100-c5",
+    "main-pool-010-d6-n200-F0-D1-K100-c5",
+    "main-pool-010-d7-n200-F0-D1-K100-c5",
+    "main-pool-010-d8-n200-F0-D1-K100-c5",
+    "main-pool-010-d9-n200-F0-D1-K100-c5",
+    "main-pool-013-d0-n200-F0-D1-K100-c5",
+    "main-pool-013-d1-n200-F0-D1-K100-c5",
+    "main-pool-013-d2-n200-F0-D1-K100-c5",
+    "main-pool-013-d3-n200-F0-D1-K100-c5",
+    "main-pool-013-d4-n200-F0-D1-K100-c5",
+    "main-pool-013-d5-n200-F0-D1-K100-c5",
+    "main-pool-013-d6-n200-F0-D1-K100-c5",
+    "main-pool-013-d7-n200-F0-D1-K100-c5",
+    "main-pool-013-d8-n200-F0-D1-K100-c5",
+    "main-pool-013-d9-n200-F0-D1-K100-c5",
+    "main-pool-029-d0-n200-F0-D1-K100-c5",
+    "main-pool-029-d1-n200-F0-D1-K100-c5",
+    "main-pool-029-d2-n200-F0-D1-K100-c5",
+    "main-pool-029-d3-n200-F0-D1-K100-c5",
+    "main-pool-029-d4-n200-F0-D1-K100-c5",
+    "main-pool-029-d5-n200-F0-D1-K100-c5",
+    "main-pool-029-d6-n200-F0-D1-K100-c5",
+    "main-pool-029-d7-n200-F0-D1-K100-c5",
+    "main-pool-029-d8-n200-F0-D1-K100-c5",
+    "main-pool-029-d9-n200-F0-D1-K100-c5",
+    "main-pool-035-d0-n200-F0-D1-K100-c5",
+    "main-pool-035-d1-n200-F0-D1-K100-c5",
+    "main-pool-035-d2-n200-F0-D1-K100-c5",
+    "main-pool-035-d3-n200-F0-D1-K100-c5",
+    "main-pool-035-d4-n200-F0-D1-K100-c5",
+    "main-pool-035-d5-n200-F0-D1-K100-c5",
+    "main-pool-035-d6-n200-F0-D1-K100-c5",
+    "main-pool-035-d7-n200-F0-D1-K100-c5",
+    "main-pool-035-d8-n200-F0-D1-K100-c5",
+    "main-pool-035-d9-n200-F0-D1-K100-c5"
+   ],
+   "truncated_by_n": {
+    "200": 0
+   },
+   "loops_by_n": {
+    "200": 120
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f0f3/summary.json"
+   ]
+  },
+  "m2-c5-mixes": {
+   "config": 24,
+   "started": 24,
+   "done": 24,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0
+   },
+   "loops_by_n": {
+    "200": 24
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+   ]
+  },
+  "m2-controls": {
+   "config": 1200,
+   "started": 1200,
+   "done": 1200,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0,
+    "2000": 1,
+    "20000": 0
+   },
+   "loops_by_n": {
+    "200": 480,
+    "2000": 360,
+    "20000": 360
+   },
+   "truncated_loops": [
+    "main-pool-009-d2-n2000-F1-D1-K100-c3t"
+   ],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+   ]
+  },
+  "m2-controls-c3r-2k-20k": {
+   "config": 240,
+   "started": 240,
+   "done": 240,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "2000": 0,
+    "20000": 0
+   },
+   "loops_by_n": {
+    "2000": 120,
+    "20000": 120
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+   ]
+  },
+  "m2-d2": {
+   "config": 40,
+   "started": 40,
+   "done": 40,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "2000": 0
+   },
+   "loops_by_n": {
+    "2000": 40
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/d2/summary.json"
+   ]
+  },
+  "m2-f0f3": {
+   "config": 192,
+   "started": 192,
+   "done": 192,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0
+   },
+   "loops_by_n": {
+    "200": 192
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f0f3/summary.json"
+   ]
+  },
+  "m2-f0f3-d89": {
+   "config": 48,
+   "started": 48,
+   "done": 48,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0
+   },
+   "loops_by_n": {
+    "200": 48
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f0f3/summary.json"
+   ]
+  },
+  "m2-f1-grid": {
+   "config": 360,
+   "started": 360,
+   "done": 360,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0,
+    "2000": 0,
+    "20000": 0
+   },
+   "loops_by_n": {
+    "200": 120,
+    "2000": 120,
+    "20000": 120
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/f1-controls/summary.json"
+   ]
+  },
+  "m2-k300": {
+   "config": 24,
+   "started": 24,
+   "done": 24,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 1,
+    "2000": 1,
+    "20000": 0
+   },
+   "loops_by_n": {
+    "200": 8,
+    "2000": 8,
+    "20000": 8
+   },
+   "truncated_loops": [
+    "main-pool-000-d0-n200-F1-D1-K300-luna-flex",
+    "main-pool-003-d0-n2000-F1-D1-K300-luna-flex"
+   ],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/k300/summary.json"
+   ]
+  },
+  "m3-online-confirmation": {
+   "config": 240,
+   "started": 240,
+   "done": 240,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 1,
+    "2000": 0
+   },
+   "loops_by_n": {
+    "200": 120,
+    "2000": 120
+   },
+   "truncated_loops": [
+    "main-pool-013-d5-n200-F1-fresh-seed-D1-K100-luna-flex"
+   ],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/online/summary.json"
+   ]
+  },
+  "m3-real-greedy": {
+   "config": 120,
+   "started": 120,
+   "done": 120,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0,
+    "2000": 0
+   },
+   "loops_by_n": {
+    "200": 60,
+    "2000": 60
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+   ]
+  },
+  "m3-real-online": {
+   "config": 120,
+   "started": 120,
+   "done": 120,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0
+   },
+   "loops_by_n": {
+    "200": 120
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/real/summary.json"
+   ]
+  },
+  "m3-second-proposer": {
+   "config": 60,
+   "started": 60,
+   "done": 60,
+   "pending": [],
+   "not_started": [],
+   "truncated_by_n": {
+    "200": 0,
+    "2000": 0
+   },
+   "loops_by_n": {
+    "200": 30,
+    "2000": 30
+   },
+   "truncated_loops": [],
+   "summaries": [
+    "results/m4-estimands/m4-estimands-20261129/glm/summary.json"
+   ]
+  }
+ },
+ "export_inputs_truncated": {
+  "m2-f1-grid": [],
+  "m3-real-greedy": []
+ },
+ "not_done_total": 0,
+ "not_started_total": 120,
+ "estimand_subsets": {
+  "groups": 165,
+  "with_both_subsets": 165,
+  "all": true
+ },
+ "replacements": [],
+ "statistics": {
+  "status": "a check (role 'check'); the definitions are Claude's reading of PREREG.md:1201, :1207 and :1177",
+  "not_done": "a started loop whose loop.json does not say done (loop_summary's loops_pending); loops of a config that never started are counted apart (not_started_total), since a block dropped before it started is not 'pending or abandoned' in PREREG.md:1207's sense",
+  "truncated": "a loop row's truncated flag (from its loop.json), the flag G3's 'without truncated loops' reading uses; truncated_by_n counts truncated loops per n_val among each run's started loops",
+  "export_inputs_truncated": "per export input run (m2-f1-grid, m3-real-greedy), the ids of its truncated loops; null when the run is in none of the summaries given",
+  "estimand_subsets": "whether every estimand group of every summary carries loop_summary's no_truncated_loops and no_truncated_reads subsets (keys only; no value is read)",
+  "replacements": "the run-id list's replacements, as listed"
+ },
+ "conclusions": [
+  "Export input runs with no truncated loop: m2-f1-grid, m3-real-greedy. Their gate copies without truncated loops' edits are the copies themselves, so no filtered evaluator run is needed for them.",
+  "No started loop is not done, so the reading with not-done loops at their last nested K (PREREG.md:1207) has no loop to add and equals the primary reading.",
+  "120 loop(s) of the configs never started (listed per run); Claude's reading: a loop that never started is not a not-done loop in PREREG.md:1207's sense.",
+  "The run-id list holds no replacement, so the reading without approved replacements (PREREG.md:1177) is the primary reading.",
+  "Estimand groups carrying both truncation subsets (no_truncated_loops, no_truncated_reads): 165 of 165 (all)."
+ ]
+}

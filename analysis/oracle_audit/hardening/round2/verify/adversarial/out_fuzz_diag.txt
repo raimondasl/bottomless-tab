@@ -1,0 +1,9 @@
+seed 1535 row 10: target laplace sd 0.770, children [('product', 'student_t', 0.055), ('threshold', 'laplace', 0.149), ('tanh', 'student_t', 0.232)], thr [0.5874 0.8469]
+   production P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=5.4e-12 warnings=0 panels=32 window lo,hi=[-6.03768,6.68210] m=-17.83 refined=yes flagged=False
+   GL truth   P=[3.97646047e-04 1.78909110e-34 9.99602354e-01] (resolution 6e-17), mass region [-6.4741,7.4277], cuts [-1.00606, -0.47762, 0.5874, 0.84691]
+   reference  P=[3.97639576e-04 1.78909111e-34 9.99602360e-01] rel_err=1.8e-11 flags=[]
+   |prod-GL|=3.82e-16  |ref-GL|=6.47e-09
+   production max_panels=8192,tol=1e-13: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=5.4e-12 |dP|=7.8e-16
+   production coarse_points=1601: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=5.4e-12 |dP|=6.7e-16
+   production panels=256: P=[3.97646047e-04 0.00000000e+00 9.99602354e-01] err=5.4e-12 |dP|=3.8e-16
+EXIT 0 after 7 s

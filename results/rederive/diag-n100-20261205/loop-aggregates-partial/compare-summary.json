@@ -1,0 +1,15 @@
+{
+ "tokens": 49,
+ "verdicts": {
+  "pass": 31,
+  "not computed": 11,
+  "miss": 7
+ },
+ "by_group": {
+  "loop-aggregates": {
+   "pass": 31,
+   "not computed": 11,
+   "miss": 7
+  }
+ }
+}

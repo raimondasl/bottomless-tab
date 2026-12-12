@@ -1,0 +1,12 @@
+pool-000: rows 510; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.332
+pool-002: rows 576; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.314
+pool-003: rows 546; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.278
+pool-004: rows 512; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.347
+pool-006: rows 582; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.276
+pool-007: rows 576; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.056
+pool-008: rows 530; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.304
+pool-009: rows 570; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.233
+pool-010: rows 576; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.379
+pool-013: rows 456; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.312
+pool-029: rows 540; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.144
+pool-035: rows 594; bimodal (>=2 modes within 40 nats) 0; second-mode depth range nan..nan nats; max|dP| on bimodal rows nan; min width bound (non-G rows) 0.092

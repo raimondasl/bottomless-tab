@@ -1,0 +1,76 @@
+{
+ "B": {
+  "members": 2000,
+  "primary_tests": 20000
+ },
+ "command": "uv run python -m analysis.g3_runner run --run-id g3-confirmatory --prereg-version df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d --commit 1bcdb12c062841aaf66be18d08f9d3aba5b7a061 --runlist results/g3-runlist/g3-runlist-20261127/runlist.json --runlist-sha256 2ac47b1f5860922ecd9fb8a373dd4e46dff48bcf0f720754918b52da162e48db --real-eval results/g3-runlist/g3-real-eval-20261127/real_eval.json --real-eval-sha256 20f2a8d6bad7dbb310c80690178c96627271b3b7dd3694379af1fcda54e1c3bf --top2 results/gates-top2/m2-top2/top2.json --top2-sha256 f0cdd102dcbb64e95de06ba09a00b0ae5a6cdff9e33e6637b905af9279bd7c09 --h1h2 results/raw/g3-h1h2/g3-confirmatory/h1h2_g3.json --h1h2-sha256 c88069a4638fa0644a1320dc9bb817886563b1dac089e1d0be4e196eaf421f6b --scm-eval-out results/gates/m2-eval-scm --scm-replicates results/raw/gates-eval/m2-eval-scm --real-eval-out results/gates/m3-eval-real --real-replicates results/raw/gates-eval/m3-eval-real --current m2-judge=results/raw/gates/m2-judge/results.jsonl --current m2-occam=results/raw/gates/m2-occam/results.jsonl --current m2-fresh-seed=~/bll-transfer/g3-a4-n100/m2-current/m2-fresh-seed/results.jsonl --current m2-train-cv=~/bll-transfer/g3-a4-n100/m2-current/m2-train-cv/results.jsonl",
+ "commit": "1bcdb12c062841aaf66be18d08f9d3aba5b7a061",
+ "cost_usd": 0.0,
+ "cpu_seconds": 82.5,
+ "dry_replacements": [],
+ "exit_reason": "done",
+ "experiment": "g3",
+ "finished_utc": "2026-11-28T00:49:00.131926+00:00",
+ "frozen_files_sha256": {
+  "analysis/inference.py": "a9924eb831ae98e7fc8db1bbeca19810f7663dcef3e80c94e5ef25144cac8d40",
+  "analysis/loop_replay.py": "844640cd49417795a9720d3e3ccd1e87d55a73156a117e7cd3b89440c7d7ccb0",
+  "analysis/loop_summary.py": "7a914ec86004d6d6d9c289e3208bc738fbc260d2e4d0d1a41fc646fbc73164ac",
+  "analysis/mixed_model.py": "0f36ff6bca05e76c451f092ad1d3be07ae67278fadc283550b61dc07da8f2c7b"
+ },
+ "git_checked": true,
+ "git_commit": "1bcdb12c062841aaf66be18d08f9d3aba5b7a061",
+ "git_dirty": false,
+ "git_untracked_code": false,
+ "outputs_sha256": {
+  "g3.json": "a497b980081f057aed430179392829abdeffcd6e0317f893b5b6044b2d11c5e6",
+  "inputs.json": "ccceede2f45cdc3be9d923df8e0460e2f6339e4141bacffa4fdd5fbf342abc60"
+ },
+ "packages": {
+  "numpy": "2.5.3",
+  "python": "3.12.15",
+  "scipy": "1.18.1",
+  "threadpoolctl": "3.7.0"
+ },
+ "paid_calls": 0,
+ "prereg_version": "df9d9b613efa8a93cfa2bb0acab2c7572e9edc3d6d12c8cafdf9e1977720a86d",
+ "run_id": "g3-confirmatory",
+ "script": "analysis/g3_runner.py",
+ "scripts_sha256": {
+  "analysis/g3_b6.py": "e3508f87989ba9c2870a036431c2cfee4ebf36ed4897354e8077f728fe6da9fd",
+  "analysis/g3_runner.py": "1716df851cb873ac997665f34ea3b7d17249d229e6b45c0dc75e61028ce29a5a",
+  "analysis/g3_synth.py": "4ab388506f072625ddc58c3740deb496b7227b788118dbc6961ec559878ab7d4",
+  "analysis/inference.py": "a9924eb831ae98e7fc8db1bbeca19810f7663dcef3e80c94e5ef25144cac8d40",
+  "analysis/loop_replay.py": "844640cd49417795a9720d3e3ccd1e87d55a73156a117e7cd3b89440c7d7ccb0",
+  "analysis/loop_summary.py": "7a914ec86004d6d6d9c289e3208bc738fbc260d2e4d0d1a41fc646fbc73164ac",
+  "analysis/mixed_model.py": "0f36ff6bca05e76c451f092ad1d3be07ae67278fadc283550b61dc07da8f2c7b",
+  "analysis/online_fpr.py": "72df0b5be07e8d2de5a20f9716804e15aee1c3aca80398dc94298da46ae92f6b",
+  "analysis/post_freeze.py": "6586f9226d9d304a57bf7d6431f26f97b591a5958fbdceff465384b377094835"
+ },
+ "started_utc": "2026-11-28T00:44:53.427250+00:00",
+ "synthetic": false,
+ "threads": {
+  "env": {
+   "MKL_NUM_THREADS": "1",
+   "NUMEXPR_NUM_THREADS": "1",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "threadpoolctl": [
+   {
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "user_api": "blas",
+    "version": "0.3.31.dev"
+   },
+   {
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "user_api": "blas",
+    "version": "0.3.34.106.0"
+   }
+  ]
+ },
+ "tokens": 0,
+ "wall_seconds": 246.71169150003698
+}

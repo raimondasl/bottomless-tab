@@ -1,0 +1,138 @@
+(a) plateau + spike, one tanh child (A/sd = 6.3), sharper than the regression test
+  b=1e+08 centre=0.06: P0=0.700224161921 err=1.4e-11 warn=0 truth=0.700224161897 |dP|=2.4e-11 -> ok
+  b=1e+08 centre=0.0137: P0=0.700256512410 err=8.9e-12 warn=0 truth=0.700256512397 |dP|=1.4e-11 -> ok
+  b=1e+08 centre=0.031: P0=0.700249180398 err=9.4e-12 warn=0 truth=0.700249180419 |dP|=2.1e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+10 centre=0.06: P0=0.600060703445 err=1.3e-11 warn=0 truth=0.600060703408 |dP|=3.7e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+10 centre=0.0137: P0=0.600061279302 err=1.2e-11 warn=0 truth=0.600061279277 |dP|=2.4e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+10 centre=0.031: P0=0.600061148727 err=6.5e-11 warn=0 truth=0.600061148756 |dP|=2.9e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+12 centre=0.06: P0=0.598719914858 err=7.1e-11 warn=0 truth=0.598719914871 |dP|=1.3e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+12 centre=0.0137: P0=0.598719920625 err=1.8e-11 warn=0 truth=0.598719920667 |dP|=4.2e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+12 centre=0.031: P0=0.598719919344 err=1.7e-11 warn=0 truth=0.598719919353 |dP|=8.5e-12 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+14 centre=0.06: P0=0.598706461588 err=5.2e-11 warn=0 truth=0.598706461587 |dP|=1.4e-12 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+14 centre=0.0137: P0=0.598706461626 err=6.0e-12 warn=0 truth=0.598706461637 |dP|=1.1e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+14 centre=0.031: P0=0.598706461638 err=1.6e-11 warn=0 truth=0.598706461627 |dP|=1.1e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+15 centre=0.06: P0=0.598706339289 err=inf warn=1 truth=0.598706339137 |dP|=1.5e-10 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+15 centre=0.0137: P0=0.598706339295 err=inf warn=1 truth=0.598706339226 |dP|=6.9e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+15 centre=0.031: P0=0.598706339302 err=inf warn=1 truth=0.598706339238 |dP|=6.4e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+16 centre=0.06: P0=0.598706327113 err=inf warn=1 truth=0.598706327075 |dP|=3.8e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+16 centre=0.0137: P0=0.598706327022 err=inf warn=1 truth=0.598706327089 |dP|=6.7e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+16 centre=0.031: P0=0.598706327127 err=inf warn=1 truth=0.598706327037 |dP|=9.0e-11 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+17 centre=0.06: P0=0.598706326268 err=inf warn=1 truth=0.598706325683 |dP|=5.8e-10 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+17 centre=0.0137: P0=0.598706325820 err=inf warn=1 truth=0.598706325819 |dP|=8.2e-13 -> ok
+C:\Users\USER\AppData\Local\Temp\claude\C--Users-USER-bottomless\e9549ab4-4d77-4251-b287-2488f4e1a7ed\scratchpad\oracle-r2-verify\adversarial\r1\n2_adversarial.py:39: IntegrationWarning: Extremely bad integrand behavior occurs at some points of the
+  integration interval.
+  parts = [integrate.quad(f, a, e, limit=2000, epsabs=1e-300, epsrel=1e-13)[0] for a, e in zip(cuts[:-1], cuts[1:])]
+  b=1e+17 centre=0.031: P0=0.598706325822 err=inf warn=1 truth=0.598706325856 |dP|=3.4e-11 -> ok
+(b) K aligned gaussian tanh children, each just under tv_frac per step (rho ~ 0.99); A/sd = 2 -> plateau 2K nats
+  K=4 rho=0.5 b=2.08 centre=0.0000: P0=0.995389345761 err=4.7e-14 warn=0 truth=0.995389345761 |dP|=2.2e-16 -> ok
+  K=4 rho=0.5 b=2.08 centre=0.0600: P0=0.993516591695 err=6.5e-12 warn=0 truth=0.993516591695 |dP|=1.1e-16 -> ok
+  K=4 rho=0.5 b=2.08 centre=0.0400: P0=0.994287059402 err=4.7e-12 warn=0 truth=0.994287059402 |dP|=0.0e+00 -> ok
+  K=4 rho=0.5 b=2.08 centre=0.0137: P0=0.995065454258 err=3.5e-13 warn=0 truth=0.995065454258 |dP|=1.1e-16 -> ok
+  K=4 rho=0.99 b=4.12 centre=0.0000: P0=0.995787399204 err=5.9e-13 warn=0 truth=0.995787399204 |dP|=2.2e-16 -> ok
+  K=4 rho=0.99 b=4.12 centre=0.0600: P0=0.995680281248 err=1.8e-12 warn=0 truth=0.995680281248 |dP|=3.3e-16 -> ok
+  K=4 rho=0.99 b=4.12 centre=0.0400: P0=0.995724221298 err=4.9e-12 warn=0 truth=0.995724221298 |dP|=0.0e+00 -> ok
+  K=4 rho=0.99 b=4.12 centre=0.0137: P0=0.995768823505 err=9.4e-11 warn=0 truth=0.995768823505 |dP|=1.1e-15 -> ok
+  K=10 rho=0.5 b=2.08 centre=0.0000: P0=0.999998798482 err=7.5e-12 warn=0 truth=0.999998798482 |dP|=1.1e-16 -> ok
+  K=10 rho=0.5 b=2.08 centre=0.0600: P0=0.999994803614 err=1.8e-11 warn=0 truth=0.999994803614 |dP|=0.0e+00 -> ok
+  K=10 rho=0.5 b=2.08 centre=0.0400: P0=0.999996895452 err=6.1e-12 warn=0 truth=0.999996895452 |dP|=2.2e-16 -> ok
+  K=10 rho=0.5 b=2.08 centre=0.0137: P0=0.999998357785 err=2.5e-12 warn=0 truth=0.999998357785 |dP|=3.3e-16 -> ok
+  K=10 rho=0.99 b=4.12 centre=0.0000: P0=0.999999953583 err=7.7e-13 warn=0 truth=0.999999953583 |dP|=1.1e-16 -> ok
+  K=10 rho=0.99 b=4.12 centre=0.0600: P0=0.999999948643 err=6.6e-12 warn=0 truth=0.999999948643 |dP|=2.2e-16 -> ok
+  K=10 rho=0.99 b=4.12 centre=0.0400: P0=0.999999950846 err=1.2e-11 warn=0 truth=0.999999950846 |dP|=2.2e-16 -> ok
+  K=10 rho=0.99 b=4.12 centre=0.0137: P0=0.999999952826 err=5.2e-12 warn=0 truth=0.999999952826 |dP|=2.2e-16 -> ok
+  K=20 rho=0.5 b=2.08 centre=0.0000: P0=0.999999999996 err=4.4e-15 warn=0 truth=0.999999999996 |dP|=0.0e+00 -> ok
+  K=20 rho=0.5 b=2.08 centre=0.0600: P0=0.999999999902 err=4.6e-15 warn=0 truth=0.999999999902 |dP|=0.0e+00 -> ok
+  K=20 rho=0.5 b=2.08 centre=0.0400: P0=0.999999999967 err=4.5e-15 warn=0 truth=0.999999999967 |dP|=1.1e-16 -> ok
+  K=20 rho=0.5 b=2.08 centre=0.0137: P0=0.999999999992 err=4.5e-15 warn=0 truth=0.999999999992 |dP|=1.1e-16 -> ok
+  K=20 rho=0.99 b=4.12 centre=0.0000: P0=1.000000000000 err=4.4e-15 warn=0 truth=1.000000000000 |dP|=2.2e-16 -> ok
+  K=20 rho=0.99 b=4.12 centre=0.0600: P0=1.000000000000 err=4.7e-15 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  K=20 rho=0.99 b=4.12 centre=0.0400: P0=1.000000000000 err=4.6e-15 warn=0 truth=1.000000000000 |dP|=2.2e-16 -> ok
+  K=20 rho=0.99 b=4.12 centre=0.0137: P0=1.000000000000 err=4.6e-15 warn=0 truth=1.000000000000 |dP|=2.2e-16 -> ok
+(c) the same with laplace children (K coincident kinks)
+  K=4 rho=0.5 b=1.47 centre=0.0000: P0=0.999026998675 err=3.1e-11 warn=0 truth=0.999026998675 |dP|=1.1e-16 -> ok
+  K=4 rho=0.5 b=1.47 centre=0.0600: P0=0.998490914305 err=3.1e-12 warn=0 truth=0.998490914305 |dP|=1.1e-16 -> ok
+  K=4 rho=0.5 b=1.47 centre=0.0137: P0=0.998933225580 err=2.4e-11 warn=0 truth=0.998933225580 |dP|=1.1e-16 -> ok
+  K=4 rho=0.99 b=2.92 centre=0.0000: P0=0.999548942749 err=2.5e-13 warn=0 truth=0.999548942749 |dP|=1.1e-16 -> ok
+  K=4 rho=0.99 b=2.92 centre=0.0600: P0=0.999514957901 err=6.1e-12 warn=0 truth=0.999514957901 |dP|=0.0e+00 -> ok
+  K=4 rho=0.99 b=2.92 centre=0.0137: P0=0.999542901721 err=6.9e-13 warn=0 truth=0.999542901721 |dP|=1.1e-16 -> ok
+  K=10 rho=0.5 b=1.47 centre=0.0000: P0=0.999999982801 err=2.4e-14 warn=0 truth=0.999999982801 |dP|=2.2e-16 -> ok
+  K=10 rho=0.5 b=1.47 centre=0.0600: P0=0.999999924614 err=2.4e-13 warn=0 truth=0.999999924614 |dP|=0.0e+00 -> ok
+  K=10 rho=0.5 b=1.47 centre=0.0137: P0=0.999999976289 err=8.5e-14 warn=0 truth=0.999999976289 |dP|=3.3e-16 -> ok
+  K=10 rho=0.99 b=2.92 centre=0.0000: P0=0.999999999929 err=7.4e-15 warn=0 truth=0.999999999929 |dP|=0.0e+00 -> ok
+  K=10 rho=0.99 b=2.92 centre=0.0600: P0=0.999999999890 err=8.0e-15 warn=0 truth=0.999999999890 |dP|=1.1e-16 -> ok
+  K=10 rho=0.99 b=2.92 centre=0.0137: P0=0.999999999924 err=7.5e-15 warn=0 truth=0.999999999924 |dP|=0.0e+00 -> ok
+  K=20 rho=0.5 b=1.47 centre=0.0000: P0=1.000000000000 err=1.4e-14 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  K=20 rho=0.5 b=1.47 centre=0.0600: P0=1.000000000000 err=1.7e-14 warn=0 truth=1.000000000000 |dP|=1.1e-16 -> ok
+  K=20 rho=0.5 b=1.47 centre=0.0137: P0=1.000000000000 err=1.5e-14 warn=0 truth=1.000000000000 |dP|=2.2e-16 -> ok
+  K=20 rho=0.99 b=2.92 centre=0.0000: P0=1.000000000000 err=1.4e-14 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  K=20 rho=0.99 b=2.92 centre=0.0600: P0=1.000000000000 err=1.9e-14 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  K=20 rho=0.99 b=2.92 centre=0.0137: P0=1.000000000000 err=1.5e-14 warn=0 truth=1.000000000000 |dP|=1.1e-16 -> ok
+(d) spike height relative to the plateau near the 40-nat live cut: A/sd chosen so the plateau sits 35..45 nats down
+  plateau 35.0 nats down b=1e+03: P0=0.999999999996 err=6.3e-16 warn=0 truth=0.999999999996 |dP|=4.4e-16 -> ok
+  plateau 35.0 nats down b=1e+06: P0=0.999999995944 err=6.3e-16 warn=0 truth=0.999999995944 |dP|=1.1e-16 -> ok
+  plateau 40.0 nats down b=1e+03: P0=1.000000000000 err=6.5e-16 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  plateau 40.0 nats down b=1e+06: P0=0.999999999969 err=6.5e-16 warn=0 truth=0.999999999969 |dP|=0.0e+00 -> ok
+  plateau 40.5 nats down b=1e+03: P0=1.000000000000 err=6.5e-16 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  plateau 40.5 nats down b=1e+06: P0=0.999999999982 err=6.5e-16 warn=0 truth=0.999999999982 |dP|=2.2e-16 -> ok
+  plateau 45.0 nats down b=1e+03: P0=1.000000000000 err=6.6e-16 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+  plateau 45.0 nats down b=1e+06: P0=1.000000000000 err=6.6e-16 warn=0 truth=1.000000000000 |dP|=0.0e+00 -> ok
+summary: {'ok': 71}
+EXIT 0 after 55 s

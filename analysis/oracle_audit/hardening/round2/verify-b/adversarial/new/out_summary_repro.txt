@@ -1,0 +1,7 @@
+1 plateau: checked_class_probs ACCEPTS, P1=6.661e-16, err_max=3.1e-14; truth P1=8.493811e-06; |dP|=8.49e-06
+  PIT z=-1 posterior(strict=True) ACCEPTS: cdf=0.000e+00 err=3.1e-14; truth 4.367662e-06
+2 product child, minority bump at z=1.7: checked_class_probs ACCEPTS, P1=1.998669e-03, err_max=4.8e-15; truth 2.015239e-03; |dP|=1.66e-05
+3 mlp two-spike child, minority spike at z=0.7071: checked_class_probs ACCEPTS, P1=2.580474e-03, err_max=2.0e-14; truth 2.589293e-03; |dP|=8.82e-06
+4 zone overflow, 1 rows: RAISED ValueError: negative dimensions are not allowed
+4 zone overflow, 64 rows: RAISED ValueError: repeats may not contain negative values.
+# exit=0 wall=2s

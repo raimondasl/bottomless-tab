@@ -1,0 +1,15 @@
+fix trial W=100: silent 0 of 400, flagged 400, rows within budget but flagged 235
+fix trial W=1000: silent 0 of 400, flagged 400, rows within budget but flagged 307
+fix trial W=3000: silent 0 of 400, flagged 400, rows within budget but flagged 355
+pool-000: max err current 1.59e-14  fix trial 1.59e-14  P identical True
+pool-002: max err current 2.17e-14  fix trial 2.17e-14  P identical True
+pool-003: max err current 2.49e-14  fix trial 2.49e-14  P identical True
+pool-004: max err current 2.16e-14  fix trial 2.16e-14  P identical True
+pool-006: max err current 3.04e-14  fix trial 3.04e-14  P identical True
+pool-007: max err current 5.92e-14  fix trial 7.75e-14  P identical True
+pool-008: max err current 2.61e-14  fix trial 2.61e-14  P identical True
+pool-009: max err current 2.58e-14  fix trial 2.58e-14  P identical True
+pool-010: max err current 1.91e-14  fix trial 1.91e-14  P identical True
+pool-013: max err current 2.89e-14  fix trial 2.92e-14  P identical True
+pool-029: max err current 5.06e-14  fix trial 9.53e-14  P identical True
+pool-035: max err current 3.79e-14  fix trial 1.29e-13  P identical True

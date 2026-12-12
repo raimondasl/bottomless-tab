@@ -1,0 +1,5 @@
+H=100 linear child slope 1000: P=[0.15306869 0.84693131] err=1.5e-14 |dP| vs brute=4.6e-15; CPU 0.2s; tracemalloc peak 32 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 100}; G x H x 8 B = 20 MiB
+H=100 linear child slope 3000: P=[0.26622589 0.73377411] err=1.3e-14 |dP| vs brute=7.9e-14; CPU 0.2s; tracemalloc peak 32 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 100}; G x H x 8 B = 20 MiB
+H=1000 linear child slope 1000: P=[0.15306869 0.84693131] err=1.5e-14 |dP| vs brute=4.4e-15; CPU 1.4s; tracemalloc peak 31 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 1000}; G x H x 8 B = 196 MiB
+H=1000 linear child slope 3000: P=[0.26622589 0.73377411] err=1.3e-14 |dP| vs brute=7.8e-14; CPU 1.5s; tracemalloc peak 31 MiB; _resolve: {'rows': 1, 'G': [25664], 'units': 1000}; G x H x 8 B = 196 MiB
+EXIT 0 after 96 s

@@ -1,0 +1,2 @@
+current: P0 0.000000000057 truth 0.000000000057 |dP| 1.79e-22 err 1.34e-11 warned False
+variation = T/s: P0 0.999999713348 truth 0.000000000057 |dP| 1.00e+00 err 1.33e-11 warned False

@@ -1,0 +1,63 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets (keep .env.example committed)
+.env
+.env.*
+!.env.example
+private/
+
+# Raw run logs and large generated data (instance cards in instances/*.json stay committed)
+results/raw/
+data/
+cache/
+*.npy
+*.npz
+*.parquet
+*.feather
+*.arrow
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.ndjson
+*.ndjson.gz
+
+# Model artifacts from runs
+artifacts/
+*.pt
+*.ckpt
+*.safetensors
+
+# Drafts of posts and papers. Only the paper's sources are tracked; builds, review copies, archives and snapshots are not.
+drafts/*
+!drafts/arxiv/
+!drafts/osf/
+!drafts/preprint/
+drafts/preprint/*
+!drafts/preprint/short/
+drafts/preprint/short/*
+!drafts/preprint/short/main/
+!drafts/preprint/short/supp/
+!drafts/preprint/short/figures/
+!drafts/preprint/short/notes/
+!drafts/preprint/tools/
+drafts/preprint/tools/*
+!drafts/preprint/tools/build_short.py
+!drafts/preprint/tools/reference.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

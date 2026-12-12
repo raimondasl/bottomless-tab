@@ -1,0 +1,5 @@
+{
+ "run": "m2-pilots",
+ "note": "No F0 proposal of m2-pilots carried a label-route token, a gap flag or arrays that cannot give an SE (analysis/f0_pilot_reports.py --list, 2026-10-21), so no proposal was read and there is no verdict to record.",
+ "verdicts": []
+}

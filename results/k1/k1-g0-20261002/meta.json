@@ -1,0 +1,74 @@
+{
+ "experiment": "k1",
+ "run_id": "k1-g0-20261002",
+ "milestone": "G0",
+ "seed_key": "master",
+ "params": {
+  "instances": [
+   "pool-000",
+   "pool-002",
+   "pool-003",
+   "pool-029"
+  ],
+  "runs_per_cell": 40,
+  "n_private": 1000000,
+  "K": 100,
+  "feedback_digits": 4,
+  "eps_ll": 0.1,
+  "ns": [
+   200,
+   2000,
+   20000
+  ]
+ },
+ "sessions": [
+  {
+   "git_commit": "2e0f44645b78a5105b0382b3183d21b6bc6e099d",
+   "git_dirty": false,
+   "instances_this_session": [
+    "pool-000"
+   ],
+   "started_utc": "2026-10-03T01:38:23.761516+00:00",
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-03T01:53:37.362525+00:00",
+   "wall_seconds": 913.6
+  },
+  {
+   "git_commit": "2e0f44645b78a5105b0382b3183d21b6bc6e099d",
+   "git_dirty": false,
+   "instances_this_session": [
+    "pool-002"
+   ],
+   "started_utc": "2026-10-03T01:53:55.798528+00:00",
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-03T02:09:14.031379+00:00",
+   "wall_seconds": 918.2
+  },
+  {
+   "git_commit": "2e0f44645b78a5105b0382b3183d21b6bc6e099d",
+   "git_dirty": false,
+   "instances_this_session": [
+    "pool-003"
+   ],
+   "started_utc": "2026-10-03T02:09:26.882925+00:00",
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-03T02:26:48.925578+00:00",
+   "wall_seconds": 1042.0
+  },
+  {
+   "git_commit": "2e0f44645b78a5105b0382b3183d21b6bc6e099d",
+   "git_dirty": false,
+   "instances_this_session": [
+    "pool-029"
+   ],
+   "started_utc": "2026-10-03T02:27:08.850220+00:00",
+   "exit_reason": "completed",
+   "finished_utc": "2026-10-03T02:46:42.814776+00:00",
+   "wall_seconds": 1174.0
+  }
+ ],
+ "k1_binding_passed": true,
+ "controls_passed": true,
+ "ll_known_answer_passed": true,
+ "complete": true
+}

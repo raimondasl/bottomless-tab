@@ -1,0 +1,13 @@
+{
+ "tokens": 32,
+ "verdicts": {
+  "pass": 20,
+  "not computed": 12
+ },
+ "by_group": {
+  "selection": {
+   "pass": 20,
+   "not computed": 12
+  }
+ }
+}

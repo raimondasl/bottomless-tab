@@ -1,0 +1,6 @@
+# Recovered from the implementer's session transcript; the script printed to the terminal only. The grep line the same shell command printed first is dropped.
+# Command: uv run python $R/implementer/sweep_exp.py 1:2,2:2,1:4
+tv_frac=1.0 panel_tv=2.0: sharp 3.31s (max|dP| vs refined 1.2e-15), heavy 1.78s | narrow peaks: max|dP| 1.7e-12, rows with |dP| > err: 0
+tv_frac=2.0 panel_tv=2.0: sharp 2.95s (max|dP| vs refined 1.4e-15), heavy 1.83s | narrow peaks: max|dP| 6.4e-12, rows with |dP| > err: 0
+    under-reported: b=64 c=0.01 |dP|=1.4e-10 err=9.2e-11
+tv_frac=1.0 panel_tv=4.0: sharp 2.77s (max|dP| vs refined 1.4e-15), heavy 1.72s | narrow peaks: max|dP| 1.4e-10, rows with |dP| > err: 1

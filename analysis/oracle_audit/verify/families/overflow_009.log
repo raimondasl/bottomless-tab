@@ -1,0 +1,17 @@
+{"band_two_sided_p": [0.0001, 1e-05], "abs_root_range": [8.56488348341476, 13.645911138658237], "frac_nonfinite": 0.0, "contrib": 0.0, "max_abs_z": 43.1876058952541}
+{"band_two_sided_p": [1e-05, 1e-06], "abs_root_range": [13.645911138658237, 21.603428304764044], "frac_nonfinite": 0.0, "contrib": 0.0, "max_abs_z": 92.48443909607366}
+{"band_two_sided_p": [1e-06, 1e-07], "abs_root_range": [21.603428304764044, 34.11549562027909], "frac_nonfinite": 0.0, "contrib": 0.0, "max_abs_z": 217.09740591504118}
+{"band_two_sided_p": [1e-07, 1e-08], "abs_root_range": [34.11549562027909, 53.820138803388836], "frac_nonfinite": 0.0, "contrib": 0.0, "max_abs_z": 506.77606708008585}
+{"band_two_sided_p": [1e-08, 1e-09], "abs_root_range": [53.820138803388836, 84.87173301256989], "frac_nonfinite": 0.0, "contrib": 0.0, "max_abs_z": 1212.4595979255503}
+{"band_two_sided_p": [1e-09, 1e-10], "abs_root_range": [84.87173301256989, 133.81692601780472], "frac_nonfinite": 0.05095, "contrib": 4.5855000000000006e-11, "max_abs_z": 2989.338957925699}
+{"band_two_sided_p": [1e-10, 1e-11], "abs_root_range": [133.81692601780472, 210.97488824111565], "frac_nonfinite": 1.0, "contrib": 9e-11, "max_abs_z": 7329.0456035540265}
+{"band_two_sided_p": [1e-11, 1e-12], "abs_root_range": [210.97488824111565, 332.6129181399639], "frac_nonfinite": 1.0, "contrib": 9e-12, "max_abs_z": 18037.473310992547}
+{"band_two_sided_p": [1e-12, 1e-13], "abs_root_range": [332.6129181399639, 524.3760954875808], "frac_nonfinite": 1.0, "contrib": 9e-13, "max_abs_z": 44697.73475102024}
+{"band_two_sided_p": [1e-13, 1e-14], "abs_root_range": [524.3760954875808, 826.6940619735982], "frac_nonfinite": 1.0, "contrib": 9.000000000000001e-14, "max_abs_z": 110880.2062359845}
+{"band_two_sided_p": [1e-14, 1e-15], "abs_root_range": [826.6940619735982, 1303.304847098708], "frac_nonfinite": 1.0, "contrib": 9e-15, "max_abs_z": 274972.9257548925}
+{"band_two_sided_p": [1e-15, 1e-16], "abs_root_range": [1303.304847098708, 2054.6928270750213], "frac_nonfinite": 1.0, "contrib": 9e-16, "max_abs_z": 682096.1612797532}
+P(non-finite row) ~ 1.459e-10  (+ at most 1e-16 beyond the last band)
+expected non-finite rows per 1e6-row set: 1.46e-04
+non-finite feature nodes in the example row: [18] z there: [1416.4738018771413]
+oracle raised: ValueError non-finite feature values (after inverting the warps)
+huge-but-finite rows (30): max |X| = 7.112e+138, oracle err max = 0.00e+00, max |P_oracle - P_ref| = 0.00e+00

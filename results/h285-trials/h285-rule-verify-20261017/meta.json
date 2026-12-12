@@ -1,0 +1,14 @@
+{
+ "command": "uv run python -m analysis.h285_rule_verify --raw-root results/raw --run h285-trial-luna24-20261016 --contention results/contention/contention-20261014/attempts.csv --out-dir results/h285-trials/h285-rule-verify-20261017",
+ "generated_utc": "2026-10-17T11:50:02.353140+00:00",
+ "git_commit": "522c1bc3c6518eab70290e851781d7c87086e627",
+ "git_dirty_tracked": false,
+ "reps": 10000,
+ "run": "h285-trial-luna24-20261016",
+ "script": "analysis/h285_rule_verify.py",
+ "seed": 4242067,
+ "versions": {
+  "numpy": "2.5.3",
+  "python": "3.12.15"
+ }
+}
