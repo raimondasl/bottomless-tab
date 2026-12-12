@@ -22,6 +22,7 @@ from gates import evaluate as gev
 from gates import is_edit
 from gates.evaluate import EvalSettings
 from gates.scores import GateSettings
+from home_check import names_home
 
 LUNA = {"label": "luna-flex", "kind": "llm", "provider": "openai", "model": "gpt-6-luna", "reasoning_effort": "medium",
         "max_tokens": 16000, "tier": "flex", "temperature": None}
@@ -337,14 +338,14 @@ def test_the_cli_writes_three_files_prints_fixed_lines_and_no_absolute_path(runs
     assert meta["command"].startswith("uv run python -m analysis.m4_nongrid_gates --run-id m4-nongrid-gates-test")
     assert meta["tokens"] == 0 and meta["cost_usd"] == 0.0 and meta["cpu_seconds"] >= 0
     # the privacy screen's kinds on every file: no absolute path, no user name, no e-mail address
-    names = {x.lower() for x in (getpass.getuser(), Path.home().name) if len(x) >= 3}
+    names = {x for x in (getpass.getuser(), Path.home().name) if x}
     for f in files.values():
         pieces = scr.file_pieces(f)
         assert not any(paths and any(r.search(t) for r in scr.PATH_RES) for t, paths in pieces), f.name
         assert not any(scr.EMAIL.search(t) for t, _ in pieces), f.name
         assert not any(scr._mixed(m.group(0)) for t, _ in pieces for m in scr.LONG_RUN.finditer(t)), f.name
         text = f.read_text(encoding="utf-8").lower()
-        assert not any(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", text) for n in names), f.name
+        assert not any(names_home(text, n) for n in names), f.name
         assert str(tmp_path).lower() not in text and str(Path.home()).lower() not in text
     with pytest.raises(ngg.NonGridRefused, match="already holds a summary"):  # never overwritten
         ngg.run("again", "syn-d2", prereg_version=sha, out=out, raw_root=runs)

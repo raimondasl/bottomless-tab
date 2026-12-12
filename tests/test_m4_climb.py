@@ -30,6 +30,7 @@ from gates import evaluate as gev
 from gates.scores import GateSettings
 from harness import config
 from synthetic_logs import EDIT, TILT, make_spec, simulate, write_run
+from home_check import names_home
 
 TWO = [f"syn-{i:02d}" for i in range(7)]
 ONE = [f"syn-{i:02d}" for i in range(7, 12)]
@@ -266,14 +267,13 @@ def _strings(obj):
 
 
 def _assert_private(out: Path) -> None:
-    home = Path.home().name.casefold()
     for name in ("summary.json", "summary.md", "meta.json"):
         text = (out / name).read_text(encoding="utf-8")
         pieces = list(_strings(json.loads(text))) if name.endswith(".json") else [text]
         for t in pieces:
             for rx in (screen.DRIVE, screen.UNC, screen.POSIX, screen.EMAIL):
                 assert not rx.search(t), (name, t)
-            assert home not in t.casefold(), name
+            assert not names_home(t), name
 
 
 def _console_fixed(text: str) -> None:

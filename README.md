@@ -41,7 +41,7 @@ uv run python -m analysis.paper_numbers check
 uv run pytest
 ```
 
-`analysis.paper_numbers check` reads every number that the paper fills in from a result file, from the committed files, and formats it again. `uv run pytest` runs about 4,700 tests and leaves out the slow ones by default. On a four-core mini PC it takes about three hours. Some tests skip in a fresh clone, for example those that need Docker and the sandbox image, the master seed, the private decisions log, or commits of the private development history. Re-running loops needs Docker, API keys for the model providers, and the master seed, which is not yet released.
+`analysis.paper_numbers check` reads every number that the paper fills in from a result file, from the committed files, and formats it again. `uv run pytest` runs about 4,700 tests and leaves out the slow ones by default. On a four-core mini PC it takes two to three hours. Some tests skip in a fresh clone, for example those that need Docker and the sandbox image, the master seed, the private decisions log, or commits of the private development history. Re-running loops needs Docker, API keys for the model providers, and the master seed, which is not yet released.
 
 ## License
 

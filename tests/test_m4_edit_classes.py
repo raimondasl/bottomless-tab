@@ -33,6 +33,7 @@ from analysis import m4_gain_split as gs
 from bottomless.seeds import REPO_ROOT
 from harness import rules
 from synthetic_logs import EDIT, make_spec, simulate, write_run
+from home_check import names_home
 
 LUNA = {"label": "luna-flex", "kind": "scripted", "params": {"script": "e2e"}}
 RUN = "syn-grid"
@@ -502,7 +503,10 @@ def test_the_fixed_paths_are_the_entrys():
 
 
 def test_the_statistic_is_the_entrys_verbatim():
-    text = (REPO_ROOT / "results" / "decisions.md").read_text(encoding="utf-8")
+    log = REPO_ROOT / "results" / "decisions.md"
+    if not log.exists():
+        pytest.skip("the decisions log is not in this clone")
+    text = log.read_text(encoding="utf-8")
     assert ("- **The statistic** (verbatim; the module's `STATISTIC`, which `summary.json` records). "
             + m.STATISTIC + "\n") in text
 
@@ -679,7 +683,7 @@ def test_cli_writes_three_files_and_prints_fixed_lines(stand_ins, tmp_path, caps
     assert all(re.fullmatch(r"wrote .+ sha256 [0-9a-f]{64}", x) for x in printed[2:]) and len(printed) == 5
     for name in m.OUTPUTS:
         text = (out / name).read_text(encoding="utf-8")
-        assert "\r\n" not in text and "Users" not in text and Path.home().name not in text
+        assert "\r\n" not in text and "Users" not in text and not names_home(text)
         assert not re.search(r"[A-Za-z]:[\\/]", text)  # no drive path, escaped in JSON or not
     s = json.loads((out / "summary.json").read_text(encoding="utf-8"))
     assert list(s) == TOP

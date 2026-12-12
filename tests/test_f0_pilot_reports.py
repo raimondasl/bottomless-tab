@@ -225,6 +225,7 @@ def test_the_trigger_and_no_value_reaches_an_output(tmp_path, capsys):
     meta = (out / "r" / "meta.json").read_text(encoding="utf-8")
     assert js["confirmed"] == 1 and js["trigger_fired"] and "The trigger fired" in md
     text = md + json.dumps(js) + meta + capsys.readouterr().out
+    text = re.sub(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d+", "(time)", text)  # a clock time can hold "5.43"
     for mark in (MARK, "9876.5", "7.65", "5.43", "7.6543", "5.4321", "ValueError"):
         assert mark not in text, mark
     with pytest.raises(SystemExit, match="never overwritten"):

@@ -26,6 +26,7 @@ from analysis import loop_replay as LR
 from analysis import m4_decomposition as M4
 from bottomless.seeds import REPO_ROOT
 from synthetic_logs import EDIT, SEEDSWAP, TILT, make_spec, simulate, write_run
+from home_check import names_home
 
 C2 = {"label": "c2", "kind": "c2"}
 C5 = {"label": "c5", "kind": "c5", "params": {"mix": "default"}}
@@ -439,14 +440,17 @@ def test_the_cli_prints_fixed_lines_and_writes_relative_paths(fx, tmp_path, caps
         assert sha == hashlib.sha256((out / name).read_bytes()).hexdigest()
     home = str(Path.home())
     # the privacy screen's own scan (analysis/g3_screen.py: its user-name terms, path, e-mail, key-format and
-    # long-string rules), with no key values read from the environment or .env; then a few stricter checks of ours
-    screen = G3S.Screen(G3S.user_terms(None), ())
+    # long-string rules), with no key values read from the environment or .env; then a few stricter checks of ours.
+    # Its user-name line has a stand-in term, as the account's own terms can be common words ("root"): the home-name
+    # and "pytest-of-" checks below stand in for it.
+    screen = G3S.Screen(["HOMEUSERMARK"], ())
     for name in ("summary.json", "summary.md", "meta.json"):
         assert not any(screen.group(G3S.file_pieces(out / name))), (name, screen.group(G3S.file_pieces(out / name)))
         text = (out / name).read_text(encoding="utf-8")
-        for h in (home, home.replace("\\", "/"), json.dumps(home)[1:-1], str(tmp_path), Path.home().name + "/",
+        for h in (home, home.replace("\\", "/"), json.dumps(home)[1:-1], str(tmp_path),
                   "pytest-of-", "~"):
             assert h not in text, (name, h)
+        assert not names_home(text), name
         assert not DRIVE.search(text), name
     s = json.loads((out / "summary.json").read_text(encoding="utf-8"))
     meta = json.loads((out / "meta.json").read_text(encoding="utf-8"))

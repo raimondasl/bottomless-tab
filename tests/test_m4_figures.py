@@ -58,6 +58,7 @@ import test_m4_fig1 as T1
 import test_m4_gate_tables as TG
 import test_m4_selection as TS
 from synthetic_logs import TILT, make_spec, simulate, write_run
+from home_check import names_home
 
 FIG_DIR = REPO_ROOT / "analysis" / "figures"
 sys.path.insert(0, str(FIG_DIR))
@@ -710,7 +711,7 @@ def test_the_paper_names_cover_every_code_and_hold_none():
 def test_rel_never_writes_an_absolute_or_home_path(tmp_path):
     for p in (tmp_path / "a" / "b.json", Path.home() / "x.json", Path.home()):
         r = fd.rel(p)
-        assert r.startswith("outside-repo") and Path.home().name not in r and not re.match(r"[A-Za-z]:", r)
+        assert r.startswith("outside-repo") and not names_home(r) and not re.match(r"[A-Za-z]:", r)
     assert fd.rel(FIG_DIR / "render.py") == "analysis/figures/render.py"
 
 

@@ -31,6 +31,7 @@ from analysis import inference as inf
 from analysis import loop_summary as LS
 from analysis import m4_fpr_slow as m
 from synthetic_logs import EDIT, make_spec, simulate, write_run
+from home_check import names_home
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -429,7 +430,7 @@ def test_cli_prints_fixed_lines_only_and_writes_three_files(tmp_path, monkeypatc
     for name in m.OUTPUTS:
         text = (out / name).read_text(encoding="utf-8")
         assert not ABSOLUTE.search(text), name
-        assert str(tmp_path) not in text and tmp_path.name not in text and Path.home().name not in text, name
+        assert str(tmp_path) not in text and tmp_path.name not in text and not names_home(text), name
 
 
 def test_cli_cross_check_line_in_the_files(tmp_path, monkeypatch, capsys):

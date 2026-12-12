@@ -24,6 +24,7 @@ from analysis import gate_failures as gf
 from analysis import m4_failures as mf
 from analysis import timeout_sensitivity as ts
 from gates import replay as greplay
+from home_check import names_home
 
 MARK = "SENTINEL-OUTCOME"
 MARK_INT = 987654
@@ -513,9 +514,9 @@ def test_no_marker_and_no_absolute_path_reaches_an_output(raw, tmp_path, capsys)
     for name, t in [*texts.items(), ("stdout", "\n".join(lines))]:
         for x in MARKS:
             assert x not in t, (name, x)
-        assert str(tmp_path) not in t and Path.home().name not in t, name
+        assert str(tmp_path) not in t and not names_home(t), name
     # the privacy screen's own five checks (paths, user names, e-mail addresses, key formats, long random strings)
-    screen = g3_screen.Screen([HOME_MARK, Path.home().name], ())
+    screen = g3_screen.Screen([HOME_MARK], ())
     for name in mf.OUTPUTS:
         assert screen.group(g3_screen.file_pieces(out / name)) == [False] * len(g3_screen.KINDS), name
     # Occam's pooled rows that include an exploratory B are labelled in summary.md too
@@ -536,7 +537,7 @@ def test_an_opt_equals_value_path_is_shown_relative(raw, tmp_path, capsys):
     assert m["command"].endswith("--raw-root={raw-root} --out={out}"), m["command"]
     for name in mf.OUTPUTS:
         t = (out / name).read_text(encoding="utf-8")
-        assert str(tmp_path) not in t and Path.home().name not in t, name
+        assert str(tmp_path) not in t and not names_home(t), name
 
 
 def test_the_whitelists_hold_no_outcome_field():

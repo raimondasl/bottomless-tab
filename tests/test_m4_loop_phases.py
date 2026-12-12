@@ -27,6 +27,7 @@ from analysis import inference as inf
 from analysis import loop_summary as LS
 from analysis import m4_loop_phases as m
 from analysis import paper_numbers as pn
+from home_check import names_home
 
 NS = (200, 2_000, 20_000)
 SUBSETS = ("all", "no_truncated_loops", "no_truncated_reads")
@@ -557,7 +558,7 @@ def test_cli_writes_three_files_and_prints_fixed_lines(base, tmp_path, monkeypat
     for name in m.OUTPUTS:
         raw = (out / name).read_bytes()
         text = raw.decode("utf-8")
-        assert b"\r\n" not in raw and "Users" not in text and Path.home().name not in text
+        assert b"\r\n" not in raw and "Users" not in text and not names_home(text)
         assert not re.search(r"[A-Za-z]:[\\/]", text)  # no drive path, escaped in JSON or not
     s = json.loads((out / "summary.json").read_text(encoding="utf-8"))
     meta = json.loads((out / "meta.json").read_text(encoding="utf-8"))
@@ -611,7 +612,10 @@ def test_relative_paths_on_windows(monkeypatch, tmp_path):
 
 # the fixed definitions ------------------------------------------------------------------------------------------------
 def test_the_definitions_are_the_entrys_verbatim():
-    text = (m.REPO_ROOT / "results" / "decisions.md").read_text(encoding="utf-8")
+    log = m.REPO_ROOT / "results" / "decisions.md"
+    if not log.exists():
+        pytest.skip("the decisions log is not in this clone")
+    text = log.read_text(encoding="utf-8")
     start = text.index("## 2026-12-10 (early, later): analysis C2, the gains along the loop and by task")
     entry = text[start:text.index("\n## ", start + 10) if "\n## " in text[start + 10:] else len(text)]
     assert all(s in entry for v in m.STATISTIC.values() for s in v)

@@ -23,6 +23,7 @@ from analysis import inference as inf
 from analysis import loop_summary as LS
 from analysis import m4_estimands as M
 from synthetic_logs import EDIT, make_spec, simulate, with_spec, write_run
+from home_check import names_home
 
 C5 = {"label": "c5", "kind": "c5", "params": {"mix": "default"}}
 CARD = "c" * 64
@@ -318,7 +319,7 @@ def test_the_cli_prints_fixed_lines_and_writes_no_absolute_path(built, tmp_path,
     assert len(printed) == 4 and all(ALLOWED_LINE.match(x) for x in printed)
     for ln in printed[1:]:  # an --out outside the repository prints the file name only, never a tmp or home path
         p = ln.split()[1]
-        assert not Path(p).is_absolute() and not p.startswith("/") and ":" not in p and Path.home().name not in p
+        assert not Path(p).is_absolute() and not p.startswith("/") and ":" not in p and not names_home(p)
     shas = {ln.split()[1].split("/")[-1]: ln.split()[-1] for ln in printed[1:]}
     for name in M.OUTPUTS:
         assert M._sha_file(out / name) == shas[name]
@@ -359,6 +360,6 @@ def test_the_cli_prints_fixed_lines_and_writes_no_absolute_path(built, tmp_path,
             assert not any(rx.search(t) for rx in gs.PATH_RES), name
             assert not gs.LONG_RUN.search(t) or not all(re.search(c, m) for m in gs.LONG_RUN.findall(t)
                                                         for c in ("[A-Z]", "[a-z]", "[0-9]")), name
-        assert str(tmp_path) not in text and Path.home().name not in text
+        assert str(tmp_path) not in text and not names_home(text)
     assert M.main(args) == 2  # never overwrites
 

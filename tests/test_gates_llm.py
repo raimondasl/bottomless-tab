@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 from dataclasses import replace
 from pathlib import Path
@@ -802,7 +803,8 @@ def test_loop_rows_keep_their_per_loop_form_beside_a_gate_session(tmp_path):
     rows = sorted(b.batch(), key=lambda r: r["experiment"])
     gate, loop = rows
     assert (gate["experiment"], gate["instance_id"], gate["n_val"], gate["draw"]) == ("gate-judge", "", "", "")
-    assert "cpu_core_hours not recorded" in gate["notes"] and "4242" not in gate["notes"]
+    notes = re.sub(r"\b[0-9a-f]{12,64}\b|\d{4}-\d{2}-\d{2}T[\d:.]+", "", gate["notes"])  # batch id, clock time
+    assert "cpu_core_hours not recorded" in gate["notes"] and "4242" not in notes
     assert s.loop_id not in ",".join(map(str, gate.values()))
     assert (loop["instance_id"], loop["n_val"], loop["draw"]) == (s.instance_id, s.n_val, f"{s.namespace}:{s.draw}")
     assert loop["notes"].split("; ")[1] == f"calls {s.loop_id}/a1/0 .. {s.loop_id}/a1/0 (1)"

@@ -14,6 +14,7 @@ from __future__ import annotations
 import functools
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -77,7 +78,10 @@ def git_repo(tmp_path):
 
 
 def _leaks(text: str, *extra: str) -> list[str]:
-    return [s for s in (str(PLANTED_COUNT), PLANTED_LOOP, PLANTED_TIME, *extra) if s in text]
+    """The planted values found in ``text``; a commit or file digest may hold the planted digits by chance, so the
+    built-in values are looked for with digests removed, and ``extra`` (some are digests) in the text as it is."""
+    bare = re.sub(r"\b[0-9a-f]{40,64}\b", "", text)
+    return [s for s in (str(PLANTED_COUNT), PLANTED_LOOP, PLANTED_TIME) if s in bare] + [s for s in extra if s in text]
 
 
 def _frozen_inputs(repo: Path) -> None:

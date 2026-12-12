@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -236,6 +237,7 @@ def test_no_marker_reaches_any_output(env, capsys):
         assert not bad & set(keys(meta)), bad & set(keys(meta))
         assert all(not {"entries", "bytes", "manifest_rows"} & set(b) for b in meta["transfer"]["batches"])
     for t in texts:
+        t = re.sub(r"\b[0-9a-f]{40,64}\b|\d{4}-\d{2}-\d{2}T[\d:.]+", "", t)  # a digest or clock time may hold digits
         # a batch's own bytes (12,345 each) are written only as the total over the batches
         for m in (MARK, str(MARK_INT), f"{MARK_INT:,}", HOME_MARK, "73519", "73,519", "redteam_hash", "12345",
                   "12,345"):

@@ -37,6 +37,10 @@ ALLOWED = {
     ("analysis/rederive/replay.py", "exec_module"): "loads the repository's own tests/reference_replay.py by path",
     ("analysis/h1h2_memory/realshape.py", "__import__"): "imports harness.extract's static lists (a hash-pinned "
                                                          "memory-figure script, left unchanged)",
+    # Added 2026-12-12: window 15's blind second reader (sha256-pinned in the decisions log, left unchanged).
+    ("analysis/rederive/cv_gate_screen_online_blind.py", "import_module"): "imports the repository's own "
+                                                                           "harness.extract and harness.records "
+                                                                           "by name and checks each file's path",
 }
 # Archived M0 audit and probe scripts: they load repository source (current or from git history) by path to compare
 # versions; no reply text ever reaches them.

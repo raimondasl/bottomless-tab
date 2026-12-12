@@ -17,7 +17,6 @@ import json
 import math
 import re
 import zlib
-from pathlib import Path
 
 import numpy as np
 import pytest
@@ -27,6 +26,7 @@ from analysis import loop_summary as LS
 from analysis import m4_fpr_slow as fs
 from analysis import m4_gain_split as m
 from synthetic_logs import EDIT, make_spec, simulate, write_run
+from home_check import names_home
 
 LUNA = {"label": "luna-flex", "kind": "scripted", "params": {"script": "e2e"}}
 RUN = "syn-grid"
@@ -200,7 +200,7 @@ def test_cli_writes_three_files_and_prints_fixed_lines(grid, at200, tmp_path, mo
     assert all(re.fullmatch(r"wrote .+ sha256 [0-9a-f]{64}", x) for x in printed[2:]) and len(printed) == 5
     for name in m.OUTPUTS:
         text = (out / name).read_text(encoding="utf-8")
-        assert "\r\n" not in text and "Users" not in text and Path.home().name not in text
+        assert "\r\n" not in text and "Users" not in text and not names_home(text)
         assert not re.search(r"[A-Za-z]:[\\/]", text)  # no drive path, escaped in JSON or not
     meta = json.loads((out / "meta.json").read_text(encoding="utf-8"))
     assert meta["raw_records"]["loops"] == 4 and meta["exploratory"] is True

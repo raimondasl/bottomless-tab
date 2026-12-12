@@ -21,6 +21,7 @@ import pytest
 from analysis import g3_screen as gs
 from analysis import m4_estimands as est
 from analysis import m4_fig1 as F
+from home_check import names_home
 
 ARMS = {"luna": "F1/D1/K100/luna-flex", "c2": "F1/D1/K100/c2", "c3-tpe": "F1/D1/K100/c3t",
         "c3-random": "F1/D1/K100/c3r"}
@@ -99,7 +100,7 @@ def test_the_csv_equals_the_inputs(tmp_path, capsys):
     assert len(printed) == 1 + len(F.OUTPUTS) and all(ALLOWED_LINE.match(x) for x in printed)
     for ln in printed[1:]:  # an --out outside the repository prints the file name only, never a tmp or home path
         p = ln.split()[1]
-        assert not Path(p).is_absolute() and not p.startswith("/") and ":" not in p and Path.home().name not in p
+        assert not Path(p).is_absolute() and not p.startswith("/") and ":" not in p and not names_home(p)
     rows = _csv(out / "fig1_data.csv")
     got = {(r["series"], int(r["n_val"])): r for r in rows}
     assert len(rows) == len(got) == 15
