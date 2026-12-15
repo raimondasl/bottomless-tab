@@ -1,6 +1,6 @@
 # Bottomless
 
-This repository holds the code, task cards, result summaries and supplement for the preprint *How Much of the Validation Gain of an LLM Machine-Learning Loop Is Real? Evidence from Known Data-Generating Processes* by Raimondas Lencevicius. The arXiv link will be added after posting.
+This repository holds the code, task cards, result summaries and supplement for the preprint *How Much of the Validation Gain of an LLM Machine-Learning Loop Is Real? Evidence from Known Data-Generating Processes* by Raimondas Lencevicius. The preprint is on arXiv: [arXiv:2612.20287](https://arxiv.org/abs/2612.20287).
 
 ## What this is
 
